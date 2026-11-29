@@ -1,6 +1,6 @@
 # The proof ladder
 
-Updated 2026-11-28T11:11:34.149Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
+Updated 2026-11-29T10:58:40.963Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
 
 | checked | Verified | errors among Verified | proven accuracy of Verified (95%, one-sided) |
 |---|---|---|---|
@@ -64,4 +64,4 @@ Each family's blind answers against the gold key (one witness per family per que
 | ibm (runner) | 584 | 327 | 52.5119% |
 | microsoft (runner) | 12 | 5 | 18.1025% |
 
-Today: 54 sent; stopped at the day's questions, all sent.
+Today: 0 sent; stopped at the day's item limit.

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "started": "2026-10-14",
- "updated": "2026-11-28T11:11:34.149Z",
+ "updated": "2026-11-29T10:58:40.963Z",
  "checked": 4487,
  "right": 2150,
  "wrong": 2337,
@@ -318,9 +318,9 @@
   "cap": 40
  },
  "last": {
-  "day": "2026-11-28",
-  "sent": 54,
-  "stopped": "the day's questions, all sent",
+  "day": "2026-11-29",
+  "sent": 0,
+  "stopped": "the day's item limit",
   "runners": [
    "granite-4.0-h-tiny",
    "phi-4-mini-instruct"
