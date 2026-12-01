@@ -1,6 +1,6 @@
 # The proof ladder
 
-Updated 2026-11-30T12:19:01.105Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
+Updated 2026-12-01T19:54:52.193Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
 
 | checked | Verified | errors among Verified | proven accuracy of Verified (95%, one-sided) |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Verified per check so far: 0.00%. Flagged 987, Check this 3500, not checked 1627
 | 2026-11-27 | 60 | 0 | 0 |
 | 2026-11-28 | 54 | 0 | 0 |
 
-The cloud checker this month (2026-11): $3.60 of the $40 cap at the end of the last run, $0.00 of it during that run.
+The cloud checker this month (2026-11): $0.00 of the $40 cap at the end of the last run, $-3.60 of it during that run.
 
 Runner voters, every blind answer for the items sent (a runner holds a seat only at 80% or more by the lower bound, on 200 or more):
 
