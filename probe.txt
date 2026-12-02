@@ -1,0 +1,8 @@
+NIH: entries that exist 38 of 40; surface files listed 145; read 145; errors 0
+NIH: closed 145, open 0; units seen: ['mm']
+NIH: bone ids with a single-bone file 127; combined only 79; none 0 of 206
+NIH: combined surfaces 12; one bone in several pieces 2; side unknown 3; unmatched 0
+NIH one-subject answer (entry 16838): 206 of 206 not given separately by Skeleton.stl, which has 183 pieces; its surfaces: Skeleton.stl
+NIH: none 0 of 206; a zero here rests on the SKELETON name rule (one combined surface credits every id), not on a surface of each bone
+NIH: two paired bones in one file (each side as its own pieces): 0; table and one-bone-in-several-pieces agree: PASS
+NIH: an unsided paired bone gets both ids only with two or more pieces, one wholly on each side of the middle and none across it (piece_sides); one ellipsoid stays side unknown (selftest)
