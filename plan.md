@@ -4628,6 +4628,31 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     account's five-hour usage limit (reset 17:20 Cairo). Nothing
     accepted was lost; the five core builders' half-written files are
     on the machine and their successors carry on from them.
+    2 Dec, 17:38 Cairo. The owner asked that every worker run on the
+    smallest model tier, none on a larger one. So they all do
+    (builders, checkers,
+    searchers, transcribers, designers); the ones running on larger
+    models were stopped and restarted, picking up from the files
+    already written. Because a smaller model holds less at once, the
+    two largest builds were cut: T2 into T2a (frame), T2b (encode),
+    T2c (named details), T2d (template role); T5 into T5a (fetch) and
+    T5b (probe role). The supervisor reads every licence admission,
+    every checker's verdict and the design itself before accepting.
+    In the tree, NOT accepted (saved so a machine restart cannot lose
+    them; several are still being written): avg_bspline.py,
+    avg_checks.py, avg_frame.py, avg_job.py, avg_fetch.py,
+    requirements-fetch.txt, avg_ledger.py, avg_ledger.json,
+    AVG_CREDITS.md, dev/avg_synth.py, dev/avg_dispatch.py,
+    dev/avg_skel_probe.py, and the ten skeleton/gray_*.json tables.
+    [x] T2b accepted (avg_encode.py): the compact file a result is
+        committed as. Coefficients stored to 0.01 mm come back within
+        0.005 mm; three lattice levels fit in 79 to 250 KB (limit
+        400 KB); a template that differs from the recorded one by
+        0.02 mm, lacks a bone or holds a NaN is refused with a
+        printed reason. Rerun by the supervisor. Follow-up, small:
+        the refusal tolerance is read from the file it guards, so pin
+        it in code; the template task must use this module's
+        fingerprint packing, not its own.
     [x] Head and whole-body source searches (verdicts in
         dev/consensus/inventory/head and whole; one picture-gap
         check of the whole-body search still to rerun).
@@ -4635,9 +4660,11 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         thorax; pelvis and leg; ossicles), each licence read twice.
     [ ] G: Gray's name, pages, figures and every named part for all
         206 bones, checked against the scan (skeleton/gray_*.json).
-    [ ] C: T0 harness, T1 source ledger (every region), T2 frame and
-        named details, T3 the B-spline, T5 fetch and a probe of the
-        foot's sources from a GitHub machine (together).
+    [ ] C, running: T0 harness, T1 source ledger (every region), T2a
+        frame, T2b encode, T3 the B-spline, T5a fetch.
+    [ ] C, after those: T2c named details (talus, calcaneus), T2d
+        template role, T5b probe role (the foot's sources read from a
+        GitHub machine).
     [ ] P: T9 a GitHub machine reads the whole-skeleton sources and
         reports what each holds, in numbers only.
     [ ] D: the method stretched to the whole skeleton (starts, frames,

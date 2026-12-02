@@ -1,0 +1,3527 @@
+{
+ "unit": "foot",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "calcaneus",
+   "gray_name": "The Calcaneus (os calcis)",
+   "pages": [
+    262,
+    266
+   ],
+   "figures": [
+    {
+     "fig": 264,
+     "page": 262,
+     "caption": "Left calcaneus, superior surface.",
+     "view": "superior",
+     "shows": [
+      "calcaneus"
+     ]
+    },
+    {
+     "fig": 265,
+     "page": 262,
+     "caption": "Left calcaneus, inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "calcaneus"
+     ]
+    },
+    {
+     "fig": 266,
+     "page": 263,
+     "caption": "Left calcaneus, lateral surface.",
+     "view": "lateral",
+     "shows": [
+      "calcaneus"
+     ]
+    },
+    {
+     "fig": 267,
+     "page": 263,
+     "caption": "Left calcaneus, medial surface.",
+     "view": "medial",
+     "shows": [
+      "calcaneus"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "calcaneus"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "calcaneus"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 263,
+     "words": "The superior surface extends behind on to that part of the bone which projects backward to form the heel."
+    },
+    {
+     "name": "heel",
+     "kind": "region",
+     "on": "superior surface",
+     "page": 263,
+     "words": "that part of the bone which projects backward to form the heel"
+    },
+    {
+     "name": "posterior articular surface",
+     "kind": "region",
+     "on": "superior surface",
+     "page": 263,
+     "words": "a large usually somewhat oval-shaped facet, the posterior articular surface, which looks upward and forward"
+    },
+    {
+     "name": "calcaneal sulcus",
+     "latin": "sulcus calcanei",
+     "kind": "curve",
+     "on": "superior surface",
+     "page": 263,
+     "words": "continued backward and medialward in the form of a groove, the calcaneal sulcus"
+    },
+    {
+     "name": "sinus tarsi",
+     "kind": "curve",
+     "on": "calcaneal sulcus",
+     "page": 263,
+     "words": "the two form a canal (sinus tarsi) for the"
+    },
+    {
+     "name": "middle articular surface",
+     "kind": "region",
+     "on": "superior surface",
+     "page": 266,
+     "words": "of the two, the posterior, and larger is termed the middle articular surface"
+    },
+    {
+     "name": "sustentaculum tali",
+     "kind": "point",
+     "on": "medial surface",
+     "page": 266,
+     "words": "supported on a projecting process of bone, the sustentaculum tali"
+    },
+    {
+     "name": "anterior articular surface",
+     "kind": "region",
+     "on": "superior surface",
+     "page": 266,
+     "words": "the anterior articular surface is placed on the anterior part of the body"
+    },
+    {
+     "name": "inferior or plantar surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The inferior or plantar surface is uneven, wider behind than in front"
+    },
+    {
+     "name": "calcaneal tuberosity",
+     "kind": "region",
+     "on": "plantar surface",
+     "page": 266,
+     "words": "a transverse elevation, the calcaneal tuberosity, which is depressed in the middle and prolonged at either end into a process"
+    },
+    {
+     "name": "lateral process",
+     "kind": "point",
+     "on": "calcaneal tuberosity",
+     "page": 266,
+     "words": "the lateral process, small, prominent, and rounded, gives origin to part of the Abductor digiti quinti"
+    },
+    {
+     "name": "medial process",
+     "kind": "point",
+     "on": "calcaneal tuberosity",
+     "page": 266,
+     "words": "the medial process, broader and larger, gives attachment, by its prominent medial margin, to the Abductor hallucis"
+    },
+    {
+     "name": "depression between the processes",
+     "kind": "region",
+     "on": "calcaneal tuberosity",
+     "page": 266,
+     "words": "the depression between the processes gives origin to the Abductor digiti quinti"
+    },
+    {
+     "name": "prominent tubercle of the plantar surface",
+     "kind": "point",
+     "on": "plantar surface",
+     "page": 266,
+     "words": "to a prominent tubercle nearer the anterior part of this surface"
+    },
+    {
+     "name": "transverse groove in front of the tubercle",
+     "kind": "curve",
+     "on": "plantar surface",
+     "page": 266,
+     "words": "as well as to a transverse groove in front of the tubercle"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The lateral surface is broad behind and narrow in front, flat and almost subcutaneous"
+    },
+    {
+     "name": "tubercle for the calcaneofibular ligament",
+     "kind": "point",
+     "on": "lateral surface",
+     "page": 266,
+     "words": "near its center is a tubercle, for the attachment of the calcaneofibular ligament"
+    },
+    {
+     "name": "two oblique grooves",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 266,
+     "words": "it presents a narrow surface marked by two oblique grooves"
+    },
+    {
+     "name": "trochlear process",
+     "kind": "point",
+     "on": "lateral surface",
+     "page": 266,
+     "words": "or tubercle, the trochlear process (peroneal tubercle), which varies much in size in different bones"
+    },
+    {
+     "name": "superior groove",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 266,
+     "words": "The superior groove transmits the tendon of the Peronaeus brevis"
+    },
+    {
+     "name": "inferior groove",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 266,
+     "words": "the inferior groove, that of the Peronaeus longus"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The medial surface is deeply concave; it is directed obliquely downward and forward"
+    },
+    {
+     "name": "groove for the Flexor hallucis longus",
+     "kind": "curve",
+     "on": "sustentaculum tali",
+     "page": 266,
+     "words": "below, it is grooved for the tendon of the Flexor hallucis longus"
+    },
+    {
+     "name": "anterior or cuboid articular surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The anterior or cuboid articular surface is of a somewhat triangular form."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The posterior surface is prominent, convex, wider below than above, and divisible into three areas."
+    },
+    {
+     "name": "lowest area of the posterior surface",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 266,
+     "words": "The lowest of these is rough, and covered by the fatty and fibrous tissue of the heel"
+    },
+    {
+     "name": "middle area of the posterior surface",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 266,
+     "words": "the middle, also rough, gives insertion to the tendo calcaneus and Plantaris"
+    },
+    {
+     "name": "highest area of the posterior surface",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 266,
+     "words": "while the highest is smooth, and is covered by a bursa which intervenes between it and the tendo calcaneus"
+    },
+    {
+     "name": "epiphysis for the posterior extremity",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 276,
+     "words": "The epiphysis for the posterior extremity of the calcaneus appears at the tenth year, and unites with the rest of the bone soon after puberty."
+    },
+    {
+     "name": "upper surface",
+     "kind": "region",
+     "on": "calcaneus",
+     "page": 266,
+     "words": "The upper surface, anterior and lateral to the facets, is rough for the attachment of ligaments"
+    },
+    {
+     "name": "rough surface in front of the processes",
+     "kind": "region",
+     "on": "plantar surface",
+     "page": 266,
+     "words": "The rough surface in front of the processes gives attachment to the long plantar ligament"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "talus",
+     "page": 263,
+     "words": "articulates with the posterior calcaneal facet on the under surface of the talus."
+    },
+    {
+     "with": "cuboid",
+     "page": 266,
+     "words": "The anterior or cuboid articular surface is of a somewhat triangular form."
+    },
+    {
+     "with": "talus and cuboid",
+     "page": 266,
+     "words": "The calcaneus articulates with two bones: the talus and cuboid."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Extensor digitorum brevis",
+     "where": "upper surface (origin)",
+     "page": 266
+    },
+    {
+     "what": "Abductor digiti quinti",
+     "where": "lateral process and depression between the processes",
+     "page": 266
+    },
+    {
+     "what": "Abductor hallucis",
+     "where": "medial margin of the medial process",
+     "page": 266
+    },
+    {
+     "what": "Flexor digitorum brevis",
+     "where": "medial process, in front",
+     "page": 266
+    },
+    {
+     "what": "plantar aponeurosis",
+     "where": "medial process, in front",
+     "page": 266
+    },
+    {
+     "what": "long plantar ligament",
+     "where": "rough surface in front of the processes",
+     "page": 266
+    },
+    {
+     "what": "Quadratus plantae, lateral head",
+     "where": "rough surface in front of the processes",
+     "page": 266
+    },
+    {
+     "what": "Quadratus plantae",
+     "where": "medial surface",
+     "page": 266
+    },
+    {
+     "what": "plantar calcaneocuboid ligament",
+     "where": "prominent tubercle and transverse groove of the plantar surface",
+     "page": 266
+    },
+    {
+     "what": "calcaneofibular ligament",
+     "where": "tubercle of the lateral surface",
+     "page": 266
+    },
+    {
+     "what": "lateral talocalcaneal ligament",
+     "where": "upper and anterior part of the lateral surface",
+     "page": 266
+    },
+    {
+     "what": "Peronaeus brevis (tendon)",
+     "where": "superior groove of the lateral surface",
+     "page": 266
+    },
+    {
+     "what": "Peronaeus longus (tendon)",
+     "where": "inferior groove of the lateral surface",
+     "page": 266
+    },
+    {
+     "what": "Tibialis posterior (slip of tendon)",
+     "where": "sustentaculum tali",
+     "page": 266
+    },
+    {
+     "what": "Flexor hallucis longus (tendon)",
+     "where": "groove beneath the sustentaculum tali",
+     "page": 266
+    },
+    {
+     "what": "plantar calcaneonavicular ligament",
+     "where": "anterior margin of the sustentaculum tali and medial border of the cuboid articular surface",
+     "page": 266
+    },
+    {
+     "what": "deltoid ligament of the ankle-joint",
+     "where": "medial margin of the sustentaculum tali",
+     "page": 266
+    },
+    {
+     "what": "interosseous talocalcaneal ligament",
+     "where": "calcaneal sulcus (sinus tarsi)",
+     "page": 266
+    },
+    {
+     "what": "tendo calcaneus and Plantaris",
+     "where": "middle area of the posterior surface",
+     "page": 266
+    }
+   ],
+   "measures": [
+    {
+     "what": "rank in size among the tarsal bones",
+     "value": "largest",
+     "page": 263,
+     "words": "The calcaneus is the largest of the tarsal bones."
+    },
+    {
+     "what": "number of surfaces",
+     "value": "six",
+     "page": 263,
+     "words": "it presents for examination six surfaces"
+    },
+    {
+     "what": "direction of long axis",
+     "value": "forward and lateralward",
+     "page": 263,
+     "words": "having its long axis directed forward and lateralward"
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "two (talus, cuboid)",
+     "page": 266,
+     "words": "The calcaneus articulates with two bones: the talus and cuboid."
+    }
+   ]
+  },
+  {
+   "id": "talus",
+   "gray_name": "The Talus (astragalus; ankle bone)",
+   "pages": [
+    266,
+    269
+   ],
+   "figures": [
+    {
+     "fig": 270,
+     "page": 267,
+     "caption": "Left talus, from above.",
+     "view": "superior",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 271,
+     "page": 267,
+     "caption": "Left talus, from below.",
+     "view": "inferior",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 272,
+     "page": 268,
+     "caption": "Left talus, medial surface.",
+     "view": "medial",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 273,
+     "page": 268,
+     "caption": "Left talus, lateral surface.",
+     "view": "lateral",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "talus"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus tali",
+     "kind": "region",
+     "on": "talus",
+     "page": 267,
+     "words": "The Body (corpus tali). The superior surface of the body presents, behind"
+    },
+    {
+     "name": "trochlea",
+     "kind": "region",
+     "on": "superior surface of the body",
+     "page": 267,
+     "words": "behind, a smooth trochlear surface, the trochlea, for articulation"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 267,
+     "words": "The inferior surface presents two articular areas, the posterior and middle calcaneal surfaces"
+    },
+    {
+     "name": "sulcus tali",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 267,
+     "words": "separated from one another by a deep groove, the sulcus tali"
+    },
+    {
+     "name": "sinus tarsi",
+     "kind": "curve",
+     "on": "sulcus tali",
+     "page": 267,
+     "words": "forms, with it, a canal (sinus tarsi) filled"
+    },
+    {
+     "name": "posterior calcaneal articular surface",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 268,
+     "words": "The posterior calcaneal articular surface is large and of an oval or oblong form."
+    },
+    {
+     "name": "middle calcaneal articular surface",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 268,
+     "words": "The middle calcaneal articular surface is small, oval in form and slightly convex"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "body",
+     "page": 268,
+     "words": "The medial surface presents at its upper part a pear-shaped articular facet for the medial malleolus"
+    },
+    {
+     "name": "rough depression of the medial surface",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 268,
+     "words": "below the articular surface is a rough depression for the attachment of the deep portion of the deltoid"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "body",
+     "page": 268,
+     "words": "The lateral surface carries a large triangular facet"
+    },
+    {
+     "name": "facet for the lateral malleolus",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 268,
+     "words": "for articulation with the lateral malleolus; its anterior half is continuous above with the trochlea"
+    },
+    {
+     "name": "rough depression of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 268,
+     "words": "in front of it is a rough depression for the attachment of the anterior talofibular ligament"
+    },
+    {
+     "name": "triangular facet for the inferior transverse tibiofibular ligament",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 268,
+     "words": "is a triangular facet (Fawcett) which comes into contact"
+    },
+    {
+     "name": "groove for the posterior talofibular ligament",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 268,
+     "words": "below the base of this facet is a groove which affords attachment to the posterior talofibular ligament"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 268,
+     "words": "The posterior surface is narrow, and traversed by a groove running obliquely"
+    },
+    {
+     "name": "groove for the Flexor hallucis longus",
+     "kind": "curve",
+     "on": "posterior surface",
+     "page": 269,
+     "words": "downward and medialward, and transmitting the tendon of the Flexor hallucis longus"
+    },
+    {
+     "name": "posterior process",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 269,
+     "words": "Lateral to the groove is a prominent tubercle, the posterior process, to which the posterior talofibular ligament is attached"
+    },
+    {
+     "name": "os trigonum",
+     "kind": "point",
+     "on": "posterior process",
+     "page": 269,
+     "words": "this process is sometimes separated from the rest of the talus, and is then known as the os trigonum"
+    },
+    {
+     "name": "second smaller tubercle",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 269,
+     "words": "Medial to the groove is a second smaller tubercle."
+    },
+    {
+     "name": "neck",
+     "latin": "collum tali",
+     "kind": "region",
+     "on": "talus",
+     "page": 269,
+     "words": "The neck is directed forward and medialward, and comprises the constricted portion of the bone between the body and the oval head"
+    },
+    {
+     "name": "groove for the interosseous talocalcaneal ligament",
+     "kind": "curve",
+     "on": "neck",
+     "page": 269,
+     "words": "its lateral surface is concave and is continuous below with the deep groove for the interosseous talocalcaneal ligament"
+    },
+    {
+     "name": "head",
+     "latin": "caput tali",
+     "kind": "region",
+     "on": "talus",
+     "page": 269,
+     "words": "The head looks forward and medialward; its anterior articular or navicular surface is large, oval, and convex."
+    },
+    {
+     "name": "anterior articular (navicular) surface",
+     "kind": "region",
+     "on": "head",
+     "page": 269,
+     "words": "its anterior articular or navicular surface is large, oval, and convex"
+    },
+    {
+     "name": "medial facet of the inferior surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 269,
+     "words": "The medial, situated in front of the middle calcaneal facet, is convex, triangular, or semi-oval in shape"
+    },
+    {
+     "name": "anterior calcaneal articular surface",
+     "kind": "region",
+     "on": "head",
+     "page": 269,
+     "words": "the lateral, named the anterior calcaneal articular surface, is somewhat flattened"
+    },
+    {
+     "name": "articular facet for the medial malleolus",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 268,
+     "words": "The medial surface presents at its upper part a pear-shaped articular facet for the medial malleolus, continuous above with the trochlea"
+    },
+    {
+     "name": "small triangular facet (Sewell)",
+     "kind": "region",
+     "on": "lateral surface of the body",
+     "page": 268,
+     "words": "a small triangular facet, continuous with the posterior calcaneal facet, is present at the junction of the lateral surface of the body"
+    },
+    {
+     "name": "superior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 267,
+     "words": "The superior surface of the body presents, behind, a smooth trochlear surface, the trochlea, for articulation with the tibia."
+    },
+    {
+     "name": "upper and medial surfaces of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 269,
+     "words": "Its upper and medial surfaces are rough, for the attachment of ligaments"
+    },
+    {
+     "name": "lateral surface of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 269,
+     "words": "its lateral surface is concave and is continuous below with the deep groove"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tibia",
+     "page": 267,
+     "words": "for articulation with the tibia. The trochlea is broader in front than behind"
+    },
+    {
+     "with": "calcaneus",
+     "page": 268,
+     "words": "It articulates with the corresponding facet on the upper surface of the calcaneus"
+    },
+    {
+     "with": "calcaneus",
+     "page": 268,
+     "words": "it articulates with the upper surface of the sustentaculum tali of the calcaneus"
+    },
+    {
+     "with": "fibula",
+     "page": 268,
+     "words": "for articulation with the lateral malleolus; its anterior half is continuous above with the trochlea"
+    },
+    {
+     "with": "navicular",
+     "page": 269,
+     "words": "The talus articulates with four bones: tibia, fibula, calcaneus, and navicular."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "deltoid ligament of the ankle-joint (deep portion)",
+     "where": "rough depression of the medial surface",
+     "page": 268
+    },
+    {
+     "what": "anterior talofibular ligament",
+     "where": "rough depression of the lateral surface",
+     "page": 268
+    },
+    {
+     "what": "transverse inferior tibiofibular ligament",
+     "where": "triangular facet of the lateral surface (contact in flexion)",
+     "page": 268
+    },
+    {
+     "what": "posterior talofibular ligament",
+     "where": "groove below the triangular facet; posterior process",
+     "page": 268
+    },
+    {
+     "what": "interosseous talocalcaneal ligament",
+     "where": "sinus tarsi (sulcus tali and neck)",
+     "page": 268
+    },
+    {
+     "what": "Flexor hallucis longus (tendon)",
+     "where": "groove on the posterior surface",
+     "page": 269
+    },
+    {
+     "what": "plantar calcaneonavicular ligament",
+     "where": "medial facet of the inferior surface of the head",
+     "page": 269
+    },
+    {
+     "what": "ligaments of the upper and medial surfaces of the neck",
+     "where": "upper and medial surfaces of the neck",
+     "page": 269
+    }
+   ],
+   "measures": [
+    {
+     "what": "rank in size among the tarsal bones",
+     "value": "second largest",
+     "page": 266,
+     "words": "The talus is the second largest of the tarsal bones."
+    },
+    {
+     "what": "parts of the bone",
+     "value": "a body, a neck, and a head",
+     "page": 266,
+     "words": "It consists of a body, a neck, and a head"
+    },
+    {
+     "what": "angle of the posterior calcaneal surface with the median plane",
+     "value": "about 45 degrees",
+     "page": 268,
+     "words": "at an angle of about 45° with the median plane of the body"
+    },
+    {
+     "what": "frequency of an extra facet at the sulcus tali (Sewell)",
+     "value": "about 10 per cent. of bones",
+     "page": 268,
+     "words": "in about 10 per cent. of bones a small triangular facet"
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "four (tibia, fibula, calcaneus, navicular)",
+     "page": 269,
+     "words": "The talus articulates with four bones: tibia, fibula, calcaneus, and navicular."
+    },
+    {
+     "what": "trochlea broader in front than behind",
+     "value": "broader in front than behind; convex from before backward",
+     "page": 267,
+     "words": "The trochlea is broader in front than behind, convex from before backward"
+    },
+    {
+     "what": "neck directed forward and medialward",
+     "value": "forward and medialward; the constricted portion between body and head",
+     "page": 269,
+     "words": "The neck is directed forward and medialward, and comprises the constricted portion of the bone"
+    }
+   ]
+  },
+  {
+   "id": "cuboid",
+   "gray_name": "The Cuboid Bone (os cuboideum)",
+   "pages": [
+    269,
+    270
+   ],
+   "figures": [
+    {
+     "fig": 274,
+     "page": 269,
+     "caption": "The left cuboid. Antero-medial view.",
+     "view": "anterior",
+     "shows": [
+      "cuboid"
+     ]
+    },
+    {
+     "fig": 275,
+     "page": 269,
+     "caption": "The left cuboid. Postero-lateral view.",
+     "view": "posterior",
+     "shows": [
+      "cuboid"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "cuboid"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "cuboid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The dorsal surface, directed upward and lateralward, is rough, for the attachment of ligaments."
+    },
+    {
+     "name": "plantar surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The plantar surface presents in front a deep groove, the peroneal sulcus"
+    },
+    {
+     "name": "peroneal sulcus",
+     "kind": "curve",
+     "on": "plantar surface",
+     "page": 269,
+     "words": "a deep groove, the peroneal sulcus, which runs obliquely forward and medialward"
+    },
+    {
+     "name": "ridge behind the peroneal sulcus",
+     "kind": "curve",
+     "on": "plantar surface",
+     "page": 269,
+     "words": "bounded behind by a prominent ridge, to which the long plantar ligament is attached"
+    },
+    {
+     "name": "tuberosity",
+     "kind": "region",
+     "on": "plantar surface",
+     "page": 269,
+     "words": "The ridge ends laterally in an eminence, the tuberosity, the surface of which presents an oval facet"
+    },
+    {
+     "name": "oval facet of the tuberosity",
+     "kind": "region",
+     "on": "tuberosity",
+     "page": 269,
+     "words": "on this facet glides the sesamoid bone or cartilage frequently found in the tendon of the Peronaeus longus"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The lateral surface presents a deep notch formed by the commencement of the peroneal sulcus."
+    },
+    {
+     "name": "notch of the lateral surface",
+     "kind": "ring",
+     "on": "lateral surface",
+     "page": 269,
+     "words": "a deep notch formed by the commencement of the peroneal sulcus"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The posterior surface is smooth, triangular, and concavo-convex, for articulation with the anterior surface of the calcaneus"
+    },
+    {
+     "name": "process of the infero-medial angle",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 269,
+     "words": "its infero-medial angle projects backward as a process which underlies and supports the anterior end of the calcaneus"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The anterior surface, of smaller size, but also irregularly triangular, is divided by a vertical ridge into two facets"
+    },
+    {
+     "name": "medial facet of the anterior surface",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 269,
+     "words": "the medial, quadrilateral in form, articulates with the fourth metatarsal"
+    },
+    {
+     "name": "lateral facet of the anterior surface",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 269,
+     "words": "the lateral, larger and more triangular, articulates with the fifth"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 269,
+     "words": "The medial surface is broad, irregularly quadrilateral, and presents at its middle and upper part a smooth oval facet"
+    },
+    {
+     "name": "oval facet for the third cuneiform",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 269,
+     "words": "a smooth oval facet, for articulation with the third"
+    },
+    {
+     "name": "occasional facet for the navicular",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 270,
+     "words": "and behind this (occasionally) a smaller facet, for articulation with the navicular"
+    },
+    {
+     "name": "vertical ridge of the anterior surface",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 269,
+     "words": "is divided by a vertical ridge into two facets: the medial, quadrilateral in form, articulates with the fourth metatarsal"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "calcaneus",
+     "page": 269,
+     "words": "for articulation with the anterior surface of the calcaneus"
+    },
+    {
+     "with": "cuneiform_lateral",
+     "page": 269,
+     "words": "a smooth oval facet, for articulation with the third"
+    },
+    {
+     "with": "mt4",
+     "page": 269,
+     "words": "the medial, quadrilateral in form, articulates with the fourth metatarsal"
+    },
+    {
+     "with": "mt5",
+     "page": 269,
+     "words": "the lateral, larger and more triangular, articulates with the fifth"
+    },
+    {
+     "with": "navicular",
+     "page": 270,
+     "words": "The cuboid articulates with four bones: the calcaneus, third cuneiform, and fourth and fifth metatarsals; occasionally with a fifth, the navicular."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Peronaeus longus (tendon)",
+     "where": "peroneal sulcus; sesamoid on the tuberosity",
+     "page": 269
+    },
+    {
+     "what": "long plantar ligament",
+     "where": "ridge behind the peroneal sulcus",
+     "page": 269
+    },
+    {
+     "what": "plantar calcaneocuboid ligament",
+     "where": "rough surface behind the groove",
+     "page": 269
+    },
+    {
+     "what": "Flexor hallucis brevis (a few fibers)",
+     "where": "rough surface behind the groove",
+     "page": 269
+    },
+    {
+     "what": "Tibialis posterior (a fasciculus of the tendon)",
+     "where": "rough surface behind the groove",
+     "page": 269
+    },
+    {
+     "what": "interosseous ligaments",
+     "where": "rough part of the medial surface",
+     "page": 270
+    },
+    {
+     "what": "ligaments of the dorsal surface",
+     "where": "dorsal surface",
+     "page": 269
+    }
+   ],
+   "measures": [
+    {
+     "what": "shape and direction of base",
+     "value": "pyramidal; base directed medialward",
+     "page": 269,
+     "words": "It is of a pyramidal shape, its base being directed medialward."
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "four, occasionally a fifth (navicular)",
+     "page": 270,
+     "words": "The cuboid articulates with four bones: the calcaneus, third cuneiform, and fourth and fifth metatarsals; occasionally with a fifth, the navicular."
+    }
+   ]
+  },
+  {
+   "id": "navicular",
+   "gray_name": "The Navicular Bone (os naviculare pedis; scaphoid bone)",
+   "pages": [
+    270,
+    270
+   ],
+   "figures": [
+    {
+     "fig": 276,
+     "page": 270,
+     "caption": "The left navicular. Antero-lateral view.",
+     "view": "anterior",
+     "shows": [
+      "navicular"
+     ]
+    },
+    {
+     "fig": 277,
+     "page": 270,
+     "caption": "Fig. 277. — Theleft navicular.",
+     "view": "posterior",
+     "shows": [
+      "navicular"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "navicular"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "navicular"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The anterior surface is convex from side to side, and subdivided by two ridges into three facets"
+    },
+    {
+     "name": "two ridges of the anterior surface",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 270,
+     "words": "subdivided by two ridges into three facets, for articulation with the three cuneiform bones"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The posterior surface is oval, concave, broader laterally than medially"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The dorsal surface is convex from side to side, and rough for the attachment of ligaments."
+    },
+    {
+     "name": "plantar surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The plantar surface is irregular, and also rough for the attachment of ligaments."
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The medial surface presents a rounded tuberosity"
+    },
+    {
+     "name": "tuberosity",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 270,
+     "words": "a rounded tuberosity, the lower part of which"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "navicular",
+     "page": 270,
+     "words": "The lateral surface is rough and irregular for the attachment of ligaments"
+    },
+    {
+     "name": "occasional facet for the cuboid",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 270,
+     "words": "occasionally presents a small facet for articulation with the cuboid bone"
+    },
+    {
+     "name": "facets of the anterior surface for the three cuneiforms",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 270,
+     "words": "subdivided by two ridges into three facets, for articulation with the three cuneiform bones"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "talus",
+     "page": 270,
+     "words": "articulates with the rounded head of the talus"
+    },
+    {
+     "with": "cuneiform_medial",
+     "page": 271,
+     "words": "articulates with the most medial and largest of the three facets on the anterior surface of the navicular"
+    },
+    {
+     "with": "cuneiform_intermediate",
+     "page": 271,
+     "words": "articulates with the intermediate facet on the anterior surface of the navicular"
+    },
+    {
+     "with": "cuneiform_lateral",
+     "page": 271,
+     "words": "articulates with the lateral facet on the anterior surface of the navicular"
+    },
+    {
+     "with": "cuboid",
+     "page": 270,
+     "words": "occasionally presents a small facet for articulation with the cuboid bone"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tibialis posterior (part of the tendon)",
+     "where": "lower part of the tuberosity",
+     "page": 270
+    },
+    {
+     "what": "ligaments",
+     "where": "dorsal, plantar and lateral surfaces",
+     "page": 270
+    }
+   ],
+   "measures": [
+    {
+     "what": "position",
+     "value": "medial side of the tarsus, between the talus behind and the cuneiform bones in front",
+     "page": 270,
+     "words": "is situated at the medial side of the tarsus, between the talus behind and the cuneiform bones in front"
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "four, occasionally a fifth (cuboid)",
+     "page": 270,
+     "words": "The navicular articulates with four bones: the talus and the three cuneiforms; occasionally with a fifth, the cuboid."
+    }
+   ]
+  },
+  {
+   "id": "cuneiform_medial",
+   "gray_name": "The First Cuneiform Bone (os cuneiform primum; internal cuneiform)",
+   "pages": [
+    270,
+    271
+   ],
+   "figures": [
+    {
+     "fig": 278,
+     "page": 270,
+     "caption": "The left first cuneiform. Antero-medial view.",
+     "view": "anterior",
+     "shows": [
+      "cuneiform_medial"
+     ]
+    },
+    {
+     "fig": 279,
+     "page": 270,
+     "caption": "The left first cuneiform. Postero-lateral view.",
+     "view": "posterior",
+     "shows": [
+      "cuneiform_medial"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "cuneiform_medial"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "cuneiform_medial"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 270,
+     "words": "The medial surface is subcutaneous, broad, and quadrilateral"
+    },
+    {
+     "name": "impression for the Tibialis anterior",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 270,
+     "words": "at its anterior plantar angle is a smooth oval impression, into which part of the tendon of the Tibialis anterior is inserted"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 270,
+     "words": "The lateral surface is concave, presenting, along its superior and posterior borders a narrow L-shaped surface"
+    },
+    {
+     "name": "L-shaped surface of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 270,
+     "words": "a narrow L-shaped surface, the vertical limb and posterior part of the horizontal limb of which articulate with the second cuneiform"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 271,
+     "words": "The anterior surface, kidney-shaped and much larger than the posterior, articulates with the first metatarsal bone."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 271,
+     "words": "The posterior surface is triangular, concave, and articulates with the most medial and largest of the three facets"
+    },
+    {
+     "name": "plantar surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 271,
+     "words": "The plantar surface is rough, and forms the base of the wedge"
+    },
+    {
+     "name": "tuberosity of the plantar surface",
+     "kind": "region",
+     "on": "plantar surface",
+     "page": 271,
+     "words": "at its back part is a tuberosity for the insertion of part of the tendon of the Tibialis posterior"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 271,
+     "words": "The dorsal surface is the narrow end of the wedge, and is directed upward and lateralward"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "navicular",
+     "page": 271,
+     "words": "articulates with the most medial and largest of the three facets on the anterior surface of the navicular"
+    },
+    {
+     "with": "cuneiform_intermediate",
+     "page": 270,
+     "words": "articulate with the second cuneiform, while the anterior part of the horizontal limb articulates with the second metatarsal"
+    },
+    {
+     "with": "mt2",
+     "page": 270,
+     "words": "the anterior part of the horizontal limb articulates with the second metatarsal"
+    },
+    {
+     "with": "mt1",
+     "page": 271,
+     "words": "articulates with the first metatarsal bone."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tibialis anterior (part of the tendon)",
+     "where": "impression of the medial surface; in front on the plantar surface",
+     "page": 270
+    },
+    {
+     "what": "Peronaeus longus (part of the tendon)",
+     "where": "rough part of the lateral surface",
+     "page": 271
+    },
+    {
+     "what": "Tibialis posterior (part of the tendon)",
+     "where": "tuberosity of the plantar surface",
+     "page": 271
+    },
+    {
+     "what": "ligaments of the dorsal surface",
+     "where": "dorsal surface",
+     "page": 271
+    }
+   ],
+   "measures": [
+    {
+     "what": "rank in size among the cuneiforms",
+     "value": "largest",
+     "page": 270,
+     "words": "The first cuneiform bone is the largest of the three cuneiforms."
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "four",
+     "page": 271,
+     "words": "The first cuneiform articulates with four bones: the navicular, second cuneiform, and first and second metatarsals."
+    }
+   ]
+  },
+  {
+   "id": "cuneiform_intermediate",
+   "gray_name": "The Second Cuneiform Bone (os cuneiforme secundum; middle cuneiform)",
+   "pages": [
+    271,
+    271
+   ],
+   "figures": [
+    {
+     "fig": 280,
+     "page": 271,
+     "caption": "Antero-medial view",
+     "view": "anterior",
+     "shows": [
+      "cuneiform_intermediate"
+     ]
+    },
+    {
+     "fig": 281,
+     "page": 271,
+     "caption": "The left second cuneiform. Postero-lateral view.",
+     "view": "posterior",
+     "shows": [
+      "cuneiform_intermediate"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "cuneiform_intermediate"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "cuneiform_intermediate"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The anterior surface, triangular in form, and narrower than the posterior, articulates with the base of the second metatarsal bone."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The posterior surface, also triangular, articulates with the intermediate facet on the anterior surface of the navicular."
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The medial surface carries an L-shaped articular facet"
+    },
+    {
+     "name": "L-shaped articular facet",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 271,
+     "words": "an L-shaped articular facet, running along the superior and posterior borders, for articulation with the first cuneiform"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The lateral surface presents posteriorly a smooth"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The dorsal surface forms the base of the wedge; it is quadrilateral and rough"
+    },
+    {
+     "name": "plantar surface",
+     "kind": "region",
+     "on": "second cuneiform",
+     "page": 271,
+     "words": "The plantar surface, sharp and tuberculated, is also rough for the attachment of ligaments"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "navicular",
+     "page": 271,
+     "words": "articulates with the intermediate facet on the anterior surface of the navicular"
+    },
+    {
+     "with": "cuneiform_medial",
+     "page": 271,
+     "words": "for articulation with the first cuneiform, and is rough in the rest of its extent"
+    },
+    {
+     "with": "cuneiform_lateral",
+     "page": 271,
+     "words": "facet for articulation with the third cuneiform bone"
+    },
+    {
+     "with": "mt2",
+     "page": 271,
+     "words": "articulates with the base of the second metatarsal bone"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tibialis posterior (a slip from the tendon)",
+     "where": "plantar surface",
+     "page": 271
+    },
+    {
+     "what": "ligaments of the dorsal surface",
+     "where": "dorsal surface",
+     "page": 271
+    }
+   ],
+   "measures": [
+    {
+     "what": "rank in size among the cuneiforms; form",
+     "value": "smallest; very regular wedge, thin end downward",
+     "page": 271,
+     "words": "the smallest of the three, is of very regular wedge-like form, the thin end being directed downward"
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "four",
+     "page": 271,
+     "words": "The second cuneiform articulates with four bones: the navicular, first and third cuneiforms, and second metatarsal."
+    }
+   ]
+  },
+  {
+   "id": "cuneiform_lateral",
+   "gray_name": "The Third Cuneiform Bone (os cuneiforme tertium; external cuneiform)",
+   "pages": [
+    271,
+    272
+   ],
+   "figures": [
+    {
+     "fig": 282,
+     "page": 272,
+     "caption": "The left third cuneiform. Postero-medial view.",
+     "view": "posterior",
+     "shows": [
+      "cuneiform_lateral"
+     ]
+    },
+    {
+     "fig": 283,
+     "page": 272,
+     "caption": "The third left cuneiform, lateral view.",
+     "view": "lateral",
+     "shows": [
+      "cuneiform_lateral"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "cuneiform_lateral"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "cuneiform_lateral"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 271,
+     "words": "The anterior surface, triangular in form, articulates with the third metatarsal bone."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 271,
+     "words": "The posterior surface articulates with the lateral facet on the anterior surface of the navicular"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 271,
+     "words": "The medial surface presents an anterior and a posterior articular facet, separated by a rough depression"
+    },
+    {
+     "name": "anterior facet of the medial surface",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 271,
+     "words": "the anterior, sometimes divided, articulates with the lateral side of the base of the second metatarsal bone"
+    },
+    {
+     "name": "posterior facet of the medial surface",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 271,
+     "words": "the posterior skirts the posterior border, and articulates with the second cuneiform"
+    },
+    {
+     "name": "rough depression of the medial surface",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 271,
+     "words": "the rough depression gives attachment to an interosseous ligament"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 271,
+     "words": "The lateral surface also presents two articular facets, separated by a rough non-articular area"
+    },
+    {
+     "name": "anterior facet of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 271,
+     "words": "situated at the superior angle of the bone, is small and semi-oval in shape"
+    },
+    {
+     "name": "posterior facet of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 272,
+     "words": "the posterior and larger one is triangular or oval, and articulates with the cuboid"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 272,
+     "words": "The dorsal surface is of an oblong form, its postero-lateral angle being prolonged backward."
+    },
+    {
+     "name": "plantar surface",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 272,
+     "words": "The plantar surface is a rounded margin"
+    },
+    {
+     "name": "postero-lateral angle of the dorsal surface",
+     "kind": "point",
+     "on": "dorsal surface",
+     "page": 272,
+     "words": "The dorsal surface is of an oblong form, its postero-lateral angle being prolonged backward."
+    },
+    {
+     "name": "three facets for articulation with the three metatarsal bones",
+     "kind": "region",
+     "on": "third cuneiform",
+     "page": 272,
+     "words": "The three facets for articulation with the three metatarsal bones are continuous with one another"
+    },
+    {
+     "name": "rough non-articular area of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 271,
+     "words": "The lateral surface also presents two articular facets, separated by a rough non-articular area"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "navicular",
+     "page": 271,
+     "words": "articulates with the lateral facet on the anterior surface of the navicular"
+    },
+    {
+     "with": "mt2",
+     "page": 271,
+     "words": "articulates with the lateral side of the base of the second metatarsal bone"
+    },
+    {
+     "with": "cuneiform_intermediate",
+     "page": 271,
+     "words": "the posterior skirts the posterior border, and articulates with the second cuneiform"
+    },
+    {
+     "with": "mt4",
+     "page": 271,
+     "words": "articulates with the medial side of the base of the fourth metatarsal bone"
+    },
+    {
+     "with": "cuboid",
+     "page": 272,
+     "words": "the posterior and larger one is triangular or oval, and articulates with the cuboid"
+    },
+    {
+     "with": "mt3",
+     "page": 271,
+     "words": "The anterior surface, triangular in form, articulates with the third metatarsal bone."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "interosseous ligament",
+     "where": "rough depression of the medial surface and rough non-articular area of the lateral surface",
+     "page": 272
+    },
+    {
+     "what": "Tibialis posterior (part of the tendon)",
+     "where": "plantar surface",
+     "page": 272
+    },
+    {
+     "what": "Flexor hallucis brevis (part)",
+     "where": "plantar surface",
+     "page": 272
+    },
+    {
+     "what": "ligamentous fibres of the posterior surface",
+     "where": "posterior surface, rough below",
+     "page": 271
+    }
+   ],
+   "measures": [
+    {
+     "what": "size and form",
+     "value": "intermediate in size; wedge-shaped, base uppermost",
+     "page": 271,
+     "words": "intermediate in size between the two preceding, is wedge-shaped, the base being uppermost"
+    },
+    {
+     "what": "number of bones articulated (as printed)",
+     "value": "six",
+     "page": 272,
+     "words": "The third cuneiform articulates with six bones"
+    }
+   ]
+  },
+  {
+   "id": "metatarsal_common",
+   "applies_to": [
+    "mt1",
+    "mt2",
+    "mt3",
+    "mt4",
+    "mt5"
+   ],
+   "gray_name": "The Metatarsus; Common Characteristics of the Metatarsal Bones (ossa metatarsalia I.-V.)",
+   "pages": [
+    272,
+    359
+   ],
+   "figures": [
+    {
+     "fig": 284,
+     "page": 273,
+     "caption": "The first metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt1"
+     ]
+    },
+    {
+     "fig": 285,
+     "page": 273,
+     "caption": "The second metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt2"
+     ]
+    },
+    {
+     "fig": 286,
+     "page": 273,
+     "caption": "The third metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt3"
+     ]
+    },
+    {
+     "fig": 287,
+     "page": 273,
+     "caption": "The fourth metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt4"
+     ]
+    },
+    {
+     "fig": 288,
+     "page": 274,
+     "caption": "The fifth metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt5"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "metatarsus",
+     "latin": "ossa metatarsalia I.-V.",
+     "kind": "region",
+     "on": "foot",
+     "page": 272,
+     "words": "The metatarsus consists of five bones which are numbered from the medial side"
+    },
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "metatarsal bone",
+     "page": 272,
+     "words": "The body is prismoid in form, tapers gradually from the tarsal to the phalangeal extremity"
+    },
+    {
+     "name": "base or posterior extremity",
+     "kind": "region",
+     "on": "metatarsal bone",
+     "page": 272,
+     "words": "The base or posterior extremity is wedge-shaped, articulating proximally with the tarsal bones"
+    },
+    {
+     "name": "head or anterior extremity",
+     "kind": "region",
+     "on": "metatarsal bone",
+     "page": 272,
+     "words": "The head or anterior extremity presents a convex articular surface, oblong from above downward"
+    },
+    {
+     "name": "depression surmounted by a tubercle on the side of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 272,
+     "words": "on each is a depression, surmounted by a tubercle, for ligamentous attachment"
+    },
+    {
+     "name": "groove on the plantar surface of the head",
+     "kind": "curve",
+     "on": "head",
+     "page": 272,
+     "words": "Its plantar surface is grooved antero-posteriorly for the passage of the Flexor tendons"
+    },
+    {
+     "name": "articular eminence on either side of the plantar groove",
+     "kind": "region",
+     "on": "head",
+     "page": 272,
+     "words": "marked on either side by an articular eminence continuous with the terminal articular surface"
+    },
+    {
+     "name": "posterior tubercle on the side of the head",
+     "kind": "point",
+     "on": "head",
+     "page": 359,
+     "words": "attached, by one end, to the posterior tubercle on the side of the head of the metatarsal bone"
+    },
+    {
+     "name": "terminal articular surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 272,
+     "words": "The head or anterior extremity presents a convex articular surface, oblong from above downward, and extending farther backward below than above."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tarsal bones",
+     "page": 272,
+     "words": "articulating proximally with the tarsal bones, and by its sides with the contiguous metatarsal bones"
+    },
+    {
+     "with": "first row of phalanges",
+     "page": 274,
+     "words": "The base of each metatarsal bone articulates with one or more of the tarsal bones, and the head with one of the first row"
+    },
+    {
+     "with": "tarsal bones",
+     "page": 274,
+     "words": "The first metatarsal articulates with the first cuneiform, the second with all three cuneiforms"
+    },
+    {
+     "with": "contiguous metatarsal bones",
+     "page": 272,
+     "words": "articulating proximally with the tarsal bones, and by its sides with the contiguous metatarsal bones"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ligaments",
+     "where": "dorsal and plantar surfaces of the base",
+     "page": 272
+    },
+    {
+     "what": "Flexor tendons",
+     "where": "groove on the plantar surface of the head",
+     "page": 272
+    },
+    {
+     "what": "transverse metatarsal ligament (connects the heads)",
+     "where": "heads of all the metatarsal bones",
+     "page": 359
+    },
+    {
+     "what": "dorsal tarsometatarsal ligaments (ligamenta tarsometatarsea dorsalia)",
+     "where": "bases of the metatarsal bones, to the cuneiforms and cuboid",
+     "page": 358,
+     "words": "The first metatarsal is joined to the first cuneiform by a broad, thin band"
+    },
+    {
+     "what": "plantar tarsometatarsal ligaments (ligamenta tarsometatarsea plantaria)",
+     "where": "bases of the metatarsal bones, to the cuneiforms and cuboid",
+     "page": 358,
+     "words": "The plantar ligaments consist of longitudinal and oblique bands"
+    },
+    {
+     "what": "interosseous cuneometatarsal ligaments (ligamenta cuneometatarsea interossea)",
+     "where": "bases of the second and third metatarsals, to the cuneiforms",
+     "page": 358,
+     "words": "The first is the strongest, and passes from the lateral surface of the first cuneiform"
+    },
+    {
+     "what": "collateral ligaments of the metatarsophalangeal joints (ligamenta collateralia)",
+     "where": "posterior tubercle on the side of the metatarsal head, and the contiguous extremity of the phalanx",
+     "page": 359,
+     "words": "The collateral ligaments are strong, rounded cords, placed one on either side of each joint"
+    },
+    {
+     "what": "plantar ligaments of the metatarsophalangeal joints (ligamenta accessoria plantaria; glenoid ligaments of Cruveilhier)",
+     "where": "bases of the first phalanges, and loosely the metatarsal bones",
+     "page": 359,
+     "words": "The plantar ligaments are thick, dense, fibrous structures"
+    }
+   ],
+   "measures": [
+    {
+     "what": "number of bones",
+     "value": "five",
+     "page": 272,
+     "words": "The metatarsus consists of five bones which are numbered from the medial side"
+    },
+    {
+     "what": "curvature of the body",
+     "value": "concave below, slightly convex above",
+     "page": 272,
+     "words": "is curved longitudinally, so as to be concave below, slightly convex above"
+    },
+    {
+     "what": "articular surface of the head",
+     "value": "extends farther backward below than above",
+     "page": 272,
+     "words": "extending farther backward below than above"
+    },
+    {
+     "what": "ossification centers of each metatarsal",
+     "value": "body and head (body and base for the first); first base about 3rd year; heads 5th-8th year; union 18th-20th year",
+     "page": 276,
+     "words": "The center for the base of the first metatarsal appears about the third year; the centers for the heads of the other bones"
+    },
+    {
+     "what": "ossification centre of the metatarsal body",
+     "value": "appears about the ninth week",
+     "page": 276,
+     "words": "Ossification commences in the center of the body about the ninth week"
+    }
+   ]
+  },
+  {
+   "id": "mt1",
+   "gray_name": "The First Metatarsal Bone (os metatarsale I; metatarsal bone of the great toe)",
+   "pages": [
+    272,
+    273
+   ],
+   "figures": [
+    {
+     "fig": 284,
+     "page": 273,
+     "caption": "The first metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt1"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt1"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt1"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "first metatarsal",
+     "page": 272,
+     "words": "The body is strong, and of well-marked prismoid form."
+    },
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "first metatarsal",
+     "page": 272,
+     "words": "The base presents, as a rule, no articular facets on its sides"
+    },
+    {
+     "name": "occasional oval facet on the lateral side of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 272,
+     "words": "on the lateral side there is an oval facet, by which it articulates with the second metatarsal"
+    },
+    {
+     "name": "proximal articular surface",
+     "kind": "region",
+     "on": "base",
+     "page": 272,
+     "words": "Its proximal articular surface is of large size and kidney-shaped"
+    },
+    {
+     "name": "groove around the circumference of the base",
+     "kind": "curve",
+     "on": "base",
+     "page": 272,
+     "words": "its circumference is grooved, for the tarsometatarsal ligaments"
+    },
+    {
+     "name": "rough oval prominence of the plantar angle",
+     "kind": "point",
+     "on": "base",
+     "page": 272,
+     "words": "its plantar angle presents a rough oval prominence for the insertion of the tendon"
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "first metatarsal",
+     "page": 272,
+     "words": "The head is large; on its plantar surface are two grooved facets, on which glide sesamoid bones"
+    },
+    {
+     "name": "two grooved facets for sesamoid bones",
+     "kind": "region",
+     "on": "head",
+     "page": 272,
+     "words": "on its plantar surface are two grooved facets, on which glide sesamoid bones"
+    },
+    {
+     "name": "smooth elevation between the facets",
+     "kind": "curve",
+     "on": "head",
+     "page": 272,
+     "words": "the facets are separated by a smooth elevation"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "cuneiform_medial",
+     "page": 274,
+     "words": "The first metatarsal articulates with the first cuneiform"
+    },
+    {
+     "with": "mt2",
+     "page": 272,
+     "words": "on the lateral side there is an oval facet, by which it articulates with the second metatarsal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tibialis anterior (part of the tendon)",
+     "where": "medial circumference of the base",
+     "page": 272
+    },
+    {
+     "what": "Peronaeus longus (tendon)",
+     "where": "rough oval prominence of the plantar angle of the base",
+     "page": 272
+    },
+    {
+     "what": "tarsometatarsal ligaments",
+     "where": "grooved circumference of the base",
+     "page": 272
+    }
+   ],
+   "measures": [
+    {
+     "what": "thickness and length",
+     "value": "great thickness; the shortest of the metatarsal bones",
+     "page": 272,
+     "words": "is remarkable for its great thickness, and is the shortest of the metatarsal bones"
+    }
+   ]
+  },
+  {
+   "id": "mt2",
+   "gray_name": "The Second Metatarsal Bone (os metatarsale II)",
+   "pages": [
+    273,
+    274
+   ],
+   "figures": [
+    {
+     "fig": 285,
+     "page": 273,
+     "caption": "The second metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt2"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt2"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt2"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "second metatarsal",
+     "page": 273,
+     "words": "Its base is broad above, narrow and rough below."
+    },
+    {
+     "name": "posterior articular surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 273,
+     "words": "one behind, of a triangular form, for articulation with the second cuneiform"
+    },
+    {
+     "name": "articular surface on the medial side of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "of its medial surface, for articulation with the first cuneiform"
+    },
+    {
+     "name": "upper and lower articular surfaces on the lateral side",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "two on its lateral surface, an upper and lower, separated by a rough non-articular interval"
+    },
+    {
+     "name": "vertical ridge of each lateral articular surface",
+     "kind": "curve",
+     "on": "lateral articular surfaces",
+     "page": 274,
+     "words": "Each of these lateral articular surfaces is divided into two by a vertical ridge"
+    },
+    {
+     "name": "anterior facets of the lateral surface",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "the two anterior facets articulate with the third metatarsal"
+    },
+    {
+     "name": "posterior facets of the lateral surface",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "the two posterior (sometimes continuous) with the third cuneiform"
+    },
+    {
+     "name": "occasional fifth facet near the base",
+     "kind": "region",
+     "on": "body",
+     "page": 274,
+     "words": "A fifth facet is occasionally present for articulation with the first metatarsal"
+    },
+    {
+     "name": "rough non-articular interval between the upper and lower lateral articular surfaces of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "two on its lateral surface, an upper and lower, separated by a rough non-articular interval."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "cuneiform_intermediate",
+     "page": 273,
+     "words": "one behind, of a triangular form, for articulation with the second cuneiform"
+    },
+    {
+     "with": "cuneiform_medial",
+     "page": 274,
+     "words": "of its medial surface, for articulation with the first cuneiform"
+    },
+    {
+     "with": "mt3",
+     "page": 274,
+     "words": "the two anterior facets articulate with the third metatarsal"
+    },
+    {
+     "with": "cuneiform_lateral",
+     "page": 274,
+     "words": "the two posterior (sometimes continuous) with the third cuneiform"
+    },
+    {
+     "with": "mt1",
+     "page": 274,
+     "words": "A fifth facet is occasionally present for articulation with the first metatarsal"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "length",
+     "value": "the longest of the metatarsal bones, prolonged backward into the recess of the three cuneiforms",
+     "page": 273,
+     "words": "is the longest of the metatarsal bones, being prolonged backward"
+    },
+    {
+     "what": "number of articular surfaces of the base",
+     "value": "four",
+     "page": 273,
+     "words": "It presents four articular surfaces: one behind, of a triangular form"
+    },
+    {
+     "what": "form of the base",
+     "value": "broad above, narrow and rough below",
+     "page": 273,
+     "words": "Its base is broad above, narrow and rough below. It presents four articular surfaces"
+    }
+   ]
+  },
+  {
+   "id": "mt3",
+   "gray_name": "The Third Metatarsal Bone (os metatarsale III)",
+   "pages": [
+    274,
+    274
+   ],
+   "figures": [
+    {
+     "fig": 286,
+     "page": 273,
+     "caption": "The third metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt3"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt3"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt3"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "proximal triangular smooth surface",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "articulates proximally, by means of a triangular smooth surface, with the third cuneiform"
+    },
+    {
+     "name": "two facets on the medial side",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "medially, by two facets, with the second metatarsal"
+    },
+    {
+     "name": "single facet on the lateral side",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "laterally, by a single facet, with the fourth metatarsal"
+    },
+    {
+     "name": "dorsal angle of the base",
+     "kind": "point",
+     "on": "base",
+     "page": 274,
+     "words": "This last facet is situated at the dorsal angle of the base."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "cuneiform_lateral",
+     "page": 274,
+     "words": "articulates proximally, by means of a triangular smooth surface, with the third cuneiform"
+    },
+    {
+     "with": "mt2",
+     "page": 274,
+     "words": "medially, by two facets, with the second metatarsal"
+    },
+    {
+     "with": "mt4",
+     "page": 274,
+     "words": "laterally, by a single facet, with the fourth metatarsal"
+    }
+   ],
+   "attachments": [],
+   "measures": []
+  },
+  {
+   "id": "mt4",
+   "gray_name": "The Fourth Metatarsal Bone (os metatarsale IV)",
+   "pages": [
+    274,
+    274
+   ],
+   "figures": [
+    {
+     "fig": 287,
+     "page": 273,
+     "caption": "The fourth metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt4"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt4"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt4"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "quadrilateral surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "its base presents an oblique quadrilateral surface for articulation with the cuboid"
+    },
+    {
+     "name": "facet on the medial side, divided by a ridge",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "a smooth facet on the medial side, divided by a ridge into an anterior portion"
+    },
+    {
+     "name": "anterior portion of the medial facet",
+     "kind": "region",
+     "on": "medial facet",
+     "page": 274,
+     "words": "an anterior portion for articulation with the third metatarsal"
+    },
+    {
+     "name": "posterior portion of the medial facet",
+     "kind": "region",
+     "on": "medial facet",
+     "page": 274,
+     "words": "a posterior portion for articulation with the third cuneiform"
+    },
+    {
+     "name": "single facet on the lateral side",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "on the lateral side a single facet, for articulation with the fifth metatarsal"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "cuboid",
+     "page": 274,
+     "words": "an oblique quadrilateral surface for articulation with the cuboid"
+    },
+    {
+     "with": "mt3",
+     "page": 274,
+     "words": "an anterior portion for articulation with the third metatarsal"
+    },
+    {
+     "with": "cuneiform_lateral",
+     "page": 274,
+     "words": "a posterior portion for articulation with the third cuneiform"
+    },
+    {
+     "with": "mt5",
+     "page": 274,
+     "words": "on the lateral side a single facet, for articulation with the fifth metatarsal"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "size",
+     "value": "smaller than the preceding",
+     "page": 274,
+     "words": "The fourth metatarsal bone is smaller in size than the preceding"
+    }
+   ]
+  },
+  {
+   "id": "mt5",
+   "gray_name": "The Fifth Metatarsal Bone (os metatarsale V)",
+   "pages": [
+    274,
+    274
+   ],
+   "figures": [
+    {
+     "fig": 288,
+     "page": 274,
+     "caption": "The fifth metatarsal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mt5"
+     ]
+    },
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "mt5"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "mt5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "tuberosity",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "is recognized by a rough eminence, the tuberosity, on the lateral side of its base"
+    },
+    {
+     "name": "posterior triangular surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "The base articulates behind, by a triangular surface cut obliquely in a transverse direction, with the cuboid"
+    },
+    {
+     "name": "medial facet of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "and medially, with the fourth metatarsal"
+    },
+    {
+     "name": "medial part of the dorsal surface",
+     "kind": "region",
+     "on": "base",
+     "page": 274,
+     "words": "On the medial part of its dorsal surface is inserted the tendon of the Peronaeus tertius"
+    },
+    {
+     "name": "dorsal surface of the tuberosity",
+     "kind": "region",
+     "on": "tuberosity",
+     "page": 274,
+     "words": "and on the dorsal surface of the tuberosity that of the Peronaeus brevis"
+    },
+    {
+     "name": "projecting part of the tuberosity",
+     "kind": "point",
+     "on": "tuberosity",
+     "page": 274,
+     "words": "connects the projecting part of the tuberosity with the lateral process of the tuberosity of the calcaneus"
+    },
+    {
+     "name": "groove on the plantar surface of the base",
+     "kind": "curve",
+     "on": "base",
+     "page": 274,
+     "words": "The plantar surface of the base is grooved for the tendon of the Abductor digiti quinti"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "cuboid",
+     "page": 274,
+     "words": "by a triangular surface cut obliquely in a transverse direction, with the cuboid"
+    },
+    {
+     "with": "mt4",
+     "page": 274,
+     "words": "and medially, with the fourth metatarsal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Peronaeus tertius (tendon)",
+     "where": "medial part of the dorsal surface of the base",
+     "page": 274
+    },
+    {
+     "what": "Peronaeus brevis (tendon)",
+     "where": "dorsal surface of the tuberosity",
+     "page": 274
+    },
+    {
+     "what": "plantar aponeurosis (strong band)",
+     "where": "projecting part of the tuberosity, to the lateral process of the calcaneal tuberosity",
+     "page": 274
+    },
+    {
+     "what": "Abductor digiti quinti (tendon)",
+     "where": "groove on the plantar surface of the base",
+     "page": 274
+    },
+    {
+     "what": "Flexor digiti quinti brevis",
+     "where": "plantar surface of the base (origin)",
+     "page": 274
+    }
+   ],
+   "measures": []
+  },
+  {
+   "id": "foot_phalanges",
+   "applies_to": [
+    "foot_pp1",
+    "foot_pp2",
+    "foot_pp3",
+    "foot_pp4",
+    "foot_pp5",
+    "foot_mp2",
+    "foot_mp3",
+    "foot_mp4",
+    "foot_mp5",
+    "foot_dp1",
+    "foot_dp2",
+    "foot_dp3",
+    "foot_dp4",
+    "foot_dp5"
+   ],
+   "gray_name": "The Phalanges of the Foot (Phalanges Digitorum Pedis)",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "phalanx of the foot",
+     "page": 275,
+     "words": "the bodies being much reduced in length, and, especially in the first row, laterally compressed"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "metatarsal bones",
+     "page": 275,
+     "words": "In the second, third, fourth, and fifth toes the phalanges of the"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number",
+     "value": "two in the great toe, three in each of the other toes",
+     "page": 275,
+     "words": "there are two in the great toe, and three in each of the other toes"
+    },
+    {
+     "what": "comparison with the hand",
+     "value": "correspond in number and general arrangement; bodies much reduced in length",
+     "page": 275,
+     "words": "The phalanges of the foot correspond, in number and general arrangement, with those of the hand"
+    },
+    {
+     "what": "comparison with the hand",
+     "value": "smaller, movements more limited",
+     "page": 276,
+     "words": "those of the foot are smaller and their movements are more limited than those of the hand"
+    },
+    {
+     "what": "ossification centers of each phalanx",
+     "value": "two: body (about 10th week) and base (4th-10th year); joins about 18th year",
+     "page": 276,
+     "words": "The phalanges are each ossified from two centers: one for the body, and one for the base."
+    },
+    {
+     "what": "movements more extensive between first and second phalanges than between second and third",
+     "value": "more extensive between the first and second phalanges than between the second and third",
+     "page": 360,
+     "words": "these movements are more extensive between the first and second phalanges than between the second and third"
+    }
+   ]
+  },
+  {
+   "id": "foot_first_row",
+   "applies_to": [
+    "foot_pp1",
+    "foot_pp2",
+    "foot_pp3",
+    "foot_pp4",
+    "foot_pp5"
+   ],
+   "gray_name": "First Row (of the phalanges of the foot)",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "first-row phalanx",
+     "page": 275,
+     "words": "The body of each is compressed from side to side, convex above, concave below."
+    },
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "first-row phalanx",
+     "page": 275,
+     "words": "The base is concave; and the head presents a trochlear surface"
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "first-row phalanx",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    },
+    {
+     "name": "trochlear surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "foot_mp2",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    },
+    {
+     "with": "foot_mp3",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    },
+    {
+     "with": "foot_mp4",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    },
+    {
+     "with": "foot_mp5",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    },
+    {
+     "with": "metatarsal bones",
+     "page": 359,
+     "words": "formed by the reception of the rounded heads of the metatarsal bones in shallow cavities on the ends of the first phalanges"
+    }
+   ],
+   "attachments": [],
+   "measures": []
+  },
+  {
+   "id": "foot_second_row",
+   "applies_to": [
+    "foot_mp2",
+    "foot_mp3",
+    "foot_mp4",
+    "foot_mp5"
+   ],
+   "gray_name": "Second Row (of the phalanges of the foot)",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "second-row phalanx",
+     "page": 275,
+     "words": "The phalanges of the second row are remarkably small and short"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "foot_first_row",
+     "page": 275,
+     "words": "articulate with the first and third: the ungual phalange"
+    },
+    {
+     "with": "foot_ungual",
+     "page": 275,
+     "words": "articulate with the first and third: the ungual phalange"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "form",
+     "value": "remarkably small and short, rather broader than the first row",
+     "page": 275,
+     "words": "remarkably small and short, but rather broader than those of the first row"
+    }
+   ]
+  },
+  {
+   "id": "foot_ungual",
+   "applies_to": [
+    "foot_dp2",
+    "foot_dp3",
+    "foot_dp4",
+    "foot_dp5"
+   ],
+   "gray_name": "The ungual phalanges (third row)",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "ungual phalanx",
+     "page": 275,
+     "words": "each presents a broad base for articulation with the corresponding bone of the second row"
+    },
+    {
+     "name": "expanded distal extremity",
+     "kind": "region",
+     "on": "ungual phalanx",
+     "page": 275,
+     "words": "an expanded distal extremity for the support of the nail and end of the toe"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "second row",
+     "page": 275,
+     "words": "each presents a broad base for articulation with the corresponding bone of the second row"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "form",
+     "value": "resemble those of the fingers but smaller, flattened from above downward",
+     "page": 275,
+     "words": "they are smaller and are flattened from above downward"
+    }
+   ]
+  },
+  {
+   "id": "foot_pp1",
+   "gray_name": "First Row",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [],
+   "parts": [],
+   "articulations": [
+    {
+     "with": "foot_dp1",
+     "page": 275,
+     "words": "the head presents a trochlear surface for articulation with the second phalanx"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number of phalanges in the great toe",
+     "value": "two (this toe has no second-row phalanx)",
+     "page": 275,
+     "words": "there are two in the great toe, and three in each of the other toes"
+    }
+   ]
+  },
+  {
+   "id": "foot_dp1",
+   "gray_name": "(no heading given by Gray)",
+   "pages": [
+    275,
+    275
+   ],
+   "figures": [],
+   "parts": [],
+   "articulations": [],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number of phalanges in the great toe",
+     "value": "two",
+     "page": 275,
+     "words": "there are two in the great toe, and three in each of the other toes"
+    }
+   ],
+   "label": "Second and last phalanx of the great toe (table's label)"
+  },
+  {
+   "id": "foot_as_a_whole",
+   "applies_to": [
+    "calcaneus",
+    "talus",
+    "navicular",
+    "cuboid",
+    "cuneiform_medial",
+    "cuneiform_intermediate",
+    "cuneiform_lateral",
+    "mt1",
+    "mt2",
+    "mt3",
+    "mt4",
+    "mt5",
+    "foot_pp1",
+    "foot_pp2",
+    "foot_pp3",
+    "foot_pp4",
+    "foot_pp5",
+    "foot_mp2",
+    "foot_mp3",
+    "foot_mp4",
+    "foot_mp5",
+    "foot_dp1",
+    "foot_dp2",
+    "foot_dp3",
+    "foot_dp4",
+    "foot_dp5"
+   ],
+   "gray_name": "The foot as a whole: Arches of the Foot; Comparison of the Bones of the Hand and Foot; Sesamoid Bones",
+   "pages": [
+    262,
+    360
+   ],
+   "figures": [
+    {
+     "fig": 268,
+     "page": 264,
+     "caption": "Bones of the right foot.",
+     "view": "other",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5",
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 269,
+     "page": 265,
+     "caption": "Bones of the right foot.",
+     "view": "inferior",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5",
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 289,
+     "page": 275,
+     "caption": "Plan of ossification of the foot.",
+     "view": "other",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5",
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 290,
+     "page": 276,
+     "caption": "Skeleton of foot. Medial aspect.",
+     "view": "medial",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5",
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 291,
+     "page": 277,
+     "caption": "Skeleton of foot. Lateral aspect.",
+     "view": "lateral",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5",
+      "foot_pp1",
+      "foot_pp2",
+      "foot_pp3",
+      "foot_pp4",
+      "foot_pp5",
+      "foot_mp2",
+      "foot_mp3",
+      "foot_mp4",
+      "foot_mp5",
+      "foot_dp1",
+      "foot_dp2",
+      "foot_dp3",
+      "foot_dp4",
+      "foot_dp5"
+     ]
+    },
+    {
+     "fig": 354,
+     "page": 349,
+     "caption": "tigaments of the medial aspect of the foot",
+     "view": "medial",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuneiform_medial",
+      "mt1"
+     ]
+    },
+    {
+     "fig": 355,
+     "page": 350,
+     "caption": "The ligaments of the foot from the lateral aspect",
+     "view": "lateral",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular",
+      "cuboid",
+      "mt5"
+     ]
+    },
+    {
+     "fig": 358,
+     "page": 355,
+     "caption": "Ligaments of the sole of the foot, anterior",
+     "view": "inferior",
+     "shows": [
+      "calcaneus",
+      "navicular",
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5"
+     ]
+    },
+    {
+     "fig": 359,
+     "page": 356,
+     "caption": "Talocalcaneal and talocalcaneonavicular articulations exposed from above by removing the talus",
+     "view": "superior",
+     "shows": [
+      "calcaneus",
+      "talus",
+      "navicular"
+     ]
+    },
+    {
+     "fig": 360,
+     "page": 357,
+     "caption": "Oblique section of left intertarsal and tarsometatarsal articulations, showing the synovial cavities",
+     "view": "section",
+     "shows": [
+      "cuboid",
+      "cuneiform_medial",
+      "cuneiform_intermediate",
+      "cuneiform_lateral",
+      "mt1",
+      "mt2",
+      "mt3",
+      "mt4",
+      "mt5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "tarsus",
+     "kind": "region",
+     "on": "foot",
+     "page": 263,
+     "words": "The tarsal bones are seven in number"
+    },
+    {
+     "name": "metatarsus",
+     "kind": "region",
+     "on": "foot",
+     "page": 272,
+     "words": "The metatarsus consists of five bones which are numbered from the medial side"
+    },
+    {
+     "name": "tarsus placed at right angles to the leg",
+     "kind": "region",
+     "on": "foot",
+     "page": 277,
+     "words": "The tarsus forms a considerable part of the foot, and is placed at right angles to the leg"
+    },
+    {
+     "name": "arches of the foot",
+     "kind": "region",
+     "on": "foot",
+     "page": 360,
+     "words": "the foot is constructed of a series of arches formed by the tarsal and metatarsal bones"
+    },
+    {
+     "name": "antero-posterior arches",
+     "kind": "region",
+     "on": "arches of the foot",
+     "page": 360,
+     "words": "The main arches are the antero-posterior arches, which may, for descriptive purposes, be regarded as divisible into two types"
+    },
+    {
+     "name": "medial arch",
+     "kind": "region",
+     "on": "antero-posterior arches",
+     "page": 360,
+     "words": "The medial arch (see Fig. 290, page 276) is made up by the calcaneus, the talus, the navicular, the three cuneiforms"
+    },
+    {
+     "name": "summit of the medial arch",
+     "kind": "point",
+     "on": "medial arch",
+     "page": 360,
+     "words": "Its summit is at the superior articular surface of the talus"
+    },
+    {
+     "name": "piers of the medial arch",
+     "kind": "point",
+     "on": "medial arch",
+     "page": 360,
+     "words": "the tuberosity on the plantar surface of the calcaneus posteriorly and the heads of the first, second, and third metatarsal bones anteriorly"
+    },
+    {
+     "name": "lateral arch",
+     "kind": "region",
+     "on": "antero-posterior arches",
+     "page": 360,
+     "words": "The lateral arch (see Fig. 291, page 277) is composed of the calcaneus, the cuboid, and the fourth and fifth metatarsals."
+    },
+    {
+     "name": "summit of the lateral arch",
+     "kind": "point",
+     "on": "lateral arch",
+     "page": 360,
+     "words": "Its summit is at the talocalcaneal articulation, and its chief joint is the calcaneocuboid"
+    },
+    {
+     "name": "fundamental longitudinal arch",
+     "kind": "region",
+     "on": "arches of the foot",
+     "page": 360,
+     "words": "the fundamental longitudinal arch is contributed to by both, and consists of the calcaneus, cuboid, third cuneiform, and third metatarsal"
+    },
+    {
+     "name": "transverse arches",
+     "kind": "region",
+     "on": "arches of the foot",
+     "page": 360,
+     "words": "In addition to the longitudinal arches the foot presents a series of transverse arches."
+    },
+    {
+     "name": "tarsal dome",
+     "kind": "region",
+     "on": "transverse arches",
+     "page": 360,
+     "words": "so that when the medial borders of the feet are placed in apposition a complete tarsal dome is formed"
+    },
+    {
+     "name": "sesamoid bones of the foot",
+     "kind": "region",
+     "on": "foot",
+     "page": 277,
+     "words": "On the plantar aspect of the foot, two, of which the medial is the larger, are always present"
+    },
+    {
+     "name": "sesamoid in the tendon of the Peronaeus longus",
+     "kind": "region",
+     "on": "cuboid",
+     "page": 278,
+     "words": "one in the tendon of the Peronaeus longus, where it glides on the cuboid"
+    },
+    {
+     "name": "sesamoid in the tendon of the Tibialis anterior",
+     "kind": "region",
+     "on": "first cuneiform",
+     "page": 278,
+     "words": "one, appearing late in life, in the tendon of the Tibialis anterior, opposite the smooth facet of the first cuneiform bone"
+    },
+    {
+     "name": "sesamoid in the tendon of the Tibialis posterior",
+     "kind": "region",
+     "on": "talus",
+     "page": 278,
+     "words": "one in the tendon of the Tibialis posterior, opposite the medial side of the head of the talus"
+    },
+    {
+     "name": "sesamoid bones of the toes",
+     "kind": "region",
+     "on": "foot",
+     "page": 278,
+     "words": "one sometimes at the metatarsophalangeal joints of the second and fifth toes, one occasionally at the corresponding joint of the third and fourth toes"
+    },
+    {
+     "name": "sesamoid at the interphalangeal joint of the great toe",
+     "kind": "region",
+     "on": "foot",
+     "page": 278,
+     "words": "one occasionally at the corresponding joint of the third and fourth toes, and one at the interphalangeal joint of the great toe."
+    },
+    {
+     "name": "complete transverse arches at the posterior metatarsus and anterior tarsus, half-domes in the middle of the tarsus",
+     "kind": "region",
+     "on": "foot",
+     "page": 360,
+     "words": "At the posterior part of the metatarsus and the anterior part of the tarsus the arches are complete, but in the middle of the tarsus"
+    },
+    {
+     "name": "phalanges (third of the three parts of the foot)",
+     "kind": "region",
+     "on": "foot",
+     "page": 262,
+     "words": "The skeleton of the foot (Figs. 268 and 269) consists of three parts: the tarsus, metatarsus, and phalanges"
+    },
+    {
+     "name": "sesamoid bones in tendons around the malleoli",
+     "kind": "region",
+     "on": "lower limb",
+     "page": 278,
+     "words": "in the tendons which wind around the medial and lateral malleoli"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tarsus and metatarsus",
+     "page": 277,
+     "words": "the tarsus and a part of the metatarsus are constructed in a series of arches"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "plantar calcaneonavicular ligament",
+     "where": "braces the joint between talus and navicular (medial arch)",
+     "page": 360
+    },
+    {
+     "what": "Tibialis posterior (tendon)",
+     "where": "fan-shaped insertion supporting the plantar calcaneonavicular ligament",
+     "page": 360
+    },
+    {
+     "what": "plantar aponeurosis",
+     "where": "supports the medial arch",
+     "page": 360
+    },
+    {
+     "what": "long plantar ligament and plantar calcaneocuboid ligament",
+     "where": "preserve the lateral arch",
+     "page": 360
+    },
+    {
+     "what": "Peronaeus longus (tendon)",
+     "where": "stretches between the piers of the transverse arches",
+     "page": 360
+    },
+    {
+     "what": "transverse head of the Adductor hallucis",
+     "where": "strengthens the transverse arches",
+     "page": 360
+    },
+    {
+     "what": "interosseous, plantar and dorsal ligaments, short muscles of the first and fifth toes",
+     "where": "supports of the transverse arches",
+     "page": 360
+    },
+    {
+     "what": "Extensor tendons and short muscles of the little toe (with the long plantar and plantar calcaneocuboid ligaments; locking mechanism of the calcaneocuboid joint)",
+     "where": "supports of the lateral arch",
+     "page": 360
+    },
+    {
+     "what": "plantar aponeurosis, small muscles of the sole, tendons of Tibialis anterior and posterior and Peronaeus longus; ligament blends with the deltoid",
+     "where": "supports of the medial arch",
+     "page": 360
+    }
+   ],
+   "measures": [
+    {
+     "what": "number of tarsal bones",
+     "value": "seven",
+     "page": 263,
+     "words": "The tarsal bones are seven in number"
+    },
+    {
+     "what": "number of metatarsal bones",
+     "value": "five",
+     "page": 272,
+     "words": "The metatarsus consists of five bones which are numbered from the medial side"
+    },
+    {
+     "what": "phalanges",
+     "value": "two in the great toe, three in each of the other toes",
+     "page": 275,
+     "words": "there are two in the great toe, and three in each of the other toes"
+    },
+    {
+     "what": "bones of the medial arch",
+     "value": "calcaneus, talus, navicular, three cuneiforms, first, second and third metatarsals",
+     "page": 360,
+     "words": "made up by the calcaneus, the talus, the navicular, the three cuneiforms, and the first, second, and third metatarsals"
+    },
+    {
+     "what": "weakest part of the medial arch",
+     "value": "the joint between the talus and navicular",
+     "page": 360,
+     "words": "is the joint between the talus and navicular"
+    },
+    {
+     "what": "bones of the lateral arch",
+     "value": "calcaneus, cuboid, fourth and fifth metatarsals",
+     "page": 360,
+     "words": "composed of the calcaneus, the cuboid, and the fourth and fifth metatarsals"
+    },
+    {
+     "what": "character of the lateral arch",
+     "value": "solidity and slight elevation",
+     "page": 360,
+     "words": "The most marked features of this arch are its solidity and its slight elevation"
+    },
+    {
+     "what": "character of the medial arch",
+     "value": "elasticity, due to its height and number of small joints",
+     "page": 360,
+     "words": "The chief characteristic of this arch is its elasticity, due to its height and to the number of small joints"
+    },
+    {
+     "what": "foot and hand compared",
+     "value": "foot solidly built, parts less movable on each other than those of the hand",
+     "page": 276,
+     "words": "the foot forms a firm basis of support for the body in the erect posture"
+    },
+    {
+     "what": "metatarsal of the great toe",
+     "value": "assists in supporting the weight, solid, parallel with the others, very limited mobility",
+     "page": 277,
+     "words": "The metatarsal bone of the great toe assists in supporting the weight of the body, is constructed with great solidity"
+    },
+    {
+     "what": "order and time of appearance of the tarsal ossification centers",
+     "value": "calcaneus 6th fetal month, talus 7th, cuboid 9th, third cuneiform 1st year, first cuneiform 3rd year, second cuneiform and navicular 4th year",
+     "page": 276,
+     "words": "third cuneiform, during the first year; first cuneiform, in the third year; second cuneiform and navicular, in the fourth year."
+    },
+    {
+     "what": "single ossification centre for each tarsal bone except the calcaneus",
+     "value": "one centre for each tarsal bone, except the calcaneus (which has an epiphysis for its posterior extremity)",
+     "page": 275,
+     "words": "excepting the calcaneus, which has an epiphysis for its posterior"
+    }
+   ]
+  }
+ ]
+}

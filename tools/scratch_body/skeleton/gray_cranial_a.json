@@ -1,0 +1,3331 @@
+{
+ "unit": "cranial_a",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "occipital",
+   "gray_name": "The Occipital Bone (Os Occipitale)",
+   "pages": [
+    129,
+    133
+   ],
+   "figures": [
+    {
+     "fig": 129,
+     "page": 129,
+     "caption": "Occipital bone. Outer surface.",
+     "view": "posterior",
+     "shows": [
+      "occipital"
+     ]
+    },
+    {
+     "fig": 130,
+     "page": 130,
+     "caption": "Occipital bone.",
+     "view": "medial",
+     "shows": [
+      "occipital"
+     ]
+    },
+    {
+     "fig": 131,
+     "page": 132,
+     "caption": "Occipital bone at birth.",
+     "view": "other",
+     "shows": [
+      "occipital"
+     ]
+    },
+    {
+     "fig": 187,
+     "page": 179,
+     "caption": "Base of skull. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "occipital",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 193,
+     "page": 191,
+     "caption": "Base of the skull. Upper surface.",
+     "view": "superior",
+     "shows": [
+      "occipital",
+      "temporal",
+      "frontal"
+     ]
+    },
+    {
+     "fig": 194,
+     "page": 193,
+     "caption": "Sagittal section of skull.",
+     "view": "section",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "squama",
+     "latin": "squama occipitalis",
+     "kind": "sheet",
+     "on": "occipital bone",
+     "page": 129,
+     "words": "The curved, expanded plate behind the foramen magnum is named the squama;"
+    },
+    {
+     "name": "basilar part",
+     "latin": "pars basilaris",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 129,
+     "words": "the thick, somewhat quadrilateral piece in front of the foramen is called the basilar part"
+    },
+    {
+     "name": "lateral portion",
+     "latin": "pars lateralis",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 129,
+     "words": "whilst on either side of the foramen is the lateral portion."
+    },
+    {
+     "name": "foramen magnum",
+     "kind": "ring",
+     "on": "occipital bone",
+     "page": 129,
+     "words": "It is pierced by a large oval aperture, the foramen magnum, through which the cranial cavity communicates"
+    },
+    {
+     "name": "external surface of the squama",
+     "kind": "region",
+     "on": "squama",
+     "page": 129,
+     "words": "The external surface is convex and presents midway between the summit of the bone and the foramen magnum a prominence"
+    },
+    {
+     "name": "external occipital protuberance",
+     "kind": "point",
+     "on": "external surface of the squama",
+     "page": 129,
+     "words": "a prominence, the external occipital protuberance. Extending lateralward from this on either side are two curved lines"
+    },
+    {
+     "name": "inion",
+     "kind": "point",
+     "on": "external surface of the squama",
+     "page": 185,
+     "words": "Near the middle of the occipital squama is the external occipital protuberance or inion"
+    },
+    {
+     "name": "highest nuchal line",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 129,
+     "words": "The upper, often faintly marked, is named the highest nuchal line, and to it the galea aponeurotica is attached."
+    },
+    {
+     "name": "superior nuchal line",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 130,
+     "words": "is termed the superior nuchal line. That part of the squama which lies above the highest nuchal lines is named"
+    },
+    {
+     "name": "planum occipitale",
+     "kind": "region",
+     "on": "external surface of the squama",
+     "page": 130,
+     "words": "is named the planum occipitale, and is covered by the Occipitalis muscle; that below, termed the planum nuchale,"
+    },
+    {
+     "name": "planum nuchale",
+     "kind": "region",
+     "on": "external surface of the squama",
+     "page": 130,
+     "words": "that below, termed the planum nuchale, is rough and irregular for the attachment of several muscles."
+    },
+    {
+     "name": "median nuchal line",
+     "kind": "curve",
+     "on": "planum nuchale",
+     "page": 130,
+     "words": "a ridge or crest, the median nuchal line, often faintly marked, descends to the foramen magnum, and affords attachment to the ligamentum nuchae"
+    },
+    {
+     "name": "inferior nuchal line",
+     "kind": "curve",
+     "on": "planum nuchale",
+     "page": 130,
+     "words": "running from the middle of this line across either half of the nuchal plane is the inferior nuchal line."
+    },
+    {
+     "name": "area between the superior and inferior nuchal lines",
+     "kind": "region",
+     "on": "planum nuchale",
+     "page": 130,
+     "words": "the superior and inferior nuchal lines the Semispinalis capitis and the Obliquus capitis superior are inserted"
+    },
+    {
+     "name": "area below the inferior nuchal line",
+     "kind": "region",
+     "on": "planum nuchale",
+     "page": 130,
+     "words": "while the inferior nuchal line and the area below it receive the insertions of the Recti capitis posteriores major and minor."
+    },
+    {
+     "name": "margin of the foramen magnum",
+     "kind": "curve",
+     "on": "foramen magnum",
+     "page": 130,
+     "words": "The posterior atlantooccipital membrane is attached around the postero-lateral part of the foramen magnum, just outside the margin of the foramen."
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "squama",
+     "page": 130,
+     "words": "The internal surface is deeply concave and divided into four fossae by a cruciate eminence."
+    },
+    {
+     "name": "cruciate eminence",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 130,
+     "words": "divided into four fossae by a cruciate eminence. The upper two fossae are triangular and lodge the occipital lobes of the cerebrum;"
+    },
+    {
+     "name": "upper (cerebral) fossae",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 130,
+     "words": "The upper two fossae are triangular and lodge the occipital lobes of the cerebrum; the lower two are quadrilateral"
+    },
+    {
+     "name": "inferior (cerebellar) fossae",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 130,
+     "words": "the lower two are quadrilateral and accommodate the hemispheres of the cerebellum."
+    },
+    {
+     "name": "inferior occipital fossae",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 193,
+     "words": "Behind the foramen magnum are the inferior occipital fossae, which support the hemispheres of the cerebellum"
+    },
+    {
+     "name": "internal occipital protuberance",
+     "kind": "point",
+     "on": "cruciate eminence",
+     "page": 130,
+     "words": "At the point of intersection of the four divisions of the cruciate eminence is the internal occipital protuberance."
+    },
+    {
+     "name": "upper division of the cruciate eminence",
+     "kind": "curve",
+     "on": "cruciate eminence",
+     "page": 130,
+     "words": "From this protuberance the upper division of the cruciate eminence runs to the superior angle of the bone, and on"
+    },
+    {
+     "name": "sagittal sulcus",
+     "kind": "curve",
+     "on": "upper division of the cruciate eminence",
+     "page": 131,
+     "words": "is a deep groove, the sagittal sulcus, which lodges the hinder part of the superior sagittal sinus; to the margins of this sulcus"
+    },
+    {
+     "name": "internal occipital crest",
+     "kind": "curve",
+     "on": "cruciate eminence",
+     "page": 131,
+     "words": "The lower division of the cruciate eminence is prominent, and is named the internal occipital crest; it bifurcates near the foramen magnum"
+    },
+    {
+     "name": "vermian fossa",
+     "kind": "region",
+     "on": "internal occipital crest",
+     "page": 131,
+     "words": "a small depression is sometimes distinguishable; it is termed the vermian fossa since it is occupied by part of the vermis of the cerebellum."
+    },
+    {
+     "name": "transverse grooves",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 131,
+     "words": "Transverse grooves, one on either side, extend from the internal occipital protuberance to the lateral angles of the bone;"
+    },
+    {
+     "name": "confluence of the sinuses",
+     "latin": "torcular Herophili",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 131,
+     "words": "The angle of union of the superior sagittal and transverse sinuses is named the confluence of the sinuses"
+    },
+    {
+     "name": "lateral parts",
+     "latin": "pars lateralis",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 131,
+     "words": "The lateral parts are situated at the sides of the foramen magnum; on their under surfaces are the condyles for articulation"
+    },
+    {
+     "name": "condyles",
+     "kind": "region",
+     "on": "lateral part",
+     "page": 131,
+     "words": "on their under surfaces are the condyles for articulation with the superior facets of the atlas."
+    },
+    {
+     "name": "anterior extremities of the condyles",
+     "kind": "point",
+     "on": "condyles",
+     "page": 131,
+     "words": "their anterior extremities, directed forward and medialward, are closer together than their posterior, and encroach on the basilar portion"
+    },
+    {
+     "name": "posterior extremities of the condyles",
+     "kind": "point",
+     "on": "condyles",
+     "page": 131,
+     "words": "the posterior extremities extend back to the level of the middle of the foramen magnum."
+    },
+    {
+     "name": "articular surfaces of the condyles",
+     "kind": "region",
+     "on": "condyles",
+     "page": 131,
+     "words": "The articular surfaces of the condyles are convex from before backward and from side to side, and look downward and lateral ward."
+    },
+    {
+     "name": "impression or tubercle for the alar ligament",
+     "kind": "region",
+     "on": "condyles",
+     "page": 131,
+     "words": "on the medial side of each is a rough impression or tubercle for the alar ligament."
+    },
+    {
+     "name": "hypoglossal canal",
+     "latin": "anterior condyloid foramen",
+     "kind": "ring",
+     "on": "lateral part",
+     "page": 131,
+     "words": "At the base of either condyle the bone is tunnelled by a short canal, the hypoglossal canal"
+    },
+    {
+     "name": "condyloid fossa",
+     "kind": "region",
+     "on": "lateral part",
+     "page": 131,
+     "words": "Behind either condyle is a depression, the condyloid fossa, which receives the posterior margin of the superior facet of the atlas"
+    },
+    {
+     "name": "condyloid canal",
+     "kind": "ring",
+     "on": "condyloid fossa",
+     "page": 131,
+     "words": "the floor of this fossa is sometimes perforated by the condyloid canal, through which an emissary vein passes from the transverse sinus."
+    },
+    {
+     "name": "jugular process",
+     "kind": "sheet",
+     "on": "lateral part",
+     "page": 131,
+     "words": "is a quadrilateral plate of bone, the jugular process, excavated in front by the jugular notch, which, in the articulated skull,"
+    },
+    {
+     "name": "jugular notch",
+     "kind": "ring",
+     "on": "jugular process",
+     "page": 131,
+     "words": "excavated in front by the jugular notch, which, in the articulated skull, forms the posterior part of the jugular foramen."
+    },
+    {
+     "name": "intrajugular process",
+     "kind": "point",
+     "on": "jugular notch",
+     "page": 131,
+     "words": "may be divided into two by a bony spicule, the intrajugular process, which projects lateralward above the hypoglossal canal."
+    },
+    {
+     "name": "under surface of the jugular process",
+     "kind": "region",
+     "on": "jugular process",
+     "page": 131,
+     "words": "The under surface of the jugular process is rough, and gives attachment to the Rectus capitis lateralis muscle"
+    },
+    {
+     "name": "paramastoid process",
+     "kind": "point",
+     "on": "under surface of the jugular process",
+     "page": 131,
+     "words": "an eminence, the paramastoid process, sometimes projects downward, and may be of sufficient length to reach, and articulate with"
+    },
+    {
+     "name": "lateral area of the jugular process",
+     "kind": "region",
+     "on": "jugular process",
+     "page": 131,
+     "words": "Laterally the jugular process presents a rough quadrilateral or triangular area which is joined to the jugular surface of the temporal bone"
+    },
+    {
+     "name": "jugular tubercle",
+     "kind": "point",
+     "on": "upper surface of the lateral part",
+     "page": 131,
+     "words": "The upper surface of the lateral part presents an oval eminence, the jugular tubercle, which overlies the hypoglossal canal"
+    },
+    {
+     "name": "groove for the transverse sinus on the jugular process",
+     "kind": "curve",
+     "on": "upper surface of the jugular process",
+     "page": 132,
+     "words": "upper surface of the jugular process is a deep groove which curves medialward and forward and is continuous with the jugular notch."
+    },
+    {
+     "name": "orifice of the condyloid canal",
+     "kind": "ring",
+     "on": "upper surface of the jugular process",
+     "page": 132,
+     "words": "and opening into it, close to its medial margin, is the orifice of the condyloid canal."
+    },
+    {
+     "name": "front area of the basilar part",
+     "kind": "region",
+     "on": "basilar part",
+     "page": 132,
+     "words": "The basilar part extends forward and upward from the foramen magnum, and presents in front an area more or less quadrilateral"
+    },
+    {
+     "name": "lower surface of the basilar part",
+     "kind": "region",
+     "on": "basilar part",
+     "page": 132,
+     "words": "On its lower surface, about 1 cm. in front of the foramen magnum, is the pharyngeal tubercle"
+    },
+    {
+     "name": "pharyngeal tubercle",
+     "kind": "point",
+     "on": "lower surface of the basilar part",
+     "page": 132,
+     "words": "is the pharyngeal tubercle which gives attachment to the fibrous raphe of the pharynx."
+    },
+    {
+     "name": "upper surface of the basilar part",
+     "kind": "region",
+     "on": "basilar part",
+     "page": 132,
+     "words": "The upper surface presents a broad, shallow groove which inclines upward and forward from the foramen magnum; it supports the medulla oblongata"
+    },
+    {
+     "name": "grooves for the inferior petrosal sinuses",
+     "kind": "curve",
+     "on": "upper surface of the basilar part",
+     "page": 132,
+     "words": "On the lateral margins of this surface are faint grooves for the inferior petrosal sinuses."
+    },
+    {
+     "name": "superior angle",
+     "kind": "point",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "The superior angle of the occipital bone articulates with the occipital angles of the parietal bones"
+    },
+    {
+     "name": "inferior angle",
+     "kind": "point",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "The inferior angle is fused with the body of the sphenoid."
+    },
+    {
+     "name": "lateral angles",
+     "kind": "point",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "The lateral angles are situated at the extremities of the grooves for the transverse sinuses:"
+    },
+    {
+     "name": "superior borders",
+     "kind": "curve",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "The superior borders extend from the superior to the lateral angles:"
+    },
+    {
+     "name": "inferior borders",
+     "kind": "curve",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "The inferior borders extend from the lateral angles to the inferior angle;"
+    },
+    {
+     "name": "basion",
+     "kind": "point",
+     "on": "foramen magnum",
+     "page": 181,
+     "words": "The mid-points on the anterior and posterior margins of the foramen magnum are respectively termed the basion and the opisthion."
+    },
+    {
+     "name": "opisthion",
+     "kind": "point",
+     "on": "foramen magnum",
+     "page": 181,
+     "words": "posterior margins of the foramen magnum are respectively termed the basion and the opisthion."
+    },
+    {
+     "name": "diploe",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "consists of two compact lamellae, called the outer and inner tables, between which is the cancellous tissue or diploe;"
+    },
+    {
+     "name": "inferior fossae (thin part)",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 132,
+     "words": "in the inferior fossge it is thin, semitransparent, and destitute of diploe."
+    },
+    {
+     "name": "lambdoidal suture",
+     "kind": "curve",
+     "on": "superior borders",
+     "page": 132,
+     "words": "and form by this union the lambdoidal suture."
+    },
+    {
+     "name": "occipitomastoid suture",
+     "kind": "curve",
+     "on": "inferior borders",
+     "page": 183,
+     "words": "The lambdoidal suture is continuous below with the occipitomastoid suture between the occipital and the mastoid portion of the temporal."
+    },
+    {
+     "name": "jugular foramen",
+     "kind": "ring",
+     "on": "jugular notch",
+     "page": 181,
+     "words": "is the jugular foramen, a large aperture, formed in front by the petrous portion of the temporal, and behind by the occipital;"
+    },
+    {
+     "name": "petrooccipital fissure",
+     "kind": "curve",
+     "on": "occipital bone",
+     "page": 181,
+     "words": "Extending forward from the jugular foramen to the foramen lacerum is the petrooccipital fissure"
+    },
+    {
+     "name": "sinus grooves of the posterior fossa",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 193,
+     "words": "Each of these channels, in its passage to the jugular foramen, grooves the occipital, the mastoid angle of the parietal,"
+    },
+    {
+     "name": "oblique groove on the jugular tubercle for the glossopharyngeal, vagus and accessory nerves",
+     "kind": "curve",
+     "on": "jugular tubercle",
+     "page": 131,
+     "words": "jugular tubercle, which overlies the hypoglossal canal and is sometimes crossed by an oblique groove for the glossopharyngeal, vagus, and accessory nerves."
+    },
+    {
+     "name": "interparietal bone",
+     "kind": "sheet",
+     "on": "squama",
+     "page": 132,
+     "words": "may remain separate throughout life when it constitutes the interparietal bone"
+    },
+    {
+     "name": "Kerckring's centre (ossicle in the posterior margin of the foramen magnum)",
+     "kind": "point",
+     "on": "foramen magnum",
+     "page": 133,
+     "words": "An occasional center (Kerckring) appears in the posterior margin of the foramen magnum"
+    },
+    {
+     "name": "occipital sinus (in the attached margin of the falx cerebelli)",
+     "kind": "curve",
+     "on": "internal occipital crest",
+     "page": 131,
+     "words": "in the attached margin of this falx is the occipital sinus, which is sometimes duplicated"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "parietal",
+     "page": 132,
+     "words": "The superior angle of the occipital bone articulates with the occipital angles of the parietal bones"
+    },
+    {
+     "with": "parietal",
+     "page": 132,
+     "words": "are deeply serrated for articulation with the occipital borders of the parietals, and form by this union the lambdoidal suture."
+    },
+    {
+     "with": "temporal",
+     "page": 132,
+     "words": "the upper half of each articulates with the mastoid portion of the corresponding"
+    },
+    {
+     "with": "sphenoid",
+     "page": 132,
+     "words": "is joined to the body of the sphenoid by a plate of cartilage."
+    },
+    {
+     "with": "atlas",
+     "page": 131,
+     "words": "on their under surfaces are the condyles for articulation with the superior facets of the atlas."
+    },
+    {
+     "with": "temporal",
+     "page": 131,
+     "words": "joined to the jugular surface of the temporal bone by a plate of cartilage;"
+    },
+    {
+     "with": "six bones",
+     "page": 133,
+     "words": "The occipital articulates with six bones: the two parietals, the two temporals, the sphenoid, and the atlas."
+    },
+    {
+     "with": "temporal, petrous part (lower half of the inferior border)",
+     "page": 132,
+     "words": "the lower half with the petrous part of the same bone"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "galea aponeurotica",
+     "where": "highest nuchal line",
+     "page": 129
+    },
+    {
+     "what": "Occipitalis (covers)",
+     "where": "planum occipitale",
+     "page": 130
+    },
+    {
+     "what": "ligamentum nuchae",
+     "where": "median nuchal line",
+     "page": 130
+    },
+    {
+     "what": "Occipitalis (origin)",
+     "where": "superior nuchal line",
+     "page": 130
+    },
+    {
+     "what": "Trapezius (origin)",
+     "where": "superior nuchal line",
+     "page": 130
+    },
+    {
+     "what": "Sternocleidomastoideus (insertion)",
+     "where": "superior nuchal line",
+     "page": 130
+    },
+    {
+     "what": "Splenius capitis (insertion)",
+     "where": "superior nuchal line",
+     "page": 130
+    },
+    {
+     "what": "Semispinalis capitis (insertion)",
+     "where": "surface between the superior and inferior nuchal lines",
+     "page": 130
+    },
+    {
+     "what": "Obliquus capitis superior (insertion)",
+     "where": "surface between the superior and inferior nuchal lines",
+     "page": 130
+    },
+    {
+     "what": "Rectus capitis posterior major (insertion)",
+     "where": "inferior nuchal line and the area below it",
+     "page": 130
+    },
+    {
+     "what": "Rectus capitis posterior minor (insertion)",
+     "where": "inferior nuchal line and the area below it",
+     "page": 130
+    },
+    {
+     "what": "posterior atlantooccipital membrane",
+     "where": "postero-lateral part of the margin of the foramen magnum",
+     "page": 130
+    },
+    {
+     "what": "falx cerebri",
+     "where": "margins of the sagittal sulcus",
+     "page": 131
+    },
+    {
+     "what": "falx cerebelli",
+     "where": "internal occipital crest",
+     "page": 131
+    },
+    {
+     "what": "tentorium cerebelli",
+     "where": "prominent margins of the transverse grooves",
+     "page": 131
+    },
+    {
+     "what": "capsules of the atlantooccipital articulations",
+     "where": "margins of the condyles",
+     "page": 131
+    },
+    {
+     "what": "alar ligament",
+     "where": "rough impression or tubercle on the medial side of the condyle",
+     "page": 131
+    },
+    {
+     "what": "Rectus capitis lateralis",
+     "where": "under surface of the jugular process",
+     "page": 131
+    },
+    {
+     "what": "lateral atlantooccipital ligament",
+     "where": "under surface of the jugular process",
+     "page": 131
+    },
+    {
+     "what": "fibrous raphe of the pharynx",
+     "where": "pharyngeal tubercle",
+     "page": 132
+    },
+    {
+     "what": "Longus capitis (insertion)",
+     "where": "lower surface of the basilar part, either side of the middle line",
+     "page": 132
+    },
+    {
+     "what": "Rectus capitis anterior (insertion)",
+     "where": "lower surface of the basilar part, either side of the middle line",
+     "page": 132
+    },
+    {
+     "what": "anterior atlantooccipital membrane",
+     "where": "immediately in front of the foramen magnum",
+     "page": 132
+    },
+    {
+     "what": "membrana tectoria",
+     "where": "upper surface of the basilar part near the margin of the foramen magnum",
+     "page": 132
+    },
+    {
+     "what": "Constrictor pharyngis superior",
+     "where": "outer surface of the basilar part (label of Fig. 129)",
+     "page": 129
+    }
+   ],
+   "measures": [
+    {
+     "what": "distance of the pharyngeal tubercle in front of the foramen magnum",
+     "value": "about 1 cm.",
+     "page": 132,
+     "words": "On its lower surface, about 1 cm. in front of the foramen magnum, is the pharyngeal tubercle"
+    },
+    {
+     "what": "shape and long diameter of the foramen magnum",
+     "value": "oval, long diameter antero-posterior, wider behind than in front",
+     "page": 132,
+     "words": "The foramen magnum is a large oval aperture with its long diameter antero-posterior; it is wider behind than in front"
+    },
+    {
+     "what": "condyles: anterior against posterior extremities",
+     "value": "anterior extremities closer together than the posterior",
+     "page": 131,
+     "words": "their anterior extremities, directed forward and medialward, are closer together than their posterior"
+    },
+    {
+     "what": "thickness of the bone",
+     "value": "thick at the ridges, protuberances, condyles and front of the basilar part; thin in the inferior fossae",
+     "page": 132,
+     "words": "the bone is especially thick at the ridges, protuberances, condyles, and anterior part of the basilar part;"
+    },
+    {
+     "what": "count: four fossae of the internal surface",
+     "value": "four",
+     "page": 130,
+     "words": "divided into four fossae by a cruciate eminence"
+    },
+    {
+     "what": "count: two curved lines from the external occipital protuberance",
+     "value": "two",
+     "page": 129,
+     "words": "Extending lateralward from this on either side are two curved lines"
+    },
+    {
+     "what": "right transverse groove usually larger than the left",
+     "value": "right usually larger than left",
+     "page": 131,
+     "words": "The groove on the right side is usually larger than that on the left"
+    },
+    {
+     "what": "count: ossification nuclei for the planum occipitale",
+     "value": "four",
+     "page": 133,
+     "words": "The number of nuclei for the planum occipitale is usually given as four"
+    },
+    {
+     "what": "jugular foramen: size and subdivision (shared with the occipital)",
+     "value": "generally larger on the right than on the left; may be subdivided into three compartments",
+     "page": 181,
+     "words": "it is generally larger on the right than on the left side, and may be subdivided into three compartments"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "parietal",
+   "gray_name": "The Parietal Bone (Os Parietale)",
+   "pages": [
+    133,
+    135
+   ],
+   "figures": [
+    {
+     "fig": 132,
+     "page": 133,
+     "caption": "Left parietal bone. Outer surface.",
+     "view": "lateral",
+     "shows": [
+      "parietal"
+     ]
+    },
+    {
+     "fig": 133,
+     "page": 134,
+     "caption": "Left parietal bone. Inner surface.",
+     "view": "medial",
+     "shows": [
+      "parietal"
+     ]
+    },
+    {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 189,
+     "page": 184,
+     "caption": "Left infratemporal fossa.",
+     "view": "lateral",
+     "shows": [
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 194,
+     "page": 193,
+     "caption": "Sagittal section of skull.",
+     "view": "section",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "parietal bone",
+     "latin": "os parietale",
+     "kind": "sheet",
+     "on": "cranium",
+     "page": 133,
+     "words": "The parietal bones form, by their union, the sides and roof of the cranium."
+    },
+    {
+     "name": "external surface",
+     "kind": "region",
+     "on": "parietal bone",
+     "page": 133,
+     "words": "The external surface (Fig. 132) is convex, smooth, and marked near the center by an eminence,"
+    },
+    {
+     "name": "parietal eminence",
+     "latin": "tuber parietale",
+     "kind": "point",
+     "on": "external surface",
+     "page": 133,
+     "words": "by an eminence, the parietal eminence (tuber parietale), which indicates"
+    },
+    {
+     "name": "superior temporal line",
+     "kind": "curve",
+     "on": "external surface",
+     "page": 134,
+     "words": "the superior and inferior temporal lines; the former gives attachment to the temporal fascia,"
+    },
+    {
+     "name": "inferior temporal line",
+     "kind": "curve",
+     "on": "external surface",
+     "page": 134,
+     "words": "and the latter indicates the upper limit of the muscular origin of the Temporalis."
+    },
+    {
+     "name": "area above the temporal lines",
+     "kind": "region",
+     "on": "external surface",
+     "page": 134,
+     "words": "Above these lines the bone is covered by the galea aponeurotica;"
+    },
+    {
+     "name": "area below the temporal lines (temporal fossa)",
+     "kind": "region",
+     "on": "external surface",
+     "page": 134,
+     "words": "below them it forms part of the temporal fossa, and affords attachment to the Temporalis muscle."
+    },
+    {
+     "name": "parietal foramen",
+     "kind": "ring",
+     "on": "external surface",
+     "page": 134,
+     "words": "close to the upper or sagittal border is the parietal foramen, which transmits a vein to the superior sagittal sinus,"
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "parietal bone",
+     "page": 134,
+     "words": "The internal surface (Fig. 133) is concave; it presents depressions corresponding to the cerebral convolutions,"
+    },
+    {
+     "name": "furrows for the middle meningeal vessel",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 134,
+     "words": "numerous furrows for the ramifications of the middle meningeal vessel; the latter run upward and backward from the sphenoidal angle,"
+    },
+    {
+     "name": "groove along the upper margin",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 134,
+     "words": "Along the upper margin is a shallow groove, which, together with that on the opposite"
+    },
+    {
+     "name": "sagittal sulcus",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 134,
+     "words": "parietal, forms a channel, the sagittal sulcus, for the superior sagittal sinus; the edges of the sulcus afford attachment to the falx cerebri."
+    },
+    {
+     "name": "depressions for the arachnoid granulations",
+     "latin": "Pacchionian bodies",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 134,
+     "words": "Near the groove are several depressions, best marked in the skulls of old persons, for the arachnoid granulations"
+    },
+    {
+     "name": "internal opening of the parietal foramen",
+     "kind": "ring",
+     "on": "internal surface",
+     "page": 134,
+     "words": "In the groove is the internal opening of the parietal foramen when that aperture exists."
+    },
+    {
+     "name": "sagittal border",
+     "kind": "curve",
+     "on": "parietal bone",
+     "page": 134,
+     "words": "The sagittal border, the longest and thickest, is dentated and articulates with its fellow of the opposite side, forming the sagittal suture."
+    },
+    {
+     "name": "squamous border",
+     "kind": "curve",
+     "on": "parietal bone",
+     "page": 134,
+     "words": "The squamous border is divided into three parts: of these, the anterior is thin and pointed, bevelled"
+    },
+    {
+     "name": "anterior part of the squamous border",
+     "kind": "curve",
+     "on": "squamous border",
+     "page": 134,
+     "words": "the anterior is thin and pointed, bevelled at the expense of the outer surface, and overlapped by the tip of the great wing"
+    },
+    {
+     "name": "middle part of the squamous border",
+     "kind": "curve",
+     "on": "squamous border",
+     "page": 134,
+     "words": "the middle portion is arched, bevelled at the expense of the outer surface, and overlapped by the squama of the temporal;"
+    },
+    {
+     "name": "posterior part of the squamous border",
+     "kind": "curve",
+     "on": "squamous border",
+     "page": 134,
+     "words": "the posterior part is thick and serrated for articulation with the mastoid portion of the temporal."
+    },
+    {
+     "name": "frontal border",
+     "kind": "curve",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "frontal border is deeply serrated, and bevelled at the expense of the outer surface above and of the inner below;"
+    },
+    {
+     "name": "occipital border",
+     "kind": "curve",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "The occipital border, deeply denticulated, articulates with the occipital, forming one-half of the lambdoidal suture."
+    },
+    {
+     "name": "frontal angle",
+     "kind": "point",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "The frontal angle is practically a right angle, and corresponds with the point of meeting of the sagittal and coronal sutures;"
+    },
+    {
+     "name": "bregma",
+     "kind": "point",
+     "on": "frontal angle",
+     "page": 135,
+     "words": "this point is named the bregma; in the fetal skull and for about a year and a half after birth this region is"
+    },
+    {
+     "name": "anterior fontanelle",
+     "kind": "region",
+     "on": "frontal angle",
+     "page": 135,
+     "words": "this region is membranous, and is called the anterior fontanelle."
+    },
+    {
+     "name": "sphenoidal angle",
+     "kind": "point",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "The sphenoidal angle, thin and acute, is received into the interval between the frontal bone and the great wing of the sphenoid."
+    },
+    {
+     "name": "groove for the anterior division of the middle meningeal artery",
+     "kind": "curve",
+     "on": "sphenoidal angle",
+     "page": 135,
+     "words": "Its inner surface is marked by a deep groove, sometimes a canal, for the anterior divisions of the middle meningeal artery."
+    },
+    {
+     "name": "occipital angle",
+     "kind": "point",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "The occipital angle is rounded and corresponds with the point of meeting of the sagittal and lambdoidal sutures"
+    },
+    {
+     "name": "lambda",
+     "kind": "point",
+     "on": "occipital angle",
+     "page": 135,
+     "words": "a point which is termed the lambda; in the fetus this part of the skull is membranous, and is called the posterior fontanelle."
+    },
+    {
+     "name": "posterior fontanelle",
+     "kind": "region",
+     "on": "occipital angle",
+     "page": 135,
+     "words": "in the fetus this part of the skull is membranous, and is called the posterior fontanelle."
+    },
+    {
+     "name": "mastoid angle",
+     "kind": "point",
+     "on": "parietal bone",
+     "page": 135,
+     "words": "The mastoid angle is truncated; it articulates with the occipital bone and with the mastoid portion of the temporal,"
+    },
+    {
+     "name": "groove for the transverse sinus",
+     "kind": "curve",
+     "on": "mastoid angle",
+     "page": 135,
+     "words": "presents on its inner surface a broad, shallow groove which lodges part of the transverse sinus."
+    },
+    {
+     "name": "asterion",
+     "kind": "point",
+     "on": "mastoid angle",
+     "page": 135,
+     "words": "The point of meeting of this angle with the occipital and the mastoid part of the temporal is named the asterion."
+    },
+    {
+     "name": "obelion",
+     "kind": "point",
+     "on": "sagittal border",
+     "page": 178,
+     "words": "the term obelion is applied to that point of the sagittal suture which is on a level with the foramina."
+    },
+    {
+     "name": "coronal suture",
+     "kind": "curve",
+     "on": "frontal border",
+     "page": 178,
+     "words": "the coronal sutures, nearly transverse in direction, between the frontal and parietals;"
+    },
+    {
+     "name": "sagittal suture",
+     "kind": "curve",
+     "on": "sagittal border",
+     "page": 178,
+     "words": "the sagittal sutures, medially placed, between the parietal bones, and deeply serrated in its anterior two-thirds;"
+    },
+    {
+     "name": "lambdoidal suture",
+     "kind": "curve",
+     "on": "occipital border",
+     "page": 178,
+     "words": "the upper part of the lambdoidal suture, between the parietals and the occipital."
+    },
+    {
+     "name": "pterion",
+     "kind": "point",
+     "on": "sphenoidal angle",
+     "page": 182,
+     "words": "The point corresponding with the posterior end of the sphenoparietal suture is named the pterion;"
+    },
+    {
+     "name": "sphenoparietal suture",
+     "kind": "curve",
+     "on": "squamous border",
+     "page": 182,
+     "words": "the sphenofrontal and sphenoparietal above, and the sphenosquamosal behind."
+    },
+    {
+     "name": "squamosal suture",
+     "kind": "curve",
+     "on": "squamous border",
+     "page": 183,
+     "words": "The squamosal suture arches backward from the pterion and connects the temporal squama with the lower border of the parietal:"
+    },
+    {
+     "name": "parietomastoid suture",
+     "kind": "curve",
+     "on": "mastoid angle",
+     "page": 183,
+     "words": "the short, nearly horizontal parietomastoid suture, which unites the mastoid process of the temporal with the region of the mastoid angle of the parietal."
+    },
+    {
+     "name": "stephanion",
+     "kind": "point",
+     "on": "frontal border",
+     "page": 183,
+     "words": "The point where the upper temporal line cuts the coronal suture is named the stephanion."
+    },
+    {
+     "name": "temporal fossa",
+     "kind": "region",
+     "on": "external surface",
+     "page": 183,
+     "words": "The temporal fossa is bounded above and behind by the temporal lines, which extend from the zygomatic process of the frontal bone"
+    },
+    {
+     "name": "inner surface of the skull-cap (groove for the superior sagittal sinus)",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 189,
+     "words": "Along the middle line is a longitudinal groove, narrow in front, where it commences at the frontal crest, but broader behind;"
+    },
+    {
+     "name": "openings of the parietal foramina (inside the skull-cap)",
+     "kind": "ring",
+     "on": "internal surface",
+     "page": 190,
+     "words": "and at its back part, the openings of the parietal foramina when these are present."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "opposite parietal",
+     "page": 134,
+     "words": "is dentated and articulates with its fellow of the opposite side, forming the sagittal suture."
+    },
+    {
+     "with": "sphenoid",
+     "page": 134,
+     "words": "and overlapped by the tip of the great wing of the sphenoid;"
+    },
+    {
+     "with": "temporal",
+     "page": 134,
+     "words": "and overlapped by the squama of the temporal;"
+    },
+    {
+     "with": "temporal",
+     "page": 134,
+     "words": "the posterior part is thick and serrated for articulation with the mastoid portion of the temporal."
+    },
+    {
+     "with": "frontal",
+     "page": 135,
+     "words": "it articulates with the frontal bone, forming one-half of the coronal suture."
+    },
+    {
+     "with": "occipital",
+     "page": 135,
+     "words": "The occipital border, deeply denticulated, articulates with the occipital, forming one-half of the lambdoidal suture."
+    },
+    {
+     "with": "five bones",
+     "page": 135,
+     "words": "The parietal articulates with five bones: the opposite parietal, the occipital, frontal, temporal, and sphenoid."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "temporal fascia",
+     "where": "superior temporal line",
+     "page": 134
+    },
+    {
+     "what": "Temporalis (upper limit of its origin)",
+     "where": "inferior temporal line",
+     "page": 134
+    },
+    {
+     "what": "Temporalis",
+     "where": "area below the temporal lines",
+     "page": 134
+    },
+    {
+     "what": "galea aponeurotica",
+     "where": "area above the temporal lines",
+     "page": 134
+    },
+    {
+     "what": "falx cerebri",
+     "where": "edges of the sagittal sulcus",
+     "page": 134
+    }
+   ],
+   "measures": [
+    {
+     "what": "sagittal border",
+     "value": "the longest and thickest border",
+     "page": 134,
+     "words": "The sagittal border, the longest and thickest, is dentated and articulates with its fellow of the opposite side"
+    },
+    {
+     "what": "frontal angle",
+     "value": "practically a right angle",
+     "page": 135,
+     "words": "The frontal angle is practically a right angle, and corresponds with the point of meeting of the sagittal and coronal sutures;"
+    },
+    {
+     "what": "pterion behind the zygomatic process of the frontal",
+     "value": "about 3 cm. behind and a little above its level",
+     "page": 182,
+     "words": "it is situated about 3 cm. behind, and a little above the level of the zygomatic process of the frontal bone."
+    },
+    {
+     "what": "anterior fontanelle closes",
+     "value": "about a year and a half after birth",
+     "page": 135,
+     "words": "in the fetal skull and for about a year and a half after birth this region is membranous"
+    },
+    {
+     "what": "count of surfaces, borders and angles of the parietal",
+     "value": "two surfaces, four borders, four angles",
+     "page": 133,
+     "words": "Each bone is irregularly quadrilateral in form, and has two surfaces, four borders, and four angles."
+    },
+    {
+     "what": "count: squamous border divided into three parts",
+     "value": "three parts",
+     "page": 134,
+     "words": "The squamous border is divided into three parts"
+    },
+    {
+     "what": "count: ossification centres of the parietal bone",
+     "value": "one, a single centre",
+     "page": 135,
+     "words": "The parietal bone is ossified in membrane from a single center, which appears at the parietal eminence about the eighth week of fetal life."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "frontal",
+   "gray_name": "The Frontal Bone (Os Frontale)",
+   "pages": [
+    135,
+    138
+   ],
+   "figures": [
+    {
+     "fig": 134,
+     "page": 136,
+     "caption": "Frontal bone.",
+     "view": "anterior",
+     "shows": [
+      "frontal"
+     ]
+    },
+    {
+     "fig": 135,
+     "page": 137,
+     "caption": "Frontal bone.",
+     "view": "medial",
+     "shows": [
+      "frontal"
+     ]
+    },
+    {
+     "fig": 136,
+     "page": 138,
+     "caption": "Frontal bone at birth.",
+     "view": "other",
+     "shows": [
+      "frontal"
+     ]
+    },
+    {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 189,
+     "page": 184,
+     "caption": "Left infratemporal fossa.",
+     "view": "lateral",
+     "shows": [
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "frontal"
+     ]
+    },
+    {
+     "fig": 192,
+     "page": 188,
+     "caption": "Medial wall of left orbit.",
+     "view": "medial",
+     "shows": [
+      "frontal"
+     ]
+    },
+    {
+     "fig": 193,
+     "page": 191,
+     "caption": "Base of the skull. Upper surface.",
+     "view": "superior",
+     "shows": [
+      "occipital",
+      "temporal",
+      "frontal"
+     ]
+    },
+    {
+     "fig": 194,
+     "page": 193,
+     "caption": "Sagittal section of skull.",
+     "view": "section",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "squama",
+     "latin": "squama frontalis",
+     "kind": "sheet",
+     "on": "frontal bone",
+     "page": 135,
+     "words": "a vertical portion, the squama, corresponding with the region of the forehead;"
+    },
+    {
+     "name": "orbital or horizontal part",
+     "latin": "pars orbitalis",
+     "kind": "sheet",
+     "on": "frontal bone",
+     "page": 135,
+     "words": "an orbital or horizontal portion, which enters into the formation of the roofs of the orbital and nasal cavities."
+    },
+    {
+     "name": "external surface",
+     "kind": "region",
+     "on": "squama",
+     "page": 135,
+     "words": "of this portion is convex and usually exhibits, in the lower part of the middle line, the remains of the frontal or metopic suture;"
+    },
+    {
+     "name": "frontal (metopic) suture",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "the remains of the frontal or metopic suture; in infancy this suture divides the bone into two, a condition which may persist"
+    },
+    {
+     "name": "frontal eminence",
+     "latin": "tuber frontale",
+     "kind": "point",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "is a rounded elevation, the frontal eminence (tuber frontale). These eminences vary in size in different individuals,"
+    },
+    {
+     "name": "shallow groove below the frontal eminences",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "Below the frontal eminences, and separated from them by a shallow groove, are two arched elevations,"
+    },
+    {
+     "name": "superciliary arches",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "two arched elevations, the superciliary arches; these are prominent medially, and are joined to one another"
+    },
+    {
+     "name": "glabella",
+     "kind": "point",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "are joined to one another by a smooth elevation named the glabella."
+    },
+    {
+     "name": "supraorbital margin",
+     "kind": "curve",
+     "on": "external surface of the squama",
+     "page": 135,
+     "words": "Beneath each superciliary arch is a curved and prominent margin, the supraorbital margin, which forms the upper boundary of the base of the orbit,"
+    },
+    {
+     "name": "lateral part of the supraorbital margin",
+     "kind": "curve",
+     "on": "supraorbital margin",
+     "page": 135,
+     "words": "The lateral part of this margin is sharp and prominent, affording to the eye, in that situation, considerable protection from injury;"
+    },
+    {
+     "name": "medial part of the supraorbital margin",
+     "kind": "curve",
+     "on": "supraorbital margin",
+     "page": 135,
+     "words": "the medial part is rounded. At the junction of its medial and intermediate thirds is"
+    },
+    {
+     "name": "supraorbital notch or foramen",
+     "kind": "ring",
+     "on": "supraorbital margin",
+     "page": 136,
+     "words": "a notch, sometimes converted into a foramen, the supraorbital notch or foramen, which transmits the supraorbital vessels and nerve."
+    },
+    {
+     "name": "aperture in the upper part of the notch",
+     "kind": "ring",
+     "on": "supraorbital notch or foramen",
+     "page": 136,
+     "words": "A small aperture in the upper part of the notch transmits a vein from the diploe to join the supraorbital vein."
+    },
+    {
+     "name": "zygomatic process",
+     "kind": "point",
+     "on": "supraorbital margin",
+     "page": 136,
+     "words": "The supraorbital margin ends laterally in the zygomatic process, which is strong and prominent, and articulates with the zygomatic bone."
+    },
+    {
+     "name": "temporal line",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 136,
+     "words": "a well-marked line, the temporal line, which divides into the upper and lower temporal lines,"
+    },
+    {
+     "name": "upper and lower temporal lines",
+     "kind": "curve",
+     "on": "temporal line",
+     "page": 136,
+     "words": "which divides into the upper and lower temporal lines, continuous, in the articulated skull, with the corresponding lines on the parietal bone."
+    },
+    {
+     "name": "anterior part of the temporal fossa",
+     "kind": "region",
+     "on": "temporal line",
+     "page": 136,
+     "words": "forms the anterior part of the temporal fossa, and gives origin to the Temporalis muscle."
+    },
+    {
+     "name": "nasal part",
+     "kind": "sheet",
+     "on": "squama",
+     "page": 136,
+     "words": "this portion is known as the nasal part and presents a rough, uneven interval, the nasal notch, which articulates"
+    },
+    {
+     "name": "nasal notch",
+     "kind": "ring",
+     "on": "nasal part",
+     "page": 136,
+     "words": "presents a rough, uneven interval, the nasal notch, which articulates"
+    },
+    {
+     "name": "nasion",
+     "kind": "point",
+     "on": "nasal notch",
+     "page": 136,
+     "words": "The term nasion is applied to the middle of the frontonasal suture."
+    },
+    {
+     "name": "nasal process",
+     "kind": "sheet",
+     "on": "nasal part",
+     "page": 136,
+     "words": "the nasal process projects downward and forward beneath the nasal bones and frontal processes of the maxillae, and supports the bridge of the nose."
+    },
+    {
+     "name": "nasal spine",
+     "kind": "point",
+     "on": "nasal process",
+     "page": 136,
+     "words": "The nasal process ends below in a sharp spine, and on either side of this is a small grooved surface"
+    },
+    {
+     "name": "grooved surface on either side of the spine",
+     "kind": "region",
+     "on": "nasal process",
+     "page": 136,
+     "words": "on either side of this is a small grooved surface which enters into the formation of the roof of the corresponding nasal cavity."
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "squama",
+     "page": 136,
+     "words": "of the squama is concave and presents in the upper part of the middle line a vertical groove,"
+    },
+    {
+     "name": "sagittal sulcus",
+     "kind": "curve",
+     "on": "internal surface of the squama",
+     "page": 136,
+     "words": "a vertical groove, the sagittal sulcus, the edges of which unite below to form a ridge,"
+    },
+    {
+     "name": "frontal crest",
+     "kind": "curve",
+     "on": "internal surface of the squama",
+     "page": 136,
+     "words": "the edges of which unite below to form a ridge, the frontal crest; the sulcus lodges the superior sagittal sinus,"
+    },
+    {
+     "name": "notch at the lower end of the frontal crest",
+     "kind": "ring",
+     "on": "frontal crest",
+     "page": 137,
+     "words": "The crest ends below in a small notch which is converted into a foramen, the foramen cecum, by articulation with the ethmoid."
+    },
+    {
+     "name": "foramen cecum",
+     "kind": "ring",
+     "on": "frontal crest",
+     "page": 137,
+     "words": "a small notch which is converted into a foramen, the foramen cecum, by articulation with the ethmoid."
+    },
+    {
+     "name": "depressions for the convolutions of the brain",
+     "kind": "region",
+     "on": "internal surface of the squama",
+     "page": 137,
+     "words": "On either side of the middle line the bone presents depressions for the convolutions of the brain, and numerous small furrows"
+    },
+    {
+     "name": "fossae for the arachnoid granulations",
+     "kind": "region",
+     "on": "internal surface of the squama",
+     "page": 137,
+     "words": "Several small, irregular fossae may also be seen on either side of the sagittal sulcus, for the reception of the arachnoid granulations."
+    },
+    {
+     "name": "orbital plates",
+     "kind": "sheet",
+     "on": "orbital part",
+     "page": 137,
+     "words": "two thin triangular plates, the orbital plates, which form the vaults of the orbits,"
+    },
+    {
+     "name": "ethmoidal notch",
+     "kind": "ring",
+     "on": "orbital part",
+     "page": 137,
+     "words": "separated from one another by a median gap, the ethmoidal notch."
+    },
+    {
+     "name": "inferior surface of the orbital plate",
+     "kind": "region",
+     "on": "orbital plates",
+     "page": 137,
+     "words": "of each orbital plate is smooth and concave, and presents, laterally, under cover of the zygomatic process, a shallow depression,"
+    },
+    {
+     "name": "lacrimal fossa",
+     "kind": "region",
+     "on": "inferior surface of the orbital plate",
+     "page": 137,
+     "words": "a shallow depression, the lacrimal fossa, for the lacrimal gland;"
+    },
+    {
+     "name": "fovea trochlearis",
+     "kind": "region",
+     "on": "inferior surface of the orbital plate",
+     "page": 137,
+     "words": "near the nasal part is a depression, the fovea trochlearis, or occasionally a small trochlear spine,"
+    },
+    {
+     "name": "trochlear spine",
+     "kind": "point",
+     "on": "fovea trochlearis",
+     "page": 137,
+     "words": "or occasionally a small trochlear spine, for the attachment of the cartilaginous pulley of the Obliquus oculi superior."
+    },
+    {
+     "name": "superior surface of the orbital plate",
+     "kind": "region",
+     "on": "orbital plates",
+     "page": 137,
+     "words": "The superior surface is convex, and marked by depressions for the convolutions of the frontal lobes of the brain,"
+    },
+    {
+     "name": "grooves for the meningeal branches of the ethmoidal vessels",
+     "kind": "curve",
+     "on": "superior surface of the orbital plate",
+     "page": 137,
+     "words": "and faint grooves for the meningeal branches of the ethmoidal vessels."
+    },
+    {
+     "name": "margins of the ethmoidal notch (half-cells)",
+     "kind": "region",
+     "on": "ethmoidal notch",
+     "page": 137,
+     "words": "The margins of the notch present several half-cells which, when united with corresponding half-cells"
+    },
+    {
+     "name": "grooves across the edges of the ethmoidal notch",
+     "kind": "curve",
+     "on": "ethmoidal notch",
+     "page": 137,
+     "words": "Two grooves cross these edges transversely; they are converted into the anterior"
+    },
+    {
+     "name": "anterior and posterior ethmoidal canals",
+     "kind": "ring",
+     "on": "ethmoidal notch",
+     "page": 138,
+     "words": "and posterior ethmoidal canals by the ethmoid, and open on the medial wall of the orbit."
+    },
+    {
+     "name": "frontal spine",
+     "kind": "point",
+     "on": "orbital part",
+     "page": 138,
+     "words": "In front of the ethmoidal notch, on either side of the frontal spine, are the openings of the frontal air sinuses."
+    },
+    {
+     "name": "openings of the frontal air sinuses",
+     "kind": "ring",
+     "on": "orbital part",
+     "page": 138,
+     "words": "on either side of the frontal spine, are the openings of the frontal air sinuses."
+    },
+    {
+     "name": "frontal air sinuses",
+     "kind": "region",
+     "on": "squama",
+     "page": 138,
+     "words": "These are two irregular cavities, which extend backward, upward, and lateralward for a variable distance between the two tables of the skull;"
+    },
+    {
+     "name": "septum of the frontal sinuses",
+     "kind": "sheet",
+     "on": "frontal air sinuses",
+     "page": 138,
+     "words": "they are separated from one another by a thin bony septum, which often deviates to one or other side,"
+    },
+    {
+     "name": "frontonasal duct",
+     "kind": "ring",
+     "on": "frontal air sinuses",
+     "page": 138,
+     "words": "each communicates with the corresponding nasal cavity by means of a passage called the frontonasal duct."
+    },
+    {
+     "name": "border of the squama",
+     "kind": "curve",
+     "on": "squama",
+     "page": 138,
+     "words": "The border of the squama is thick, strongly serrated, bevelled at the expense of the inner table above, where it rests upon the parietal bones,"
+    },
+    {
+     "name": "triangular rough surface for the great wing of the sphenoid",
+     "kind": "region",
+     "on": "border of the squama",
+     "page": 138,
+     "words": "continued below into a triangular, rough surface, which articulates with the great wing of the sphenoid."
+    },
+    {
+     "name": "posterior borders of the orbital plates",
+     "kind": "curve",
+     "on": "orbital part",
+     "page": 138,
+     "words": "The posterior borders of the orbital plates are thin and serrated, and articulate with the small wings of the sphenoid."
+    },
+    {
+     "name": "diploic tissue of the squama",
+     "kind": "region",
+     "on": "squama",
+     "page": 138,
+     "words": "The squama and the zygomatic processes are very thick, consisting of diploic tissue contained between two compact lamina"
+    },
+    {
+     "name": "coronal suture",
+     "kind": "curve",
+     "on": "border of the squama",
+     "page": 178,
+     "words": "the coronal sutures, nearly transverse in direction, between the frontal and parietals;"
+    },
+    {
+     "name": "stephanion (on the frontal and parietal)",
+     "kind": "point",
+     "on": "temporal line",
+     "page": 183,
+     "words": "The point where the upper temporal line cuts the coronal suture is named the stephanion."
+    },
+    {
+     "name": "frontonasal suture",
+     "kind": "curve",
+     "on": "nasal part",
+     "page": 186,
+     "words": "beneath it is the frontonasal suture, the mid-point of which is termed the nasion."
+    },
+    {
+     "name": "supraorbital margin (seen from the front)",
+     "kind": "curve",
+     "on": "supraorbital margin",
+     "page": 186,
+     "words": "in its lateral two-thirds, rounded in its medial third, and presenting, at the junction of these two portions,"
+    },
+    {
+     "name": "roof of the orbit (orbital plate)",
+     "kind": "sheet",
+     "on": "orbital plates",
+     "page": 188,
+     "words": "The roof is concave, directed downward, and slightly forward, and formed in front by the orbital plate of the frontal;"
+    },
+    {
+     "name": "trochlear fovea (in the orbit)",
+     "kind": "region",
+     "on": "orbital plates",
+     "page": 188,
+     "words": "It presents medially the trochlear fovea for the attachment of the cartilaginous pulley of the Obliquus oculi superior;"
+    },
+    {
+     "name": "supraorbital arch",
+     "kind": "curve",
+     "on": "supraorbital margin",
+     "page": 189,
+     "words": "formed above by the supraorbital arch of the frontal bone, in which is the supraorbital notch or foramen"
+    },
+    {
+     "name": "dacryon",
+     "kind": "point",
+     "on": "orbital plates",
+     "page": 189,
+     "words": "The point of junction of the anterior border of the lacrimal with the frontal is named the dacryon."
+    },
+    {
+     "name": "sphenofrontal suture",
+     "kind": "curve",
+     "on": "frontal bone",
+     "page": 182,
+     "words": "the sphenofrontal and sphenoparietal above, and the sphenosquamosal behind"
+    },
+    {
+     "name": "superior orbital fissure",
+     "kind": "ring",
+     "on": "orbital plates",
+     "page": 192,
+     "words": "it is usually completed laterally by the orbital plate of the frontal bone"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "zygomatic",
+     "page": 136,
+     "words": "ends laterally in the zygomatic process, which is strong and prominent, and articulates with the zygomatic bone."
+    },
+    {
+     "with": "nasal",
+     "page": 136,
+     "words": "on either side of the middle line with the nasal bone, and laterally with the frontal process of the maxilla and with the lacrimal."
+    },
+    {
+     "with": "nasal bones (crest) and ethmoid (perpendicular plate)",
+     "page": 136,
+     "words": "articulating in front with the crest of the nasal bones and behind with the perpendicular plate of the ethmoid."
+    },
+    {
+     "with": "ethmoid",
+     "page": 137,
+     "words": "The crest ends below in a small notch which is converted into a foramen, the foramen cecum, by articulation with the ethmoid."
+    },
+    {
+     "with": "ethmoid",
+     "page": 137,
+     "words": "filled, in the articulated skull, by the cribriform plate of the ethmoid."
+    },
+    {
+     "with": "parietal",
+     "page": 138,
+     "words": "bevelled at the expense of the inner table above, where it rests upon the parietal bones,"
+    },
+    {
+     "with": "sphenoid",
+     "page": 138,
+     "words": "which articulates with the great wing of the sphenoid."
+    },
+    {
+     "with": "sphenoid",
+     "page": 138,
+     "words": "and articulate with the small wings of the sphenoid."
+    },
+    {
+     "with": "twelve bones",
+     "page": 138,
+     "words": "with twelve bones: the sphenoid, the ethmoid, the two parietals, the two nasals, the"
+    },
+    {
+     "with": "maxilla (frontal process of the maxilla)",
+     "page": 136,
+     "words": "on either side of the middle line with the nasal bone, and laterally with the frontal process of the maxilla and with the lacrimal."
+    },
+    {
+     "with": "lacrimal",
+     "page": 136,
+     "words": "and laterally with the frontal process of the maxilla and with the lacrimal. The term nasion is applied to the"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "galea aponeurotica",
+     "where": "surface of the squama above the frontal eminences",
+     "page": 135
+    },
+    {
+     "what": "Temporalis (origin)",
+     "where": "area below and behind the temporal line",
+     "page": 136
+    },
+    {
+     "what": "falx cerebri",
+     "where": "margins of the sagittal sulcus and the frontal crest",
+     "page": 136
+    },
+    {
+     "what": "cartilaginous pulley of the Obliquus oculi superior",
+     "where": "fovea trochlearis or trochlear spine",
+     "page": 137
+    }
+   ],
+   "measures": [
+    {
+     "what": "frontal eminence above the supraorbital margin",
+     "value": "about 3 cm.",
+     "page": 135,
+     "words": "On either side of this suture, about 3 cm. above the supraorbital margin, is a rounded elevation, the frontal eminence"
+    },
+    {
+     "what": "position of the supraorbital notch or foramen",
+     "value": "at the junction of the medial and intermediate thirds of the supraorbital margin",
+     "page": 135,
+     "words": "At the junction of its medial and intermediate thirds is"
+    },
+    {
+     "what": "supraorbital margin, lateral and medial parts",
+     "value": "prominent in its lateral two-thirds, rounded in its medial third",
+     "page": 186,
+     "words": "in its lateral two-thirds, rounded in its medial third, and presenting, at the junction of these two portions,"
+    },
+    {
+     "what": "frontal bone, orbital part against squama",
+     "value": "squama very thick; orbital part thin, translucent and entirely compact",
+     "page": 138,
+     "words": "The orbital portion is thin, translucent, and composed entirely of compact bone;"
+    },
+    {
+     "what": "frontal sinus of average size (Aldren Turner), breadth and depth",
+     "value": "breadth 1 inch; depth from before backward 1 inch; the height is garbled in the scan",
+     "page": 138,
+     "words": "breadth, 1 inch; depth from before backward, 1 inch."
+    },
+    {
+     "what": "frontal sinuses, time of full size",
+     "value": "usually fairly well-developed between the seventh and eighth years, full size after puberty",
+     "page": 138,
+     "words": "they are usually fairly well-developed between the seventh and eighth years, but only reach their full size after puberty."
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "twelve",
+     "page": 138,
+     "words": "with twelve bones: the sphenoid, the ethmoid, the two parietals, the two nasals, the"
+    },
+    {
+     "what": "count: frontal bone consists of two portions (squama and orbital part)",
+     "value": "two portions",
+     "page": 135,
+     "words": "consists of two portions — a vertical portion, the squama, corresponding with the region of the forehead"
+    },
+    {
+     "what": "count: two grooves across the edges of the ethmoidal notch",
+     "value": "two",
+     "page": 137,
+     "words": "Two grooves cross these edges transversely"
+    },
+    {
+     "what": "count: ossification centres of the frontal bone",
+     "value": "two primary centres, one for each half",
+     "page": 138,
+     "words": "The frontal bone is ossified in membrane from two primary centers, one for each half, which appear toward the end of the second month"
+    }
+   ],
+   "sex": [
+    {
+     "what": "superciliary arches larger in the male than in the female",
+     "page": 135,
+     "words": "They are larger in the male than in the female, and their degree of prominence depends to some extent on the size"
+    },
+    {
+     "what": "frontal sinuses larger in men than in women",
+     "page": 138,
+     "words": "They vary in size in different persons, and are larger in men than in women."
+    }
+   ]
+  },
+  {
+   "id": "temporal",
+   "gray_name": "The Temporal Bone (Os Temporale)",
+   "pages": [
+    138,
+    147
+   ],
+   "figures": [
+    {
+     "fig": 137,
+     "page": 139,
+     "caption": "Left temporal bone. Outer surface.",
+     "view": "lateral",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 138,
+     "page": 140,
+     "caption": "Left temporal bone. Inner surface.",
+     "view": "medial",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 139,
+     "page": 141,
+     "caption": "Coronal section of right temporal bone.",
+     "view": "section",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 140,
+     "page": 143,
+     "caption": "Diagrammatic view of the fundus",
+     "view": "other",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 141,
+     "page": 144,
+     "caption": "Left temporal bone. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 142,
+     "page": 146,
+     "caption": "The three principal parts of the temporal bone at birth.",
+     "view": "other",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 143,
+     "page": 146,
+     "caption": "Temporal bone at birth. Outer aspect.",
+     "view": "lateral",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 144,
+     "page": 146,
+     "caption": "Temporal bone at birth. Inner aspect.",
+     "view": "medial",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 187,
+     "page": 179,
+     "caption": "Base of skull. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "occipital",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "occipital",
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 189,
+     "page": 184,
+     "caption": "Left infratemporal fossa.",
+     "view": "lateral",
+     "shows": [
+      "parietal",
+      "frontal",
+      "temporal"
+     ]
+    },
+    {
+     "fig": 191,
+     "page": 187,
+     "caption": "Horizontal section of nasal and orbital cavities.",
+     "view": "section",
+     "shows": [
+      "temporal"
+     ]
+    },
+    {
+     "fig": 193,
+     "page": 191,
+     "caption": "Base of the skull. Upper surface.",
+     "view": "superior",
+     "shows": [
+      "occipital",
+      "temporal",
+      "frontal"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "squama",
+     "latin": "squama temporalis",
+     "kind": "sheet",
+     "on": "temporal bone",
+     "page": 139,
+     "words": "The squama forms the anterior and upper part of the bone, and is scale-like, thin, and translucent."
+    },
+    {
+     "name": "mastoid portion",
+     "latin": "pars mastoidea",
+     "kind": "region",
+     "on": "temporal bone",
+     "page": 141,
+     "words": "The mastoid portion forms the posterior part of the bone."
+    },
+    {
+     "name": "petrous portion",
+     "latin": "pars petrosa [pyramis]",
+     "kind": "region",
+     "on": "temporal bone",
+     "page": 142,
+     "words": "The petrous portion or pyramid is pyramidal and is wedged in at the base of the skull between the sphenoid and occipital."
+    },
+    {
+     "name": "tympanic part",
+     "latin": "pars tympanica",
+     "kind": "sheet",
+     "on": "temporal bone",
+     "page": 145,
+     "words": "The tympanic part is a curved plate of bone lying below the squama and in front of the mastoid process."
+    },
+    {
+     "name": "styloid process",
+     "latin": "processus styloideus",
+     "kind": "point",
+     "on": "temporal bone",
+     "page": 145,
+     "words": "The styloid process is slender, pointed, and of varying length; it projects downward and forward,"
+    },
+    {
+     "name": "outer surface of the squama",
+     "kind": "region",
+     "on": "squama",
+     "page": 139,
+     "words": "Its outer surface (Fig. 137) is smooth and convex; it affords attachment to the Temporalis muscle,"
+    },
+    {
+     "name": "groove for the middle temporal artery",
+     "kind": "curve",
+     "on": "squama",
+     "page": 139,
+     "words": "on its hinder part is a vertical groove for the middle temporal artery."
+    },
+    {
+     "name": "temporal line (supramastoid crest)",
+     "kind": "curve",
+     "on": "squama",
+     "page": 139,
+     "words": "A curved line, the temporal line, or supramastoid crest, runs backward and upward across its posterior part;"
+    },
+    {
+     "name": "zygomatic process",
+     "kind": "sheet",
+     "on": "squama",
+     "page": 139,
+     "words": "Projecting from the lower part of the squama is a long, arched process, the zygomatic process."
+    },
+    {
+     "name": "superior border of the zygomatic process",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The superior border is long, thin, and sharp, and serves for the attachment of the temporal fascia;"
+    },
+    {
+     "name": "inferior border of the zygomatic process",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "the inferior, short, thick, and arched, has attached to it some fibers of the Masseter."
+    },
+    {
+     "name": "lateral surface of the zygomatic process",
+     "kind": "region",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The lateral surface is convex and subcutaneous; the medial is concave, and affords attachment to the Masseter."
+    },
+    {
+     "name": "medial surface of the zygomatic process",
+     "kind": "region",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "the medial is concave, and affords attachment to the Masseter."
+    },
+    {
+     "name": "anterior end of the zygomatic process",
+     "kind": "point",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The anterior end is deeply serrated and articulates with the zygomatic bone."
+    },
+    {
+     "name": "posterior end of the zygomatic process",
+     "kind": "point",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The posterior end is connected to the squama by two roots, the anterior and posterior roots."
+    },
+    {
+     "name": "posterior root of the zygomatic process",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The posterior root, a prolongation of the upper border, is strongly marked; it runs backward above the external acoustic meatus,"
+    },
+    {
+     "name": "anterior root of the zygomatic process",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 139,
+     "words": "The anterior root, continuous with the lower border, is short but broad and strong; it is directed medialward"
+    },
+    {
+     "name": "articular tubercle",
+     "latin": "eminentia articularis",
+     "kind": "point",
+     "on": "anterior root",
+     "page": 139,
+     "words": "and ends in a rounded eminence, the articular tubercle (eminentia articularis). This tubercle forms the front boundary of the mandibular fossa,"
+    },
+    {
+     "name": "triangular area in front of the articular tubercle",
+     "kind": "region",
+     "on": "squama",
+     "page": 140,
+     "words": "In front of the articular tubercle is a small triangular area which assists in forming the infratemporal fossa;"
+    },
+    {
+     "name": "ridge separating the triangular area from the squama",
+     "kind": "curve",
+     "on": "squama",
+     "page": 140,
+     "words": "this area is separated from the outer surface of the squama by a ridge which is continuous behind with the anterior root"
+    },
+    {
+     "name": "suprameatal triangle",
+     "latin": "mastoid fossa",
+     "kind": "region",
+     "on": "squama",
+     "page": 140,
+     "words": "is the area called the suprameatal triangle (Macewen), or mastoid fossa, through which an instrument may be pushed into the tympanic antrum."
+    },
+    {
+     "name": "projection for the temporomandibular ligament",
+     "kind": "point",
+     "on": "zygomatic process",
+     "page": 140,
+     "words": "is a projection for the attachment of the temporomandibular ligament; and behind the anterior root is an oval depression,"
+    },
+    {
+     "name": "oval depression behind the anterior root",
+     "kind": "region",
+     "on": "squama",
+     "page": 140,
+     "words": "behind the anterior root is an oval depression, forming part of the mandibular fossa, for the reception of the condyle of the mandible."
+    },
+    {
+     "name": "mandibular fossa",
+     "latin": "glenoid fossa",
+     "kind": "region",
+     "on": "squama",
+     "page": 140,
+     "words": "is bounded, in front, by the articular tubercle; behind, by the tympanic part of the bone, which separates it from the external acoustic meatus;"
+    },
+    {
+     "name": "petrotympanic fissure",
+     "latin": "Glaserian fissure",
+     "kind": "curve",
+     "on": "mandibular fossa",
+     "page": 140,
+     "words": "it is divided into two parts by a narrow slit, the petrotympanic fissure (Glaserian fissure)."
+    },
+    {
+     "name": "anterior (articular) part of the mandibular fossa",
+     "kind": "region",
+     "on": "mandibular fossa",
+     "page": 140,
+     "words": "The anterior part, formed by the squama, is smooth, covered in the fresh state with cartilage, and articulates with the condyle of the mandible."
+    },
+    {
+     "name": "small conical eminence behind the anterior part",
+     "kind": "point",
+     "on": "mandibular fossa",
+     "page": 140,
+     "words": "Behind this part of the fossa is a small conical eminence; this is the representative of a prominent tubercle"
+    },
+    {
+     "name": "posterior (non-articular) part of the mandibular fossa",
+     "kind": "region",
+     "on": "mandibular fossa",
+     "page": 140,
+     "words": "The posterior part of the mandibular fossa, formed by the tympanic part of the bone, is non-articular,"
+    },
+    {
+     "name": "canal for the chorda tympani",
+     "latin": "canal of Huguier",
+     "kind": "ring",
+     "on": "petrotympanic fissure",
+     "page": 141,
+     "words": "tympani nerve passes through a canal (canal of Huguier), separated from the anterior edge of the petrotympanic fissure by a thin scale of bone"
+    },
+    {
+     "name": "internal surface of the squama",
+     "kind": "region",
+     "on": "squama",
+     "page": 141,
+     "words": "The internal surface of the squama (Fig. 138) is concave; it presents depressions corresponding to the convolutions of the temporal lobe"
+    },
+    {
+     "name": "grooves for the middle meningeal vessels",
+     "kind": "curve",
+     "on": "internal surface of the squama",
+     "page": 141,
+     "words": "and grooves for the branches of the middle meningeal vessels."
+    },
+    {
+     "name": "superior border of the squama",
+     "kind": "curve",
+     "on": "squama",
+     "page": 141,
+     "words": "The superior border is thin, and bevelled at the expense of the internal table, so as to overlap the squamous border of the parietal bone,"
+    },
+    {
+     "name": "parietal notch",
+     "kind": "ring",
+     "on": "superior border of the squama",
+     "page": 141,
+     "words": "Posteriorly, the superior border forms an angle, the parietal notch, with the mastoid portion of the bone."
+    },
+    {
+     "name": "antero-inferior border of the squama",
+     "kind": "curve",
+     "on": "squama",
+     "page": 141,
+     "words": "The antero-inferior border is thick, serrated, and bevelled at the expense of the inner table above and of the outer below,"
+    },
+    {
+     "name": "outer surface of the mastoid portion",
+     "kind": "region",
+     "on": "mastoid portion",
+     "page": 141,
+     "words": "Its outer surface (Fig. 137) is rough, and gives attachment to the Occipitalis and Auricularis posterior."
+    },
+    {
+     "name": "mastoid foramen",
+     "kind": "ring",
+     "on": "mastoid portion",
+     "page": 141,
+     "words": "situated near the posterior border, is termed the mastoid foramen; it transmits a vein to the transverse sinus"
+    },
+    {
+     "name": "mastoid process",
+     "kind": "point",
+     "on": "mastoid portion",
+     "page": 141,
+     "words": "is continued below into a conical projection, the mastoid process, the size and form of which vary somewhat;"
+    },
+    {
+     "name": "mastoid notch",
+     "latin": "digastric fossa",
+     "kind": "curve",
+     "on": "mastoid process",
+     "page": 141,
+     "words": "a deep groove, the mastoid notch (digastric fossa), for the attachment of the Digastricus;"
+    },
+    {
+     "name": "occipital groove",
+     "kind": "curve",
+     "on": "mastoid process",
+     "page": 141,
+     "words": "medial to this is a shallow furrow, the occipital groove, which lodges the occipital artery."
+    },
+    {
+     "name": "inner surface of the mastoid portion",
+     "kind": "region",
+     "on": "mastoid portion",
+     "page": 142,
+     "words": "The inner surface of the mastoid portion presents a deep, curved groove, the sigmoid sulcus,"
+    },
+    {
+     "name": "sigmoid sulcus",
+     "kind": "curve",
+     "on": "inner surface of the mastoid portion",
+     "page": 142,
+     "words": "presents a deep, curved groove, the sigmoid sulcus, which lodges part of the transverse sinus;"
+    },
+    {
+     "name": "superior border of the mastoid portion",
+     "kind": "curve",
+     "on": "mastoid portion",
+     "page": 142,
+     "words": "The superior border of the mastoid portion is broad and serrated, for articulation with the mastoid angle of the parietal."
+    },
+    {
+     "name": "posterior border of the mastoid portion",
+     "kind": "curve",
+     "on": "mastoid portion",
+     "page": 142,
+     "words": "The posterior border, also serrated, articulates with the inferior border of the occipital between the lateral angle and jugular process."
+    },
+    {
+     "name": "mastoid cells",
+     "kind": "region",
+     "on": "mastoid process",
+     "page": 142,
+     "words": "it to be hollowed out into a number of spaces, the mastoid cells, which exhibit the greatest possible variety as to their size and number."
+    },
+    {
+     "name": "tympanic antrum",
+     "kind": "region",
+     "on": "mastoid portion",
+     "page": 142,
+     "words": "a large irregular cavity is situated at the upper and front part of the bone. It is called the tympanic antrum,"
+    },
+    {
+     "name": "tegmen tympani",
+     "kind": "sheet",
+     "on": "tympanic antrum",
+     "page": 142,
+     "words": "bounded above by a thin plate of bone, the tegmen tympani, which separates it from the middle fossa of the base of the skull;"
+    },
+    {
+     "name": "attic or epitympanic recess",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 142,
+     "words": "It opens in front into that portion of the tympanic cavity which is known as the attic or epitympanic recess."
+    },
+    {
+     "name": "base of the petrous portion",
+     "kind": "region",
+     "on": "petrous portion",
+     "page": 142,
+     "words": "Base. — The base is fused with the internal surfaces of the squama and mastoid portion."
+    },
+    {
+     "name": "apex of the petrous portion",
+     "kind": "point",
+     "on": "petrous portion",
+     "page": 142,
+     "words": "Apex. — The apex, rough and uneven, is received into the angular interval between the posterior border of the great wing of the sphenoid"
+    },
+    {
+     "name": "internal orifice of the carotid canal",
+     "kind": "ring",
+     "on": "apex",
+     "page": 142,
+     "words": "it presents the anterior or internal orifice of the carotid canal, and forms the postero-lateral boundary of the foramen lacerum."
+    },
+    {
+     "name": "anterior surface of the petrous portion",
+     "kind": "region",
+     "on": "petrous portion",
+     "page": 142,
+     "words": "The anterior surface forms the posterior part of the middle fossa of the base of the skull,"
+    },
+    {
+     "name": "petrosquamous suture",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 142,
+     "words": "to which it is united by the petrosquamous suture, remains of which are distinct even at a late period of life."
+    },
+    {
+     "name": "eminentia arcuata",
+     "latin": "eminentia arcuata",
+     "kind": "point",
+     "on": "anterior surface",
+     "page": 142,
+     "words": "near the center, an eminence (eminentia arcuata) which indicates the situation of the superior semicircular canal;"
+    },
+    {
+     "name": "depression for the tympanic cavity (roof)",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 142,
+     "words": "a depression indicating the position of the tympanic cavity: here the layer of bone which separates the tympanic from the cranial cavity is extremely thin,"
+    },
+    {
+     "name": "groove leading to the hiatus of the facial canal",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 142,
+     "words": "a shallow groove, sometimes double, leading lateralward and backward to an oblique opening, the hiatus of the facial canal,"
+    },
+    {
+     "name": "hiatus of the facial canal",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 142,
+     "words": "to an oblique opening, the hiatus of the facial canal, for the passage of the greater superficial petrosal nerve"
+    },
+    {
+     "name": "opening for the lesser superficial petrosal nerve",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 143,
+     "words": "lateral to the hiatus, a smaller opening, occasionally seen, for the passage of the lesser superficial petrosal nerve;"
+    },
+    {
+     "name": "termination of the carotid canal",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 143,
+     "words": "near the apex of the bone, the termination of the carotid canal, the wall of which in this situation is deficient in front;"
+    },
+    {
+     "name": "trigeminal impression",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 143,
+     "words": "above this canal the shallow trigeminal impression for the reception of the semilunar ganglion."
+    },
+    {
+     "name": "posterior surface of the petrous portion",
+     "kind": "region",
+     "on": "petrous portion",
+     "page": 143,
+     "words": "forms the front part of the posterior fossa of the base of the skull, and is continuous with the inner surface of the mastoid portion."
+    },
+    {
+     "name": "internal acoustic meatus",
+     "kind": "ring",
+     "on": "posterior surface",
+     "page": 143,
+     "words": "Near the center is a large orifice, the internal acoustic meatus, the size of which varies considerably;"
+    },
+    {
+     "name": "canal of the internal acoustic meatus",
+     "kind": "region",
+     "on": "internal acoustic meatus",
+     "page": 143,
+     "words": "it leads into a short canal, about 1 cm. in length, which runs lateralward."
+    },
+    {
+     "name": "vertical plate closing the internal acoustic canal",
+     "kind": "sheet",
+     "on": "internal acoustic meatus",
+     "page": 143,
+     "words": "The lateral end of the canal is closed by a vertical plate, which is divided by a horizontal crest,"
+    },
+    {
+     "name": "crista falciformis",
+     "kind": "curve",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "a horizontal crest, the crista falciformis, into two unequal portions (Fig. 140)."
+    },
+    {
+     "name": "area cribrosa media",
+     "kind": "region",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "the crest, situated in the area cribrosa media, consists of several small openings for the nerves to the saccule;"
+    },
+    {
+     "name": "foramen singulare",
+     "kind": "ring",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "is the foramen singulare, or opening for the nerve to the posterior semicircular duct;"
+    },
+    {
+     "name": "tractus spiralis foraminosus",
+     "kind": "region",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "in front of and below the first is the tractus spiralis foraminosus, consisting of a number of small spirally arranged openings,"
+    },
+    {
+     "name": "canalis centralis cochleae",
+     "kind": "ring",
+     "on": "tractus spiralis foraminosus",
+     "page": 143,
+     "words": "which encircle the canalis centralis cochleae; these openings together with this central canal transmit the nerves to the cochlea."
+    },
+    {
+     "name": "area cribrosa superior",
+     "kind": "region",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "The portion above the crista falciformis presents behind, the area cribrosa superior, pierced by a series of small openings,"
+    },
+    {
+     "name": "area facialis",
+     "kind": "region",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "Area facialis, with (2') opening of the facial canal."
+    },
+    {
+     "name": "aquaeductus vestibuli",
+     "kind": "ring",
+     "on": "posterior surface",
+     "page": 143,
+     "words": "leading to a canal, the aquaeductus vestibuli, which transmits the ductus endolymphaticus together with a small artery and vein."
+    },
+    {
+     "name": "subarcuate fossa",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 143,
+     "words": "this depression is represented by a large fossa, the subarcuate fossa, which extends backward as a blind tunnel under the superior semicircular canal."
+    },
+    {
+     "name": "inferior surface of the petrous portion",
+     "kind": "region",
+     "on": "petrous portion",
+     "page": 143,
+     "words": "The inferior surface (Fig. 141) is rough and irregular, and forms part of the exterior of the base of the skull."
+    },
+    {
+     "name": "rough quadrilateral surface near the apex",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 143,
+     "words": "near the apex is a rough surface, quadrilateral in form, which serves partly for the attachment of the Levator veli palatini"
+    },
+    {
+     "name": "carotid canal",
+     "kind": "ring",
+     "on": "inferior surface",
+     "page": 143,
+     "words": "behind this is the large circular aperture of the carotid canal, which ascends at first vertically, and then, making a bend,"
+    },
+    {
+     "name": "triangular depression with the aquaeductus cochleae",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 143,
+     "words": "is a triangular depression; at the apex of this is a small opening, the"
+    },
+    {
+     "name": "aquaeductus cochleae",
+     "kind": "ring",
+     "on": "triangular depression",
+     "page": 144,
+     "words": "aquaeductus cochleae, which lodges a tubular prolongation of the dura mater establishing a communication between the perilymphatic space"
+    },
+    {
+     "name": "jugular fossa",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "behind these openings is a deep depression, the jugular fossa, of variable depth and size in different skulls;"
+    },
+    {
+     "name": "inferior tympanic canaliculus",
+     "kind": "ring",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "is the small inferior tympanic canaliculus for the passage of the tympanic branch of the glossopharyngeal nerve;"
+    },
+    {
+     "name": "mastoid canaliculus",
+     "kind": "ring",
+     "on": "jugular fossa",
+     "page": 144,
+     "words": "in the lateral part of the jugular fossa is the mastoid canaliculus for the entrance of the auricular branch of the vagus nerve;"
+    },
+    {
+     "name": "jugular surface",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "behind the jugular fossa is a quadrilateral area, the jugular surface, covered with cartilage in the fresh state,"
+    },
+    {
+     "name": "vaginal process",
+     "kind": "sheet",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "extending backward from the carotid canal is the vaginal process, a sheath-like plate of bone, which divides"
+    },
+    {
+     "name": "styloid process (between the laminae of the vaginal process)",
+     "kind": "point",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "between these laminae is the styloid process, a sharp spine, about 2.5 cm. in length;"
+    },
+    {
+     "name": "stylomastoid foramen",
+     "kind": "ring",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "between the styloid and mastoid processes is the stylomastoid foramen; it is the termination of the facial canal,"
+    },
+    {
+     "name": "tympanomastoid fissure",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 144,
+     "words": "situated between the tympanic portion and the mastoid process is the tympanomastoid fissure, for the exit of the auricular branch of the vagus."
+    },
+    {
+     "name": "superior angle",
+     "kind": "point",
+     "on": "petrous portion",
+     "page": 144,
+     "words": "The superior angle, the longest, is grooved for the superior petrosal sinus, and gives attachment to the tentorium cerebelli;"
+    },
+    {
+     "name": "notch for the trigeminal nerve",
+     "kind": "ring",
+     "on": "superior angle",
+     "page": 144,
+     "words": "at its medial extremity is a notch, in which the trigeminal nerve lies."
+    },
+    {
+     "name": "posterior angle",
+     "kind": "point",
+     "on": "petrous portion",
+     "page": 144,
+     "words": "The posterior angle is intermediate in length between the superior and the anterior."
+    },
+    {
+     "name": "sulcus for the inferior petrosal sinus",
+     "kind": "curve",
+     "on": "posterior angle",
+     "page": 144,
+     "words": "Its medial half is marked by a sulcus, which forms, with a corresponding sulcus on the occipital bone, the channel for the inferior petrosal sinus."
+    },
+    {
+     "name": "jugular fossa (lateral half of the posterior angle)",
+     "kind": "region",
+     "on": "posterior angle",
+     "page": 144,
+     "words": "Its lateral half presents an excavation — the jugular fossa — which, with the jugular notch on the occipital, forms the"
+    },
+    {
+     "name": "anterior angle",
+     "kind": "point",
+     "on": "petrous portion",
+     "page": 145,
+     "words": "The anterior angle is divided into two parts — a lateral joined to the squama by a suture"
+    },
+    {
+     "name": "septum canalis musculotubarii",
+     "latin": "processus cochleariformis",
+     "kind": "sheet",
+     "on": "petrous portion",
+     "page": 145,
+     "words": "separated by a thin plate of bone, the septum canalis musculotubarii (processus cochleariformis);"
+    },
+    {
+     "name": "semicanalis m. tensoris tympani",
+     "latin": "semicanalis m. tensoris tympani",
+     "kind": "ring",
+     "on": "septum canalis musculotubarii",
+     "page": 145,
+     "words": "The upper one (semicanalis m. tensoris tympani) transmits the Tensor tympani,"
+    },
+    {
+     "name": "semicanalis tubae auditivae (bony part of the auditory tube)",
+     "latin": "semicanalis tubae auditivae",
+     "kind": "ring",
+     "on": "septum canalis musculotubarii",
+     "page": 145,
+     "words": "the lower one (semicanalis tubae auditivae) forms the bony part of the auditory tube."
+    },
+    {
+     "name": "postero-superior surface of the tympanic part",
+     "kind": "region",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Its postero-superior surface is concave, and forms the anterior wall, the floor, and part of the posterior wall of the bony external acoustic meatus."
+    },
+    {
+     "name": "tympanic sulcus",
+     "kind": "curve",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Medially, it presents a narrow furrow, the tympanic sulcus, for the attachment of the tympanic membrane."
+    },
+    {
+     "name": "antero-inferior surface of the tympanic part",
+     "kind": "region",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Its antero-inferior surface is quadrilateral and slightly concave; it constitutes the posterior boundary of the mandibular fossa,"
+    },
+    {
+     "name": "lateral border of the tympanic part",
+     "kind": "curve",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Its lateral border is free and rough, and gives attachment to the cartilaginous part of the external acoustic meatus."
+    },
+    {
+     "name": "upper border of the tympanic part",
+     "kind": "curve",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Its upper border fuses laterally with the back of the postglenoid process, while medially it bounds the petrotympanic fissure."
+    },
+    {
+     "name": "postglenoid process",
+     "kind": "point",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "Its upper border fuses laterally with the back of the postglenoid process,"
+    },
+    {
+     "name": "lower border of the tympanic part",
+     "kind": "curve",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "The medial part of the lower border is thin and sharp; its lateral part splits to enclose the root of the styloid process,"
+    },
+    {
+     "name": "vaginal process (of the tympanic part)",
+     "kind": "sheet",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "its lateral part splits to enclose the root of the styloid process, and is therefore named the vaginal process."
+    },
+    {
+     "name": "foramen of Huschke",
+     "kind": "ring",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "is perforated by a hole, the foramen of Huschke."
+    },
+    {
+     "name": "external acoustic meatus",
+     "latin": "meatus acusticus externus",
+     "kind": "region",
+     "on": "tympanic part",
+     "page": 145,
+     "words": "The external acoustic meatus is nearly 2 cm. long and is directed inward and slightly forward:"
+    },
+    {
+     "name": "outer orifice of the external acoustic meatus",
+     "kind": "ring",
+     "on": "external acoustic meatus",
+     "page": 183,
+     "words": "Below the posterior root of the zygomatic arch is the elliptical orifice of the external acoustic meatus,"
+    },
+    {
+     "name": "suprameatal spine",
+     "kind": "point",
+     "on": "external acoustic meatus",
+     "page": 145,
+     "words": "immediately below which there is sometimes seen a small spine, the suprameatal spine, situated at the upper and posterior part of the orifice."
+    },
+    {
+     "name": "proximal part of the styloid process (tympanohyal)",
+     "kind": "point",
+     "on": "styloid process",
+     "page": 145,
+     "words": "Its proximal part (tympanohyal) is ensheathed by the vaginal process of the tympanic portion,"
+    },
+    {
+     "name": "distal part of the styloid process (stylohyal)",
+     "kind": "point",
+     "on": "styloid process",
+     "page": 145,
+     "words": "while its distal part (stylohyal) gives attachment to the stylohyoid and stylomandibular ligaments,"
+    },
+    {
+     "name": "jugular foramen",
+     "kind": "ring",
+     "on": "jugular fossa",
+     "page": 181,
+     "words": "is the jugular foramen, a large aperture, formed in front by the petrous portion of the temporal, and behind by the occipital;"
+    },
+    {
+     "name": "foramen lacerum",
+     "kind": "ring",
+     "on": "apex of the petrous portion",
+     "page": 181,
+     "words": "bounded in front by the great wing of the sphenoid, behind by the apex of the petrous portion of the temporal bone,"
+    },
+    {
+     "name": "sulcus tubae auditivae",
+     "kind": "curve",
+     "on": "petrous portion",
+     "page": 181,
+     "words": "Lateral to this aperture is a groove, the sulcus tubae auditivae, between the petrous part of the temporal and the great wing of the sphenoid."
+    },
+    {
+     "name": "squamosal suture",
+     "kind": "curve",
+     "on": "superior border of the squama",
+     "page": 183,
+     "words": "The squamosal suture arches backward from the pterion and connects the temporal squama with the lower border of the parietal:"
+    },
+    {
+     "name": "parietomastoid suture",
+     "kind": "curve",
+     "on": "superior border of the mastoid portion",
+     "page": 183,
+     "words": "the short, nearly horizontal parietomastoid suture, which unites the mastoid process of the temporal with the region of the mastoid angle of the parietal."
+    },
+    {
+     "name": "occipitomastoid suture",
+     "kind": "curve",
+     "on": "posterior border of the mastoid portion",
+     "page": 183,
+     "words": "The lambdoidal suture is continuous below with the occipitomastoid suture between the occipital and the mastoid portion of the temporal."
+    },
+    {
+     "name": "temporal fossa (floor)",
+     "kind": "region",
+     "on": "squama",
+     "page": 183,
+     "words": "The floor of the fossa is deeply concave in front and convex behind, and is formed by the zygomatic, frontal, parietal, sphenoid, and temporal bones."
+    },
+    {
+     "name": "zygomatic arch",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 183,
+     "words": "The zygomatic arch is formed by the zygomatic process of the temporal and the temporal process of the zygomatic,"
+    },
+    {
+     "name": "infratemporal fossa (roof, under surface of the squama)",
+     "kind": "region",
+     "on": "squama",
+     "page": 184,
+     "words": "above, by the great wing of the sphenoid below the infratemporal crest, and by the under surface of the temporal squama;"
+    },
+    {
+     "name": "mastoid process (outer surface)",
+     "kind": "point",
+     "on": "mastoid process",
+     "page": 184,
+     "words": "Projecting downward behind the external acoustic meatus is the mastoid process,"
+    },
+    {
+     "name": "prominence of lateral semicircular canal",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 141,
+     "words": "Tegmen tympani Prominence of lateral semicircular canal Prominence of facial canal Fenestra vestibuli"
+    },
+    {
+     "name": "prominence of facial canal",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 141,
+     "words": "Prominence of lateral semicircular canal Prominence of facial canal Fenestra vestibuli"
+    },
+    {
+     "name": "fenestra vestibuli",
+     "kind": "ring",
+     "on": "medial wall of the tympanic cavity",
+     "page": 141,
+     "words": "Prominence of facial canal Fenestra vestibuli Bristle in semicanal for Tensor tympani"
+    },
+    {
+     "name": "promontory",
+     "kind": "region",
+     "on": "medial wall of the tympanic cavity",
+     "page": 141,
+     "words": "Carotid canal Bony part of auditory tube Promontory Bristle in pyramid Fenestra cochleae"
+    },
+    {
+     "name": "fenestra cochleae",
+     "kind": "ring",
+     "on": "medial wall of the tympanic cavity",
+     "page": 146,
+     "words": "surrounds the fenestra cochleae; it forms the floor of the tympanic cavity and vestibule"
+    },
+    {
+     "name": "ridge separating the area facialis from the area cribrosa superior",
+     "kind": "curve",
+     "on": "posterior surface of the petrous portion",
+     "page": 143,
+     "words": "separating the area facialis from the area cribrosa superior"
+    },
+    {
+     "name": "anterior inferior cribriform area",
+     "kind": "region",
+     "on": "posterior surface of the petrous portion",
+     "page": 143,
+     "words": "inferior cribriform area, with (o') the tractus spiralis foraminosus"
+    },
+    {
+     "name": "ridge separating the tractus spiralis foraminosus from the area cribrosa media (Fig. 140 legend, item 6)",
+     "kind": "curve",
+     "on": "vertical plate",
+     "page": 143,
+     "words": "Each portion is further subdivided by a vertical ridge into an anterior and a posterior part"
+    },
+    {
+     "name": "opening of the facial canal (aquaeductus Fallopii, Fig. 140 legend item 2')",
+     "kind": "ring",
+     "on": "area facialis",
+     "page": 143,
+     "words": "Area facialis, with (2') opening of the facial canal"
+    },
+    {
+     "name": "original suture (boundary between squama and mastoid portion; only a measure entry exists now)",
+     "kind": "curve",
+     "on": "squama",
+     "page": 139,
+     "words": "as indicated by traces of the original suture, lies about 1 cm. below this line"
+    },
+    {
+     "name": "sphenosquamosal suture",
+     "kind": "curve",
+     "on": "squama",
+     "page": 182,
+     "words": "the sphenofrontal and sphenoparietal above, and the sphenosquamosal behind"
+    },
+    {
+     "name": "tympanic ring (ossification stage, named by Gray)",
+     "kind": "curve",
+     "on": "temporal bone",
+     "page": 146,
+     "words": "The tympanic ring is an incomplete circle, in the concavity of which is a groove"
+    },
+    {
+     "name": "groove for the superior petrosal sinus",
+     "kind": "curve",
+     "on": "superior angle",
+     "page": 144,
+     "words": "The superior angle, the longest, is grooved for the superior petrosal sinus, and gives attachment to the tentorium cerebelli"
+    },
+    {
+     "name": "sphenopetrosal suture",
+     "kind": "curve",
+     "on": "middle fossa of the base of the skull",
+     "page": 190,
+     "words": "It is traversed by the squamosal, sphenoparietal, sphenosquamosal, and sphenopetrosal sutures."
+    },
+    {
+     "name": "zygomaticotemporal suture",
+     "kind": "curve",
+     "on": "zygomatic arch",
+     "page": 182,
+     "words": "the zygomaticotemporal between the zygomatic process of the temporal and the temporal process of the zygomatic"
+    },
+    {
+     "name": "furrows for the anterior and posterior deep temporal arteries",
+     "kind": "curve",
+     "on": "temporal fossa (floor)",
+     "page": 183,
+     "words": "Two others, frequently indistinct, may be observed on the anterior part of the floor, and are for the anterior and posterior deep temporal arteries."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "zygomatic",
+     "page": 139,
+     "words": "The anterior end is deeply serrated and articulates with the zygomatic bone."
+    },
+    {
+     "with": "mandible",
+     "page": 140,
+     "words": "is smooth, covered in the fresh state with cartilage, and articulates with the condyle of the mandible."
+    },
+    {
+     "with": "parietal",
+     "page": 141,
+     "words": "so as to overlap the squamous border of the parietal bone, forming with it the squamosal suture."
+    },
+    {
+     "with": "sphenoid",
+     "page": 141,
+     "words": "serrated, and bevelled at the expense of the inner table above and of the outer below, for articulation with the great wing of the sphenoid."
+    },
+    {
+     "with": "parietal",
+     "page": 142,
+     "words": "The superior border of the mastoid portion is broad and serrated, for articulation with the mastoid angle of the parietal."
+    },
+    {
+     "with": "occipital",
+     "page": 142,
+     "words": "The posterior border, also serrated, articulates with the inferior border of the occipital between the lateral angle and jugular process."
+    },
+    {
+     "with": "occipital",
+     "page": 144,
+     "words": "The jugular surface covered with cartilage in the fresh state, and articulating with the jugular process of the occipital bone;"
+    },
+    {
+     "with": "sphenoid",
+     "page": 145,
+     "words": "a medial, free, which articulates with the spinous process of the sphenoid."
+    },
+    {
+     "with": "five bones",
+     "page": 147,
+     "words": "The temporal articulates with five bones : occipital, parietal, sphenoid, mandible and zygomatic."
+    },
+    {
+     "with": "sphenoid (great wing) and occipital (basilar part), at the apex of the petrous portion",
+     "page": 142,
+     "words": "is received into the angular interval between the posterior border of the great wing of the sphenoid and the basilar part of the occipital"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Temporalis",
+     "where": "outer surface of the squama",
+     "page": 139
+    },
+    {
+     "what": "temporal fascia",
+     "where": "temporal line (supramastoid crest) and superior border of the zygomatic process",
+     "page": 139
+    },
+    {
+     "what": "Masseter",
+     "where": "inferior border and medial surface of the zygomatic process",
+     "page": 139
+    },
+    {
+     "what": "temporomandibular ligament",
+     "where": "projection at the junction of the anterior root with the zygomatic process",
+     "page": 140
+    },
+    {
+     "what": "Occipitalis",
+     "where": "outer surface of the mastoid portion",
+     "page": 141
+    },
+    {
+     "what": "Auricularis posterior",
+     "where": "outer surface of the mastoid portion",
+     "page": 141
+    },
+    {
+     "what": "Sternocleidomastoideus",
+     "where": "mastoid process",
+     "page": 141
+    },
+    {
+     "what": "Splenius capitis",
+     "where": "mastoid process",
+     "page": 141
+    },
+    {
+     "what": "Longissimus capitis",
+     "where": "mastoid process",
+     "page": 141
+    },
+    {
+     "what": "Digastricus",
+     "where": "mastoid notch",
+     "page": 141
+    },
+    {
+     "what": "tentorium cerebelli",
+     "where": "superior angle of the petrous portion",
+     "page": 144
+    },
+    {
+     "what": "Levator veli palatini",
+     "where": "rough quadrilateral surface near the apex",
+     "page": 143
+    },
+    {
+     "what": "cartilaginous portion of the auditory tube",
+     "where": "rough quadrilateral surface near the apex",
+     "page": 143
+    },
+    {
+     "what": "tympanic membrane",
+     "where": "tympanic sulcus",
+     "page": 145
+    },
+    {
+     "what": "cartilaginous part of the external acoustic meatus",
+     "where": "lateral border of the tympanic part",
+     "page": 145
+    },
+    {
+     "what": "Tensor tympani",
+     "where": "semicanalis m. tensoris tympani",
+     "page": 145
+    },
+    {
+     "what": "stylohyoid ligament",
+     "where": "stylohyal (distal part of the styloid process)",
+     "page": 145
+    },
+    {
+     "what": "stylomandibular ligament",
+     "where": "stylohyal (distal part of the styloid process)",
+     "page": 145
+    },
+    {
+     "what": "Styloglossus",
+     "where": "stylohyal (distal part of the styloid process)",
+     "page": 145
+    },
+    {
+     "what": "Stylohyoideus",
+     "where": "stylohyal (distal part of the styloid process)",
+     "page": 145
+    },
+    {
+     "what": "Stylopharyngeus",
+     "where": "stylohyal (distal part of the styloid process)",
+     "page": 145
+    },
+    {
+     "what": "parotid gland (retromandibular part, in contact)",
+     "where": "antero-inferior surface of the tympanic part",
+     "page": 145
+    },
+    {
+     "what": "parotid gland (sometimes lodged)",
+     "where": "posterior part of the mandibular fossa",
+     "page": 140
+    }
+   ],
+   "measures": [
+    {
+     "what": "distance of the original suture below the temporal line",
+     "value": "about 1 cm. below the line",
+     "page": 139,
+     "words": "lies about 1 cm. below this line."
+    },
+    {
+     "what": "length of the internal acoustic canal",
+     "value": "about 1 cm.",
+     "page": 143,
+     "words": "it leads into a short canal, about 1 cm. in length, which runs lateralward."
+    },
+    {
+     "what": "length of the styloid process",
+     "value": "about 2.5 cm.",
+     "page": 144,
+     "words": "between these laminae is the styloid process, a sharp spine, about 2.5 cm. in length;"
+    },
+    {
+     "what": "length of the external acoustic meatus",
+     "value": "nearly 2 cm.",
+     "page": 145,
+     "words": "The external acoustic meatus is nearly 2 cm. long and is directed inward and slightly forward:"
+    },
+    {
+     "what": "section of the external acoustic meatus",
+     "value": "oval or elliptical, long axis directed downward and slightly backward",
+     "page": 145,
+     "words": "In sagittal section it presents an oval or elliptical shape with the long axis directed downward and slightly backward."
+    },
+    {
+     "what": "number of articulating bones",
+     "value": "five",
+     "page": 147,
+     "words": "The temporal articulates with five bones : occipital, parietal, sphenoid, mandible and zygomatic."
+    },
+    {
+     "what": "count: six points for examination on the anterior surface",
+     "value": "six points",
+     "page": 142,
+     "words": "and presents six points for examination: (1) near the center"
+    },
+    {
+     "what": "count: eleven points for examination on the inferior surface",
+     "value": "eleven points",
+     "page": 143,
+     "words": "It presents eleven points for examination"
+    },
+    {
+     "what": "count: three sets of foramina beneath the crista falciformis",
+     "value": "three sets",
+     "page": 143,
+     "words": "In the portion beneath the crista falciformis are three sets of foramina"
+    },
+    {
+     "what": "count: vertical plate divided into two unequal portions",
+     "value": "two unequal portions",
+     "page": 143,
+     "words": "horizontal crest, the crista falciformis, into two unequal portions"
+    },
+    {
+     "what": "count: five parts of the temporal bone",
+     "value": "five",
+     "page": 138,
+     "words": "Each consists of live parts, viz., the squama, the petrous, mastoid, and tympanic parts"
+    },
+    {
+     "what": "count: two roots of the zygomatic process",
+     "value": "two",
+     "page": 139,
+     "words": "The posterior end is connected to the squama by two roots"
+    },
+    {
+     "what": "count: two canals beside the septum canalis musculotubarii",
+     "value": "two",
+     "page": 145,
+     "words": "two canals, one above the other, and separated by a thin plate of bone"
+    },
+    {
+     "what": "count: eight ossification centres",
+     "value": "eight",
+     "page": 145,
+     "words": "The temporal bone is ossified from eight centers"
+    },
+    {
+     "what": "count: three principal parts at birth",
+     "value": "three",
+     "page": 146,
+     "words": "the temporal bone consists of three principal parts"
+    },
+    {
+     "what": "jugular foramen: size and subdivision (shared with the occipital)",
+     "value": "generally larger on the right than on the left; may be subdivided into three compartments",
+     "page": 181,
+     "words": "it is generally larger on the right than on the left side, and may be subdivided into three compartments"
+    }
+   ],
+   "sex": [
+    {
+     "what": "mastoid process larger in the male than in the female",
+     "page": 141,
+     "words": "the size and form of which vary somewhat; it is larger in the male than in the female."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Extra libraries of avg_fetch.py (the readers that need them import them inside their function).
+# requirements.txt is the rest; the two are installed by a job's run.sh.
+xlrd==2.0.2      # legacy .xls, the spherical-harmonic coefficient table
+h5py==3.16.0    # MATLAB v7.3 (HDF5) .mat files

@@ -1,0 +1,3098 @@
+{
+ "unit": "spine",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "vertebra_general",
+   "applies_to": [
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12",
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+   ],
+   "gray_name": "General characteristics of a vertebra",
+   "pages": [
+    96,
+    97
+   ],
+   "figures": [
+    {
+     "fig": 82,
+     "page": 96,
+     "caption": "A typical thoracic vertebra, viewed from above.",
+     "view": "superior",
+     "shows": [
+      "t4",
+      "t5",
+      "t6",
+      "t7",
+      "t8"
+     ]
+    },
+    {
+     "fig": 83,
+     "page": 97,
+     "caption": "Sagittal section of a lumbar vertebra.",
+     "view": "section",
+     "shows": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+     ]
+    },
+    {
+     "fig": 101,
+     "page": 112,
+     "caption": "Fig. 101. — Ossification of a vertebra",
+     "view": "other",
+     "shows": [
+      "vertebra_general"
+     ]
+    },
+    {
+     "fig": 102,
+     "page": 112,
+     "caption": "Fig. 102.",
+     "view": "other",
+     "shows": [
+      "vertebra_general"
+     ]
+    },
+    {
+     "fig": 103,
+     "page": 112,
+     "caption": "Fig. 103",
+     "view": "other",
+     "shows": [
+      "vertebra_general"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus vertebrae",
+     "kind": "region",
+     "on": "vertebra",
+     "page": 96,
+     "words": "an anterior segment, the body, and a posterior part, the vertebral or neural arch"
+    },
+    {
+     "name": "vertebral arch",
+     "kind": "ring",
+     "on": "vertebra",
+     "page": 96,
+     "words": "a posterior part, the vertebral or neural arch; these enclose a foramen, the vertebral foramen"
+    },
+    {
+     "name": "vertebral foramen",
+     "kind": "ring",
+     "on": "vertebral arch",
+     "page": 96,
+     "words": "these enclose a foramen, the vertebral foramen. The vertebral arch consists of a pair of pedicles"
+    },
+    {
+     "name": "intervertebral foramina",
+     "kind": "ring",
+     "on": "vertebral column",
+     "page": 96,
+     "words": "between every pair of vertebrae are two apertures, the intervertebral foramina, one on either side"
+    },
+    {
+     "name": "upper and lower surfaces of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 96,
+     "words": "Its upper and lower surfaces are flattened and"
+    },
+    {
+     "name": "rim of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 97,
+     "words": "and each presents a rim around its circumference"
+    },
+    {
+     "name": "anterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 97,
+     "words": "In front, the body is convex from side to side and concave from above downward"
+    },
+    {
+     "name": "nutrient apertures",
+     "kind": "ring",
+     "on": "anterior surface of the body",
+     "page": 97,
+     "words": "Its anterior surface presents a few small apertures, for the passage of nutrient vessels"
+    },
+    {
+     "name": "aperture for the basivertebral veins",
+     "kind": "ring",
+     "on": "posterior surface of the body",
+     "page": 97,
+     "words": "on the posterior surface is a single large, irregular aperture, or occasionally more than one, for the exit of the basivertebral veins"
+    },
+    {
+     "name": "pedicle",
+     "latin": "radices arcus vertebrae",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The pedicles are two short, thick processes, which project backward, one on either side, from the upper part of the body"
+    },
+    {
+     "name": "vertebral notches",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 97,
+     "words": "The concavities above and below the pedicles are named the vertebral notches"
+    },
+    {
+     "name": "lamina",
+     "kind": "sheet",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The laminae are two broad plates directed backward and medialward from the pedicles"
+    },
+    {
+     "name": "spinous process",
+     "latin": "processus spinosus",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The spinous process is directed backward and downward from the junction of the laminae"
+    },
+    {
+     "name": "articular processes",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The articular processes, two superior and two inferior, spring from the junctions of the pedicles and laminae"
+    },
+    {
+     "name": "superior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The superior project upward, and their articular surfaces are directed more or less backward"
+    },
+    {
+     "name": "inferior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "the inferior project downward, and their surfaces look more or less forward"
+    },
+    {
+     "name": "transverse process",
+     "latin": "processus transversi",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 97,
+     "words": "The transverse processes, two in number, project one at either side from the point where the lamina joins the pedicle"
+    },
+    {
+     "name": "canals for the veins (interior of the body)",
+     "kind": "region",
+     "on": "body",
+     "page": 97,
+     "words": "the interior of the bone is traversed by one or two large canals, for the"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "intervertebral fibrocartilage",
+     "page": 97,
+     "words": "rough, and give attachment to the intervertebral fibrocartilages"
+    },
+    {
+     "with": "adjacent vertebra (articular processes)",
+     "page": 97,
+     "words": "The articular surfaces are coated with hyaline cartilage"
+    },
+    {
+     "with": "body and arch centers (neurocentral synchondroses)",
+     "page": 112,
+     "words": "neurocentral synchondroses, traversing it along the planes of junction of the three centers"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ligamenta flava",
+     "where": "upper borders and lower parts of the anterior surfaces of the laminae",
+     "page": 97
+    },
+    {
+     "what": "muscles and ligaments",
+     "where": "spinous process",
+     "page": 97
+    },
+    {
+     "what": "muscles and ligaments",
+     "where": "transverse processes",
+     "page": 97
+    }
+   ],
+   "measures": [
+    {
+     "what": "processes of a vertebra",
+     "value": "seven: four articular, two transverse, one spinous",
+     "page": 96,
+     "words": "supports seven processes — viz., four articular, two transverse, and one spinous"
+    },
+    {
+     "what": "primary centres of a vertebra",
+     "value": "three: two for the vertebral arch and one for the body",
+     "page": 111,
+     "words": "Each cartilaginous vertebra is ossified from three primary centers (Fig. 101), two for the vertebral arch and one for the body"
+    },
+    {
+     "what": "secondary centres of a vertebra",
+     "value": "five: one for the tip of each transverse process, one for the extremity of the spinous process, one for the upper and one for the lower surface of the body",
+     "page": 113,
+     "words": "About the sixteenth year (Fig. 102), five secondary centers appear"
+    },
+    {
+     "what": "secondary centres of the body and processes",
+     "value": "one for the extremity of the spinous process, one for the upper and one for the lower surface of the body",
+     "page": 113,
+     "words": "one for the extremity of the spinous process, one for the upper and one for the lower surface of the body"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "typical_cervical",
+   "applies_to": [
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+   ],
+   "gray_name": "The cervical vertebrae (vertebrae cervicales), the typical ones",
+   "pages": [
+    97,
+    99
+   ],
+   "figures": [
+    {
+     "fig": 84,
+     "page": 98,
+     "caption": "A cervical vertebra.",
+     "view": "superior",
+     "shows": [
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ]
+    },
+    {
+     "fig": 85,
+     "page": 98,
+     "caption": "Side view of a typical cervical vertebra.",
+     "view": "lateral",
+     "shows": [
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "foramen transversarium",
+     "kind": "ring",
+     "on": "transverse process",
+     "page": 97,
+     "words": "presence of a foramen in each transverse process"
+    },
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "vertebra",
+     "page": 97,
+     "words": "The body is small, and broader from side to side than from before backward"
+    },
+    {
+     "name": "anterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 97,
+     "words": "The anterior and posterior surfaces are flattened and of equal depth"
+    },
+    {
+     "name": "inferior border of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 98,
+     "words": "its inferior border is prolonged downward, so as to overlap the upper and forepart of the vertebra below"
+    },
+    {
+     "name": "upper surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 98,
+     "words": "The upper surface is concave transversely, and presents a projecting lip on either side"
+    },
+    {
+     "name": "lower surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 98,
+     "words": "the lower surface is concave from before backward, convex from side to side"
+    },
+    {
+     "name": "pedicle",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The pedicles are directed lateralward and backward, and are attached to the body midway between its upper and lower borders"
+    },
+    {
+     "name": "superior vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 98,
+     "words": "so that the superior vertebral notch is as deep as the inferior, but it is, at the same time, narrower"
+    },
+    {
+     "name": "lamina",
+     "kind": "sheet",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The laminae are narrow, and thinner above than below"
+    },
+    {
+     "name": "vertebral foramen",
+     "kind": "ring",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "the vertebral foramen is large, and of a triangular form"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The spinous process is short and bifid, the two divisions being often of unequal size"
+    },
+    {
+     "name": "articular pillar",
+     "kind": "region",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "are fused to form an articular pillar, which projects lateralward from the junction of the pedicle and lamina"
+    },
+    {
+     "name": "superior articular facet",
+     "kind": "region",
+     "on": "articular pillar",
+     "page": 98,
+     "words": "the superior look backward, upward, and slightly medialward"
+    },
+    {
+     "name": "inferior articular facet",
+     "kind": "region",
+     "on": "articular pillar",
+     "page": 98,
+     "words": "the inferior forward, downward, and slightly lateralward"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The transverse processes are each pierced by the foramen transversarium"
+    },
+    {
+     "name": "costal process",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 98,
+     "words": "is therefore named the costal process or costal element: it arises from the side of the body"
+    },
+    {
+     "name": "anterior tubercle",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 98,
+     "words": "is directed lateralward in front of the foramen, and ends in a tubercle, the anterior tubercle"
+    },
+    {
+     "name": "posterior tubercle",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 98,
+     "words": "it ends in a flattened vertical tubercle, the posterior tubercle"
+    },
+    {
+     "name": "sulcus for the spinal nerve",
+     "kind": "curve",
+     "on": "bar of bone joining the tubercles",
+     "page": 99,
+     "words": "a bar of bone which exhibits a deep sulcus on its upper surface for the passage of the corresponding spinal nerve"
+    },
+    {
+     "name": "projecting lip on either side of the upper surface (and shallow concavities of the lower surface)",
+     "kind": "curve",
+     "on": "body",
+     "page": 98,
+     "words": "The upper surface is concave transversely, and presents a projecting lip on either side"
+    },
+    {
+     "name": "true transverse process (posterior part) and bar of bone joining the two parts",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The posterior part, the true transverse process, springs from the vertebral arch behind the foramen, and is directed forward and lateralward"
+    },
+    {
+     "name": "inferior vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 98,
+     "words": "the superior vertebral notch is as deep as the inferior, but it is"
+    },
+    {
+     "name": "superior and inferior articular processes",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 98,
+     "words": "The superior and inferior articular processes on either side are fused to form an articular pillar"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "vertebra below (lips of the upper surface)",
+     "page": 98,
+     "words": "shallow concavities which receive the corresponding projecting lips of the subjacent vertebra"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "cervical vertebrae",
+     "value": "smallest of the true vertebrae",
+     "page": 97,
+     "words": "The cervical vertebrae (Fig. 84) are the smallest of the true"
+    },
+    {
+     "what": "foramen transversarium transmits",
+     "value": "vertebral artery and vein and a plexus of sympathetic nerves in the upper six",
+     "page": 98,
+     "words": "gives passage to the vertebral artery and vein and a plexus of sympathetic nerves"
+    },
+    {
+     "what": "separate ossific centres in the costal processes",
+     "value": "fourth, fifth and sixth cervical vertebrae",
+     "page": 113,
+     "words": "Separate ossific centers have also been found in the costal processes of the fourth, fifth, and sixth cervical vertebrae"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "c1",
+   "gray_name": "First cervical vertebra, the atlas",
+   "pages": [
+    99,
+    100
+   ],
+   "figures": [
+    {
+     "fig": 86,
+     "page": 99,
+     "caption": "Fig. 86. — First cervical vertebra, or atlas.",
+     "view": "superior",
+     "shows": [
+      "c1"
+     ]
+    },
+    {
+     "fig": 104,
+     "page": 112,
+     "caption": "Fig. 104.— Atlas. By 3 centers 1 for anter. arch (end of 1st year) 1 for each lateral mass",
+     "view": "other",
+     "shows": [
+      "c1"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "atlas",
+     "kind": "region",
+     "on": "cervical vertebrae",
+     "page": 99,
+     "words": "The first cervical vertebra (Fig. 86) is named the atlas because it supports the globe of the head"
+    },
+    {
+     "name": "anterior arch",
+     "kind": "curve",
+     "on": "atlas",
+     "page": 99,
+     "words": "consists of an anterior and a posterior arch and two lateral masses"
+    },
+    {
+     "name": "anterior tubercle",
+     "kind": "point",
+     "on": "anterior arch",
+     "page": 99,
+     "words": "presents at its center the anterior tubercle for the attachment of the Longus colli muscles"
+    },
+    {
+     "name": "facet for the dens",
+     "latin": "fovea dentis",
+     "kind": "region",
+     "on": "anterior arch",
+     "page": 99,
+     "words": "marked by a smooth, oval or circular facet (fovea dentis), for articulation with the odontoid process"
+    },
+    {
+     "name": "posterior arch",
+     "kind": "curve",
+     "on": "atlas",
+     "page": 99,
+     "words": "The posterior arch forms about two-fifths of the circumference of the ring"
+    },
+    {
+     "name": "posterior tubercle",
+     "kind": "point",
+     "on": "posterior arch",
+     "page": 99,
+     "words": "it ends behind in the posterior tubercle, which is the rudiment of a spinous process"
+    },
+    {
+     "name": "groove for the vertebral artery",
+     "latin": "sulcus arteriae vertebralis",
+     "kind": "curve",
+     "on": "posterior arch",
+     "page": 99,
+     "words": "immediately behind each superior articular process is a groove (sulcus arteriae vertebralis)"
+    },
+    {
+     "name": "inferior vertebral notches",
+     "kind": "ring",
+     "on": "posterior arch",
+     "page": 99,
+     "words": "are two shallow grooves, the inferior vertebral notches"
+    },
+    {
+     "name": "lateral masses",
+     "kind": "region",
+     "on": "atlas",
+     "page": 99,
+     "words": "The lateral masses are the most bulky and solid parts of the atlas"
+    },
+    {
+     "name": "superior articular facet",
+     "kind": "region",
+     "on": "lateral mass",
+     "page": 99,
+     "words": "The superior facets are of large size, oval, concave, and approach each other in front, but diverge behind"
+    },
+    {
+     "name": "inferior articular facet",
+     "kind": "region",
+     "on": "lateral mass",
+     "page": 100,
+     "words": "The inferior articular facets are circular in form, flattened or slightly convex and directed downward and medialward"
+    },
+    {
+     "name": "tubercle for the transverse atlantal ligament",
+     "kind": "point",
+     "on": "lateral mass",
+     "page": 100,
+     "words": "Just below the medial margin of each superior facet is a small tubercle, for the attachment of the transverse atlantal ligament"
+    },
+    {
+     "name": "vertebral foramen",
+     "kind": "ring",
+     "on": "atlas",
+     "page": 100,
+     "words": "divides the vertebral foramen into two unequal parts"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "lateral mass",
+     "page": 100,
+     "words": "The transverse processes are large; they project lateralward and downward from the lateral masses"
+    },
+    {
+     "name": "foramen transversarium",
+     "kind": "ring",
+     "on": "transverse process",
+     "page": 100,
+     "words": "the foramen transversarium is directed from below, upward and backward"
+    },
+    {
+     "name": "anterior (smaller) and posterior compartments of the vertebral foramen of the atlas",
+     "kind": "region",
+     "on": "vertebral foramen",
+     "page": 100,
+     "words": "divides the vertebral foramen into two unequal parts — the anterior or smaller receiving the odontoid process of the axis, the posterior transmitting the medulla spinalis"
+    },
+    {
+     "name": "rounded edge of the posterior arch",
+     "kind": "curve",
+     "on": "posterior arch",
+     "page": 99,
+     "words": "The posterior part of the arch presents above and behind a rounded edge for"
+    },
+    {
+     "name": "bony spiculum converting the groove into a foramen",
+     "kind": "point",
+     "on": "groove for the vertebral artery",
+     "page": 99,
+     "words": "sometimes converted into a foramen by a delicate bony spiculum which arches backward from the posterior end of the superior articular process"
+    },
+    {
+     "name": "anterior and posterior tubercles of the transverse process (fused into one mass)",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 100,
+     "words": "their anterior and posterior tubercles are fused into one mass"
+    },
+    {
+     "name": "superior vertebral notch",
+     "kind": "ring",
+     "on": "posterior arch",
+     "page": 99,
+     "words": "This groove represents the superior vertebral notch, and serves for the transmission of the vertebral artery"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "axis (odontoid process)",
+     "page": 99,
+     "words": "marked by a smooth, oval or circular facet (fovea dentis), for articulation with the odontoid process"
+    },
+    {
+     "with": "occipital condyles",
+     "page": 99,
+     "words": "each forming a cup for the corresponding condyle of the occipital bone"
+    },
+    {
+     "with": "axis (inferior articular facets)",
+     "page": 100,
+     "words": "articulating with the axis, and permitting the rotatory movements of the head"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Longus colli",
+     "where": "anterior tubercle",
+     "page": 99
+    },
+    {
+     "what": "anterior atlantooccipital membrane",
+     "where": "upper border of the anterior arch",
+     "page": 99
+    },
+    {
+     "what": "anterior atlantoaxial ligament",
+     "where": "lower border of the anterior arch",
+     "page": 99
+    },
+    {
+     "what": "Recti capitis posteriores minores",
+     "where": "posterior tubercle",
+     "page": 99
+    },
+    {
+     "what": "posterior atlantooccipital membrane",
+     "where": "rounded edge of the posterior arch",
+     "page": 99
+    },
+    {
+     "what": "posterior atlantoaxial ligament",
+     "where": "lower border of the posterior arch",
+     "page": 99
+    },
+    {
+     "what": "transverse atlantal ligament",
+     "where": "tubercle below the medial margin of the superior facet",
+     "page": 100
+    }
+   ],
+   "measures": [
+    {
+     "what": "anterior arch",
+     "value": "about one-fifth of the ring",
+     "page": 99,
+     "words": "The anterior arch forms about one-fifth of the ring"
+    },
+    {
+     "what": "posterior arch",
+     "value": "about two-fifths of the circumference of the ring",
+     "page": 99,
+     "words": "The posterior arch forms about two-fifths of the circumference of the ring"
+    },
+    {
+     "what": "ossification centres of the atlas",
+     "value": "usually three: one in each lateral mass and one for the anterior arch",
+     "page": 113,
+     "words": "The atlas is usually ossified from three centers"
+    },
+    {
+     "what": "anterior arch centre of the atlas",
+     "value": "appears about the end of the first year after birth",
+     "page": 113,
+     "words": "in this a separate center appears about the end of the first year after birth"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "c2",
+   "gray_name": "Second cervical vertebra, the epistropheus or axis",
+   "pages": [
+    100,
+    101
+   ],
+   "figures": [
+    {
+     "fig": 87,
+     "page": 100,
+     "caption": "Second cervical vertebra, or epistropheus, from above.",
+     "view": "superior",
+     "shows": [
+      "c2"
+     ]
+    },
+    {
+     "fig": 88,
+     "page": 101,
+     "caption": "Second cervical vertebra, epistropheus, or axis, from the side.",
+     "view": "lateral",
+     "shows": [
+      "c2"
+     ]
+    },
+    {
+     "fig": 105,
+     "page": 112,
+     "caption": "Fig. 105.— Axis.",
+     "view": "other",
+     "shows": [
+      "c2"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "axis",
+     "kind": "region",
+     "on": "cervical vertebrae",
+     "page": 100,
+     "words": "is named the epistropheus or axis because it forms the pivot upon which the first vertebra"
+    },
+    {
+     "name": "odontoid process",
+     "latin": "dens",
+     "kind": "point",
+     "on": "body",
+     "page": 100,
+     "words": "The dens or odontoid process exhibits a slight constriction or neck, where it joins the body"
+    },
+    {
+     "name": "median longitudinal ridge",
+     "kind": "curve",
+     "on": "body",
+     "page": 100,
+     "words": "It presents in front a median longitudinal ridge, separating two lateral depressions"
+    },
+    {
+     "name": "facet on the dens",
+     "kind": "region",
+     "on": "dens",
+     "page": 100,
+     "words": "On its anterior surface is an oval or nearly circular facet for articulation with that on the anterior arch"
+    },
+    {
+     "name": "groove for the transverse atlantal ligament",
+     "kind": "curve",
+     "on": "dens",
+     "page": 100,
+     "words": "is a shallow groove for the transverse atlantal ligament which retains the process in position"
+    },
+    {
+     "name": "apex of the dens",
+     "kind": "point",
+     "on": "dens",
+     "page": 100,
+     "words": "The apex is pointed, and gives attachment to the apical odontoid ligament"
+    },
+    {
+     "name": "impression for the alar ligament",
+     "kind": "region",
+     "on": "dens",
+     "page": 100,
+     "words": "presents on either side a rough impression for the attachment of the alar ligament"
+    },
+    {
+     "name": "pedicle",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The pedicles are broad and strong, especially in front"
+    },
+    {
+     "name": "lamina",
+     "kind": "sheet",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The laminae are thick and strong, and the vertebral"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The transverse processes are very small, and each ends in a single tubercle"
+    },
+    {
+     "name": "foramen transversarium",
+     "kind": "ring",
+     "on": "transverse process",
+     "page": 101,
+     "words": "each is perforated by the foramen transversarium, which is directed obliquely upward and lateralward"
+    },
+    {
+     "name": "superior articular surface",
+     "kind": "region",
+     "on": "body and pedicles",
+     "page": 101,
+     "words": "The superior articular surfaces are round, slightly convex, directed upward and lateralward"
+    },
+    {
+     "name": "inferior articular surface",
+     "kind": "region",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The inferior articular surfaces have the same direction as those of the other cervical vertebrae"
+    },
+    {
+     "name": "superior vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 101,
+     "words": "The superior vertebral notches are very"
+    },
+    {
+     "name": "inferior vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 101,
+     "words": "the inferior lie in front of the articular processes, as in the other cervical vertebrae"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The spinous process is large, very strong, deeply channelled on its under surface, and presents a bifid, tuberculated extremity"
+    },
+    {
+     "name": "body of the axis",
+     "kind": "region",
+     "on": "axis",
+     "page": 100,
+     "words": "The body is deeper in front than behind, and prolonged downward anteriorly so as to overlap the upper and fore part of the third vertebra"
+    },
+    {
+     "name": "neck of the dens (constriction where it joins the body)",
+     "kind": "curve",
+     "on": "dens",
+     "page": 100,
+     "words": "The dens or odontoid process exhibits a slight constriction or neck, where it joins the body"
+    },
+    {
+     "name": "two lateral depressions on the front of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 100,
+     "words": "median longitudinal ridge, separating two lateral depressions for the attachment of the Longus colli muscles"
+    },
+    {
+     "name": "vertebral foramen of the axis",
+     "kind": "ring",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "foramen large, but smaller than that of the atlas"
+    },
+    {
+     "name": "tubercle of the transverse process",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 101,
+     "words": "The transverse processes are very small, and each ends in a single tubercle"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "c1 (atlas)",
+     "page": 100,
+     "words": "On its anterior surface is an oval or nearly circular facet for articulation with that on the anterior arch of the atlas"
+    },
+    {
+     "with": "c3",
+     "page": 100,
+     "words": "prolonged downward anteriorly so as to overlap the upper and fore part of the third vertebra"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Longus colli",
+     "where": "two lateral depressions in front of the body",
+     "page": 100
+    },
+    {
+     "what": "transverse atlantal ligament",
+     "where": "groove on the back of the dens",
+     "page": 100
+    },
+    {
+     "what": "apical odontoid ligament",
+     "where": "apex of the dens",
+     "page": 100
+    },
+    {
+     "what": "alar ligaments",
+     "where": "rough impressions below the apex of the dens",
+     "page": 100
+    }
+   ],
+   "measures": [
+    {
+     "what": "body",
+     "value": "deeper in front than behind",
+     "page": 100,
+     "words": "The body is deeper in front than behind, and prolonged downward anteriorly"
+    },
+    {
+     "what": "ossification centres of the axis",
+     "value": "five primary and two secondary",
+     "page": 113,
+     "words": "The axis is ossified from five primary and two secondary centers"
+    },
+    {
+     "what": "ossification centre of the apex of the dens",
+     "value": "separate centre; appears in the second and joins about the twelfth year",
+     "page": 113,
+     "words": "The apex of the odontoid process has a separate center which appears in the second and joins about the twelfth year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "c7",
+   "gray_name": "Seventh cervical vertebra (vertebra prominens)",
+   "pages": [
+    101,
+    102
+   ],
+   "figures": [
+    {
+     "fig": 89,
+     "page": 101,
+     "caption": "Seventh cervical vertebra.",
+     "view": "superior",
+     "shows": [
+      "c7"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "a long and prominent spinous process, hence the name vertebra prominens"
+    },
+    {
+     "name": "tubercle of the spinous process",
+     "kind": "point",
+     "on": "spinous process",
+     "page": 101,
+     "words": "not bifurcated, but terminating in a tubercle to which the lower end of the ligamentum nuchae is attached"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 101,
+     "words": "The transverse processes are of considerable size, their posterior roots are large and prominent"
+    },
+    {
+     "name": "sulcus for the eighth spinal nerve",
+     "kind": "curve",
+     "on": "transverse process",
+     "page": 101,
+     "words": "the upper surface of each has usually a shallow sulcus for the eighth spinal nerve"
+    },
+    {
+     "name": "foramen transversarium",
+     "kind": "ring",
+     "on": "transverse process",
+     "page": 102,
+     "words": "may be as large as that in the other cervical vertebrae, but is generally smaller on one or both sides"
+    },
+    {
+     "name": "cervical rib",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 102,
+     "words": "which is known as a cervical rib"
+    },
+    {
+     "name": "posterior and anterior roots of the transverse process",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 101,
+     "words": "their posterior roots are large and prominent, while the anterior are small and faintly marked"
+    }
+   ],
+   "articulations": [],
+   "attachments": [
+    {
+     "what": "ligamentum nuchae",
+     "where": "tubercle of the spinous process (lower end)",
+     "page": 101
+    }
+   ],
+   "measures": [
+    {
+     "what": "spinous process",
+     "value": "thick, nearly horizontal in direction, not bifurcated",
+     "page": 101,
+     "words": "This process is thick, nearly horizontal in direction, not bifurcated"
+    },
+    {
+     "what": "costal part of the transverse process, ossification",
+     "value": "sometimes from a separate centre; may persist as a cervical rib",
+     "page": 113,
+     "words": "The anterior or costal part of the transverse process of this vertebra is sometimes ossified from a separate center"
+    },
+    {
+     "what": "vertebral artery and vein relative to the transverse foramen",
+     "value": "usual arrangement: both pass in front of the transverse process, not through the foramen",
+     "page": 102,
+     "words": "the usual arrangement is for both artery and vein to pass in front of the transverse process"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "typical_thoracic",
+   "applies_to": [
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12"
+   ],
+   "gray_name": "The thoracic vertebrae (vertebrae thoracales)",
+   "pages": [
+    102,
+    103
+   ],
+   "figures": [
+    {
+     "fig": 82,
+     "page": 96,
+     "caption": "A typical thoracic vertebra, viewed from above.",
+     "view": "superior",
+     "shows": [
+      "t4",
+      "t5",
+      "t6",
+      "t7",
+      "t8"
+     ]
+    },
+    {
+     "fig": 90,
+     "page": 102,
+     "caption": "A thoracic vertebra.",
+     "view": "lateral",
+     "shows": [
+      "t4",
+      "t5",
+      "t6",
+      "t7",
+      "t8"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "vertebra",
+     "page": 102,
+     "words": "The bodies in the middle of the thoracic region are heart-shaped, and as broad in the antero-posterior as in the transverse direction"
+    },
+    {
+     "name": "pedicle",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 102,
+     "words": "The pedicles are directed backward and slightly upward"
+    },
+    {
+     "name": "inferior vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 102,
+     "words": "the inferior vertebral notches are of large size, and deeper than in any other region of the vertebral column"
+    },
+    {
+     "name": "lamina",
+     "kind": "sheet",
+     "on": "vertebral arch",
+     "page": 102,
+     "words": "The laminae are broad, thick, and imbricated"
+    },
+    {
+     "name": "vertebral foramen",
+     "kind": "ring",
+     "on": "vertebral arch",
+     "page": 102,
+     "words": "The vertebral foramen is small, and of a circular form"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 102,
+     "words": "The spinous process is long, triangular on coronal section, directed obliquely downward, and ends in a tuberculated extremity"
+    },
+    {
+     "name": "superior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 103,
+     "words": "The superior articular processes are thin plates of bone projecting upward from the junctions of the pedicles and lamina"
+    },
+    {
+     "name": "inferior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 103,
+     "words": "The inferior articular processes are fused to a considerable extent with the laminae"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 103,
+     "words": "The transverse processes arise from the arch behind the superior articular processes and pedicles"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "heads of the ribs",
+     "page": 102,
+     "words": "form, with the intervening intervertebral fibrocartilages, oval surfaces for the reception of the heads of the ribs"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "size",
+     "value": "intermediate between cervical and lumbar, increasing from above downward",
+     "page": 102,
+     "words": "they increase in size from above downward, the upper vertebrae being much smaller than those in the lower part"
+    },
+    {
+     "what": "spinous processes",
+     "value": "overlap from the fifth to the eighth",
+     "page": 103,
+     "words": "overlap from the fifth to the eighth, but are less oblique in direction above and below"
+    },
+    {
+     "what": "articular facets of the superior processes",
+     "value": "practically flat, directed backward and a little lateralward and upward",
+     "page": 103,
+     "words": "their articular facets are practically flat, and are directed backward and a little lateralward and upward"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "typical_thoracic_costal_facets",
+   "applies_to": [
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9"
+   ],
+   "gray_name": "The facets on the sides of the bodies of the thoracic vertebrae (typical)",
+   "pages": [
+    102,
+    102
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "facets on the sides of the bodies",
+     "kind": "region",
+     "on": "body",
+     "page": 102,
+     "words": "presence of facets on the sides of the bodies for articulation with the heads of the ribs"
+    },
+    {
+     "name": "costal demi-facets",
+     "kind": "region",
+     "on": "body",
+     "page": 102,
+     "words": "They present, on either side, two costal demi-facets, one above, near the root of the pedicle"
+    }
+   ],
+   "articulations": [],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "typical_thoracic_rib_tubercle",
+   "applies_to": [
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10"
+   ],
+   "gray_name": "The thoracic vertebrae, first to tenth: transverse processes with facets for the rib tubercles",
+   "pages": [
+    102,
+    103
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "facets on the transverse processes",
+     "kind": "region",
+     "on": "transverse process",
+     "page": 102,
+     "words": "facets on the transverse processes of all, except the eleventh and twelfth, for articulation with the tubercles of the ribs"
+    },
+    {
+     "name": "facet for the tubercle of a rib",
+     "kind": "region",
+     "on": "transverse process",
+     "page": 103,
+     "words": "on the front of which is a small, concave surface, for articulation with the tubercle of a rib"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tubercles of the ribs",
+     "page": 103,
+     "words": "on the front of which is a small, concave surface, for articulation with the tubercle of a rib"
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "t1",
+   "gray_name": "First thoracic vertebra",
+   "pages": [
+    104,
+    104
+   ],
+   "figures": [
+    {
+     "fig": 91,
+     "page": 103,
+     "caption": "Peculiar thoracic vertebrae.",
+     "view": "other",
+     "shows": [
+      "t1",
+      "t9",
+      "t10",
+      "t11",
+      "t12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "entire facet for the first rib",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "an entire articular facet for the head of the first rib"
+    },
+    {
+     "name": "demi-facet for the second rib",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "a demi-facet for the upper half of the head of the second rib"
+    },
+    {
+     "name": "upper surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "its upper surface is concave, and lipped on either side"
+    },
+    {
+     "name": "superior articular surfaces",
+     "kind": "region",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "The superior articular surfaces are directed upward and backward"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "the spinous process is thick, long, and almost horizontal"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "The transverse processes are long, and the upper vertebral notches are deeper than those of the other thoracic vertebrae"
+    },
+    {
+     "name": "upper vertebral notches (deeper than in other thoracic vertebrae)",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 104,
+     "words": "The transverse processes are long, and the upper vertebral notches are deeper than those of the other thoracic vertebrae"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "first rib",
+     "page": 104,
+     "words": "an entire articular facet for the head of the first rib"
+    },
+    {
+     "with": "second rib",
+     "page": 104,
+     "words": "a demi-facet for the upper half of the head of the second rib"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "body",
+     "value": "like a cervical vertebra, broad transversely",
+     "page": 104,
+     "words": "The body is like that of a cervical vertebra, being broad transversely"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "t9",
+   "gray_name": "Ninth thoracic vertebra",
+   "pages": [
+    104,
+    104
+   ],
+   "figures": [
+    {
+     "fig": 91,
+     "page": 103,
+     "caption": "Peculiar thoracic vertebrae.",
+     "view": "other",
+     "shows": [
+      "t1",
+      "t9",
+      "t10",
+      "t11",
+      "t12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "demi-facets below",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "The Ninth Thoracic Vertebra may have no demi-facets below"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tenth thoracic vertebra",
+     "page": 104,
+     "words": "when this occurs the tenth has only demi-facets at the upper part"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "demi-facets",
+     "value": "in some subjects two on either side",
+     "page": 104,
+     "words": "In some subjects however, it has two demi-facets on either side"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "t10",
+   "gray_name": "Tenth thoracic vertebra",
+   "pages": [
+    104,
+    104
+   ],
+   "figures": [
+    {
+     "fig": 91,
+     "page": 103,
+     "caption": "Peculiar thoracic vertebrae.",
+     "view": "other",
+     "shows": [
+      "t1",
+      "t9",
+      "t10",
+      "t11",
+      "t12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "entire articular facet",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "an entire articular facet on either side, which is placed partly on the lateral surface of the pedicle"
+    },
+    {
+     "name": "elevations on the transverse process",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "Traces of similar elevations are found on the transverse processes of the tenth and eleventh"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tenth rib",
+     "page": 104,
+     "words": "an entire articular facet on either side, which is placed partly on the lateral surface of the pedicle"
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "t11",
+   "gray_name": "Eleventh thoracic vertebra",
+   "pages": [
+    104,
+    104
+   ],
+   "figures": [
+    {
+     "fig": 91,
+     "page": 103,
+     "caption": "Peculiar thoracic vertebrae.",
+     "view": "other",
+     "shows": [
+      "t1",
+      "t9",
+      "t10",
+      "t11",
+      "t12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "articular facets for the heads of the ribs",
+     "kind": "region",
+     "on": "pedicle",
+     "page": 104,
+     "words": "The articular facets for the heads of the ribs are of large size, and placed chiefly on the pedicles"
+    },
+    {
+     "name": "pedicle",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "thicker and stronger in this and the next vertebra than in any other part of the thoracic region"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "The spinous process is short, and nearly horizontal in direction"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "The transverse processes are very short, tuberculated at their extremities"
+    },
+    {
+     "name": "tubercles at the extremities of the transverse processes",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "The transverse processes are very short, tuberculated at their extremities"
+    },
+    {
+     "name": "elevations on the transverse processes",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "similar elevations are found on the transverse processes of the tenth and eleventh"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "eleventh rib",
+     "page": 104,
+     "words": "The articular facets for the heads of the ribs are of large size, and placed chiefly on the pedicles"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "body",
+     "value": "approaches in form and size that of the lumbar vertebrae",
+     "page": 104,
+     "words": "the body approaches in its form and size to that of the lumbar vertebrae"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "t12",
+   "gray_name": "Twelfth thoracic vertebra",
+   "pages": [
+    104,
+    104
+   ],
+   "figures": [
+    {
+     "fig": 91,
+     "page": 103,
+     "caption": "Peculiar thoracic vertebrae.",
+     "view": "other",
+     "shows": [
+      "t1",
+      "t9",
+      "t10",
+      "t11",
+      "t12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "inferior articular surfaces",
+     "kind": "region",
+     "on": "vertebral arch",
+     "page": 104,
+     "words": "by its inferior articular surfaces being convex and directed lateralward, like those of the lumbar vertebrae"
+    },
+    {
+     "name": "superior tubercle",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "each transverse process being subdivided into three elevations, the superior, inferior, and lateral tubercles"
+    },
+    {
+     "name": "inferior tubercle",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "each transverse process being subdivided into three elevations, the superior, inferior, and lateral tubercles"
+    },
+    {
+     "name": "lateral tubercle",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 104,
+     "words": "each transverse process being subdivided into three elevations, the superior, inferior, and lateral tubercles"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "twelfth rib",
+     "page": 104,
+     "words": "The articular facets for the heads of the ribs are of large size, and placed chiefly on the pedicles"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "superior and inferior tubercles",
+     "value": "correspond to the mammillary and accessory processes of the lumbar vertebrae",
+     "page": 104,
+     "words": "the superior and inferior correspond to the mammillary and accessory processes of the lumbar vertebrae"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "typical_lumbar",
+   "applies_to": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+   ],
+   "gray_name": "The lumbar vertebrae (vertebrae lumbales)",
+   "pages": [
+    104,
+    106
+   ],
+   "figures": [
+    {
+     "fig": 92,
+     "page": 104,
+     "caption": "A lumbar vertebra seen from the side.",
+     "view": "lateral",
+     "shows": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ]
+    },
+    {
+     "fig": 93,
+     "page": 105,
+     "caption": "A lumbar vertebra from above and behind.",
+     "view": "superior",
+     "shows": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ]
+    },
+    {
+     "fig": 106,
+     "page": 112,
+     "caption": "Fig. 106. — Lumbar",
+     "view": "other",
+     "shows": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "vertebra",
+     "page": 104,
+     "words": "The body is large, wider from side to side than from before backward, and a little thicker in front than behind"
+    },
+    {
+     "name": "pedicle",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 105,
+     "words": "The pedicles are very strong, directed backward from the upper part of the body"
+    },
+    {
+     "name": "inferior vertebral notches",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 105,
+     "words": "consequently, the inferior vertebral notches are of considerable depth"
+    },
+    {
+     "name": "lamina",
+     "kind": "sheet",
+     "on": "vertebral arch",
+     "page": 105,
+     "words": "laminae are broad, short, and strong; the vertebral foramen is triangular"
+    },
+    {
+     "name": "vertebral foramen",
+     "kind": "ring",
+     "on": "vertebral arch",
+     "page": 105,
+     "words": "the vertebral foramen is triangular, larger"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 105,
+     "words": "The spinous process is thick, broad, and somewhat quadrilateral; it projects backward and ends in"
+    },
+    {
+     "name": "border of the spinous process",
+     "kind": "curve",
+     "on": "spinous process",
+     "page": 106,
+     "words": "a rough, uneven border, thickest below where it is occasionally notched"
+    },
+    {
+     "name": "superior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "The superior and inferior articular processes are well-defined, projecting respectively upward and downward"
+    },
+    {
+     "name": "facets of the superior processes",
+     "kind": "region",
+     "on": "superior articular process",
+     "page": 106,
+     "words": "The facets on the superior processes are concave, and look backward and medialward"
+    },
+    {
+     "name": "facets of the inferior processes",
+     "kind": "region",
+     "on": "inferior articular process",
+     "page": 106,
+     "words": "those on the inferior are convex, and are directed forward and lateralward"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "The transverse processes are long, slender, and horizontal in the upper three lumbar vertebrae"
+    },
+    {
+     "name": "mammillary process",
+     "latin": "processus mamillaris",
+     "kind": "point",
+     "on": "superior articular process",
+     "page": 106,
+     "words": "connected in the lumbar region with the back part of the superior articular process, and is named the mammillary process"
+    },
+    {
+     "name": "accessory process",
+     "kind": "point",
+     "on": "transverse process",
+     "page": 106,
+     "words": "is situated at the back part of the base of the transverse process, and is called the accessory process"
+    },
+    {
+     "name": "inferior articular process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "The superior and inferior articular processes are well-defined, projecting respectively upward and downward"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "subjacent vertebra (inferior articular processes)",
+     "page": 106,
+     "words": "in the articulated column the inferior articular processes are embraced by the superior processes of the subjacent vertebra"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "transverse process, upper three",
+     "value": "arise from junctions of pedicles and laminae",
+     "page": 106,
+     "words": "In the upper three vertebrae they arise from the junctions of the pedicles and laminae"
+    },
+    {
+     "what": "transverse process, lower two",
+     "value": "set farther forward, spring from pedicles and posterior parts of the bodies",
+     "page": 106,
+     "words": "but in the lower two they are set farther forward and spring from the pedicles and posterior parts"
+    },
+    {
+     "what": "lumbar vertebrae",
+     "value": "largest segments of the movable part of the column",
+     "page": 104,
+     "words": "are the largest segments of the movable part of the vertebral column"
+    },
+    {
+     "what": "transverse process",
+     "value": "no foramen; no facets on the sides of the body",
+     "page": 104,
+     "words": "absence of a foramen in the transverse process, and by the absence of facets on the sides of the body"
+    },
+    {
+     "what": "ossific centres for the mammillary processes",
+     "value": "two additional for each lumbar vertebra",
+     "page": 113,
+     "words": "have each two additional centers, for the mammillary processes"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "l1",
+   "gray_name": "First lumbar vertebra",
+   "pages": [
+    113,
+    113
+   ],
+   "figures": [],
+   "parts": [
+    {
+     "name": "lumbar rib (transverse process of the first lumbar as a separate piece)",
+     "kind": "point",
+     "on": "transverse process of the first lumbar vertebra",
+     "page": 113,
+     "words": "The transverse process of the first lumbar is sometimes developed as a separate piece, which may remain permanently ununited with the rest"
+    }
+   ],
+   "articulations": [],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "l5",
+   "gray_name": "Fifth lumbar vertebra",
+   "pages": [
+    106,
+    106
+   ],
+   "figures": [
+    {
+     "fig": 94,
+     "page": 105,
+     "caption": "Fifth lumbar vertebra, from above.",
+     "view": "superior",
+     "shows": [
+      "l5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "vertebra",
+     "page": 106,
+     "words": "characterized by its body being much deeper in front than behind"
+    },
+    {
+     "name": "spinous process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "by the smaller size of its spinous process"
+    },
+    {
+     "name": "interval between inferior articular processes",
+     "kind": "region",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "by the wide interval between the inferior articular processes"
+    },
+    {
+     "name": "transverse process",
+     "kind": "point",
+     "on": "vertebral arch",
+     "page": 106,
+     "words": "by the thickness of its transverse processes, which spring from the body as well as from the pedicles"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "sacrum (sacrovertebral articulation)",
+     "page": 106,
+     "words": "which accords with the prominence of the sacrovertebral articulation"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "body much deeper in front than behind; spinous process smaller; transverse processes spring from body as well as pedicles",
+     "value": "body much deeper in front than behind; smaller spinous process; transverse processes spring from body and pedicles",
+     "page": 106,
+     "words": "characterized by its body being much deeper in front than behind, which accords with the prominence of the sacrovertebral articulation"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "sacrum",
+   "gray_name": "The sacrum (os sacrum)",
+   "pages": [
+    106,
+    114
+   ],
+   "figures": [
+    {
+     "fig": 95,
+     "page": 107,
+     "caption": "Sacrum, pelvic surface.",
+     "view": "anterior",
+     "shows": [
+      "sacrum"
+     ]
+    },
+    {
+     "fig": 96,
+     "page": 108,
+     "caption": "Sacrum, dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "sacrum"
+     ]
+    },
+    {
+     "fig": 97,
+     "page": 109,
+     "caption": "Lateral surfaces of sacrum and coccyx.",
+     "view": "lateral",
+     "shows": [
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 98,
+     "page": 109,
+     "caption": "Base of sacrum.",
+     "view": "superior",
+     "shows": [
+      "sacrum"
+     ]
+    },
+    {
+     "fig": 99,
+     "page": 110,
+     "caption": "Median sagittal section of the sacrum.",
+     "view": "section",
+     "shows": [
+      "sacrum"
+     ]
+    },
+    {
+     "fig": 110,
+     "page": 113,
+     "caption": "Base of young sacrum",
+     "view": "superior",
+     "shows": [
+      "sacrum"
+     ]
+    },
+    {
+     "fig": 107,
+     "page": 112,
+     "caption": "Fig. 107-109. — Ossification of the sacrum.",
+     "view": "other",
+     "shows": [
+      "sacrum"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "sacrum",
+     "latin": "os sacrum",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 106,
+     "words": "The sacrum is a large, triangular bone, situated in the lower part of the vertebral column"
+    },
+    {
+     "name": "base",
+     "latin": "basis ossis sacri",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 106,
+     "words": "its upper part or base articulates with the last lumbar vertebra, its apex with the coccyx"
+    },
+    {
+     "name": "sacrovertebral angle",
+     "kind": "point",
+     "on": "base",
+     "page": 106,
+     "words": "its base projecting forward and forming the prominent sacrovertebral angle when articulated with the last lumbar vertebra"
+    },
+    {
+     "name": "pelvic surface",
+     "latin": "facies pelvina",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 106,
+     "words": "The pelvic surface (Fig. 95) is concave from above downward, and sHghtly so from side to side"
+    },
+    {
+     "name": "transverse ridges",
+     "kind": "curve",
+     "on": "pelvic surface",
+     "page": 106,
+     "words": "Its middle part is crossed by four transverse ridges, the positions of which correspond with the original"
+    },
+    {
+     "name": "bodies of the sacral vertebrae",
+     "kind": "region",
+     "on": "pelvic surface",
+     "page": 106,
+     "words": "The portions of bone intervening between the ridges are the bodies of the sacral vertebrae"
+    },
+    {
+     "name": "anterior sacral foramina",
+     "kind": "ring",
+     "on": "pelvic surface",
+     "page": 106,
+     "words": "At the ends of the ridges are seen the anterior sacral foramina, four in number on either side"
+    },
+    {
+     "name": "lateral parts",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 106,
+     "words": "Lateral to these foramina are the lateral parts of the sacrum, each consisting of five separate segments"
+    },
+    {
+     "name": "grooves for the anterior divisions of the sacral nerves",
+     "kind": "curve",
+     "on": "lateral part",
+     "page": 107,
+     "words": "versed by four broad, shallow grooves, which lodge the anterior divisions of the sacral nerves"
+    },
+    {
+     "name": "ridges between the grooves",
+     "kind": "curve",
+     "on": "lateral part",
+     "page": 107,
+     "words": "are separated by prominent ridges of bone which give origin to the Piriformis muscle"
+    },
+    {
+     "name": "dorsal surface",
+     "latin": "facies dorsalis",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 107,
+     "words": "The dorsal surface (Fig. 96) is convex and narrower than the pelvic"
+    },
+    {
+     "name": "middle sacral crest",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 107,
+     "words": "In the middle line it displays a crest, the middle sacral crest, surmounted by three or four tubercles"
+    },
+    {
+     "name": "rudimentary spinous processes",
+     "kind": "point",
+     "on": "middle sacral crest",
+     "page": 107,
+     "words": "surmounted by three or four tubercles, the rudimentary spinous processes"
+    },
+    {
+     "name": "sacral groove",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 107,
+     "words": "On either side of the middle sacral crest is a shallow groove, the sacral groove"
+    },
+    {
+     "name": "sacral hiatus",
+     "kind": "ring",
+     "on": "dorsal surface",
+     "page": 107,
+     "words": "fail to meet behind, and thus a hiatus or deficiency occurs in the posterior wall of the sacral canal"
+    },
+    {
+     "name": "sacral articular crests",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 107,
+     "words": "which together form the indistinct sacral articular crests"
+    },
+    {
+     "name": "articular processes of the first sacral vertebra",
+     "kind": "point",
+     "on": "dorsal surface",
+     "page": 107,
+     "words": "The articular processes of the first sacral vertebra are large and oval in shape"
+    },
+    {
+     "name": "sacral cornua",
+     "kind": "point",
+     "on": "dorsal surface",
+     "page": 108,
+     "words": "processes, which are named the sacral cornua, and are connected to the cornua of the coccyx"
+    },
+    {
+     "name": "posterior sacral foramina",
+     "kind": "ring",
+     "on": "dorsal surface",
+     "page": 108,
+     "words": "Lateral to the articular processes are the four posterior sacral foramina"
+    },
+    {
+     "name": "lateral crests of the sacrum",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 108,
+     "words": "which represent the transverse processes of the sacral vertebrae, and form the lateral crests of the sacrum"
+    },
+    {
+     "name": "transverse tubercles",
+     "kind": "point",
+     "on": "lateral crest",
+     "page": 108,
+     "words": "The transverse tubercles of the first sacral vertebra are large and very distinct"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 108,
+     "words": "The lateral surface is broad above, but narrowed into a thin edge below"
+    },
+    {
+     "name": "auricular surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 108,
+     "words": "The upper half presents in front an ear-shaped surface, the auricular surface, covered with cartilage in the fresh state"
+    },
+    {
+     "name": "sacral tuberosity",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 108,
+     "words": "Behind it is a rough surface, the sacral tuberosity, on which are three deep and uneven impressions"
+    },
+    {
+     "name": "inferior lateral angle",
+     "kind": "point",
+     "on": "lateral surface",
+     "page": 108,
+     "words": "The lower half is thin, and ends in a projection called the inferior lateral angle"
+    },
+    {
+     "name": "notch medial to the inferior lateral angle",
+     "kind": "ring",
+     "on": "lateral surface",
+     "page": 108,
+     "words": "medial to this angle is a notch, which is converted into a foramen by the transverse process of the first piece"
+    },
+    {
+     "name": "articular surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 108,
+     "words": "In the middle is a large oval articular surface"
+    },
+    {
+     "name": "orifice of the sacral canal",
+     "kind": "ring",
+     "on": "base",
+     "page": 110,
+     "words": "Behind this is the large triangular orifice of the sacral canal"
+    },
+    {
+     "name": "superior articular processes",
+     "kind": "point",
+     "on": "base",
+     "page": 110,
+     "words": "The superior articular processes project from it on either side; they are oval, concave, directed backward and medialward"
+    },
+    {
+     "name": "pedicles of the first sacral vertebra",
+     "kind": "point",
+     "on": "base",
+     "page": 110,
+     "words": "They are attached to the body of the first sacral vertebra and to the alae by short thick pedicles"
+    },
+    {
+     "name": "vertebral notch",
+     "kind": "ring",
+     "on": "pedicle",
+     "page": 110,
+     "words": "on the upper surface of each pedicle is a vertebral notch, which forms the lower part of the foramen between the last lumbar and first"
+    },
+    {
+     "name": "ala",
+     "kind": "region",
+     "on": "base",
+     "page": 110,
+     "words": "This is called the ala; it is slightly concave"
+    },
+    {
+     "name": "apex",
+     "latin": "apex ossis sacri",
+     "kind": "point",
+     "on": "sacrum",
+     "page": 110,
+     "words": "The apex is directed downward, and presents an oval facet for articulation with the coccyx"
+    },
+    {
+     "name": "sacral canal",
+     "latin": "canalis sacralis",
+     "kind": "region",
+     "on": "sacrum",
+     "page": 110,
+     "words": "The vertebral canal (Fig. 99) runs throughout the greater part of the bone"
+    },
+    {
+     "name": "laminae and spinous process of the first sacral vertebra (complete the sacral canal orifice); united laminae floor of sacral groove",
+     "kind": "sheet",
+     "on": "sacral canal",
+     "page": 110,
+     "words": "large triangular orifice of the sacral canal, which is completed by the laminae and spinous process of the first sacral vertebra"
+    },
+    {
+     "name": "promontory",
+     "kind": "curve",
+     "on": "base",
+     "page": 107,
+     "words": "Promontory \\ I Fig. 95. — Sacrum, pelvic surface."
+    },
+    {
+     "name": "transverse process of the first sacral vertebra",
+     "kind": "point",
+     "on": "ala",
+     "page": 110,
+     "words": "The posterior fourth of the ala represents the transverse process, and its anterior three-fourths the costal process of the first sacral segment"
+    },
+    {
+     "name": "costal process of the first sacral segment",
+     "kind": "point",
+     "on": "ala",
+     "page": 110,
+     "words": "The posterior fourth of the ala represents the transverse process, and its anterior three-fourths the costal process of the first sacral segment"
+    },
+    {
+     "name": "lower half of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 108,
+     "words": "The lower half is thin, and ends in a projection called the inferior lateral angle"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "l5",
+     "page": 106,
+     "words": "its upper part or base articulates with the last lumbar vertebra, its apex with the coccyx"
+    },
+    {
+     "with": "coccyx",
+     "page": 110,
+     "words": "presents an oval facet for articulation with the coccyx"
+    },
+    {
+     "with": "hip bone (ilium)",
+     "page": 108,
+     "words": "covered with cartilage in the fresh state, for articulation with the ilium"
+    },
+    {
+     "with": "sacrum articulates with four bones",
+     "page": 111,
+     "words": "The sacrum articulates with four bones; the last lumbar vertebra above, the coccyx below, and the hip bone on either side"
+    },
+    {
+     "with": "intervertebral fibrocartilages (central intervals between the bodies)",
+     "page": 107,
+     "words": "in the fresh state, are filled by the intervertebral fibrocartilages"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Piriformis",
+     "where": "ridges between the anterior grooves of the lateral part",
+     "page": 107
+    },
+    {
+     "what": "Multifidus",
+     "where": "sacral groove",
+     "page": 107
+    },
+    {
+     "what": "posterior sacroiliac ligament",
+     "where": "sacral tuberosity",
+     "page": 108
+    },
+    {
+     "what": "posterior sacroiliac ligaments (horizontal parts)",
+     "where": "transverse tubercles of the first and second sacral vertebrae",
+     "page": 108
+    },
+    {
+     "what": "posterior sacroiliac ligaments (oblique fasciculi)",
+     "where": "transverse tubercles of the third sacral vertebra",
+     "page": 108
+    },
+    {
+     "what": "sacrotuberous ligaments",
+     "where": "transverse tubercles of the fourth and fifth sacral vertebrae",
+     "page": 108
+    },
+    {
+     "what": "sacrotuberous and sacrospinous ligaments",
+     "where": "thin lower half of the lateral surface",
+     "page": 108
+    },
+    {
+     "what": "Gluteus maximus",
+     "where": "thin lower half of the lateral surface, behind",
+     "page": 108
+    },
+    {
+     "what": "Coccygeus",
+     "where": "thin lower half of the lateral surface, in front",
+     "page": 108
+    },
+    {
+     "what": "Iliacus",
+     "where": "ala (a few fibers)",
+     "page": 110
+    },
+    {
+     "what": "Psoas major",
+     "where": "ala (supports)",
+     "page": 110
+    },
+    {
+     "what": "Latissimus dorsi",
+     "where": "dorsal surface (label of Fig. 96)",
+     "page": 108
+    },
+    {
+     "what": "Sacrospinalis",
+     "where": "dorsal surface (label of Fig. 96)",
+     "page": 108
+    }
+   ],
+   "measures": [
+    {
+     "what": "segments",
+     "value": "five vertebrae form the sacrum",
+     "page": 96,
+     "words": "five forming the upper bone or sacrum, and four the terminal bone or coccyx"
+    },
+    {
+     "what": "transverse ridges of the pelvic surface",
+     "value": "four",
+     "page": 106,
+     "words": "Its middle part is crossed by four transverse ridges"
+    },
+    {
+     "what": "anterior sacral foramina",
+     "value": "four on either side, diminishing in size from above downward",
+     "page": 106,
+     "words": "somewhat rounded in form, diminishing in size from above downward, and directed lateralward and forward"
+    },
+    {
+     "what": "posterior sacral foramina",
+     "value": "four, smaller and less regular than the anterior",
+     "page": 108,
+     "words": "they are smaller in size and less regular in form than the anterior"
+    },
+    {
+     "what": "posterior part of the ala",
+     "value": "posterior fourth is the transverse process, anterior three-fourths the costal process of the first sacral segment",
+     "page": 110,
+     "words": "The posterior fourth of the ala represents the transverse process, and its anterior three-fourths the costal process"
+    },
+    {
+     "what": "three deep impressions on the sacral tuberosity; three or four tubercles on the middle sacral crest",
+     "value": "three deep uneven impressions on the sacral tuberosity",
+     "page": 108,
+     "words": "a rough surface, the sacral tuberosity, on which are three deep and uneven impressions, for the attachment of the posterior sacroiliac ligament"
+    },
+    {
+     "what": "variations in count: sacrum of six pieces, occasionally four",
+     "value": "usually five; sometimes six, occasionally four",
+     "page": 111,
+     "words": "The sacrum, in some cases, consists of six pieces; occasionally the number is reduced to four"
+    },
+    {
+     "what": "additional costal ossific centres of the lateral parts",
+     "value": "six: two for each of the first three sacral vertebrae",
+     "page": 113,
+     "words": "have six additional centers, two for each"
+    },
+    {
+     "what": "epiphysial plates on each lateral surface",
+     "value": "two: one for the auricular surface, one for the remaining thin lateral edge",
+     "page": 113,
+     "words": "On each lateral surface two epiphysial plates are developed"
+    },
+    {
+     "what": "sacral body and arch ossification",
+     "value": "body from a primary centre and two epiphysial plates (upper and under surface); each vertebral arch from two centres",
+     "page": 113,
+     "words": "The body of each sacral vertebra is ossified from a primary center and two epiphysial plates"
+    }
+   ],
+   "sex": [
+    {
+     "what": "shape of sacrum",
+     "page": 111,
+     "words": "In the female the sacrum is shorter and wider than in the male"
+    },
+    {
+     "what": "angle of the lower half",
+     "page": 111,
+     "words": "the lower half forms a greater angle with the upper; the upper half is nearly straight"
+    },
+    {
+     "what": "direction and sacrovertebral angle",
+     "page": 111,
+     "words": "this increases the size of the pelvic cavity and renders the sacrovertebral angle more prominent"
+    },
+    {
+     "what": "curvature in the male",
+     "page": 111,
+     "words": "In the male the curvature is more evenly distributed over the whole length of the bone"
+    }
+   ]
+  },
+  {
+   "id": "coccyx",
+   "gray_name": "The coccyx (os coccygis)",
+   "pages": [
+    111,
+    114
+   ],
+   "figures": [
+    {
+     "fig": 97,
+     "page": 109,
+     "caption": "Lateral surfaces of sacrum and coccyx.",
+     "view": "lateral",
+     "shows": [
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 100,
+     "page": 110,
+     "caption": "Coccyx.",
+     "view": "other",
+     "shows": [
+      "coccyx"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "coccyx",
+     "latin": "os coccygis",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 111,
+     "words": "The coccyx (Fig. 100) is usually formed of four rudimentary vertebrae"
+    },
+    {
+     "name": "rudimentary segments",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "In each of the first three segments may be traced a rudimentary body and articular and transverse processes"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The anterior surface is slightly concave, and marked with three transverse grooves"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The posterior surface is convex, marked by transverse grooves similar to those on the anterior surface"
+    },
+    {
+     "name": "rudimentary articular processes",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 111,
+     "words": "the rudimentary articular processes of the coccygeal vertebrae"
+    },
+    {
+     "name": "coccygeal cornua",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 111,
+     "words": "the superior pair are large, and are called the coccygeal cornua; they project upward"
+    },
+    {
+     "name": "lateral borders",
+     "kind": "curve",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The lateral borders are thin, and exhibit a series of small eminences"
+    },
+    {
+     "name": "transverse processes of the coccygeal vertebrae",
+     "kind": "point",
+     "on": "lateral borders",
+     "page": 111,
+     "words": "which represent the transverse processes of the coccygeal vertebrae"
+    },
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The base presents an oval surface for articulation with the sacrum"
+    },
+    {
+     "name": "apex",
+     "kind": "point",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The apex is rounded, and has attached to it the tendon of the Sphincter ani externus"
+    },
+    {
+     "name": "transverse grooves on the anterior and posterior surfaces (three on the anterior)",
+     "kind": "curve",
+     "on": "coccyx",
+     "page": 111,
+     "words": "The anterior surface is slightly concave, and marked with three transverse grooves which indicate the junctions of the different segments"
+    },
+    {
+     "name": "rudimentary body of each of the first three segments; last piece a mere nodule of bone",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "In each of the first three segments may be traced a rudimentary body and articular and transverse processes; the last piece"
+    },
+    {
+     "name": "foramen for the posterior division of the fifth sacral nerve (completed by the coccygeal cornua)",
+     "kind": "ring",
+     "on": "coccygeal cornua",
+     "page": 111,
+     "words": "on either side complete the foramen for the transmission of the posterior division of the fifth sacral nerve"
+    },
+    {
+     "name": "first segment (often a separate piece)",
+     "kind": "region",
+     "on": "coccyx",
+     "page": 111,
+     "words": "it resembles the lowest sacral vertebra, and often exists as a separate piece"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "sacrum (base)",
+     "page": 111,
+     "words": "The base presents an oval surface for articulation with the sacrum"
+    },
+    {
+     "with": "sacrum (cornua)",
+     "page": 111,
+     "words": "they project upward, and articulate with the cornua of the sacrum"
+    },
+    {
+     "with": "sacrum (lateral edge)",
+     "page": 111,
+     "words": "often ascends to join the lower part of the thin lateral edge of the sacrum"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "anterior sacrococcygeal ligament",
+     "where": "anterior surface",
+     "page": 111
+    },
+    {
+     "what": "Levatores ani",
+     "where": "anterior surface",
+     "page": 111
+    },
+    {
+     "what": "sacrotuberous and sacrospinous ligaments",
+     "where": "borders",
+     "page": 111
+    },
+    {
+     "what": "Coccygeus",
+     "where": "borders, in front of the ligaments",
+     "page": 111
+    },
+    {
+     "what": "Glutaeus maximus",
+     "where": "borders, behind the ligaments",
+     "page": 111
+    },
+    {
+     "what": "Sphincter ani externus (tendon)",
+     "where": "apex",
+     "page": 111
+    }
+   ],
+   "measures": [
+    {
+     "what": "segments",
+     "value": "usually four; five or three",
+     "page": 111,
+     "words": "the number may however be increased to five or diminished to three"
+    },
+    {
+     "what": "first segment",
+     "value": "largest, resembles the lowest sacral vertebra",
+     "page": 111,
+     "words": "The first is the largest; it resembles the lowest sacral vertebra"
+    },
+    {
+     "what": "last three segments",
+     "value": "diminish in size from above downward, usually fused",
+     "page": 111,
+     "words": "the last three diminish in size from above downward, and are usually fused with one another"
+    },
+    {
+     "what": "ossification centres of the coccyx",
+     "value": "four, one for each segment",
+     "page": 114,
+     "words": "The coccyx is ossified from four centers, one for each segment"
+    },
+    {
+     "what": "apex of the coccyx",
+     "value": "may be bifid; sometimes deflected to one or other side",
+     "page": 111,
+     "words": "It may be bifid, and is sometimes deflected to one or other side"
+    }
+   ],
+   "sex": [
+    {
+     "what": "fusion of the coccyx with the sacrum",
+     "page": 114,
+     "words": "At a late period of life, especially in females, the coccyx often fuses with the sacrum"
+    }
+   ]
+  },
+  {
+   "id": "column_as_a_whole",
+   "applies_to": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12",
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5",
+    "sacrum",
+    "coccyx"
+   ],
+   "gray_name": "The vertebral column as a whole (columna vertebralis; spinal column)",
+   "pages": [
+    96,
+    116
+   ],
+   "figures": [
+    {
+     "fig": 111,
+     "page": 115,
+     "caption": "Lateral view of the vertebral column.",
+     "view": "lateral",
+     "shows": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "t1",
+      "t2",
+      "t3",
+      "t4",
+      "t5",
+      "t6",
+      "t7",
+      "t8",
+      "t9",
+      "t10",
+      "t11",
+      "t12",
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "sacrum",
+      "coccyx"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "vertebral column",
+     "kind": "region",
+     "on": "trunk",
+     "page": 96,
+     "words": "The vertebral column is a flexuous and flexible column, formed of a series of bones called vertebrae"
+    },
+    {
+     "name": "true or movable vertebrae",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 96,
+     "words": "remain distinct throughout life, and are known as true or movable vertebrae"
+    },
+    {
+     "name": "false or fixed vertebrae",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 96,
+     "words": "those of the sacral and coccygeal regions, on the other hand, are termed false or fixed vertebrae"
+    },
+    {
+     "name": "cervical curve",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The cervical curve, convex forward, begins at the apex of the odontoid process, and ends at the middle of the second thoracic vertebra"
+    },
+    {
+     "name": "thoracic curve",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The thoracic curve, concave forward, begins at the middle of the second and ends at the middle of the twelfth"
+    },
+    {
+     "name": "lumbar curve",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "it begins at the middle of the last thoracic vertebra, and ends at the sacrovertebral angle"
+    },
+    {
+     "name": "pelvic curve",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The pelvic curve begins at the sacrovertebral articulation, and ends at the point of the coccyx"
+    },
+    {
+     "name": "primary curves",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The thoracic and pelvic curves are termed primary curves, because they alone are present during fetal life"
+    },
+    {
+     "name": "secondary curves",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The cervical and lumbar curves are compensatory or secondary, and are developed after birth"
+    },
+    {
+     "name": "lateral curvature",
+     "kind": "curve",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "The vertebral column has also a slight lateral curvature, the convexity of which is directed toward the right side"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 114,
+     "words": "When viewed from in front, the width of the bodies of the vertebrae is seen to increase from the second cervical to the first thoracic"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 115,
+     "words": "The posterior surface of the vertebral column presents in the median line the spinous processes"
+    },
+    {
+     "name": "vertebral groove",
+     "kind": "curve",
+     "on": "posterior surface",
+     "page": 115,
+     "words": "On either side of the spinous processes is the vertebral groove"
+    },
+    {
+     "name": "lateral surfaces",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 115,
+     "words": "The lateral surfaces are separated from the posterior surface by the articular processes in the cervical and lumbar regions"
+    },
+    {
+     "name": "intervertebral foramina",
+     "kind": "ring",
+     "on": "lateral surfaces",
+     "page": 115,
+     "words": "More posteriorly are the intervertebral foramina, formed by the juxtaposition of the vertebral notches"
+    },
+    {
+     "name": "vertebral canal",
+     "kind": "region",
+     "on": "vertebral column",
+     "page": 116,
+     "words": "The vertebral canal follows the different curves of the column"
+    },
+    {
+     "name": "spinous processes",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 115,
+     "words": "The posterior surface of the vertebral column presents in the median line the spinous processes"
+    },
+    {
+     "name": "articular processes",
+     "kind": "point",
+     "on": "posterior surface",
+     "page": 115,
+     "words": "Lateral to the vertebral grooves are the articular processes, and still more laterally the transverse processes"
+    },
+    {
+     "name": "transverse processes",
+     "kind": "point",
+     "on": "lateral surfaces",
+     "page": 115,
+     "words": "Lateral to the vertebral grooves are the articular processes, and still more laterally the transverse processes"
+    }
+   ],
+   "articulations": [],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number of vertebrae",
+     "value": "thirty-three: 7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4 coccygeal",
+     "page": 96,
+     "words": "The vertebrae are thirty-three in number, and are grouped under the names cervical, thoracic, lumbar, sacral, and coccygeal"
+    },
+    {
+     "what": "regions",
+     "value": "seven cervical, twelve thoracic, five lumbar, five sacral, four coccygeal",
+     "page": 96,
+     "words": "there are seven in the cervical region, twelve in the thoracic, five in the lumbar, five in the sacral, and four in the coccygeal"
+    },
+    {
+     "what": "length of the column, male",
+     "value": "about 71 cm",
+     "page": 114,
+     "words": "its average length in the male is about 71 cm."
+    },
+    {
+     "what": "length of the cervical part",
+     "value": "12.5 cm",
+     "page": 114,
+     "words": "the cervical part measures 12.5 cm., the thoracic about 28 cm., the lumbar 18 cm."
+    },
+    {
+     "what": "length of the thoracic part",
+     "value": "about 28 cm",
+     "page": 114,
+     "words": "the thoracic about 28 cm., the lumbar 18 cm."
+    },
+    {
+     "what": "length of the sacrum and coccyx",
+     "value": "12.5 cm",
+     "page": 114,
+     "words": "the lumbar 18 cm., and the sacrum and coccyx 12.5 cm."
+    },
+    {
+     "what": "most prominent point of the thoracic curve",
+     "value": "spinous process of the seventh thoracic vertebra",
+     "page": 114,
+     "words": "Its most prominent point behind corresponds to the spinous process of the seventh thoracic vertebra"
+    },
+    {
+     "what": "cervical curve",
+     "value": "the least marked of all the curves",
+     "page": 114,
+     "words": "it is the least marked of all the curves"
+    },
+    {
+     "what": "lumbar curve",
+     "value": "convexity of the lower three vertebrae much greater than that of the upper two",
+     "page": 114,
+     "words": "the convexity of the lower three vertebrae being much greater than that of the upper two"
+    },
+    {
+     "what": "width of the bodies",
+     "value": "increases from the second cervical to the first thoracic, slight diminution in the next three, then progressive increase to the sacrovertebral angle",
+     "page": 114,
+     "words": "there is then a slight diminution in the next three vertebrae"
+    },
+    {
+     "what": "spinous processes",
+     "value": "short and horizontal with bifid extremities in the cervical region; nearly vertical in the middle of the thoracic region; nearly horizontal in the lumbar",
+     "page": 115,
+     "words": "In the cervical region (with the exception of the second and seventh vertebrae) these are short and horizontal, with bifid extremities"
+    },
+    {
+     "what": "spinous process intervals",
+     "value": "considerable in the lumbar region, narrower in the neck, closely approximated in the middle of the thoracic region",
+     "page": 115,
+     "words": "The spinous processes are separated by considerable intervals in the lumbar region"
+    },
+    {
+     "what": "vertebral groove",
+     "value": "shallow in the cervical and lumbar regions, deep and broad in the thoracic",
+     "page": 115,
+     "words": "formed by the laminae in the cervical and lumbar regions, where it is shallow"
+    },
+    {
+     "what": "intervertebral foramina",
+     "value": "smallest in the cervical and upper thoracic, increasing in size to the last lumbar",
+     "page": 116,
+     "words": "smallest in the cervical and upper part of the thoracic regions, and gradually increasing in size to the last lumbar"
+    },
+    {
+     "what": "vertebral canal",
+     "value": "large and triangular in the cervical and lumbar regions, small and rounded in the thoracic",
+     "page": 116,
+     "words": "is large and triangular in those parts of the column which enjoy the greatest freedom of movement"
+    },
+    {
+     "what": "length of the lumbar part of the column",
+     "value": "18 cm.",
+     "page": 114,
+     "words": "Of this length the cervical part measures 12.5 cm., the thoracic about 28 cm., the lumbar 18 cm., and the sacrum"
+    },
+    {
+     "what": "length of the female column",
+     "value": "about 61 cm.",
+     "page": 114,
+     "words": "The female column is about 61 cm. in length."
+    },
+    {
+     "what": "number of vertebrae, variation",
+     "value": "may be increased by one in a region, or diminished, the deficiency supplied in another region",
+     "page": 96,
+     "words": "This number is sometimes increased by an additional vertebra in one region"
+    },
+    {
+     "what": "extent of the cervical curve",
+     "value": "begins at the apex of the odontoid process; ends at the middle of the second thoracic vertebra",
+     "page": 114,
+     "words": "begins at the apex of the odontoid process, and ends at the middle of the second thoracic vertebra"
+    },
+    {
+     "what": "extent of the thoracic curve",
+     "value": "begins at the middle of the second thoracic vertebra; ends at the middle of the twelfth",
+     "page": 114,
+     "words": "begins at the middle of the second and ends at the middle of the twelfth thoracic vertebra"
+    },
+    {
+     "what": "extent of the lumbar curve",
+     "value": "begins at the middle of the last thoracic vertebra; ends at the sacrovertebral angle",
+     "page": 114,
+     "words": "begins at the middle of the last thoracic vertebra, and ends at the sacrovertebral angle"
+    },
+    {
+     "what": "extent of the pelvic curve",
+     "value": "begins at the sacrovertebral articulation; ends at the point of the coccyx",
+     "page": 114,
+     "words": "The pelvic curve begins at the sacrovertebral articulation, and ends at the point of the coccyx"
+    },
+    {
+     "what": "direction of the lateral curvature",
+     "value": "convexity directed toward the right side",
+     "page": 114,
+     "words": "a slight lateral curvature, the convexity of which is directed toward the right side"
+    },
+    {
+     "what": "development of the secondary curves",
+     "value": "cervical when the child can hold up its head; lumbar at twelve or eighteen months",
+     "page": 114,
+     "words": "the former when the child is able to hold up its head"
+    },
+    {
+     "what": "development of the lumbar secondary curve",
+     "value": "at twelve or eighteen months, when the child begins to walk",
+     "page": 114,
+     "words": "the latter at twelve or eighteen months, when the child begins to walk"
+    }
+   ],
+   "sex": [
+    {
+     "what": "length of the column",
+     "page": 114,
+     "words": "The female column is about 61 cm. in length"
+    },
+    {
+     "what": "lumbar curve",
+     "page": 114,
+     "words": "The lumbar curve is more marked in the female than in the male"
+    }
+   ]
+  }
+ ]
+}

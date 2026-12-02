@@ -1,0 +1,2932 @@
+{
+ "unit": "hand",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "carpus_as_a_whole",
+   "applies_to": [
+    "scaphoid",
+    "lunate",
+    "triquetral",
+    "pisiform",
+    "trapezium",
+    "trapezoid",
+    "capitate",
+    "hamate"
+   ],
+   "gray_name": "The Carpus (Ossa Carpi)",
+   "pages": [
+    221,
+    231
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "scaphoid",
+      "lunate",
+      "triquetral",
+      "pisiform",
+      "trapezium",
+      "trapezoid",
+      "capitate",
+      "hamate",
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5",
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "scaphoid",
+      "lunate",
+      "triquetral",
+      "pisiform",
+      "trapezium",
+      "trapezoid",
+      "capitate",
+      "hamate",
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5",
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "scaphoid",
+      "lunate",
+      "triquetral",
+      "pisiform",
+      "trapezium",
+      "trapezoid",
+      "capitate",
+      "hamate",
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5",
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "carpus",
+     "latin": "ossa carpi",
+     "kind": "region",
+     "on": "hand",
+     "page": 221,
+     "words": "the carpus or wrist bones; the metacarpus or bones of the palm; and the phalanges or bones of the digits"
+    },
+    {
+     "name": "proximal row",
+     "kind": "region",
+     "on": "carpus",
+     "page": 221,
+     "words": "Those of the proximal row, from the radial to the ulnar side, are named the navicular, lunate, triangular, and pisiform"
+    },
+    {
+     "name": "distal row",
+     "kind": "region",
+     "on": "carpus",
+     "page": 221,
+     "words": "those of the distal row, in the same order, are named the greater multangular, lesser multangular, capitate, and hamate"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "carpal bone",
+     "page": 221,
+     "words": "the volar or anterior and the dorsal or posterior surfaces are rough, for ligamentous attachment"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "carpal bone",
+     "page": 221,
+     "words": "the volar or anterior and the dorsal or posterior surfaces are rough, for ligamentous attachment"
+    },
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "carpal bone",
+     "page": 221,
+     "words": "The superior or proximal, and inferior or distal surfaces are articular, the superior generally convex, the inferior concave"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "carpal bone",
+     "page": 221,
+     "words": "The superior or proximal, and inferior or distal surfaces are articular, the superior generally convex, the inferior concave"
+    },
+    {
+     "name": "medial and lateral surfaces",
+     "kind": "region",
+     "on": "carpal bone",
+     "page": 221,
+     "words": "the medial and lateral surfaces are also articular where they are in contact with contiguous bones, otherwise they are rough and tuberculated"
+    },
+    {
+     "name": "four eminences on the front of the carpus",
+     "kind": "point",
+     "on": "carpus",
+     "page": 227,
+     "words": "one of the four eminences on the front of the carpus to which the transverse carpal ligament of the wrist is attached"
+    }
+   ],
+   "articulations": [],
+   "attachments": [
+    {
+     "what": "transverse carpal ligament",
+     "where": "the four eminences on the front of the carpus (pisiform, hamulus, oblique ridge of the greater multangular, tubercle of the navicular)",
+     "page": 227
+    }
+   ],
+   "measures": [
+    {
+     "what": "number of carpal bones",
+     "value": "eight, in two rows",
+     "page": 221,
+     "words": "The carpal bones, eight in number, are arranged in two rows"
+    },
+    {
+     "what": "surfaces of each carpal bone",
+     "value": "six, except the pisiform",
+     "page": 221,
+     "words": "Each bone (excepting the pisiform) presents six surfaces"
+    },
+    {
+     "what": "broader dorsal surfaces",
+     "value": "dorsal broader except in navicular and lunate",
+     "page": 221,
+     "words": "the dorsal surfaces being the broader, except in the navicular and lunate"
+    },
+    {
+     "what": "articulation count of the navicular",
+     "value": "five",
+     "page": 224,
+     "words": "The navicular articulates with five bones: the radius proximally, greater and lesser multangulars distally"
+    },
+    {
+     "what": "articulation count of the lunate",
+     "value": "five",
+     "page": 224,
+     "words": "The lunate articulates witli five bones:"
+    },
+    {
+     "what": "articulation count of the hamate",
+     "value": "five",
+     "page": 227,
+     "words": "The hamate articulates with five bones: the lunate proximally, the fourth and fifth metacarpals distally, the triangular medially, the capitate laterally."
+    },
+    {
+     "what": "articulation count of the capitate",
+     "value": "seven",
+     "page": 227,
+     "words": "The capitate articulates with seven bones: the navicular and lunate proximally, the second, third, and fourth metacarpals distally"
+    },
+    {
+     "what": "articulation count of the triangular",
+     "value": "three",
+     "page": 225,
+     "words": "The triangular articulates with three bones: the lunate laterally, the"
+    },
+    {
+     "what": "articulation count of the pisiform",
+     "value": "one",
+     "page": 225,
+     "words": "The pisiform articulates with one bone, the triangular."
+    },
+    {
+     "what": "articulation count of the greater multangular",
+     "value": "four",
+     "page": 225,
+     "words": "The greater multangular articulates with four bones : the navicular proximally,"
+    },
+    {
+     "what": "articulation count of the lesser multangular",
+     "value": "four",
+     "page": 226,
+     "words": "The lesser multangular articulates with four bones : the navicular proximally,"
+    },
+    {
+     "what": "ossification of the carpus, a single center for each bone",
+     "value": "one center for each carpal bone",
+     "page": 231,
+     "words": "The carpal bones are each ossified from a single center, and ossification proceeds in the following order"
+    },
+    {
+     "what": "order and age of ossification of the carpal bones",
+     "value": "capitate and hamate first year; triangular third; lunate and greater multangular fifth; navicular sixth; lesser multangular eighth; pisiform about twelfth",
+     "page": 231,
+     "words": "the first year, the former preceding the latter; in the triangular, during the third year"
+    },
+    {
+     "what": "carpal bones cartilaginous at birth",
+     "value": "all cartilaginous at birth",
+     "page": 230,
+     "words": "One center for each bone : All cartilaginous at birth"
+    },
+    {
+     "what": "structure of carpal bones",
+     "value": "cancellous tissue enclosed in a layer of compact bone",
+     "page": 221,
+     "words": "cancellous tissue enclosed in a layer of compact bone"
+    },
+    {
+     "what": "superior surface of each carpal bone generally convex, inferior concave",
+     "value": "the superior generally convex, the inferior concave",
+     "page": 221,
+     "words": "the superior generally convex, the inferior concave"
+    },
+    {
+     "what": "os centrale: cartilaginous nodule in the second month of fetal life, usually fusing with the navicular",
+     "value": "a small cartilaginous nodule, which usually fuses with the cartilaginous navicular",
+     "page": 231,
+     "words": "During the second month of fetal life it is represented by a small cartilaginous nodule, which usually fuses with the cartilaginous navicular"
+    },
+    {
+     "what": "accessory ossicle: os centrale, on the back of the carpus",
+     "value": "an additional bone, found between the navicular, lesser multangular and capitate",
+     "page": 231,
+     "words": "Occasionally an additional bone, the os centrale, is found on the back of the carpus, lying"
+    },
+    {
+     "what": "accessory ossicle: detached styloid process of the third metacarpal",
+     "value": "sometimes detached and forms an additional ossicle",
+     "page": 231,
+     "words": "Sometimes the styloid process of the third metacarpal is detached and forms an additional"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "scaphoid",
+   "gray_name": "The Navicular Bone (os naviculare manus; scaphoid bone)",
+   "pages": [
+    221,
+    224
+   ],
+   "figures": [
+    {
+     "fig": 221,
+     "page": 224,
+     "caption": "The left navicular bone.",
+     "view": "other",
+     "shows": [
+      "scaphoid"
+     ]
+    },
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "scaphoid"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "scaphoid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "navicular bone",
+     "page": 221,
+     "words": "The superior surface is convex, smooth, of triangular shape"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "navicular bone",
+     "page": 222,
+     "words": "The inferior surface, directed downward, lateralward, and backward, is also smooth, convex, and triangular"
+    },
+    {
+     "name": "ridge of the inferior surface",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 222,
+     "words": "is divided by a slight ridge into two parts, the lateral articulating with the greater multangular"
+    },
+    {
+     "name": "dorsal surface groove",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 222,
+     "words": "On the dorsal surface is a narrow, rough groove, which runs the entire length of the bone"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "navicular bone",
+     "page": 222,
+     "words": "The volar surface is concave above, and elevated at its lower and lateral part into a rounded projection"
+    },
+    {
+     "name": "tubercle",
+     "kind": "point",
+     "on": "volar surface",
+     "page": 222,
+     "words": "into a rounded projection, the tubercle, which is directed forward"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "navicular bone",
+     "page": 223,
+     "words": "The lateral surface is rough and narrow, and gives attachment to the radial collateral ligament of the wrist"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "navicular bone",
+     "page": 223,
+     "words": "The medial surface presents two articular facets; of these, the superior or smaller is flattened of semilunar form"
+    },
+    {
+     "name": "facet for the lunate",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 223,
+     "words": "the superior or smaller is flattened of semilunar form, and articulates with the lunate bone"
+    },
+    {
+     "name": "facet for the capitate",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 223,
+     "words": "the inferior or larger is concave, forming with the lunate a concavity for the head of the capitate bone"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "radius",
+     "page": 224,
+     "words": "The navicular articulates with five bones: the radius proximally, greater and lesser multangulars distally"
+    },
+    {
+     "with": "trapezium",
+     "page": 222,
+     "words": "the lateral articulating with the greater multangular, the medial with the lesser multangular"
+    },
+    {
+     "with": "capitate",
+     "page": 224,
+     "words": "greater and lesser multangulars distally, and capitate and lunate medially"
+    },
+    {
+     "with": "lunate",
+     "page": 223,
+     "words": "of semilunar form, and articulates with the lunate bone"
+    },
+    {
+     "with": "trapezoid",
+     "page": 224,
+     "words": "The navicular articulates with five bones: the radius proximally, greater and lesser multangulars distally"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "transverse carpal ligament",
+     "where": "tubercle",
+     "page": 223
+    },
+    {
+     "what": "Abductor pollicis brevis (a few fibers)",
+     "where": "tubercle",
+     "page": 223
+    },
+    {
+     "what": "radial collateral ligament of the wrist",
+     "where": "lateral surface",
+     "page": 223
+    },
+    {
+     "what": "ligaments",
+     "where": "dorsal groove",
+     "page": 222
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "largest bone of the proximal row",
+     "page": 221,
+     "words": "The navicular bone is the largest bone of the proximal row, and has received its name from its fancied resemblance to a boat"
+    },
+    {
+     "what": "long axis",
+     "value": "from above downward, lateralward, and forward",
+     "page": 221,
+     "words": "its long axis being from above downward, lateralward, and forward"
+    },
+    {
+     "what": "ossification age",
+     "value": "sixth year",
+     "page": 231,
+     "words": "in the navicular, during the sixth year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "lunate",
+   "gray_name": "The Lunate Bone (os lunatum; semilunar bone)",
+   "pages": [
+    224,
+    224
+   ],
+   "figures": [
+    {
+     "fig": 222,
+     "page": 224,
+     "caption": "The left lunate bone.",
+     "view": "other",
+     "shows": [
+      "lunate"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "The superior surface, convex and smooth, articulates with the radius"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "The inferior surface is deeply concave, and of greater extent from before backward than transversely"
+    },
+    {
+     "name": "long narrow facet for the hamate",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 224,
+     "words": "by a long, narrow facet (separated by a ridge from the general surface), with the hamate"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "The dorsal and volar surfaces are rough, for the attachment of ligaments, the former being the broader"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "The dorsal and volar surfaces are rough, for the attachment of ligaments, the former being the broader"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "narrow, flattened, semilunar facet for articulation with the navicular"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "lunate bone",
+     "page": 224,
+     "words": "The medial surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
+    },
+    {
+     "name": "facet for the navicular",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 224,
+     "words": "narrow, flattened, semilunar facet for articulation with the navicular"
+    },
+    {
+     "name": "facet for the triangular",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 224,
+     "words": "surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
+    },
+    {
+     "name": "facet on the inferior surface for the head of the capitate",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 224,
+     "words": "it articulates with the head of the capitate, and, by a long, narrow facet"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "capitate",
+     "page": 224,
+     "words": "it articulates with the head of the capitate, and, by a long, narrow facet"
+    },
+    {
+     "with": "hamate",
+     "page": 224,
+     "words": "by a long, narrow facet (separated by a ridge from the general surface), with the hamate"
+    },
+    {
+     "with": "radius",
+     "page": 224,
+     "words": "the radius proximally, capitate and hamate distally"
+    },
+    {
+     "with": "scaphoid",
+     "page": 224,
+     "words": "and hamate distally, navicular laterally, and triangular medially"
+    },
+    {
+     "with": "triquetral",
+     "page": 224,
+     "words": "medial surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ligaments",
+     "where": "dorsal and volar surfaces",
+     "page": 224
+    }
+   ],
+   "measures": [
+    {
+     "what": "outline",
+     "value": "deep concavity and crescentic outline",
+     "page": 224,
+     "words": "The lunate bone may be distinguished by its deep concavity and crescentic outline"
+    },
+    {
+     "what": "position",
+     "value": "center of the proximal row, between navicular and triangular",
+     "page": 224,
+     "words": "It is situated in the center of the proximal row of the carpus, between the navicular and triangular"
+    },
+    {
+     "what": "ossification age",
+     "value": "fifth year, before the greater multangular",
+     "page": 231,
+     "words": "in the lunate and greater multangular, during the fifth year, the former preceding the latter"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "triquetral",
+   "gray_name": "The Triangular Bone (os triquetum; cuneiform bone)",
+   "pages": [
+    224,
+    225
+   ],
+   "figures": [
+    {
+     "fig": 223,
+     "page": 224,
+     "caption": "The left triangular bone.",
+     "view": "other",
+     "shows": [
+      "triquetral"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 224,
+     "words": "The superior surface presents a medial, rough, non-articular portion, and a lateral convex articular portion"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 224,
+     "words": "The inferior surface, directed lateralward, is concave, sinuously curved, and smooth for articulation with the hamate"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 224,
+     "words": "The dorsal surface is rough for the attachment of ligaments"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 224,
+     "words": "The volar surface presents, on its medial part,"
+    },
+    {
+     "name": "oval facet for the pisiform",
+     "kind": "region",
+     "on": "volar surface",
+     "page": 225,
+     "words": "an oval facet, for articulation with the pisiform; its lateral part is rough for ligamentous attachment"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 225,
+     "words": "The lateral surface, the base of the pyramid, is marked by a flat, quadrilateral facet, for articulation with the lunate"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "triangular bone",
+     "page": 225,
+     "words": "The medial surface, the summit of the pyramid, is pointed and roughened, for the attachment of the ulnar collateral ligament"
+    },
+    {
+     "name": "facet for the lunate",
+     "kind": "region",
+     "on": "lateral surface (base of the pyramid)",
+     "page": 225,
+     "words": "is marked by a flat, quadrilateral facet, for articulation with the lunate"
+    },
+    {
+     "name": "portions of the superior surface",
+     "kind": "region",
+     "on": "superior surface",
+     "page": 224,
+     "words": "The superior surface presents a medial, rough, non-articular portion, and a lateral convex articular portion"
+    },
+    {
+     "name": "lateral part of the oval facet for the pisiform, rough for ligamentous attachment",
+     "kind": "region",
+     "on": "volar surface",
+     "page": 225,
+     "words": "its lateral part is rough for ligamentous attachment"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "articular disk of the wrist",
+     "page": 224,
+     "words": "a lateral convex articular portion which articulates with the triangular articular disk of the wrist"
+    },
+    {
+     "with": "hamate",
+     "page": 224,
+     "words": "is concave, sinuously curved, and smooth for articulation with the hamate"
+    },
+    {
+     "with": "pisiform",
+     "page": 224,
+     "words": "an oval isolated facet for articulation with the pisiform bone"
+    },
+    {
+     "with": "lunate",
+     "page": 225,
+     "words": "The triangular articulates with three bones: the lunate laterally, the"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ulnar collateral ligament of the wrist",
+     "where": "medial surface",
+     "page": 225
+    },
+    {
+     "what": "ligaments",
+     "where": "dorsal surface and lateral part of volar surface",
+     "page": 224
+    }
+   ],
+   "measures": [
+    {
+     "what": "shape",
+     "value": "pyramidal",
+     "page": 224,
+     "words": "The triangular bone may be distinguished by its pyramidal shape, and by an oval isolated facet"
+    },
+    {
+     "what": "ossification age",
+     "value": "third year",
+     "page": 231,
+     "words": "in the triangular, during the third year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "pisiform",
+   "gray_name": "The Pisiform Bone (os pisiforme)",
+   "pages": [
+    225,
+    225
+   ],
+   "figures": [
+    {
+     "fig": 224,
+     "page": 224,
+     "caption": "The left pisiform bone.",
+     "view": "other",
+     "shows": [
+      "pisiform"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "pisiform bone",
+     "page": 225,
+     "words": "Its dorsal surface presents a smooth, oval facet, for articulation with the triangular"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "pisiform bone",
+     "page": 225,
+     "words": "The volar surface is rounded and rough, and gives attachment to the transverse carpal ligament"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "pisiform bone",
+     "page": 225,
+     "words": "The lateral and medial surfaces are also rough, the former being concave, the latter usually convex"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "pisiform bone",
+     "page": 225,
+     "words": "The lateral and medial surfaces are also rough, the former being concave, the latter usually convex"
+    },
+    {
+     "name": "oval facet for the triangular on the dorsal surface",
+     "kind": "region",
+     "on": "pisiform bone",
+     "page": 225,
+     "words": "Its dorsal surface presents a smooth, oval facet, for articulation with the triangular"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "triquetral",
+     "page": 225,
+     "words": "The pisiform articulates with one bone, the triangular"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "transverse carpal ligament",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "Flexor carpi ulnaris",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "Abductor digiti quinti",
+     "where": "volar surface",
+     "page": 225
+    }
+   ],
+   "measures": [
+    {
+     "what": "size and shape",
+     "value": "small, spheroidal, single articular facet",
+     "page": 225,
+     "words": "may be known by its small size, and by its presenting a single articular facet"
+    },
+    {
+     "what": "position",
+     "value": "on a plane anterior to the other carpal bones",
+     "page": 225,
+     "words": "It is situated on a plane anterior to the other carpal bones and is spheroidal in form"
+    },
+    {
+     "what": "facet",
+     "value": "approaches the superior, not the inferior border",
+     "page": 225,
+     "words": "this facet approaches the superior, but not the inferior border of the bone"
+    },
+    {
+     "what": "ossification age",
+     "value": "about the twelfth year",
+     "page": 231,
+     "words": "in the lesser multangular, during the eighth year; and in the pisiform, about the twelfth year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "trapezium",
+   "gray_name": "The Greater Multangular Bone (os multangulum majus; trapezium)",
+   "pages": [
+    225,
+    225
+   ],
+   "figures": [
+    {
+     "fig": 225,
+     "page": 225,
+     "caption": "The left greater multangular bone",
+     "view": "other",
+     "shows": [
+      "trapezium"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "groove",
+     "kind": "curve",
+     "on": "volar surface",
+     "page": 225,
+     "words": "The greater multangular bone may be distinguished by a deep groove on its volar surface"
+    },
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The superior surface is directed upward and medialward; medially it is smooth, and articulates with the navicular"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The inferior surface is oval, concave from side to side, convex from before backward"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The dorsal surface is rough. The volar surface is narrow and rough"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The volar surface is narrow and rough. At its upper part is a deep groove"
+    },
+    {
+     "name": "oblique ridge",
+     "kind": "curve",
+     "on": "volar surface",
+     "page": 225,
+     "words": "and is bounded laterally by an oblique ridge"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The lateral surface is broad and rough, for the attachment of ligaments"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "greater multangular",
+     "page": 225,
+     "words": "The medial surface presents two facets; the upper, large and concave, articulates with the lesser multangular"
+    },
+    {
+     "name": "facet for the second metacarpal",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 225,
+     "words": "the lower, small and oval, with the base of the second metacarpal"
+    },
+    {
+     "name": "facet for the lesser multangular",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 225,
+     "words": "the upper, large and concave, articulates with the lesser multangular; the lower, small and oval"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "scaphoid",
+     "page": 225,
+     "words": "the navicular proximally, the first metacarpal distally, and the lesser multangular and second metacarpal medially"
+    },
+    {
+     "with": "mc1",
+     "page": 225,
+     "words": "so as to form a saddle-shaped surface for articulation with the base"
+    },
+    {
+     "with": "trapezoid",
+     "page": 225,
+     "words": "the upper, large and concave, articulates with the lesser multangular"
+    },
+    {
+     "with": "mc2",
+     "page": 225,
+     "words": "the lower, small and oval, with the base of the second metacarpal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Flexor carpi radialis (tendon)",
+     "where": "groove of volar surface",
+     "page": 225
+    },
+    {
+     "what": "Opponens pollicis",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "Abductor pollicis brevis",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "Flexor pollicis brevis",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "transverse carpal ligament",
+     "where": "volar surface",
+     "page": 225
+    },
+    {
+     "what": "ligaments",
+     "where": "lateral surface",
+     "page": 225
+    }
+   ],
+   "measures": [
+    {
+     "what": "position",
+     "value": "radial side of the carpus, between navicular and first metacarpal",
+     "page": 225,
+     "words": "It is situated at the radial side of the carpus, between the navicular and the first metacarpal bone"
+    },
+    {
+     "what": "ossification age",
+     "value": "fifth year, after the lunate",
+     "page": 231,
+     "words": "in the lunate and greater multangular, during the fifth year, the former preceding the latter"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "trapezoid",
+   "gray_name": "The Lesser Multangular Bone (os multangulum minus; trapezoid bone)",
+   "pages": [
+    225,
+    226
+   ],
+   "figures": [
+    {
+     "fig": 226,
+     "page": 226,
+     "caption": "The left lesser multangular bone",
+     "view": "other",
+     "shows": [
+      "trapezoid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "smooth, and slightly concave, articulates with the navicular"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "The inferior surface articulates with the proximal end of the second metacarpal bone"
+    },
+    {
+     "name": "ridge of the inferior surface",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 226,
+     "words": "subdivided by an elevated ridge into two unequal facets"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "the former being the larger of the two"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "the former being the larger of the two"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "The lateral surface, convex and smooth, articulates with the greater multangular"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "lesser multangular",
+     "page": 226,
+     "words": "The medial surface is concave and smooth in front, for articulation with the capitate"
+    },
+    {
+     "name": "rough area behind the medial surface",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 226,
+     "words": "rough behind, for the attachment of an interosseous ligament"
+    },
+    {
+     "name": "two unequal facets of the inferior surface",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 226,
+     "words": "subdivided by an elevated ridge into two unequal facets"
+    },
+    {
+     "name": "sharp edges between the articular facets",
+     "kind": "curve",
+     "on": "lesser multangular",
+     "page": 225,
+     "words": "by having four articular facets touching each other, and separated by sharp edges"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "scaphoid",
+     "page": 226,
+     "words": "smooth, and slightly concave, articulates with the navicular"
+    },
+    {
+     "with": "mc2",
+     "page": 226,
+     "words": "The inferior surface articulates with the proximal end of the second metacarpal bone"
+    },
+    {
+     "with": "trapezium",
+     "page": 226,
+     "words": "The lateral surface, convex and smooth, articulates with the greater multangular"
+    },
+    {
+     "with": "capitate",
+     "page": 226,
+     "words": "concave and smooth in front, for articulation with the capitate"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ligaments",
+     "where": "dorsal and volar surfaces",
+     "page": 226
+    },
+    {
+     "what": "interosseous ligament",
+     "where": "medial surface, behind",
+     "page": 226
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "smallest bone in the distal row",
+     "page": 225,
+     "words": "The lesser multangular is the smallest bone in the distal row"
+    },
+    {
+     "what": "form",
+     "value": "wedge-shaped, four articular facets",
+     "page": 225,
+     "words": "may be known by its wedge-shaped form, the broad end of the wedge constituting the dorsal, the narrow end the volar surface"
+    },
+    {
+     "what": "ossification age",
+     "value": "eighth year",
+     "page": 231,
+     "words": "in the lesser multangular, during the eighth year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "capitate",
+   "gray_name": "The Capitate Bone (os capitatum; os magnum)",
+   "pages": [
+    226,
+    227
+   ],
+   "figures": [
+    {
+     "fig": 227,
+     "page": 226,
+     "caption": "The left capitate bone.",
+     "view": "anterior",
+     "shows": [
+      "capitate"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "a rounded portion or head, which is received into the concavity formed by"
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "a constricted portion or neck; and below this, the body"
+    },
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "a constricted portion or neck; and below this, the body"
+    },
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The superior surface is round, smooth, and articulates with the lunate"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The inferior surface is divided by two ridges into three facets, for articulation with the second, third, and fourth metacarpal bones"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The dorsal surface is broad and rough"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The volar surface is narrow, rounded, and rough, for the attachment of ligaments"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The lateral surface articulates with the lesser multangular by a small facet at its anterior inferior angle"
+    },
+    {
+     "name": "rough depression",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 226,
+     "words": "behind which is a rough depression for the attachment of an interosseous ligament"
+    },
+    {
+     "name": "deep rough groove",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 226,
+     "words": "Above this is a deep, rough groove, forming part of the neck, and serving for the attachment of ligaments"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "capitate bone",
+     "page": 226,
+     "words": "The medial surface articulates with the hamate by a smooth, concave, oblong facet"
+    },
+    {
+     "name": "ridges of the inferior surface",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 226,
+     "words": "The inferior surface is divided by two ridges into three facets"
+    },
+    {
+     "name": "facet for the lesser multangular",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 226,
+     "words": "articulates with the lesser multangular by a small facet at its anterior inferior angle"
+    },
+    {
+     "name": "facets for the navicular and hamate",
+     "kind": "region",
+     "on": "lateral and medial surfaces",
+     "page": 226,
+     "words": "it is bounded superiorly by a smooth, convex surface, for articulation with the navicular"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "scaphoid",
+     "page": 227,
+     "words": "the navicular and lunate proximally, the second, third, and fourth metacarpals distally"
+    },
+    {
+     "with": "lunate",
+     "page": 226,
+     "words": "The superior surface is round, smooth, and articulates with the lunate"
+    },
+    {
+     "with": "mc3",
+     "page": 226,
+     "words": "that for the third being the largest"
+    },
+    {
+     "with": "trapezoid",
+     "page": 226,
+     "words": "The lateral surface articulates with the lesser multangular by a small facet"
+    },
+    {
+     "with": "hamate",
+     "page": 227,
+     "words": "surface articulates with the hamate by a smooth, concave, oblong facet, which occupies its posterior and superior parts"
+    },
+    {
+     "with": "mc2",
+     "page": 227,
+     "words": "the second, third, and fourth metacarpals distally, the lesser multangular on the radial side"
+    },
+    {
+     "with": "mc4",
+     "page": 227,
+     "words": "the second, third, and fourth metacarpals distally, the lesser multangular on the radial side"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Adductor pollicis obliquus (part)",
+     "where": "volar surface",
+     "page": 226
+    },
+    {
+     "what": "ligaments",
+     "where": "volar surface, and groove of the neck",
+     "page": 226
+    },
+    {
+     "what": "interosseous ligament",
+     "where": "lateral surface depression; medial surface in front",
+     "page": 226
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "largest of the carpal bones, center of the wrist",
+     "page": 226,
+     "words": "The capitate bone is the largest of the carpal bones, and occupies the center of the wrist"
+    },
+    {
+     "what": "facets",
+     "value": "that for the third metacarpal is the largest",
+     "page": 226,
+     "words": "that for the third being the largest"
+    },
+    {
+     "what": "ossification age",
+     "value": "first year, before the hamate",
+     "page": 231,
+     "words": "the first year, the former preceding the latter"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "hamate",
+   "gray_name": "The Hamate Bone (os hamatum; unciform bone)",
+   "pages": [
+    227,
+    227
+   ],
+   "figures": [
+    {
+     "fig": 228,
+     "page": 226,
+     "caption": "The left hamate bone.",
+     "view": "anterior",
+     "shows": [
+      "hamate"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "hamulus",
+     "kind": "point",
+     "on": "volar surface",
+     "page": 227,
+     "words": "a curved, hook-like process, the hamulus, directed forward and lateralward"
+    },
+    {
+     "name": "superior surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The superior surface, the apex of the wedge, is narrow, convex, smooth, and articulates with the lunate"
+    },
+    {
+     "name": "inferior surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The inferior surface articulates with the fourth and fifth metacarpal bones, by concave facets which are separated by a ridge"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The dorsal surface is triangular and rough for ligamentous attachment"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The volar surface presents, at its lower and ulnar side, a curved, hook-like process"
+    },
+    {
+     "name": "groove on the lateral side of the hamulus",
+     "kind": "curve",
+     "on": "hamulus",
+     "page": 227,
+     "words": "its lateral side is grooved for the passage of the Flexor tendons into the palm of the hand"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The medial surface articulates with the triangular bone by an oblong facet"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "hamate bone",
+     "page": 227,
+     "words": "The lateral surface articulates with the capitate by its upper and posterior part"
+    },
+    {
+     "name": "ridge of the inferior surface",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 227,
+     "words": "concave facets which are separated by a ridge"
+    },
+    {
+     "name": "oblong facet for the triangular",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 227,
+     "words": "The medial surface articulates with the triangular bone by an oblong facet, cut obliquely from above"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "lunate",
+     "page": 227,
+     "words": "The hamate articulates with five bones: the lunate proximally, the fourth and fifth metacarpals distally"
+    },
+    {
+     "with": "mc4",
+     "page": 227,
+     "words": "The inferior surface articulates with the fourth and fifth metacarpal bones"
+    },
+    {
+     "with": "mc5",
+     "page": 227,
+     "words": "by concave facets which are separated by a ridge"
+    },
+    {
+     "with": "triquetral",
+     "page": 227,
+     "words": "The medial surface articulates with the triangular bone by an oblong facet"
+    },
+    {
+     "with": "capitate",
+     "page": 227,
+     "words": "The lateral surface articulates with the capitate by its upper and posterior part"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "transverse carpal ligament",
+     "where": "apex of hamulus",
+     "page": 227
+    },
+    {
+     "what": "Flexor carpi ulnaris",
+     "where": "apex of hamulus",
+     "page": 227
+    },
+    {
+     "what": "Flexor brevis digiti quinti",
+     "where": "medial surface of hamulus",
+     "page": 227
+    },
+    {
+     "what": "Opponens digiti quinti",
+     "where": "medial surface of hamulus",
+     "page": 227
+    },
+    {
+     "what": "ligaments",
+     "where": "dorsal surface, and rough part of lateral surface",
+     "page": 227
+    }
+   ],
+   "measures": [
+    {
+     "what": "form",
+     "value": "wedge-shaped with a hook-like process",
+     "page": 227,
+     "words": "may be readily distinguished by its wedge-shaped form, and the hook-like process which projects from its volar surface"
+    },
+    {
+     "what": "position",
+     "value": "medial and lower angle of the carpus, base downward",
+     "page": 227,
+     "words": "It is situated at the medial and lower angle of the carpus, with its base downward"
+    },
+    {
+     "what": "ossification age",
+     "value": "first year, after the capitate",
+     "page": 231,
+     "words": "the first year, the former preceding the latter"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "metacarpal_common",
+   "applies_to": [
+    "mc1",
+    "mc2",
+    "mc3",
+    "mc4",
+    "mc5"
+   ],
+   "gray_name": "The Metacarpus; Common Characteristics of the Metacarpal Bones (ossa metacarpalia I-V)",
+   "pages": [
+    227,
+    229
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "mc1",
+      "mc2",
+      "mc3",
+      "mc4",
+      "mc5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "metacarpus",
+     "latin": "ossa metacarpalia I-V",
+     "kind": "region",
+     "on": "hand",
+     "page": 227,
+     "words": "The metacarpus consists of five cylindrical bones which are numbered from the lateral side"
+    },
+    {
+     "name": "body",
+     "latin": "corpus",
+     "kind": "region",
+     "on": "metacarpal bone",
+     "page": 227,
+     "words": "The Body (corpus; shaft). — The body is prismoid in form, and curved"
+    },
+    {
+     "name": "medial and lateral surfaces",
+     "kind": "region",
+     "on": "body",
+     "page": 227,
+     "words": "The medial and lateral surfaces are concave, for the attachment of the Interossei"
+    },
+    {
+     "name": "anterior ridge",
+     "kind": "curve",
+     "on": "body",
+     "page": 227,
+     "words": "separated from one another by a prominent anterior ridge"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 227,
+     "words": "The dorsal surface presents in its distal two-thirds a smooth, triangular, flattened area"
+    },
+    {
+     "name": "dorsal ridge",
+     "kind": "curve",
+     "on": "dorsal surface (second to fifth metacarpals only; the first lacks it)",
+     "page": 227,
+     "words": "converge and meet some distance above the center of the bone and form a ridge which runs along the rest of the dorsal surface"
+    },
+    {
+     "name": "tubercles on the digital extremity",
+     "kind": "point",
+     "on": "head",
+     "page": 227,
+     "words": "commence in small tubercles situated on either side of the digital extremity"
+    },
+    {
+     "name": "base",
+     "latin": "basis",
+     "kind": "region",
+     "on": "metacarpal bone",
+     "page": 227,
+     "words": "The Base or Carpal Extremity (basis) is of a cuboidal form, and broader behind than in front"
+    },
+    {
+     "name": "head",
+     "latin": "capitulum",
+     "kind": "region",
+     "on": "metacarpal bone",
+     "page": 227,
+     "words": "The Head or Digital Extremity (capitulum) presents an oblong surface markedly convex from before backward"
+    },
+    {
+     "name": "tubercle on either side of the head",
+     "kind": "point",
+     "on": "head",
+     "page": 228,
+     "words": "On either side of the head is a tubercle for the attachment of the collateral ligament"
+    },
+    {
+     "name": "dorsal surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 228,
+     "words": "The dorsal surface, broad and flat, supports the Extensor tendons"
+    },
+    {
+     "name": "volar surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 228,
+     "words": "the volar surface is grooved in the middle line for the passage of the Flexor tendons"
+    },
+    {
+     "name": "articular eminence",
+     "kind": "point",
+     "on": "volar surface of the head",
+     "page": 228,
+     "words": "marked on either side by an articular eminence continuous with the terminal articular surface"
+    },
+    {
+     "name": "bounding lines of the dorsal area",
+     "kind": "curve",
+     "on": "dorsal surface (second to fifth metacarpals only; the first lacks it)",
+     "page": 227,
+     "words": "This surface is bounded by two lines, which commence in small tubercles situated on either side of the digital extremity"
+    },
+    {
+     "name": "sloping surfaces of the dorsal ridge",
+     "kind": "region",
+     "on": "dorsal ridge (second to fifth metacarpals only; the first lacks it)",
+     "page": 227,
+     "words": "This ridge separates two sloping surfaces for the attachment of the Interossei dorsales"
+    },
+    {
+     "name": "groove in the middle line of the volar surface of the head",
+     "kind": "curve",
+     "on": "volar surface of the head",
+     "page": 228,
+     "words": "the volar surface is grooved in the middle line for the passage of the Flexor tendons"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "carpus",
+     "page": 227,
+     "words": "it articulates with the carpus, and with the adjoining metacarpal bones"
+    },
+    {
+     "with": "metacarpals",
+     "page": 229,
+     "words": "Besides their phalangeal articulations, the metacarpal bones articulate as follows"
+    },
+    {
+     "with": "hand_pp1",
+     "page": 227,
+     "words": "it articulates with the proximal phalanx"
+    },
+    {
+     "with": "hand_pp2",
+     "page": 227,
+     "words": "it articulates with the proximal phalanx"
+    },
+    {
+     "with": "hand_pp3",
+     "page": 227,
+     "words": "it articulates with the proximal phalanx"
+    },
+    {
+     "with": "hand_pp4",
+     "page": 227,
+     "words": "it articulates with the proximal phalanx"
+    },
+    {
+     "with": "hand_pp5",
+     "page": 227,
+     "words": "it articulates with the proximal phalanx"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Interossei",
+     "where": "medial and lateral surfaces of the body",
+     "page": 227
+    },
+    {
+     "what": "Interossei dorsales",
+     "where": "sloping surfaces either side of the dorsal ridge",
+     "page": 227
+    },
+    {
+     "what": "collateral ligaments of the metacarpophalangeal joints",
+     "where": "tubercles on the digital extremity",
+     "page": 227
+    },
+    {
+     "what": "ligaments",
+     "where": "dorsal and volar surfaces of the base",
+     "page": 227
+    }
+   ],
+   "measures": [
+    {
+     "what": "head diameters",
+     "value": "longer in the antero-posterior than in the transverse diameter",
+     "page": 228,
+     "words": "ward, on the volar than on the dorsal aspect, and is longer in the antero-posterior than in the transverse diameter"
+    },
+    {
+     "what": "shape of the body",
+     "value": "convex behind, concave in front",
+     "page": 227,
+     "words": "so as to be convex in the longitudinal direction behind, concave in front"
+    },
+    {
+     "what": "metacarpal ossification centers",
+     "value": "two centers: body and distal extremity (head) of the second to fifth; they unite with the bodies about the twentieth year",
+     "page": 231,
+     "words": "The metacarpal bones are each ossified from two centers: one for the body and one for the distal extremity"
+    },
+    {
+     "what": "metacarpal ossification timing",
+     "value": "begins in the middle of the body about the eighth or ninth week of fetal life; second and third first, first last",
+     "page": 231,
+     "words": "commences in the middle of the body about the eighth or ninth week of fetal life, the centers for the second and third"
+    },
+    {
+     "what": "first metacarpal lacks the dorsal ridge and facets on its sides",
+     "value": "mc1 body flat and broad dorsally, without the ridge of the other metacarpals; base has no facets on its sides",
+     "page": 228,
+     "words": "does not present the ridge which is found on the other metacarpal bones"
+    },
+    {
+     "what": "distal extremities of the finger metacarpals and base of the first begin to ossify about the third year",
+     "value": "begin to ossify about the third year",
+     "page": 231,
+     "words": "about the third year the distal extremities of the metacarpals of the fingers, and the base of the metacarpal of the thumb, begin to ossify"
+    },
+    {
+     "what": "head breadth and extent on the volar side",
+     "value": "broader, and extends farther upward on the volar than on the dorsal aspect",
+     "page": 228,
+     "words": "on the volar than on the dorsal aspect, and is longer in the antero-posterior than in the transverse diameter"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mc1",
+   "gray_name": "The First Metacarpal Bone (os metacarpale I; metacarpal bone of the thumb)",
+   "pages": [
+    228,
+    228
+   ],
+   "figures": [
+    {
+     "fig": 229,
+     "page": 228,
+     "caption": "The first metacarpal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mc1"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "first metacarpal",
+     "page": 228,
+     "words": "The body is flattened and broad on its dorsal surface, and does not present the ridge"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "first metacarpal",
+     "page": 228,
+     "words": "its volar surface is concave from above downward"
+    },
+    {
+     "name": "radial border",
+     "kind": "curve",
+     "on": "body",
+     "page": 228,
+     "words": "On its radial border is inserted the Opponens pollicis"
+    },
+    {
+     "name": "ulnar border",
+     "kind": "curve",
+     "on": "body",
+     "page": 228,
+     "words": "its ulnar border gives origin to the lateral head of the first Interosseus dorsalis"
+    },
+    {
+     "name": "base",
+     "kind": "region",
+     "on": "first metacarpal",
+     "page": 228,
+     "words": "The base presents a concavo-convex surface, for articulation with the greater multangular"
+    },
+    {
+     "name": "tubercle on the radial side of the base",
+     "kind": "point",
+     "on": "base",
+     "page": 228,
+     "words": "on its radial side is a tubercle for the insertion of the Abductor pollicis longus"
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "first metacarpal",
+     "page": 228,
+     "words": "The head is less convex than those of the other metacarpal bones"
+    },
+    {
+     "name": "articular eminences",
+     "kind": "point",
+     "on": "volar surface of the head",
+     "page": 228,
+     "words": "which the lateral is the larger, for the two sesamoid bones in the tendons of the Flexor pollicis brevis"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "trapezium",
+     "page": 228,
+     "words": "The base presents a concavo-convex surface, for articulation with the greater multangular"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Opponens pollicis",
+     "where": "radial border",
+     "page": 228
+    },
+    {
+     "what": "first Interosseus dorsalis (lateral head)",
+     "where": "ulnar border",
+     "page": 228
+    },
+    {
+     "what": "Abductor pollicis longus",
+     "where": "tubercle on radial side of base",
+     "page": 228
+    },
+    {
+     "what": "Flexor pollicis brevis (sesamoid bones in its tendons)",
+     "where": "articular eminences of the head",
+     "page": 228
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "shorter and stouter than the others",
+     "page": 228,
+     "words": "is shorter and stouter than the others, diverges to a greater degree from the carpus"
+    },
+    {
+     "what": "head breadth",
+     "value": "broader from side to side than from before backward",
+     "page": 228,
+     "words": "is broader from side to side than from before backward"
+    },
+    {
+     "what": "first metacarpal ossification",
+     "value": "one center for the body and one for the base, as in a phalanx",
+     "page": 231,
+     "words": "one for the body and one for the base of the first metacarpal bone. The first metacarpal bone is therefore ossified"
+    },
+    {
+     "what": "head convexity of the first metacarpal",
+     "value": "less convex than those of the other metacarpal bones",
+     "page": 228,
+     "words": "The head is less convex than those of the other metacarpal bones"
+    },
+    {
+     "what": "divergence of the first metacarpal",
+     "value": "diverges to a greater degree from the carpus than the others",
+     "page": 228,
+     "words": "diverges to a greater degree from the carpus"
+    },
+    {
+     "what": "ossification from three centers, distal epiphysis (footnote)",
+     "value": "separate nucleus for the distal end, a distinct epiphysis visible at seven or eight years",
+     "page": 231,
+     "words": "there is a separate nucleus for the distal end, forming a distinct epiphysis visible at the age of seven or eight years"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mc2",
+   "gray_name": "The Second Metacarpal Bone (os metacarpale II; metacarpal bone of the index finger)",
+   "pages": [
+    228,
+    228
+   ],
+   "figures": [
+    {
+     "fig": 230,
+     "page": 229,
+     "caption": "The second metacarpal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mc2"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "base ridge",
+     "kind": "curve",
+     "on": "base",
+     "page": 228,
+     "words": "Its base is prolonged upward and medialward, forming a prominent ridge"
+    },
+    {
+     "name": "intermediate facet",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "the intermediate is the largest and is concave from side to side, convex from before backward for articulation with the lesser multangular"
+    },
+    {
+     "name": "lateral facet",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "the lateral is small, flat and oval for articulation with the greater multangular"
+    },
+    {
+     "name": "medial facet",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "the medial, on the summit of the ridge, is long and narrow for articulation with the capitate"
+    },
+    {
+     "name": "facet on the ulnar side",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "The facet on the ulnar side articulates with the third metacarpal"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "trapezoid",
+     "page": 228,
+     "words": "for articulation with the lesser multangular"
+    },
+    {
+     "with": "trapezium",
+     "page": 228,
+     "words": "for articulation with the greater multangular"
+    },
+    {
+     "with": "capitate",
+     "page": 228,
+     "words": "is long and narrow for articulation with the capitate"
+    },
+    {
+     "with": "mc3",
+     "page": 228,
+     "words": "The facet on the ulnar side articulates with the third metacarpal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Extensor carpi radialis longus",
+     "where": "dorsal surface of base",
+     "page": 228
+    },
+    {
+     "what": "Flexor carpi radialis",
+     "where": "volar surface of base",
+     "page": 228
+    }
+   ],
+   "measures": [
+    {
+     "what": "length",
+     "value": "longest of the four remaining bones, with the largest base",
+     "page": 228,
+     "words": "is the longest, and its base the largest, of the four remaining bones"
+    },
+    {
+     "what": "facets",
+     "value": "four: three on the upper surface and one on the ulnar side",
+     "page": 228,
+     "words": "It presents four articular facets: three on the upper surface and one on the ulnar side"
+    },
+    {
+     "what": "proximal epiphysis (footnote)",
+     "value": "traces of a proximal epiphysis",
+     "page": 231,
+     "words": "traces of a proximal epiphysis in the second metacarpal bone"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mc3",
+   "gray_name": "The Third Metacarpal Bone (os metacarpale III; metacarpal bone of the middle finger)",
+   "pages": [
+    228,
+    228
+   ],
+   "figures": [
+    {
+     "fig": 231,
+     "page": 229,
+     "caption": "The third metacarpal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mc3"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "styloid process",
+     "kind": "point",
+     "on": "base",
+     "page": 228,
+     "words": "a pyramidal eminence, the styloid process, which extends upward behind the capitate"
+    },
+    {
+     "name": "rough surface distal to the styloid process",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "immediately distal to this is a rough surface for the attachment of the Extensor carpi radialis brevis"
+    },
+    {
+     "name": "carpal articular facet",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "The carpal articular facet is concave behind, flat in front, and articulates with the capitate"
+    },
+    {
+     "name": "facet on the radial side",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "On the radial side is a smooth, concave facet for articulation with the second metacarpal"
+    },
+    {
+     "name": "facets on the ulnar side",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "on the ulnar side two small oval facets for the fourth metacarpal"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "capitate",
+     "page": 228,
+     "words": "is concave behind, flat in front, and articulates with the capitate"
+    },
+    {
+     "with": "mc2",
+     "page": 228,
+     "words": "a smooth, concave facet for articulation with the second metacarpal"
+    },
+    {
+     "with": "mc4",
+     "page": 228,
+     "words": "on the ulnar side two small oval facets for the fourth metacarpal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Extensor carpi radialis brevis",
+     "where": "rough surface distal to the styloid process",
+     "page": 228
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "a little smaller than the second",
+     "page": 228,
+     "words": "is a little smaller than the second"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mc4",
+   "gray_name": "The Fourth Metacarpal Bone (os metacarpale IV; metacarpal bone of the ring finger)",
+   "pages": [
+    228,
+    228
+   ],
+   "figures": [
+    {
+     "fig": 232,
+     "page": 229,
+     "caption": "The fourth metacarpal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mc4"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "superior surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "its superior surface presents two facets, a large one medially for articulation with the hamate"
+    },
+    {
+     "name": "facets on the radial side",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "On the radial side are two oval facets, for articulation with the third metacarpal"
+    },
+    {
+     "name": "facet on the ulnar side",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "on the ulnar side a single concave facet, for the fifth metacarpal"
+    },
+    {
+     "name": "large facet on the superior surface of the base for the hamate, and small facet for the capitate",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "its superior surface presents two facets, a large one medially for articulation with the hamate, and a small one laterally for the capitate"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "hamate",
+     "page": 228,
+     "words": "a large one medially for articulation with the hamate"
+    },
+    {
+     "with": "capitate",
+     "page": 228,
+     "words": "and a small one laterally for the capitate"
+    },
+    {
+     "with": "mc3",
+     "page": 228,
+     "words": "two oval facets, for articulation with the third metacarpal"
+    },
+    {
+     "with": "mc5",
+     "page": 228,
+     "words": "a single concave facet, for the fifth metacarpal"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "size",
+     "value": "shorter and smaller than the third",
+     "page": 228,
+     "words": "is shorter and smaller than the third. The base is small and quadrilateral"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mc5",
+   "gray_name": "The Fifth Metacarpal Bone (os metacarpale V; metacarpal bone of the little finger)",
+   "pages": [
+    228,
+    229
+   ],
+   "figures": [
+    {
+     "fig": 233,
+     "page": 229,
+     "caption": "The fifth metacarpal. (Left.)",
+     "view": "other",
+     "shows": [
+      "mc5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "facet on the superior surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "presents on its base one facet on its superior surface, which is concavo-"
+    },
+    {
+     "name": "facet on the radial side",
+     "kind": "region",
+     "on": "base",
+     "page": 229,
+     "words": "and one on its radial side, which articuhates with the fourth metacarpal"
+    },
+    {
+     "name": "tubercle on the ulnar side",
+     "kind": "point",
+     "on": "base",
+     "page": 229,
+     "words": "On its ulnar side is a prominent tubercle for the insertion of the tendon of the Extensor carpi ulnaris"
+    },
+    {
+     "name": "oblique ridge of the dorsal surface",
+     "kind": "curve",
+     "on": "body",
+     "page": 229,
+     "words": "is divided by an oblique ridge, which extends from near the ulnar side of the base to the radial side of the head"
+    },
+    {
+     "name": "lateral part of the dorsal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 229,
+     "words": "The lateral part of this surface serves for the attachment of the fourth Interosseus dorsalis"
+    },
+    {
+     "name": "medial part of the dorsal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 229,
+     "words": "the medial part is smooth, triangular, and covered by the Extensor tendons of the little finger"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "hamate",
+     "page": 229,
+     "words": "convex and articulates with the hamate"
+    },
+    {
+     "with": "mc4",
+     "page": 229,
+     "words": "which articuhates with the fourth metacarpal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Extensor carpi ulnaris",
+     "where": "tubercle on ulnar side of base",
+     "page": 229
+    },
+    {
+     "what": "fourth Interosseus dorsalis",
+     "where": "lateral part of the dorsal surface",
+     "page": 229
+    }
+   ],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "phalanges_of_the_hand",
+   "applies_to": [
+    "hand_pp1",
+    "hand_pp2",
+    "hand_pp3",
+    "hand_pp4",
+    "hand_pp5",
+    "hand_mp2",
+    "hand_mp3",
+    "hand_mp4",
+    "hand_mp5",
+    "hand_dp1",
+    "hand_dp2",
+    "hand_dp3",
+    "hand_dp4",
+    "hand_dp5"
+   ],
+   "gray_name": "The Phalanges of the Hand (Phalanges Digitorum Manus)",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5",
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5",
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "kind": "region",
+     "on": "phalanx",
+     "page": 230,
+     "words": "Each consists of a body and two extremities. The body tapers from above downward"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 230,
+     "words": "The body tapers from above downward, is convex posteriorly"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 230,
+     "words": "concave in front from above downward, flat from side to side"
+    },
+    {
+     "name": "lateral ridges of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 230,
+     "words": "its sides are marked by rough ridges which give attachment to the fibrous sheaths of the Flexor tendons"
+    },
+    {
+     "name": "proximal extremity",
+     "kind": "region",
+     "on": "phalanx",
+     "page": 230,
+     "words": "The proximal extremities of the bones of the first row present oval, concave articular surfaces"
+    },
+    {
+     "name": "distal extremity",
+     "kind": "region",
+     "on": "phalanx",
+     "page": 230,
+     "words": "The distal extremities are smaller than the proximal, and each ends in two condyles separated by a shallow groove"
+    },
+    {
+     "name": "condyles",
+     "kind": "region",
+     "on": "distal extremity",
+     "page": 230,
+     "words": "each ends in two condyles separated by a shallow groove"
+    },
+    {
+     "name": "groove between the condyles",
+     "kind": "curve",
+     "on": "distal extremity",
+     "page": 230,
+     "words": "two condyles separated by a shallow groove"
+    },
+    {
+     "name": "articular surface of the distal extremity",
+     "kind": "region",
+     "on": "distal extremity",
+     "page": 230,
+     "words": "the articular surface extends farther on the volar than on the dorsal surface"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "metacarpals",
+     "page": 230,
+     "words": "In the four fingers the phalanges of the first row articulate with those of the second row and with the metacarpals"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "fibrous sheaths of the Flexor tendons",
+     "where": "rough ridges on the sides of the body",
+     "page": 230
+    }
+   ],
+   "measures": [
+    {
+     "what": "number",
+     "value": "fourteen: three for each finger, two for the thumb",
+     "page": 230,
+     "words": "The phalanges are fourteen in number, three for each finger, and two for the thumb"
+    },
+    {
+     "what": "articular surface extent",
+     "value": "farther on the volar than on the dorsal surface, best marked in the first row",
+     "page": 230,
+     "words": "the articular surface extends farther on the volar than on the dorsal surface, a condition best marked in the bones of the first row"
+    },
+    {
+     "what": "phalanx ossification",
+     "value": "two centers, body and proximal extremity; proximal center appears third to fourth year in first row, a year later in second and third; union eighteenth to twentieth year",
+     "page": 231,
+     "words": "The phalanges are each ossified from two centers: one for the body, and one for the proximal extremity"
+    },
+    {
+     "what": "phalanx ossification begins in the body about the eighth week of fetal life",
+     "value": "about the eighth week of fetal life",
+     "page": 231,
+     "words": "Ossification begins in the body, about the eighth week of fetal life"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "phalanges_first_row",
+   "applies_to": [
+    "hand_pp1",
+    "hand_pp2",
+    "hand_pp3",
+    "hand_pp4",
+    "hand_pp5"
+   ],
+   "gray_name": "The phalanges of the first row",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_pp1",
+      "hand_pp2",
+      "hand_pp3",
+      "hand_pp4",
+      "hand_pp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "oval concave articular surface of the proximal extremity",
+     "kind": "region",
+     "on": "proximal extremity",
+     "page": 230,
+     "words": "present oval, concave articular surfaces, broader from side to side than from before backward"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "metacarpals",
+     "page": 230,
+     "words": "the phalanges of the first row articulate with those of the second row and with the metacarpals"
+    },
+    {
+     "with": "phalanges_second_row",
+     "page": 230,
+     "words": "In the four fingers the phalanges of the first row articulate with those of the second row"
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "phalanges_second_row",
+   "applies_to": [
+    "hand_mp2",
+    "hand_mp3",
+    "hand_mp4",
+    "hand_mp5"
+   ],
+   "gray_name": "The phalanges of the second row",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_mp2",
+      "hand_mp3",
+      "hand_mp4",
+      "hand_mp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "double concavity of the proximal extremity",
+     "kind": "region",
+     "on": "proximal extremity",
+     "page": 230,
+     "words": "The proximal extremity of each of the bones of the second and third rows presents a double concavity separated by a median ridge"
+    },
+    {
+     "name": "median ridge",
+     "kind": "curve",
+     "on": "proximal extremity",
+     "page": 230,
+     "words": "presents a double concavity separated by a median ridge"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "first and third rows",
+     "page": 230,
+     "words": "the phalanges of the second row with those of the first and third rows"
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "phalanges_third_row",
+   "applies_to": [
+    "hand_dp1",
+    "hand_dp2",
+    "hand_dp3",
+    "hand_dp4",
+    "hand_dp5"
+   ],
+   "gray_name": "The ungual phalanges",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_dp1",
+      "hand_dp2",
+      "hand_dp3",
+      "hand_dp4",
+      "hand_dp5"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "horseshoe-shaped roughened surface",
+     "kind": "region",
+     "on": "volar surface of the distal extremity",
+     "page": 230,
+     "words": "a roughened, elevated surface of a horseshoe form on the volar surface of the distal extremity of each"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "ungual phalanx",
+     "page": 230,
+     "words": "The ungual phalanges are convex on their dorsal and flat on their volar surfaces"
+    },
+    {
+     "name": "volar surface",
+     "kind": "region",
+     "on": "ungual phalanx",
+     "page": 230,
+     "words": "The ungual phalanges are convex on their dorsal and flat on their volar surfaces"
+    },
+    {
+     "name": "proximal extremity (double concavity)",
+     "kind": "region",
+     "on": "ungual phalanx",
+     "page": 230,
+     "words": "The proximal extremity of each of the bones of the second and third rows presents a double concavity separated by a median ridge"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "phalanges_second_row",
+     "page": 230,
+     "words": "and the ungual phalanges with those of the second row"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "form",
+     "value": "convex on dorsal, flat on volar surface; small size",
+     "page": 230,
+     "words": "The ungual phalanges are convex on their dorsal and flat on their volar surfaces"
+    },
+    {
+     "what": "ossification",
+     "value": "first of all the bones of the hand to ossify",
+     "page": 231,
+     "words": "of all the bones of the hand, the ungual phalanges are the first to ossify"
+    },
+    {
+     "what": "ungual phalanx body centers appear at the distal extremity, not the middle of the body",
+     "value": "centers for the bodies appear at the distal extremities, instead of at the middle of the bodies",
+     "page": 231,
+     "words": "the centers for the bodies appear at the distal extremities of the phalanges, instead of at the middle of the bodies"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "hand_pp1",
+   "gray_name": "the first phalanx",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_pp1"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_pp1"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_pp1"
+     ]
+    }
+   ],
+   "parts": [],
+   "articulations": [
+    {
+     "with": "mc1",
+     "page": 230,
+     "words": "the first phalanx articulates by its proximal extremity with the metacarpal bone and by its distal with the ungual phalanx"
+    },
+    {
+     "with": "hand_dp1",
+     "page": 230,
+     "words": "the first phalanx articulates by its proximal extremity with the metacarpal bone and by its distal with the ungual phalanx"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number of phalanges of the thumb",
+     "value": "two",
+     "page": 230,
+     "words": "In the thumb, which has only two phalanges, the first phalanx articulates by its proximal extremity"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "hand_dp1",
+   "gray_name": "the ungual phalanx (of the thumb)",
+   "pages": [
+    230,
+    230
+   ],
+   "figures": [
+    {
+     "fig": 219,
+     "page": 222,
+     "caption": "Bones of the left hand. Volar surface.",
+     "view": "anterior",
+     "shows": [
+      "hand_dp1"
+     ]
+    },
+    {
+     "fig": 220,
+     "page": 223,
+     "caption": "Bones of the left hand. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "hand_dp1"
+     ]
+    },
+    {
+     "fig": 234,
+     "page": 230,
+     "caption": "Plan of ossification of the hand.",
+     "view": "other",
+     "shows": [
+      "hand_dp1"
+     ]
+    }
+   ],
+   "parts": [],
+   "articulations": [
+    {
+     "with": "hand_pp1",
+     "page": 230,
+     "words": "the first phalanx articulates by its proximal extremity with the metacarpal bone and by its distal with the ungual phalanx"
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  }
+ ]
+}

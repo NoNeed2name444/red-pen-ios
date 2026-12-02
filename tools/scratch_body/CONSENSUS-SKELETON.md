@@ -99,7 +99,7 @@ decides them alone.
 |---|---|---|
 | S, sources | Six more regional searches (hand; arm and forearm; spine; thorax; pelvis and leg; ossicles), each licence read twice | `dev/consensus/inventory/<region>/*.verify.json` |
 | G, Gray | For all 206 bones: Gray's name, pages, figures and every named part, each with a page and his words, checked against the scan by script | `skeleton/gray_<unit>.json` (ten units) |
-| C, core | T0 harness, T1 ledger (every region, not the foot alone), T2 frame and named details (tarsus, with a hook other groups plug into), T3 the B-spline, T5 fetch and probe | the `avg_*` files of `CONSENSUS.md` 13.1 |
+| C, core | T0 harness, T1 ledger (every region, not the foot alone), T2 frame and named details (tarsus, with a hook other groups plug into), T3 the B-spline, T5 fetch and probe. T2 and T5 are cut smaller (section 7) | the `avg_*` files of `CONSENSUS.md` 13.1 |
 | P, probe | T9: a GitHub machine fetches the whole-skeleton sources and reports, in numbers only, what each really holds | `dev/avg_skel_probe.py` and its result |
 | D, design | The method stretched to the whole skeleton: starts, frames, grid steps, the CT masks, level matching, assembly, jobs at scale | sections added to this file after review |
 
@@ -117,3 +117,24 @@ On 2 Dec every worker was stopped at once when the account's five-hour usage lim
 - A builder that finds files already in its scope, or a `PROGRESS.md`, was preceded by one that was cut off. It reads
   them first, keeps what is sound, finishes what is missing, and does not start over.
 - Searches and tables are run as many small steps, so a restart repeats only the step that was cut off.
+
+---
+
+## 7. Who does the work
+
+The owner, 2 Dec: every worker runs on the smallest model tier, none on a larger one: builders, checkers, searchers,
+transcribers, designers. The supervisor writes no bone code and is the only one who accepts, commits and pushes.
+
+A smaller model holds less at once, so:
+
+- **Tasks are cut smaller, one file each.** T2 is four tasks: T2a `avg_frame.py` (frames, the `register_group` hook,
+  `shape_id`), T2b `avg_encode.py` (A10ab), T2c `avg_features.py` (the named details of the talus and calcaneus and
+  their detectors), T2d `avg_role_template.py`. T5 is two: T5a `avg_fetch.py` (readers, safety, ranged reads), T5b
+  `avg_role_probe.py`. A task that fails two repairs is cut again, not retried a third time.
+- **The supervisor reads more itself**: every licence admission before a source may vote, every checker's verdict with
+  its evidence (a checker's "pass" is a claim, re-run where a command can show it), and the whole-skeleton design,
+  whose final sections it writes from the workers' notes and the probe's numbers.
+- **Nothing is accepted on a worker's word.** A file in the tree that `plan.md` does not tick is not accepted, whoever
+  wrote it and whatever its checker said.
+
+The design track's sections follow from section 8.

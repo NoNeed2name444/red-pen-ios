@@ -1,0 +1,2838 @@
+{
+ "unit": "arm",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "clavicle",
+   "gray_name": "The Clavicle (Clavicula; Collar Bone)",
+   "pages": [
+    200,
+    202
+   ],
+   "figures": [
+    {
+     "fig": 200,
+     "page": 201,
+     "caption": "Left clavicle.",
+     "view": "superior",
+     "shows": [
+      "clavicle"
+     ]
+    },
+    {
+     "fig": 201,
+     "page": 201,
+     "caption": "Left clavicle. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "clavicle"
+     ]
+    },
+    {
+     "fig": 204,
+     "page": 206,
+     "caption": "Posterior view of the thorax and shoulder girdle. (Morris.)",
+     "view": "posterior",
+     "shows": [
+      "clavicle",
+      "scapula"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "lateral third",
+     "kind": "region",
+     "on": "clavicle",
+     "page": 200,
+     "words": "Lateral Third. — The lateral third has two surfaces, an upper and a lower; and two borders, an anterior and a posterior."
+    },
+    {
+     "name": "upper surface",
+     "kind": "region",
+     "on": "lateral third",
+     "page": 200,
+     "words": "The upper surface is flat, rough, and marked by impressions for the attachments of the Deltoideus in front, and the Trapezius behind"
+    },
+    {
+     "name": "under surface",
+     "kind": "region",
+     "on": "lateral third",
+     "page": 200,
+     "words": "At its posterior border, near the point where the prismatic joins with the flattened portion, is a rough eminence"
+    },
+    {
+     "name": "coracoid tuberosity",
+     "latin": "conoid tubercle",
+     "kind": "region",
+     "on": "lateral third, under surface",
+     "page": 200,
+     "words": "is a rough eminence, the coracoid tuberosity (conoid tubercle); this, in the natural position of the bone, surmounts the coracoid process of the scapula"
+    },
+    {
+     "name": "oblique or trapezoid ridge",
+     "kind": "curve",
+     "on": "lateral third, under surface",
+     "page": 200,
+     "words": "an oblique ridge, the oblique or trapezoid ridge, runs forward and lateralward"
+    },
+    {
+     "name": "anterior border of the lateral third",
+     "kind": "curve",
+     "on": "lateral third",
+     "page": 201,
+     "words": "The anterior border is concave, thin, and rough, and gives attachment to the Deltoideus."
+    },
+    {
+     "name": "posterior border of the lateral third",
+     "kind": "curve",
+     "on": "lateral third",
+     "page": 201,
+     "words": "The posterior border is convex, rough, thicker than the anterior, and gives attachment to the Trapezius."
+    },
+    {
+     "name": "medial two-thirds",
+     "kind": "region",
+     "on": "clavicle",
+     "page": 201,
+     "words": "Medial Two-thirds.— The medial two-thirds constitute the prismatic portion of the bone"
+    },
+    {
+     "name": "anterior border",
+     "kind": "curve",
+     "on": "medial two-thirds",
+     "page": 201,
+     "words": "The anterior border is continuous with the anterior margin of the fiat portion."
+    },
+    {
+     "name": "elliptical surface for the Pectoralis major",
+     "kind": "region",
+     "on": "medial two-thirds, anterior border",
+     "page": 201,
+     "words": "its medial part forms the lower boundary of an elliptical surface for the attachment of the Pectoralis major"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "medial two-thirds",
+     "page": 201,
+     "words": "The superior border is continuous with the posterior margin of the flat portion, and separates the anterior from the posterior surface."
+    },
+    {
+     "name": "subclavian border",
+     "latin": "posterior border",
+     "kind": "curve",
+     "on": "medial two-thirds",
+     "page": 201,
+     "words": "The posterior or subclavian border separates the posterior from the inferior surface, and extends from the coracoid tuberosity to the costal tuberosity"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "medial two-thirds",
+     "page": 201,
+     "words": "The anterior surface is included between the superior and anterior borders."
+    },
+    {
+     "name": "posterior or cervical surface",
+     "kind": "region",
+     "on": "medial two-thirds",
+     "page": 201,
+     "words": "The posterior or cervical surface is smooth, and looks backward toward the root of the neck."
+    },
+    {
+     "name": "nutrient foramen",
+     "kind": "ring",
+     "on": "posterior surface",
+     "page": 202,
+     "words": "presents, near the middle, an oblique foramen directed lateralward, which transmits the chief nutrient artery of the bone"
+    },
+    {
+     "name": "inferior or subclavian surface",
+     "kind": "region",
+     "on": "medial two-thirds",
+     "page": 202,
+     "words": "The inferior or subclavian surface is bounded, in front, by the anterior border; behind, by the subclavian border."
+    },
+    {
+     "name": "costal tuberosity",
+     "latin": "rhomboid impression",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 202,
+     "words": "the costal tuberosity (rhomboid impression), rather more than 2 cm. in length, for the attachment of the costoclavicular ligament"
+    },
+    {
+     "name": "groove for the Subclavius",
+     "kind": "curve",
+     "on": "inferior surface",
+     "page": 202,
+     "words": "The rest of this surface is occupied by a groove, which gives attachment to the Subclavius"
+    },
+    {
+     "name": "sternal extremity",
+     "latin": "extremitas sternalis; internal extremity",
+     "kind": "region",
+     "on": "clavicle",
+     "page": 202,
+     "words": "The sternal extremity of the clavicle is triangular in form, directed medialward, and a little downward and forward"
+    },
+    {
+     "name": "articular facet of the sternal extremity",
+     "kind": "region",
+     "on": "sternal extremity",
+     "page": 202,
+     "words": "it presents an articular facet, concave from before backward, convex from above downward, which articulates with the manubrium sterni"
+    },
+    {
+     "name": "semi-oval area for the first rib",
+     "kind": "region",
+     "on": "sternal extremity",
+     "page": 202,
+     "words": "continued on to the inferior surface of the bone as a small semi-oval area for articulation with the cartilage of the first rib."
+    },
+    {
+     "name": "upper angle of the sternal extremity",
+     "kind": "point",
+     "on": "sternal extremity",
+     "page": 202,
+     "words": "the upper angle gives attachment to the articular disk."
+    },
+    {
+     "name": "acromial extremity",
+     "latin": "extremitas acromialis; outer extremity",
+     "kind": "region",
+     "on": "clavicle",
+     "page": 202,
+     "words": "The acromial extremity presents a small, flattened, oval surface directed obliquely downward"
+    },
+    {
+     "name": "articular facet of the acromial extremity",
+     "kind": "region",
+     "on": "acromial extremity",
+     "page": 202,
+     "words": "for articulation with the acromion of the scapula."
+    },
+    {
+     "name": "narrow subcutaneous area dividing the anterior surface",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 201,
+     "words": "Medially it is divided by a narrow subcutaneous area into two parts: a lower, elliptical in form, and directed forward"
+    },
+    {
+     "name": "line for the intermuscular septum of the Subclavius",
+     "kind": "curve",
+     "on": "groove for the Subclavius",
+     "page": 202,
+     "words": "Not infrequently this groove is subdivided longitudinally by a line which gives attachment to the intermuscular septum of the Subclavius."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "sternum",
+     "page": 200,
+     "words": "It articulates medially with the manubrium sterni, and laterally with the acromion of the scapula."
+    },
+    {
+     "with": "scapula",
+     "page": 202,
+     "words": "for articulation with the acromion of the scapula. The circiunference of the articular facet is rough, especially above"
+    },
+    {
+     "with": "cartilage of the first rib",
+     "page": 202,
+     "words": "as a small semi-oval area for articulation with the cartilage of the first rib"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Deltoideus",
+     "where": "upper surface and anterior border of lateral third",
+     "page": 200
+    },
+    {
+     "what": "Trapezius",
+     "where": "upper surface and posterior border of lateral third",
+     "page": 200
+    },
+    {
+     "what": "conoid ligament",
+     "where": "coracoid tuberosity",
+     "page": 200
+    },
+    {
+     "what": "trapezoid ligament",
+     "where": "oblique or trapezoid ridge",
+     "page": 200
+    },
+    {
+     "what": "Pectoralis major",
+     "where": "elliptical surface of anterior surface",
+     "page": 201
+    },
+    {
+     "what": "Sternocleidomastoideus",
+     "where": "superior border and anterior surface",
+     "page": 201
+    },
+    {
+     "what": "cervical fascia enveloping the Omohyoideus",
+     "where": "subclavian border",
+     "page": 201
+    },
+    {
+     "what": "Sternohyoideus",
+     "where": "posterior surface near sternal extremity",
+     "page": 202
+    },
+    {
+     "what": "costoclavicular ligament",
+     "where": "costal tuberosity",
+     "page": 202
+    },
+    {
+     "what": "Subclavius",
+     "where": "groove of inferior surface",
+     "page": 202
+    },
+    {
+     "what": "coracoclavicular fascia",
+     "where": "margins of the groove for the Subclavius",
+     "page": 202
+    },
+    {
+     "what": "articular disk",
+     "where": "upper angle of sternal extremity",
+     "page": 202
+    },
+    {
+     "what": "acromioclavicular ligaments",
+     "where": "circumference of acromial facet",
+     "page": 202
+    }
+   ],
+   "measures": [
+    {
+     "what": "length of the costal tuberosity",
+     "value": "rather more than 2 cm.",
+     "page": 202,
+     "words": "the costal tuberosity (rhomboid impression), rather more than 2 cm. in length, for the attachment of the costoclavicular ligament"
+    },
+    {
+     "what": "curvature",
+     "value": "double curvature, convex forward at sternal end, concave at scapular end",
+     "page": 200,
+     "words": "It presents a double curvature, the convexity being directed forward at the sternal end, and the concavity at the scapular end."
+    },
+    {
+     "what": "ossified from three centers; three borders and three surfaces of the medial two-thirds",
+     "value": "three centers",
+     "page": 202,
+     "words": "it is ossified from three centers — viz., two primary centers, a medial and a lateral, for the body"
+    },
+    {
+     "what": "ossification: first bone to ossify; two primary centers fifth or sixth week; sternal center about 18th-20th year",
+     "value": "first bone to ossify; primary centers 5th-6th week fetal; sternal center 18th-20th year",
+     "page": 202,
+     "words": "The clavicle begins to ossify before any other bone in the body; it is ossified from three centers"
+    },
+    {
+     "what": "lateral third flattened from above downward; medial two-thirds rounded or prismatic",
+     "value": "lateral third flattened from above downward; medial two-thirds rounded or prismatic",
+     "page": 200,
+     "words": "Its lateral third is flattened from above downward, while its medial two-thirds is of a rounded or prismatic form"
+    },
+    {
+     "what": "number of nutrient foramina on the clavicle (one or two; posterior and inferior surfaces)",
+     "value": "one or two",
+     "page": 202,
+     "words": "Sometimes there are two foramina on the posterior surface, or one on the posterior and another on the inferior surface"
+    }
+   ],
+   "sex": [
+    {
+     "what": "female clavicle shorter, thinner, less curved and smoother than male",
+     "page": 202,
+     "words": "In the female, the clavicle is generally shorter, thinner, less curved, and smoother than in the male."
+    }
+   ]
+  },
+  {
+   "id": "scapula",
+   "gray_name": "The Scapula (Shoulder Blade)",
+   "pages": [
+    202,
+    208
+   ],
+   "figures": [
+    {
+     "fig": 202,
+     "page": 204,
+     "caption": "Left scapula. Costal surface.",
+     "view": "anterior",
+     "shows": [
+      "scapula"
+     ]
+    },
+    {
+     "fig": 203,
+     "page": 205,
+     "caption": "Left scapula. Dorsal surface.",
+     "view": "posterior",
+     "shows": [
+      "scapula"
+     ]
+    },
+    {
+     "fig": 204,
+     "page": 206,
+     "caption": "Posterior view of the thorax and shoulder girdle. (Morris.)",
+     "view": "posterior",
+     "shows": [
+      "scapula",
+      "clavicle"
+     ]
+    },
+    {
+     "fig": 205,
+     "page": 207,
+     "caption": "Left scapula. Lateral view.",
+     "view": "lateral",
+     "shows": [
+      "scapula"
+     ]
+    },
+    {
+     "fig": 206,
+     "page": 208,
+     "caption": "Plan of ossification of the scapula. From seven centers.",
+     "view": "other",
+     "shows": [
+      "scapula"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "costal or ventral surface",
+     "kind": "region",
+     "on": "scapula",
+     "page": 202,
+     "words": "The costal or ventral surface (Fig. 202) presents a broad concavity, the subscapular fossa."
+    },
+    {
+     "name": "subscapular fossa",
+     "kind": "region",
+     "on": "costal surface",
+     "page": 202,
+     "words": "presents a broad concavity, the subscapular fossa. The medial two-thirds of the fossa are marked by several oblique ridges"
+    },
+    {
+     "name": "oblique ridges of the subscapular fossa",
+     "kind": "curve",
+     "on": "subscapular fossa",
+     "page": 202,
+     "words": "marked by several oblique ridges, which run lateralward and upward."
+    },
+    {
+     "name": "triangular areas at the medial and inferior angles",
+     "kind": "region",
+     "on": "costal surface",
+     "page": 202,
+     "words": "separated from the vertebral border by smooth triangular areas at the medial and inferior angles"
+    },
+    {
+     "name": "narrow ridge for the Serratus anterior",
+     "kind": "curve",
+     "on": "costal surface",
+     "page": 202,
+     "words": "in the interval between these by a narrow ridge which is often deficient."
+    },
+    {
+     "name": "transverse depression",
+     "kind": "region",
+     "on": "subscapular fossa",
+     "page": 202,
+     "words": "At the upper part of the fossa is a transverse depression, where the bone appears to be bent on itself"
+    },
+    {
+     "name": "subscapular angle",
+     "kind": "point",
+     "on": "costal surface",
+     "page": 203,
+     "words": "forming a considerable angle, called the subscapular angle; this gives greater strength to the body of the bone by its arched form"
+    },
+    {
+     "name": "dorsal surface",
+     "kind": "region",
+     "on": "scapula",
+     "page": 203,
+     "words": "The dorsal surface (Fig. 203) is arched from above downward, and is subdivided into two unequal parts by the spine"
+    },
+    {
+     "name": "supraspinatous fossa",
+     "kind": "region",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "the portion above the spine is called the supraspinatous fossa, and that below it the infraspinatous fossa."
+    },
+    {
+     "name": "infraspinatous fossa",
+     "kind": "region",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "The infraspinatous fossa is much larger than the preceding"
+    },
+    {
+     "name": "groove near the axillary border",
+     "kind": "curve",
+     "on": "infraspinatous fossa",
+     "page": 203,
+     "words": "near the axillary border is a deep groove which runs from the upper toward the lower part."
+    },
+    {
+     "name": "elevated ridge of the dorsal surface",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "marked near the axillary border by an elevated ridge, which runs from the lower part of the glenoid cavity"
+    },
+    {
+     "name": "groove for the scapular circumflex vessels",
+     "kind": "curve",
+     "on": "dorsal surface, axillary border",
+     "page": 203,
+     "words": "is crossed near its center by a groove for the passage of the scapular circumflex vessels"
+    },
+    {
+     "name": "oblique line between the broad and narrow portions",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "are separated by an oblique line, which runs from the axillary border, downward and backward, to meet the elevated ridge"
+    },
+    {
+     "name": "spine",
+     "latin": "spina scapulae",
+     "kind": "sheet",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "The Spine (spina scapulw). — The spine is a prominent plate of bone, which crosses obliquely the medial four-fifths of the dorsal surface"
+    },
+    {
+     "name": "triangular smooth area at the base of the spine",
+     "kind": "region",
+     "on": "spine",
+     "page": 203,
+     "words": "It begins at the vertical border by a smooth, triangular area over which the tendon of insertion of the lower part of the Trapezius glides"
+    },
+    {
+     "name": "superior surface of the spine",
+     "kind": "region",
+     "on": "spine",
+     "page": 203,
+     "words": "Its superior surface is concave; it assits in forming the supraspinatous fossa"
+    },
+    {
+     "name": "inferior surface of the spine",
+     "kind": "region",
+     "on": "spine",
+     "page": 203,
+     "words": "Its inferior surface forms part of the infraspinatous fossa"
+    },
+    {
+     "name": "nutrient canal of the spine",
+     "kind": "ring",
+     "on": "inferior surface of the spine",
+     "page": 203,
+     "words": "presents near its center the orifice of a nutrient canal."
+    },
+    {
+     "name": "crest of the spine",
+     "kind": "curve",
+     "on": "spine",
+     "page": 203,
+     "words": "the posterior, or crest of the spine, is broad, and presents two lips and an intervening rough interval."
+    },
+    {
+     "name": "superior lip of the crest",
+     "kind": "curve",
+     "on": "crest of the spine",
+     "page": 203,
+     "words": "The Trapezhis is attached to the superior lip, and a rough tubercle is generally seen on that portion of the spine"
+    },
+    {
+     "name": "inferior lip of the crest",
+     "kind": "curve",
+     "on": "crest of the spine",
+     "page": 203,
+     "words": "The Deltoideus is attached to the whole length of the inferior lip."
+    },
+    {
+     "name": "lateral border or base of the spine",
+     "kind": "curve",
+     "on": "spine",
+     "page": 203,
+     "words": "The lateral border, or base, the shortest of the three, is slightly concave"
+    },
+    {
+     "name": "great scapular notch",
+     "kind": "ring",
+     "on": "spine, lateral border",
+     "page": 203,
+     "words": "It forms the medial boundary of the great scapular notch, which serves to connect the supra- and infraspinatous fossae."
+    },
+    {
+     "name": "acromion",
+     "kind": "sheet",
+     "on": "spine",
+     "page": 203,
+     "words": "The Acromion.^The acromion forms the summit of the shoulder, and is a large, somewhat triangular or oblong process"
+    },
+    {
+     "name": "superior surface of the acromion",
+     "kind": "region",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its superior surface, directed upward, backward, and lateralward, is convex, rough, and gives attachment to some fibers of the Deltoideus"
+    },
+    {
+     "name": "inferior surface of the acromion",
+     "kind": "region",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its inferior surface is smooth and concave."
+    },
+    {
+     "name": "lateral border of the acromion",
+     "kind": "curve",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its lateral border is thick and irregular, and presents three or four tubercles for the tendinous origins of the Deltoideus."
+    },
+    {
+     "name": "medial border of the acromion",
+     "kind": "curve",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its medial border, shorter than the lateral, is concave, gives attachment to a portion of the Trapezius"
+    },
+    {
+     "name": "articular surface of the acromion",
+     "kind": "region",
+     "on": "medial border of the acromion",
+     "page": 204,
+     "words": "a small, oval surface for articulation with the acromial end of the clavicle."
+    },
+    {
+     "name": "apex of the acromion",
+     "kind": "point",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its apex, which corresponds to the point of meeting of these two borders in front, is thin"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "scapula",
+     "page": 204,
+     "words": "the superior is the shortest and thinnest; it is concave, and extends from the medial angle to the base of the coracoid process."
+    },
+    {
+     "name": "scapular notch",
+     "kind": "ring",
+     "on": "superior border",
+     "page": 204,
+     "words": "At its lateral part is a deep, semicircular notch, the scapular notch"
+    },
+    {
+     "name": "axillary border",
+     "kind": "curve",
+     "on": "scapula",
+     "page": 205,
+     "words": "is the thickest of the three. It begins above at the lower margin of the glenoid cavity"
+    },
+    {
+     "name": "infraglenoid tuberosity",
+     "kind": "region",
+     "on": "axillary border",
+     "page": 205,
+     "words": "is a rough impression, the infraglenoid tuberosity, about 2.5 cm. in length, which gives origin to the long head of the Triceps brachii"
+    },
+    {
+     "name": "longitudinal groove of the axillary border",
+     "kind": "curve",
+     "on": "axillary border",
+     "page": 205,
+     "words": "in front of this is a longitudinal groove, which extends as far as the"
+    },
+    {
+     "name": "inferior third of the axillary border",
+     "kind": "curve",
+     "on": "axillary border",
+     "page": 206,
+     "words": "The inferior third is thin and sharp, and serves for the attachment of a few fibers of the Teres major behind"
+    },
+    {
+     "name": "vertebral border",
+     "kind": "curve",
+     "on": "scapula",
+     "page": 206,
+     "words": "The vertebral border is the longest of the three, and extends from the medial to the inferior angle."
+    },
+    {
+     "name": "anterior lip of the vertebral border",
+     "kind": "curve",
+     "on": "vertebral border",
+     "page": 206,
+     "words": "This border presents an anterior and a posterior lip, and an intermediate narrow area."
+    },
+    {
+     "name": "medial angle",
+     "kind": "point",
+     "on": "scapula",
+     "page": 206,
+     "words": "the medial, formed by the junction of the superior and vertebral borders, is thin, smooth, rounded, inclined somewhat lateralward"
+    },
+    {
+     "name": "inferior angle",
+     "kind": "point",
+     "on": "scapula",
+     "page": 206,
+     "words": "The inferior angle, thick and rough, is formed by the union of the vertebral and axillary borders"
+    },
+    {
+     "name": "lateral angle",
+     "kind": "point",
+     "on": "scapula",
+     "page": 207,
+     "words": "The lateral angle is the thickest part of the bone, and is sometimes called the head of the scapula."
+    },
+    {
+     "name": "glenoid cavity",
+     "kind": "region",
+     "on": "lateral angle",
+     "page": 207,
+     "words": "the glenoid cavity, which is directed lateralward and forward and articulates with the head of the humerus"
+    },
+    {
+     "name": "infraglenoid tubercle",
+     "kind": "point",
+     "on": "lateral angle",
+     "page": 207,
+     "words": "At its apex is a slight elevation, the lenoid tubercle"
+    },
+    {
+     "name": "glenoidal labrum",
+     "kind": "region",
+     "on": "glenoid cavity",
+     "page": 207,
+     "words": "a fibrocartilaginous structure, the glenoidal labrum, which deepens the cavity."
+    },
+    {
+     "name": "supraglenoid tuberosity",
+     "kind": "region",
+     "on": "glenoid cavity",
+     "page": 207,
+     "words": "SUpraglenoid tuberosity, to which Suprag Coracoid the long head of the Biceps"
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "scapula",
+     "page": 207,
+     "words": "The neck of the scapula is the slightly constricted portion which surrounds the head"
+    },
+    {
+     "name": "coracoid process",
+     "latin": "processus coracoideus",
+     "kind": "region",
+     "on": "scapula",
+     "page": 207,
+     "words": "The coracoid process is a thick curved process attached bv a broad base to the upper part of the neck of the scapula"
+    },
+    {
+     "name": "ascending portion of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "The ascending portion, flattened from before backward, presents in front a smooth concave surface"
+    },
+    {
+     "name": "horizontal portion of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "upper surface is convex and irregular, and gives attachment to the Pectoralis minor"
+    },
+    {
+     "name": "apex of the coracoid process",
+     "kind": "point",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "the apex is embraced by the conjoined tendon of origin of the Coracobrachialis and short head of the Biceps"
+    },
+    {
+     "name": "impression for the conoid ligament",
+     "kind": "region",
+     "on": "root of the coracoid process",
+     "page": 207,
+     "words": "is a rough impression for the attachment of the conoid ligament"
+    },
+    {
+     "name": "ridge for the trapezoid ligament",
+     "kind": "curve",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "is an elevated ridge for the attachment of the trapezoid ligament."
+    },
+    {
+     "name": "posterior lip of the vertebral border",
+     "kind": "curve",
+     "on": "vertebral border",
+     "page": 206,
+     "words": "The anterior lip affords attachment to the Serratus anterior; the posterior lip, to the Supraspinatus above the spine, the Infraspinatus below"
+    },
+    {
+     "name": "intermediate narrow area of the vertebral border",
+     "kind": "region",
+     "on": "vertebral border",
+     "page": 206,
+     "words": "This border presents an anterior and a posterior lip, and an intermediate narrow area."
+    },
+    {
+     "name": "head of the scapula",
+     "kind": "region",
+     "on": "lateral angle",
+     "page": 207,
+     "words": "The lateral angle is the thickest part of the bone, and is sometimes called the head of the scapula."
+    },
+    {
+     "name": "rough tubercle on the spine",
+     "kind": "point",
+     "on": "spine",
+     "page": 203,
+     "words": "a rough tubercle is generally seen on that portion of the spine which receives the tendon of insertion of the lower part of this muscle"
+    },
+    {
+     "name": "anterior border of the spine",
+     "kind": "curve",
+     "on": "spine",
+     "page": 203,
+     "words": "Of the three borders, the anterior is attached to the dorsal surface of the bone; the posterior, or crest of the spine, is broad"
+    },
+    {
+     "name": "rough interval between the lips of the crest",
+     "kind": "region",
+     "on": "crest of the spine",
+     "page": 203,
+     "words": "is broad, and presents two lips and an intervening rough interval."
+    },
+    {
+     "name": "tubercles on the lateral border of the acromion",
+     "kind": "point",
+     "on": "acromion",
+     "page": 204,
+     "words": "Its lateral border is thick and irregular, and presents three or four tubercles for the tendinous origins of the Deltoideus."
+    },
+    {
+     "name": "base of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 205,
+     "words": "formed partly by the base of the coracoid process. This notch is converted into"
+    },
+    {
+     "name": "root of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "coracoid process is a rough impression for the attachment of the conoid ligament"
+    },
+    {
+     "name": "anterior concave surface of the ascending portion of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "The ascending portion, flattened from before backward, presents in front a smooth concave surface, across which the Subscapularis passes."
+    },
+    {
+     "name": "upper surface, under surface, medial and lateral borders of the horizontal portion of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "upper surface is convex and irregular, and gives attachment to the Pectoralis minor; its under surface is smooth; its medial and lateral borders are rough"
+    },
+    {
+     "name": "broader triangular surface in lower third of the dorsal surface (Teres major origin)",
+     "kind": "region",
+     "on": "dorsal surface",
+     "page": 203,
+     "words": "Its lower third presents a broader, somewhat triangular surface, which gives origin to the Teres major"
+    },
+    {
+     "name": "subcoracoid center / separate ossification of upper third of glenoid cavity (epiphysial plate for lower part)",
+     "kind": "region",
+     "on": "glenoid cavity",
+     "page": 208,
+     "words": "of the glenoid cavity is ossified from a separate center (subcoracoid), which makes its appearance between the tenth and eleventh years"
+    },
+    {
+     "name": "prominent convexity at the center and shallow concavity near the vertebral margin of the infraspinatous fossa",
+     "kind": "region",
+     "on": "infraspinatous fossa",
+     "page": 203,
+     "words": "toward its vertebral margin a shallow concavity is seen at its upper part; its center presents a prominent convexity"
+    },
+    {
+     "name": "epiphysial plate for the lower part of the glenoid cavity",
+     "kind": "region",
+     "on": "glenoid cavity",
+     "page": 208,
+     "words": "an epiphysial plate appears for the lower part of the glenoid cavity"
+    },
+    {
+     "name": "separate nucleus of the tip of the coracoid process",
+     "kind": "point",
+     "on": "coracoid process",
+     "page": 208,
+     "words": "the tip of the coracoid process frequently presents a separate nucleus"
+    },
+    {
+     "name": "base of the acromion (extension from the spine)",
+     "kind": "region",
+     "on": "acromion",
+     "page": 208,
+     "words": "The base of the acromion is formed by an extension from the spine"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "humerus",
+     "page": 207,
+     "words": "articular surface, the glenoid cavity, which is directed lateralward and forward and articulat es with the head of the humerus"
+    },
+    {
+     "with": "clavicle",
+     "page": 204,
+     "words": "a small, oval surface for articulation with the acromial end of the clavicle."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Subscapularis",
+     "where": "subscapular fossa",
+     "page": 202
+    },
+    {
+     "what": "Serratus anterior",
+     "where": "triangular areas and ridge of costal surface; anterior lip of vertebral border",
+     "page": 202
+    },
+    {
+     "what": "Supraspinatus",
+     "where": "supraspinatous fossa, posterior lip of vertebral border",
+     "page": 203
+    },
+    {
+     "what": "Infraspinatus",
+     "where": "infraspinatous fossa, posterior lip of vertebral border",
+     "page": 203
+    },
+    {
+     "what": "Teres minor",
+     "where": "dorsal surface between ridge and axillary border",
+     "page": 203
+    },
+    {
+     "what": "Teres major",
+     "where": "lower third of dorsal surface; inferior angle",
+     "page": 203
+    },
+    {
+     "what": "Latissimus dorsi",
+     "where": "inferior angle",
+     "page": 206
+    },
+    {
+     "what": "Trapezius",
+     "where": "superior lip of crest of spine; medial border of acromion",
+     "page": 203
+    },
+    {
+     "what": "Deltoideus",
+     "where": "inferior lip of crest of spine; acromion",
+     "page": 203
+    },
+    {
+     "what": "coracoacromial ligament",
+     "where": "apex of acromion; lateral border of coracoid process",
+     "page": 204
+    },
+    {
+     "what": "superior transverse ligament",
+     "where": "scapular notch",
+     "page": 205
+    },
+    {
+     "what": "Omohyoideus",
+     "where": "superior border",
+     "page": 205
+    },
+    {
+     "what": "long head of the Triceps brachii",
+     "where": "infraglenoid tuberosity",
+     "page": 205
+    },
+    {
+     "what": "Levator scapulae",
+     "where": "vertebral border; medial angle",
+     "page": 206
+    },
+    {
+     "what": "Rhomboideus minor",
+     "where": "vertebral border",
+     "page": 206
+    },
+    {
+     "what": "Rhomboideus major",
+     "where": "vertebral border",
+     "page": 206
+    },
+    {
+     "what": "glenoidal labrum",
+     "where": "margins of glenoid cavity",
+     "page": 207
+    },
+    {
+     "what": "long head of the Biceps brachii",
+     "where": "supraglenoid tuberosity",
+     "page": 207
+    },
+    {
+     "what": "Pectoralis minor",
+     "where": "coracoid process",
+     "page": 207
+    },
+    {
+     "what": "Coracobrachialis and short head of the Biceps brachii",
+     "where": "apex of coracoid process",
+     "page": 207
+    },
+    {
+     "what": "conoid ligament",
+     "where": "root of coracoid process",
+     "page": 207
+    },
+    {
+     "what": "trapezoid ligament",
+     "where": "ridge on coracoid process",
+     "page": 207
+    },
+    {
+     "what": "coracoclavicular fascia",
+     "where": "apex of coracoid process",
+     "page": 207
+    },
+    {
+     "what": "Subscapularis",
+     "where": "lower third of the axillary border",
+     "page": 206
+    },
+    {
+     "what": "Teres major",
+     "where": "inferior third of the axillary border",
+     "page": 206
+    },
+    {
+     "what": "Latissimus dorsi (a few fibers)",
+     "where": "broad triangular surface of the lower third of the dorsal surface",
+     "page": 203
+    },
+    {
+     "what": "fibrous arch (for Rhomboideus major)",
+     "where": "vertebral border, from the triangular surface at the base of the spine to the lower border",
+     "page": 206
+    }
+   ],
+   "measures": [
+    {
+     "what": "shape",
+     "value": "flat, triangular bone, two surfaces, three borders, three angles",
+     "page": 202,
+     "words": "It is a flat, triangular bone, with two surfaces, three borders, and three angles."
+    },
+    {
+     "what": "ridge above inferior angle",
+     "value": "about 2.5 cm. above the inferior angle",
+     "page": 203,
+     "words": "downward and backward to the vertebral border, about 2.5 cm. above the inferior angle."
+    },
+    {
+     "what": "length of the infraglenoid tuberosity",
+     "value": "about 2.5 cm",
+     "page": 205,
+     "words": "the infraglenoid tuberosity, about 2.5 cm. in length, which gives origin to the long head of the Triceps brachii"
+    },
+    {
+     "what": "relative length of the borders",
+     "value": "superior shortest, vertebral longest, axillary thickest",
+     "page": 206,
+     "words": "The vertebral border is the longest of the three, and extends from the medial to the inferior angle."
+    },
+    {
+     "what": "spine crosses medial four-fifths of the dorsal surface; lateral border or base is the shortest of the three",
+     "value": "medial four-fifths; base shortest",
+     "page": 203,
+     "words": "crosses obliquely the medial four-fifths of the dorsal surface of the scapula at its upper part"
+    },
+    {
+     "what": "ossified from seven or more centers",
+     "value": "seven or more",
+     "page": 208,
+     "words": "The scapula is ossified from seven or more centers: one for the body, two for the coracoid process, two for the acromion"
+    },
+    {
+     "what": "ossification centers apportioned (body 1, coracoid 2, acromion 2, vertebral border 1, inferior angle 1); body ossifies second month fetal life",
+     "value": "body 1, coracoid 2, acromion 2, vertebral border 1, inferior angle 1",
+     "page": 208,
+     "words": "one for the body, two for the coracoid process, two for the acromion, one for the vertebral border, and one for the inferior angle."
+    },
+    {
+     "what": "shape and diameters of the glenoid cavity",
+     "value": "broader below than above; vertical diameter the longest",
+     "page": 207,
+     "words": "it is broader below than above and its vertical diameter is the longest"
+    },
+    {
+     "what": "infraspinatous fossa much larger than the supraspinatous",
+     "value": "much larger",
+     "page": 203,
+     "words": "The infraspinatous fossa is much larger than the preceding"
+    },
+    {
+     "what": "supraspinatous fossa broader at vertebral than at humeral end",
+     "value": "broader at vertebral than at humeral end",
+     "page": 203,
+     "words": "concave, smooth, and broader at its vertebral than at its humeral end"
+    },
+    {
+     "what": "acromion lateral border: three or four tubercles (count)",
+     "value": "three or four",
+     "page": 204,
+     "words": "presents three or four tubercles for the tendinous origins of the Deltoideus"
+    },
+    {
+     "what": "vertebral border: part above spine forms obtuse angle with part below",
+     "value": "obtuse angle",
+     "page": 206,
+     "words": "the portion of it above the spine forms an obtuse angle with the part below"
+    },
+    {
+     "what": "lateral angle is the thickest part of the bone",
+     "value": "thickest part",
+     "page": 207,
+     "words": "The lateral angle is the thickest part of the bone, and is sometimes called the head of the scapula"
+    },
+    {
+     "what": "neck more distinct below and behind than above and in front",
+     "value": "more distinct below and behind",
+     "page": 207,
+     "words": "it is more distinct below and behind than above and in front"
+    },
+    {
+     "what": "ossification timing of coracoid centres (15th-18th month after birth; joins about 15th year), subcoracoid centre (10th-11th year; joins 16th-18th), all joined by 25th year",
+     "value": "coracoid centre 15th-18th month after birth, joins about 15th year; subcoracoid centre 10th-11th year, joins 16th-18th; all joined by 25th year",
+     "page": 208,
+     "words": "From the fifteenth to the eighteenth month after birth, ossification takes place in the middle of the coracoid process"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "humerus",
+   "gray_name": "The Humerus (Arm Bone)",
+   "pages": [
+    209,
+    213
+   ],
+   "figures": [
+    {
+     "fig": 207,
+     "page": 210,
+     "caption": "Left humerus. Anterior view.",
+     "view": "anterior",
+     "shows": [
+      "humerus"
+     ]
+    },
+    {
+     "fig": 208,
+     "page": 211,
+     "caption": "Left humerus. Posterior view.",
+     "view": "posterior",
+     "shows": [
+      "humerus"
+     ]
+    },
+    {
+     "fig": 209,
+     "page": 213,
+     "caption": "Longitudinal section of head of left humerus.",
+     "view": "section",
+     "shows": [
+      "humerus"
+     ]
+    },
+    {
+     "fig": 210,
+     "page": 213,
+     "caption": "Plan of ossification of the humerus.",
+     "view": "other",
+     "shows": [
+      "humerus"
+     ]
+    },
+    {
+     "fig": 211,
+     "page": 213,
+     "caption": "Epiphysial lines of humerus in a young adult. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "humerus"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity",
+     "kind": "region",
+     "on": "humerus",
+     "page": 209,
+     "words": "The upper extremity consists of a large rounded head joined to the body by a constricted portion called the neck"
+    },
+    {
+     "name": "head",
+     "latin": "caput humeri",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "The Head (cayut humeri).— The head, nearly hemispherical in form, is directed upward, medial ward, and a little backward"
+    },
+    {
+     "name": "anatomical neck",
+     "latin": "collum anatomicum",
+     "kind": "curve",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "is termed the anatomical neck, in contradistinction to a constriction below the tubercles called the surgical neck"
+    },
+    {
+     "name": "surgical neck",
+     "kind": "curve",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "a constriction below the tubercles called the surgical neck which is frequently the seat of fracture."
+    },
+    {
+     "name": "greater tubercle",
+     "latin": "tuberculum majus; greater tuberosity",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "The greater tubercle is situated lateral to the head and lesser tubercle."
+    },
+    {
+     "name": "impressions on the greater tubercle",
+     "kind": "region",
+     "on": "greater tubercle",
+     "page": 209,
+     "words": "Its upper surface is rounded and marked by three flat impressions"
+    },
+    {
+     "name": "lateral surface of the greater tubercle",
+     "kind": "region",
+     "on": "greater tubercle",
+     "page": 209,
+     "words": "The lateral surface of the greater tubercle is convex, rough, and continuous with the lateral surface of the body."
+    },
+    {
+     "name": "lesser tubercle",
+     "latin": "tuberculum minus; lesser tuberosity",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "The lesser tubercle, although smaller, is more prominent than the greater: it is situated in front"
+    },
+    {
+     "name": "intertubercular groove",
+     "latin": "bicipital groove",
+     "kind": "curve",
+     "on": "upper extremity",
+     "page": 209,
+     "words": "The tubercles are separated from each other by a deep groove, the intertubercular groove (bicipital groove)"
+    },
+    {
+     "name": "crest of the greater tubercle",
+     "latin": "bicipital ridge",
+     "kind": "curve",
+     "on": "body, anterior border",
+     "page": 209,
+     "words": "Its lips are called, respectively, the crests of the greater and lesser tubercles (bicipital ridges)"
+    },
+    {
+     "name": "crest of the lesser tubercle",
+     "kind": "curve",
+     "on": "body, medial border",
+     "page": 211,
+     "words": "Its upper third consists of a prominent ridge, the crest of the lesser tubercle, which gives insertion to the tendon of the Teres major."
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus humeri",
+     "kind": "region",
+     "on": "humerus",
+     "page": 209,
+     "words": "The Body or Shaft (corpus humeri). — The body is almost cylindrical in the upper half of its extent"
+    },
+    {
+     "name": "anterior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 209,
+     "words": "The anterior border runs from the front of the greater tubercle above to the coronoid fossa below"
+    },
+    {
+     "name": "lateral border",
+     "kind": "curve",
+     "on": "body",
+     "page": 209,
+     "words": "The lateral border runs from the back part of the greater tubercle to the"
+    },
+    {
+     "name": "medial border",
+     "kind": "curve",
+     "on": "body",
+     "page": 211,
+     "words": "The medial border extends from the lesser tubercle to the medial epicondyle."
+    },
+    {
+     "name": "radial sulcus",
+     "latin": "musculospiral groove",
+     "kind": "curve",
+     "on": "lateral border, posterior surface",
+     "page": 211,
+     "words": "a broad but shallow oblique depression, the radial sulcus (muscnlospiral groove)."
+    },
+    {
+     "name": "lateral supracondylar ridge",
+     "kind": "curve",
+     "on": "lateral border",
+     "page": 211,
+     "words": "the lateral supracondylar ridge, which presents an anterior lip for the origin of the Brachioradialis above"
+    },
+    {
+     "name": "medial supracondylar ridge",
+     "kind": "curve",
+     "on": "medial border",
+     "page": 211,
+     "words": "the medial supracondylar ridge, which becomes very prominent below; it presents an anterior lip for the origins of the Brachialis and Pronator teres"
+    },
+    {
+     "name": "nutrient canal",
+     "kind": "ring",
+     "on": "medial border",
+     "page": 211,
+     "words": "just below this is the entrance of the nutrient canal, directed downward"
+    },
+    {
+     "name": "antero-lateral surface",
+     "kind": "region",
+     "on": "body",
+     "page": 211,
+     "words": "The antero-lateral surface is directed laterahvard above, where it is smooth, rounded, and covered by the Deltoideus"
+    },
+    {
+     "name": "deltoid tuberosity",
+     "kind": "region",
+     "on": "antero-lateral surface",
+     "page": 211,
+     "words": "is a rough, triangular elevation, the deltoid tuberosity for the insertion of the Deltoideus"
+    },
+    {
+     "name": "antero-medial surface",
+     "kind": "region",
+     "on": "body",
+     "page": 211,
+     "words": "The antero-medial surface, less extensive than the antero-lateral, is directed medialward above"
+    },
+    {
+     "name": "floor of the intertubercular groove",
+     "kind": "region",
+     "on": "antero-medial surface",
+     "page": 211,
+     "words": "its upper part is narrow, and forms the floor of the intertubercular groove which gives insertion to the tendon"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 212,
+     "words": "The posterior surface appears somewhat twisted, so that its upper part is directed a httle medialward"
+    },
+    {
+     "name": "supracondylar process",
+     "kind": "point",
+     "on": "antero-medial surface",
+     "page": 212,
+     "words": "A small, hook-shaped process of bone, the supracondylar process, varying from 2 to 20 mm. in length"
+    },
+    {
+     "name": "lower extremity",
+     "kind": "region",
+     "on": "humerus",
+     "page": 212,
+     "words": "The Lower Extremity. — The lower extremity is flattened from before backward, and curved slightly forward"
+    },
+    {
+     "name": "articular surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "it ends below in a broad, articular surface, which is divided into two parts by a slight ridge."
+    },
+    {
+     "name": "capitulum",
+     "kind": "region",
+     "on": "articular surface",
+     "page": 212,
+     "words": "a smooth, rounded eminence, named the capitulum of the humerus"
+    },
+    {
+     "name": "groove for the head of the radius",
+     "kind": "curve",
+     "on": "articular surface",
+     "page": 212,
+     "words": "On the medial side of this eminence is a shallow groove, in which is received the medial margin of the head of the radius."
+    },
+    {
+     "name": "radial fossa",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "Above the front part of the capitulum is a slight depression, the radial fossa"
+    },
+    {
+     "name": "trochlea",
+     "kind": "region",
+     "on": "articular surface",
+     "page": 212,
+     "words": "The medial portion of the articular surface is named the trochlea, and presents a deep depression between two well-marked borders"
+    },
+    {
+     "name": "lateral border of the trochlea",
+     "kind": "curve",
+     "on": "trochlea",
+     "page": 212,
+     "words": "The lateral border separates it from the groove which articulates with the margin of the head of the radius."
+    },
+    {
+     "name": "medial border of the trochlea",
+     "kind": "curve",
+     "on": "trochlea",
+     "page": 212,
+     "words": "The medial border is thicker, of greater length, and consequently more prominent, than the lateral."
+    },
+    {
+     "name": "coronoid fossa",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "Above the front part of the trochlea is a small depression, the coronoid fossa"
+    },
+    {
+     "name": "olecranon fossa",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "Above the back part of the trochlea is a deep triangular depression, the olecranon fossa"
+    },
+    {
+     "name": "lamina between the fossae",
+     "kind": "sheet",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "separated from one another by a thin, transparent lamina of bone"
+    },
+    {
+     "name": "supratrochlear foramen",
+     "kind": "ring",
+     "on": "lamina between the fossae",
+     "page": 212,
+     "words": "sometimes perforated by a supratrochlear foramen"
+    },
+    {
+     "name": "lateral epicondyle",
+     "kind": "point",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "The lateral epicondyle is a small, tuberculated eminence, curved a little forward"
+    },
+    {
+     "name": "medial epicondyle",
+     "kind": "point",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "The medial epicondyle, larger and more prominent than the lateral, is directed a little backward"
+    },
+    {
+     "name": "groove for the ulnar nerve",
+     "kind": "curve",
+     "on": "medial epicondyle",
+     "page": 212,
+     "words": "the ulnar nerve runs in a groove on the back of this epicondyle."
+    },
+    {
+     "name": "articular surface of the lower extremity divided into two parts by a slight ridge",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 212,
+     "words": "it ends below in a broad, articular surface, which is divided into two parts by a slight ridge"
+    },
+    {
+     "name": "anterior lip, posterior lip and intermediate ridge of the supracondylar ridges",
+     "kind": "curve",
+     "on": "supracondylar ridges",
+     "page": 211,
+     "words": "presents an anterior lip for the origins of the Brachialis and Pronator teres, a posterior lip for the medial head of the Triceps brachii"
+    },
+    {
+     "name": "impression for the Coracobrachialis on the medial border",
+     "kind": "region",
+     "on": "medial border",
+     "page": 211,
+     "words": "About its center is a slight impression for the insertion of the Coracobrachialis"
+    },
+    {
+     "name": "second nutrient canal",
+     "kind": "ring",
+     "on": "body or shaft",
+     "page": 211,
+     "words": "sometimes there is a second nutrient canal at the commencement of the radial sulcus"
+    },
+    {
+     "name": "impression for the Subscapularis on the lesser tubercle",
+     "kind": "region",
+     "on": "lesser tubercle",
+     "page": 209,
+     "words": "Above and in front it presents an impression for the insertion of the tendon of the Subscapularis."
+    },
+    {
+     "name": "vascular foramina of the anatomical neck",
+     "kind": "ring",
+     "on": "anatomical neck",
+     "page": 209,
+     "words": "It affords attachment to the articular capsule of the shoulderjoint, and is perforated by numerous vascular foramina."
+    },
+    {
+     "name": "medullary canal of the humerus",
+     "kind": "region",
+     "on": "body",
+     "page": 212,
+     "words": "the body is composed of a cylinder of compact tissue, thicker at the center than toward the extremities, and contains a large medullary canal"
+    },
+    {
+     "name": "groove behind the supracondylar process",
+     "kind": "curve",
+     "on": "supracondylar process",
+     "page": 212,
+     "words": "A well-marked groove is usually found behind the process, in which the nerve and artery are lodged."
+    },
+    {
+     "name": "intermediate ridge of the lateral supracondylar ridge (lateral intermuscular septum)",
+     "kind": "curve",
+     "on": "lateral supracondylar ridge",
+     "page": 211,
+     "words": "an intermediate ridge for the attachment of the lateral intermuscular septum"
+    },
+    {
+     "name": "intermediate ridge of the medial supracondylar ridge (medial intermuscular septum)",
+     "kind": "curve",
+     "on": "medial supracondylar ridge",
+     "page": 211,
+     "words": "an intermediate ridge for the attachment of the medial intermuscular septum"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "scapula",
+     "page": 209,
+     "words": "articulates with the glenoid cavity of the scapula."
+    },
+    {
+     "with": "radius",
+     "page": 212,
+     "words": "it articulates with the cupshaped depression on the head of the radius, and is limited to the front and lower part of the bone."
+    },
+    {
+     "with": "ulna",
+     "page": 212,
+     "words": "The grooved portion of the articular surface fits accurately within the semilunar notch of the ulna"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "articular capsule of the shoulder-joint",
+     "where": "anatomical neck",
+     "page": 209
+    },
+    {
+     "what": "Supraspinatus",
+     "where": "highest impression of greater tubercle",
+     "page": 209
+    },
+    {
+     "what": "Infraspinatus",
+     "where": "middle impression of greater tubercle",
+     "page": 209
+    },
+    {
+     "what": "Teres minor",
+     "where": "lowest impression of greater tubercle",
+     "page": 209
+    },
+    {
+     "what": "Subscapularis",
+     "where": "lesser tubercle",
+     "page": 209
+    },
+    {
+     "what": "Biceps brachii (long tendon)",
+     "where": "intertubercular groove",
+     "page": 209
+    },
+    {
+     "what": "Latissimus dorsi",
+     "where": "floor of intertubercular groove",
+     "page": 209
+    },
+    {
+     "what": "Pectoralis major",
+     "where": "crest of the greater tubercle",
+     "page": 209
+    },
+    {
+     "what": "Brachialis",
+     "where": "anterior border below, antero-medial and antero-lateral surfaces",
+     "page": 209
+    },
+    {
+     "what": "lateral head of the Triceps brachii",
+     "where": "lateral border and posterior surface above radial sulcus",
+     "page": 211
+    },
+    {
+     "what": "Brachioradialis",
+     "where": "anterior lip of lateral supracondylar ridge",
+     "page": 211
+    },
+    {
+     "what": "Extensor carpi radialis longus",
+     "where": "anterior lip of lateral supracondylar ridge",
+     "page": 211
+    },
+    {
+     "what": "Teres major",
+     "where": "crest of the lesser tubercle",
+     "page": 211
+    },
+    {
+     "what": "Coracobrachialis",
+     "where": "medial border, antero-medial surface",
+     "page": 211
+    },
+    {
+     "what": "Pronator teres",
+     "where": "anterior lip of medial supracondylar ridge; medial epicondyle",
+     "page": 211
+    },
+    {
+     "what": "medial head of the Triceps brachii",
+     "where": "posterior lip of medial supracondylar ridge",
+     "page": 211
+    },
+    {
+     "what": "Deltoideus",
+     "where": "deltoid tuberosity",
+     "page": 211
+    },
+    {
+     "what": "radial collateral ligament of the elbow-joint",
+     "where": "lateral epicondyle",
+     "page": 212
+    },
+    {
+     "what": "Supinator and some Extensor muscles (common tendon)",
+     "where": "lateral epicondyle",
+     "page": 212
+    },
+    {
+     "what": "ulnar collateral ligament of the elbow-joint",
+     "where": "medial epicondyle",
+     "page": 212
+    },
+    {
+     "what": "common tendon of origin of some Flexor muscles",
+     "where": "medial epicondyle",
+     "page": 212
+    },
+    {
+     "what": "anterior and posterior ligaments of the elbow-joint",
+     "where": "margins of the coronoid and olecranon fossae",
+     "page": 212
+    },
+    {
+     "what": "Teres minor",
+     "where": "upper half of the lateral border (rounded, indistinct)",
+     "page": 211
+    }
+   ],
+   "measures": [
+    {
+     "what": "length of the supracondylar process",
+     "value": "2 to 20 mm.",
+     "page": 212,
+     "words": "A small, hook-shaped process of bone, the supracondylar process, varying from 2 to 20 mm. in length"
+    },
+    {
+     "what": "size",
+     "value": "longest and largest bone of the upper extremity",
+     "page": 209,
+     "words": "is the longest and largest bone of the upper extremity"
+    },
+    {
+     "what": "position of the supracondylar process",
+     "value": "5 cm. above the medial epicondyle",
+     "page": 212,
+     "words": "projecting from the antero-medial surface of the body of the humerus 5 cm. above the medial epicondyle."
+    },
+    {
+     "what": "extent of Teres minor insertion on body",
+     "value": "about 2.5 cm. below the lowest impression",
+     "page": 209,
+     "words": "the lowest one, and the body of the bone for about 2.5 cm. below it, to the Teres minor."
+    },
+    {
+     "what": "ossified from eight centers; divisible into a body and two extremities; three borders and three surfaces",
+     "value": "eight centers",
+     "page": 213,
+     "words": "The humerus is ossified from eight centers, one for each of the following parts; the body, the head, the greater tubercle"
+    },
+    {
+     "what": "medial border of trochlea thicker, longer, more prominent than the lateral border",
+     "value": "medial border thicker, of greater length, more prominent",
+     "page": 212,
+     "words": "The medial border is thicker, of greater length, and consequently more prominent, than the lateral."
+    },
+    {
+     "what": "lesser tubercle smaller but more prominent than greater tubercle",
+     "value": "smaller, yet more prominent",
+     "page": 209,
+     "words": "The lesser tubercle, although smaller, is more prominent than the greater: it is situated in front"
+    },
+    {
+     "what": "ossification times (body eighth week fetal life; head first year; greater tubercle third year; lesser tubercle fifth year)",
+     "value": "body 8th week fetal; head 1st year; greater tubercle 3rd; lesser tubercle 5th",
+     "page": 213,
+     "words": "The center for the body appears near the middle of the bone in the eighth week of fetal life, and soon extends toward the extremities."
+    },
+    {
+     "what": "anatomical neck relative to the body",
+     "value": "obtuse angle with the body",
+     "page": 209,
+     "words": "forming an obtuse angle with the body"
+    },
+    {
+     "what": "medial and lateral ends of the articular surface compared",
+     "value": "medial extremity lies at a lower level than the lateral",
+     "page": 212,
+     "words": "its medial extremity occupies a lower level than the lateral"
+    },
+    {
+     "what": "ossification timing of the lower end (capitulum, trochlea, epicondyles, lower epiphysis joins about 20th year)",
+     "value": "capitulum from end of second year; medial epicondyle about 5th year, lateral 13th-14th; lower end unites with body about 16th-18th year (the upper epiphysis about 20th)",
+     "page": 213,
+     "words": "At the end of the second year ossification begins in the capitulum"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "ulna",
+   "gray_name": "The Ulna (Elbow Bone)",
+   "pages": [
+    214,
+    219
+   ],
+   "figures": [
+    {
+     "fig": 212,
+     "page": 214,
+     "caption": "Upper extremity of left ulna.",
+     "view": "lateral",
+     "shows": [
+      "ulna"
+     ]
+    },
+    {
+     "fig": 213,
+     "page": 216,
+     "caption": "Bones of left forearm. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "ulna",
+      "radius"
+     ]
+    },
+    {
+     "fig": 214,
+     "page": 217,
+     "caption": "Bones of left forearm. Posterior aspect.",
+     "view": "posterior",
+     "shows": [
+      "ulna",
+      "radius"
+     ]
+    },
+    {
+     "fig": 215,
+     "page": 218,
+     "caption": "Plan of ossification of the ulna. From three centers.",
+     "view": "other",
+     "shows": [
+      "ulna"
+     ]
+    },
+    {
+     "fig": 216,
+     "page": 218,
+     "caption": "Epiphysial lines of ulna in a young adult. Lateral aspect.",
+     "view": "lateral",
+     "shows": [
+      "ulna"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity",
+     "latin": "proximal extremity",
+     "kind": "region",
+     "on": "ulna",
+     "page": 214,
+     "words": "The upper extremity presents two curved processes, the olecranon and the coronoid process"
+    },
+    {
+     "name": "olecranon",
+     "latin": "olecranon process",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 214,
+     "words": "The olecranon is a large, thick, curved eminence, situated at the upper and back part of the ulna."
+    },
+    {
+     "name": "lip of the olecranon",
+     "kind": "point",
+     "on": "olecranon",
+     "page": 214,
+     "words": "It is bent forward at the summit so as to present a prominent lip"
+    },
+    {
+     "name": "posterior surface of the olecranon",
+     "kind": "region",
+     "on": "olecranon",
+     "page": 214,
+     "words": "Its posterior surface, directed backward, is triangular, smooth, subcutaneous, and covered by a bursa."
+    },
+    {
+     "name": "superior surface of the olecranon",
+     "kind": "region",
+     "on": "olecranon",
+     "page": 214,
+     "words": "Its superior surface is of quadrilateral form, marked behind by a rough impression for the insertion of the Triceps brachii"
+    },
+    {
+     "name": "transverse groove of the olecranon",
+     "kind": "curve",
+     "on": "superior surface of the olecranon",
+     "page": 214,
+     "words": "by a slight transverse groove for the attachment of part of the posterior ligament of the elbow -joint."
+    },
+    {
+     "name": "borders of the olecranon",
+     "kind": "curve",
+     "on": "olecranon",
+     "page": 214,
+     "words": "Its borders present continuations of the groove on the margin of the superior surface"
+    },
+    {
+     "name": "anterior surface of the olecranon",
+     "kind": "region",
+     "on": "olecranon",
+     "page": 214,
+     "words": "Its anterior surface is smooth, concave, and forms the upper part of the semilunar notch."
+    },
+    {
+     "name": "coronoid process",
+     "latin": "processus coronoideus",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 214,
+     "words": "The coronoid process is a triangular eminence projecting forward from the upper and front part of the ulna."
+    },
+    {
+     "name": "apex of the coronoid process",
+     "kind": "point",
+     "on": "coronoid process",
+     "page": 214,
+     "words": "apex is pointed, slightly curved upward, and in flexion of the forearm is received into the coronoid fossa of the humerus."
+    },
+    {
+     "name": "antero-inferior surface of the coronoid process",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 214,
+     "words": "Its antero-inferior surface is concave, and marked by a rough impression for the insertion of the Brachialis."
+    },
+    {
+     "name": "tuberosity of the ulna",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 214,
+     "words": "is a rough eminence, the tuberosity of the ulna, which gives insertion to a part of the Brachialis"
+    },
+    {
+     "name": "medial surface of the coronoid process",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 215,
+     "words": "free margin, serves for the attachment of part of the ulnar collateral ligament."
+    },
+    {
+     "name": "semilunar notch",
+     "latin": "incisura semilunaris; greater sigmoid cavity",
+     "kind": "ring",
+     "on": "upper extremity",
+     "page": 215,
+     "words": "The semilunar notch is a large depression, formed by the olecranon and the coronoid process"
+    },
+    {
+     "name": "ridge of the semilunar notch",
+     "kind": "curve",
+     "on": "semilunar notch",
+     "page": 215,
+     "words": "a medial and a lateral portion by a smooth ridge running from the summit of the olecranon to the tip of the."
+    },
+    {
+     "name": "radial notch",
+     "latin": "incisura radialis; lesser sigmoid cavity",
+     "kind": "ring",
+     "on": "coronoid process, lateral side",
+     "page": 215,
+     "words": "The radial notch is a narrow, oblong, articular depression on the lateral side of the coronoid process"
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus ulnae",
+     "kind": "region",
+     "on": "ulna",
+     "page": 215,
+     "words": "The Body or Shaft (corpus idnce). — The body at its upper part is prismatic in form"
+    },
+    {
+     "name": "volar border",
+     "latin": "margo volaris; anterior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 215,
+     "words": "The volar border (margo volaris; anterior border) begins above at the prominent medial angle of the coronoid process"
+    },
+    {
+     "name": "dorsal border",
+     "latin": "margo dorsalis; posterior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 215,
+     "words": "The dorsal border (margo dorsalis; posterior border) begins above at the apex of the triangular subcutaneous surface"
+    },
+    {
+     "name": "interosseous crest",
+     "latin": "crista interossea; external or interosseous border",
+     "kind": "curve",
+     "on": "body",
+     "page": 215,
+     "words": "The interosseous crest (crista interossea; external or interosseous border) begins above by the union of two lines"
+    },
+    {
+     "name": "triangular space of the interosseous crest",
+     "kind": "region",
+     "on": "interosseous crest",
+     "page": 215,
+     "words": "enclose between them a triangular space for the origin of part of the Supinator"
+    },
+    {
+     "name": "volar surface",
+     "latin": "facies volaris; anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 215,
+     "words": "The volar surface (fades volaris; anterior surface), much broader above than below, is concave in its upper three-fourths"
+    },
+    {
+     "name": "nutrient canal",
+     "kind": "ring",
+     "on": "volar surface",
+     "page": 215,
+     "words": "At the junction of the upper with the middle third of the bone is the nutrient canal, directed obliquely upward."
+    },
+    {
+     "name": "dorsal surface",
+     "latin": "facies dorsalis; posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 215,
+     "words": "The dorsal surface (fades dorsalis; posterior surface) directed backward and lateralward, is broad and concave above"
+    },
+    {
+     "name": "oblique ridge of the dorsal surface",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 218,
+     "words": "ridge, which runs from the dorsal end of the radial notch, downward to the dorsal border"
+    },
+    {
+     "name": "perpendicular line",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 218,
+     "words": "a longitudinal ridge, sometimes called the perpendicular line, into two parts"
+    },
+    {
+     "name": "medial surface",
+     "latin": "facies medialis; internal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 218,
+     "words": "The medial surface (fades medialis; internal surface) is broad and concave above, narrow and convex below."
+    },
+    {
+     "name": "lower extremity",
+     "latin": "distal extremity",
+     "kind": "region",
+     "on": "ulna",
+     "page": 218,
+     "words": "The Lower Extremity (distal extremity). — The lower extremity of the ulna is small, and presents two eminences"
+    },
+    {
+     "name": "head of the ulna",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 218,
+     "words": "the lateral and larger is a rounded, articular eminence, termed the head of the ulna"
+    },
+    {
+     "name": "styloid process",
+     "kind": "point",
+     "on": "lower extremity",
+     "page": 218,
+     "words": "a non-articular eminence, the styloid process. The head presents an articular surface"
+    },
+    {
+     "name": "depression for the apex of the triangular articular disk",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 218,
+     "words": "The head is separated from the styloid process by a depression for the attachment of the apex of the triangular articular disk"
+    },
+    {
+     "name": "groove for the Extensor carpi ulnaris",
+     "kind": "curve",
+     "on": "lower extremity",
+     "page": 218,
+     "words": "and behind, by a shallow groove for the tendon of the Extensor carpi ulnaris."
+    },
+    {
+     "name": "base of the olecranon",
+     "kind": "region",
+     "on": "olecranon",
+     "page": 214,
+     "words": "Its base is contracted where it joins the body and the narrowest part of the upper end of the ulna."
+    },
+    {
+     "name": "upper surface of the coronoid process",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 214,
+     "words": "Its upper surface is smooth, concave, and forms the lower part of the semilunar notch."
+    },
+    {
+     "name": "medial and lateral portions of the semilunar notch",
+     "kind": "region",
+     "on": "semilunar notch",
+     "page": 215,
+     "words": "divided into a medial and a lateral portion by a smooth ridge running from the summit of the olecranon to the tip of the"
+    },
+    {
+     "name": "small rounded eminence on the medial surface of the coronoid process",
+     "kind": "point",
+     "on": "coronoid process",
+     "page": 215,
+     "words": "At the front part of this surface is a small rounded eminence for the origin of one head of the Flexor digitorum sublimis"
+    },
+    {
+     "name": "ridge limiting the Pronator quadratus on the volar surface",
+     "kind": "curve",
+     "on": "volar surface",
+     "page": 215,
+     "words": "The lower fourth is separated from the remaining portion by a ridge, directed obliquely downward and medialward"
+    },
+    {
+     "name": "two converging lines at the start of the interosseous crest",
+     "kind": "curve",
+     "on": "interosseous crest",
+     "page": 215,
+     "words": "begins above by the union of two lines, which converge from the extremities of the radial notch"
+    },
+    {
+     "name": "triangular surface above the oblique ridge",
+     "kind": "region",
+     "on": "dorsal surface",
+     "page": 218,
+     "words": "the triangular surface above this ridge receives the insertion of the Anconaeus"
+    },
+    {
+     "name": "articular surface of the head of the ulna: lateral convex part",
+     "kind": "region",
+     "on": "head of the ulna",
+     "page": 218,
+     "words": "the remaining portion, directed lateralward, is narrow, convex, and received into the ulnar notch of the radius"
+    },
+    {
+     "name": "medial angle of the coronoid process",
+     "kind": "point",
+     "on": "volar border",
+     "page": 215,
+     "words": "begins above at the prominent medial angle of the coronoid process, and ends below in front of the styloid process"
+    },
+    {
+     "name": "depression behind the small eminence for Flexor digitorum profundus, and ridge descending from it for Pronator teres (medial surface of coronoid process)",
+     "kind": "region",
+     "on": "medial surface of the coronoid process",
+     "page": 215,
+     "words": "behind the eminence is a depression for part of the origin of the Flexor digitorum profundus; descending from the eminence is a ridge"
+    },
+    {
+     "name": "indentation on either side of the semilunar notch at junction of olecranon and coronoid process",
+     "kind": "ring",
+     "on": "semilunar notch",
+     "page": 215,
+     "words": "About the middle of either side of this notch is an indentation, which contracts it somewhat"
+    },
+    {
+     "name": "medial portion smooth and lateral portion wider and rougher below the oblique ridge of dorsal surface",
+     "kind": "region",
+     "on": "dorsal surface",
+     "page": 218,
+     "words": "the medial part is smooth, and covered by the Extensor carpi ulnaris; the lateral portion, wider and rougher"
+    },
+    {
+     "name": "downward-facing oval or semilunar part of the articular surface of the head",
+     "kind": "region",
+     "on": "head of the ulna",
+     "page": 218,
+     "words": "part of which, of an oval or semilunar form, is directed downward, and articulates with the upper surface of the triangular articular disk"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "humerus",
+     "page": 215,
+     "words": "serving for articulation with the trochlea of the humerus."
+    },
+    {
+     "with": "radius",
+     "page": 215,
+     "words": "it receives the circumferential articular surface of the head of the radius."
+    },
+    {
+     "with": "radius",
+     "page": 218,
+     "words": "the remaining portion, directed lateralward, is narrow, convex, and received into the ulnar notch of the radius."
+    },
+    {
+     "with": "articular disk of the wrist",
+     "page": 218,
+     "words": "articulates with the upper surface of the triangular articular disk which separates it from the wrist-joint"
+    },
+    {
+     "with": "humerus and radius",
+     "page": 219,
+     "words": "Articulations. — The ulna articulates with the humerus and radius."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Triceps brachii",
+     "where": "superior surface of olecranon",
+     "page": 214
+    },
+    {
+     "what": "posterior ligament of the elbow-joint",
+     "where": "transverse groove and lateral border of olecranon",
+     "page": 214
+    },
+    {
+     "what": "ulnar collateral ligament",
+     "where": "borders of olecranon; medial surface of coronoid process",
+     "page": 214
+    },
+    {
+     "what": "Flexor carpi ulnaris",
+     "where": "medial border of olecranon; dorsal border",
+     "page": 214
+    },
+    {
+     "what": "Anconaeus",
+     "where": "lateral border of olecranon",
+     "page": 214
+    },
+    {
+     "what": "Anconaeus",
+     "where": "triangular surface of dorsal surface",
+     "page": 218
+    },
+    {
+     "what": "Brachialis",
+     "where": "antero-inferior surface of coronoid process; tuberosity of the ulna",
+     "page": 214
+    },
+    {
+     "what": "oblique cord",
+     "where": "lateral border of the tuberosity of the ulna",
+     "page": 214
+    },
+    {
+     "what": "Flexor digitorum sublimis",
+     "where": "small rounded eminence on medial surface of coronoid process",
+     "page": 215
+    },
+    {
+     "what": "Flexor digitorum profundus",
+     "where": "medial surface of coronoid process; volar border; volar surface",
+     "page": 215
+    },
+    {
+     "what": "Flexor digitorum profundus",
+     "where": "medial surface",
+     "page": 218
+    },
+    {
+     "what": "Pronator teres",
+     "where": "ridge on medial surface of coronoid process",
+     "page": 215
+    },
+    {
+     "what": "Flexor pollicis longus",
+     "where": "lower part of coronoid process",
+     "page": 215
+    },
+    {
+     "what": "annular ligament",
+     "where": "extremities of the radial notch",
+     "page": 215
+    },
+    {
+     "what": "Pronator quadratus",
+     "where": "lower fourth of volar border and volar surface",
+     "page": 215
+    },
+    {
+     "what": "Extensor carpi ulnaris",
+     "where": "dorsal border",
+     "page": 215
+    },
+    {
+     "what": "Supinator",
+     "where": "triangular space of interosseous crest; dorsal surface",
+     "page": 215
+    },
+    {
+     "what": "interosseous membrane",
+     "where": "interosseous crest",
+     "page": 215
+    },
+    {
+     "what": "Abductor pollicis longus",
+     "where": "dorsal surface, lateral portion",
+     "page": 218
+    },
+    {
+     "what": "Extensor pollicis longus",
+     "where": "dorsal surface, lateral portion",
+     "page": 218
+    },
+    {
+     "what": "Extensor indicis proprius",
+     "where": "dorsal surface, lateral portion",
+     "page": 218
+    },
+    {
+     "what": "ulnar collateral ligament of the wrist-joint",
+     "where": "styloid process",
+     "page": 218
+    },
+    {
+     "what": "triangular articular disk",
+     "where": "depression between head and styloid process",
+     "page": 218
+    },
+    {
+     "what": "aponeurosis of the dorsal border",
+     "where": "common origin of Flexor carpi ulnaris, Extensor carpi ulnaris, Flexor digitorum profundus",
+     "page": 215
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "diminishes in size from above downward; lower extremity very small",
+     "page": 214,
+     "words": "the bone diminishes in size from above downward, its lower extremity being very small"
+    },
+    {
+     "what": "length relative to radius",
+     "value": "ulna exceeds the radius in length and size",
+     "page": 219,
+     "words": "is situated on the lateral side of the ulna, which exceeds it in length and size."
+    },
+    {
+     "what": "ossified from three centers; three borders and three surfaces",
+     "value": "three centers",
+     "page": 219,
+     "words": "The ulna is ossified from three centers: one each for the body, the inferior extremity, and the top of the olecranon."
+    },
+    {
+     "what": "medial and lateral portions of the semilunar notch compared",
+     "value": "medial portion is the larger",
+     "page": 215,
+     "words": "The medial portion is the larger, and is slightly concave transversely"
+    },
+    {
+     "what": "ossification timing: head centre about 4th year; olecranon centre about 10th year; upper epiphysis joins 16th, lower 20th",
+     "value": "head centre about 4th year; olecranon centre about 10th year; upper epiphysis joins about 16th year, lower about 20th",
+     "page": 219,
+     "words": "About the tenth year, a center appears in the olecranon near its extremity"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "radius",
+   "gray_name": "The Radius",
+   "pages": [
+    219,
+    221
+   ],
+   "figures": [
+    {
+     "fig": 213,
+     "page": 216,
+     "caption": "Bones of left forearm. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "ulna",
+      "radius"
+     ]
+    },
+    {
+     "fig": 214,
+     "page": 217,
+     "caption": "Bones of left forearm. Posterior aspect.",
+     "view": "posterior",
+     "shows": [
+      "ulna",
+      "radius"
+     ]
+    },
+    {
+     "fig": 217,
+     "page": 221,
+     "caption": "Plan of ossification of the radius. From three centers.",
+     "view": "other",
+     "shows": [
+      "radius"
+     ]
+    },
+    {
+     "fig": 218,
+     "page": 221,
+     "caption": "Epiphysial lines of radius in a young adult. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "radius"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity",
+     "latin": "proximal extremity",
+     "kind": "region",
+     "on": "radius",
+     "page": 219,
+     "words": "The Upper Extremity (proximal extremity). — The upper extremity presents a head, neck, and tuberosity."
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 219,
+     "words": "The head is of a cylindrical form, and on its upper surface is a shallow cup or fovea"
+    },
+    {
+     "name": "fovea",
+     "kind": "region",
+     "on": "head",
+     "page": 219,
+     "words": "on its upper surface is a shallow cup or fovea for articulation with the capitulum of the humerus."
+    },
+    {
+     "name": "circumference of the head",
+     "kind": "curve",
+     "on": "head",
+     "page": 219,
+     "words": "The circumference of the head is smooth; it is broad medially where it articulates with the radial notch of the ulna"
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 219,
+     "words": "The head is supported on a round, smooth, and constricted portion called the neck"
+    },
+    {
+     "name": "ridge on the neck for the Supinator",
+     "kind": "curve",
+     "on": "neck",
+     "page": 219,
+     "words": "on the back of which is a slight ridge for the insertion of part of the Supinator."
+    },
+    {
+     "name": "radial tuberosity",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 219,
+     "words": "Beneath the neck, on the medial side, is an eminence, the radial tuberosity"
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus radii",
+     "kind": "region",
+     "on": "radius",
+     "page": 219,
+     "words": "The Body or Shaft (corpus radii). — The body is prismoid in form, narrower above than below"
+    },
+    {
+     "name": "volar border",
+     "latin": "margo volaris; anterior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 219,
+     "words": "The volar border (mar go volaris; anterior border) extends from the lower part of the tuberosity above"
+    },
+    {
+     "name": "oblique line of the radius",
+     "kind": "curve",
+     "on": "volar border",
+     "page": 219,
+     "words": "from its oblique direction has received the name of the oblique line of the radius"
+    },
+    {
+     "name": "tubercle at the end of the volar border",
+     "kind": "point",
+     "on": "volar border",
+     "page": 219,
+     "words": "it ends in a small tubercle, into which the tendon of the Brachioradialis is inserted."
+    },
+    {
+     "name": "dorsal border",
+     "latin": "margo dorsalis; posterior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 219,
+     "words": "The dorsal border (margo dorsalis; posterior border) begins above at the back of the neck"
+    },
+    {
+     "name": "interosseous crest",
+     "latin": "crista interossea; internal or interosseous border",
+     "kind": "curve",
+     "on": "body",
+     "page": 219,
+     "words": "The interosseous crest (crista interossea; internal or interosseous border) begins above, at the back part of the tuberosity"
+    },
+    {
+     "name": "triangular surface between the ridges of the interosseous crest",
+     "kind": "region",
+     "on": "interosseous crest",
+     "page": 220,
+     "words": "the triangular surface between the ridges gives insertion to part of the Pronator quadratus."
+    },
+    {
+     "name": "volar surface",
+     "latin": "facies volaris; anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 220,
+     "words": "The volar surface (fades volaris; anterior surface) is concave in its upper three-fourths"
+    },
+    {
+     "name": "ridge limiting the insertion of the Pronator quadratus",
+     "kind": "curve",
+     "on": "volar surface",
+     "page": 220,
+     "words": "A prominent ridge limits the insertion of the Pronator quadratus below"
+    },
+    {
+     "name": "triangular rough surface for the volar radiocarpal ligament",
+     "kind": "region",
+     "on": "volar surface",
+     "page": 220,
+     "words": "is a triangular rough surface for the attachment of the volar radiocarpal ligament."
+    },
+    {
+     "name": "nutrient foramen",
+     "kind": "ring",
+     "on": "volar surface",
+     "page": 220,
+     "words": "is the nutrient foramen, which is directed obliquely upward."
+    },
+    {
+     "name": "dorsal surface",
+     "latin": "facies dorsalis; posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 220,
+     "words": "The dorsal surface (fades dorsalis; posterior surface) is convex, and smooth in the upper third of its extent"
+    },
+    {
+     "name": "lateral surface",
+     "latin": "facies lateralis; external surface",
+     "kind": "region",
+     "on": "body",
+     "page": 220,
+     "words": "The lateral surface (fades lateralis; external surface) is convex throughout its entire extent."
+    },
+    {
+     "name": "rough ridge for the Pronator teres",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 220,
+     "words": "About its center is a rough ridge, for the insertion of the Pronator teres."
+    },
+    {
+     "name": "lower extremity",
+     "kind": "region",
+     "on": "radius",
+     "page": 220,
+     "words": "The Lower Extremity. — The lower extremity is large, of quadrilateral form, and provided with two articular surfaces"
+    },
+    {
+     "name": "carpal articular surface",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "The carpal articular surface is triangular, concave, smooth, and divided by a slight antero-posterior ridge into two parts."
+    },
+    {
+     "name": "ulnar notch",
+     "latin": "sigmoid cavity",
+     "kind": "ring",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "The articular surface for the ulna is called the ulnar notch (sigmoid cavity) of the radius"
+    },
+    {
+     "name": "ridge between the carpal and ulnar articular surfaces",
+     "kind": "curve",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "These two articular surfaces are separated by a prominent ridge, to which the base of the triangular articular disk is attached"
+    },
+    {
+     "name": "volar surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "The volar surface, rough and irregular, affords attachment to the volar radiocarpal ligament."
+    },
+    {
+     "name": "dorsal surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "The dorsal surface is convex, affords attachment to the dorsal radiocarpal ligament, and is marked by three grooves."
+    },
+    {
+     "name": "first groove for the Extensor carpi radialis tendons",
+     "kind": "curve",
+     "on": "dorsal surface of the lower extremity",
+     "page": 220,
+     "words": "the first groove is broad, but shallow, and subdivided into two by a slight ridge"
+    },
+    {
+     "name": "second groove for the Extensor pollicis longus",
+     "kind": "curve",
+     "on": "dorsal surface of the lower extremity",
+     "page": 220,
+     "words": "The second is deep but narrow, and bounded laterally by a sharply defined ridge"
+    },
+    {
+     "name": "third groove for the Extensor indicis proprius and Extensor digitorum communis",
+     "kind": "curve",
+     "on": "dorsal surface of the lower extremity",
+     "page": 220,
+     "words": "The third is broad, for the passage of the tendons of the Extensor indicis proprius and Extensor digitorum communis."
+    },
+    {
+     "name": "styloid process",
+     "kind": "point",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "into a strong, conical projection, the styloid process, which gives attachment by its base to the tendon of the Brachioradialis"
+    },
+    {
+     "name": "groove on the styloid process",
+     "kind": "curve",
+     "on": "styloid process",
+     "page": 220,
+     "words": "The lateral surface of this process is marked by a flat groove, for the tendons of the Abductor pollicis longus and Extensor pollicis brevis."
+    },
+    {
+     "name": "antero-posterior ridge of the carpal articular surface",
+     "kind": "curve",
+     "on": "carpal articular surface",
+     "page": 220,
+     "words": "The carpal articular surface is triangular, concave, smooth, and divided by a slight antero-posterior ridge into two parts."
+    },
+    {
+     "name": "lateral surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 220,
+     "words": "This end of the bone has three non-articular surfaces — volar, dorsal, and lateral."
+    },
+    {
+     "name": "posterior rough and anterior smooth portions of the radial tuberosity",
+     "kind": "region",
+     "on": "radial tuberosity",
+     "page": 219,
+     "words": "its surface is divided into a posterior, rough portion, for the insertion of the tendon of the Biceps brachii, and an anterior, smooth portion"
+    },
+    {
+     "name": "two ridges of the interosseous crest at its lower part",
+     "kind": "curve",
+     "on": "interosseous crest",
+     "page": 219,
+     "words": "at its lower part divides into two ridges which are continued to the anterior and posterior margins of the ulnar notch"
+    },
+    {
+     "name": "slight ridge dividing the first dorsal groove",
+     "kind": "curve",
+     "on": "dorsal surface of the lower extremity",
+     "page": 220,
+     "words": "the first groove is broad, but shallow, and subdivided into two by a slight ridge"
+    },
+    {
+     "name": "lateral triangular and medial quadrilateral parts of the carpal articular surface",
+     "kind": "region",
+     "on": "carpal articular surface",
+     "page": 220,
+     "words": "the lateral, triangular, articulates with the navicular bone; the medial, quadrilateral, with the lunate bone."
+    },
+    {
+     "name": "sharply defined ridge bounding the second dorsal groove laterally",
+     "kind": "curve",
+     "on": "dorsal surface",
+     "page": 220,
+     "words": "The second is deep but narrow, and bounded laterally by a sharply defined ridge; it is directed obliquely"
+    },
+    {
+     "name": "inferior border of the volar surface",
+     "kind": "curve",
+     "on": "volar surface",
+     "page": 220,
+     "words": "and between this and the inferior border is a triangular rough surface for the attachment of the volar radiocarpal ligament."
+    },
+    {
+     "name": "additional ossification centre in the radial tuberosity",
+     "kind": "region",
+     "on": "radial tuberosity",
+     "page": 221,
+     "words": "An additional center sometimes found in the radial tuberosity, appears about the fourteenth or fifteenth year"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "humerus",
+     "page": 219,
+     "words": "on its upper surface is a shallow cup or fovea for articulation with the capitulum of the humerus."
+    },
+    {
+     "with": "ulna",
+     "page": 219,
+     "words": "it is broad medially where it articulates with the radial notch of the ulna"
+    },
+    {
+     "with": "navicular",
+     "page": 220,
+     "words": "the lateral, triangular, articulates with the navicular bone; the medial, quadrilateral, with the lunate bone."
+    },
+    {
+     "with": "ulna",
+     "page": 220,
+     "words": "it is narrow, concave, smooth, and articulates with the head of the ulna."
+    },
+    {
+     "with": "lunate",
+     "page": 220,
+     "words": "the lateral, triangular, articulates with the navicular bone; the medial, quadrilateral, with the lunate bone"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "annular ligament",
+     "where": "circumference of the head",
+     "page": 219
+    },
+    {
+     "what": "Supinator",
+     "where": "back of neck; surface above oblique line",
+     "page": 219
+    },
+    {
+     "what": "Supinator",
+     "where": "upper third of lateral surface",
+     "page": 220
+    },
+    {
+     "what": "Biceps brachii",
+     "where": "radial tuberosity, posterior rough portion",
+     "page": 219
+    },
+    {
+     "what": "Flexor digitorum sublimis",
+     "where": "oblique line",
+     "page": 219
+    },
+    {
+     "what": "Flexor pollicis longus",
+     "where": "oblique line; volar surface",
+     "page": 219
+    },
+    {
+     "what": "Pronator quadratus",
+     "where": "lower fourth of volar border; volar surface; triangular surface of interosseous crest",
+     "page": 219
+    },
+    {
+     "what": "dorsal carpal ligament",
+     "where": "lower fourth of volar border",
+     "page": 219
+    },
+    {
+     "what": "Brachioradialis",
+     "where": "tubercle of volar border; base of styloid process",
+     "page": 219
+    },
+    {
+     "what": "interosseous membrane",
+     "where": "interosseous crest",
+     "page": 219
+    },
+    {
+     "what": "volar radiocarpal ligament",
+     "where": "volar surface and lower extremity",
+     "page": 220
+    },
+    {
+     "what": "Abductor pollicis longus",
+     "where": "dorsal surface, middle third",
+     "page": 220
+    },
+    {
+     "what": "Extensor pollicis brevis",
+     "where": "dorsal surface, below",
+     "page": 220
+    },
+    {
+     "what": "Pronator teres",
+     "where": "rough ridge of lateral surface",
+     "page": 220
+    },
+    {
+     "what": "triangular articular disk",
+     "where": "ridge between carpal and ulnar surfaces",
+     "page": 220
+    },
+    {
+     "what": "dorsal radiocarpal ligament",
+     "where": "dorsal surface of lower extremity",
+     "page": 220
+    },
+    {
+     "what": "Extensor carpi radialis longus",
+     "where": "first groove, lateral",
+     "page": 220
+    },
+    {
+     "what": "Extensor carpi radialis brevis",
+     "where": "first groove, medial",
+     "page": 220
+    },
+    {
+     "what": "radial collateral ligament of the wrist-joint",
+     "where": "apex of styloid process",
+     "page": 220
+    }
+   ],
+   "measures": [
+    {
+     "what": "relation to ulna",
+     "value": "upper end small, lower end large",
+     "page": 219,
+     "words": "Its upper end is small, and forms only a small part of the elbow-joint; but its lower end is large"
+    },
+    {
+     "what": "curvature of the body",
+     "value": "slightly curved, convex lateralward",
+     "page": 219,
+     "words": "slightly curved, so as to be convex lateralward."
+    },
+    {
+     "what": "ossified from three centers; three borders and three surfaces",
+     "value": "three centers",
+     "page": 220,
+     "words": "The radius is ossified from three centers: one for the body, and one for either extremity."
+    },
+    {
+     "what": "ossification times (body eighth week fetal; lower end end of second year; upper end fifth year; fusion 17-18 and 20 years)",
+     "value": "body 8th week fetal; lower end 2nd year; upper end 5th year; fuse 17-18 (upper), about 20 (lower)",
+     "page": 221,
+     "words": "in the lower end; and at the fifth year, in the upper end. The upper epiphysis fuses with the body at the age"
+    }
+   ],
+   "sex": []
+  }
+ ]
+}

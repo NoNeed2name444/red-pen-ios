@@ -1,0 +1,3821 @@
+{
+ "unit": "leg",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "hip_bone",
+   "gray_name": "The Hip Bone (Os Coxae; Innominate Bone)",
+   "pages": [
+    231,
+    238
+   ],
+   "figures": [
+    {
+     "fig": 235,
+     "page": 232,
+     "caption": "Right hip bone. External surface.",
+     "view": "lateral",
+     "shows": [
+      "hip_bone"
+     ]
+    },
+    {
+     "fig": 236,
+     "page": 233,
+     "caption": "Right hip bone. Internal surface.",
+     "view": "medial",
+     "shows": [
+      "hip_bone"
+     ]
+    },
+    {
+     "fig": 237,
+     "page": 238,
+     "caption": "Plan of ossification of the hip bone.",
+     "view": "other",
+     "shows": [
+      "hip_bone"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "ilium",
+     "latin": "os ilii",
+     "kind": "region",
+     "on": "hip bone",
+     "page": 231,
+     "words": "The ilium, so-called because it supports the flank, is the superior broad and expanded portion which extends upward from the acetabulum."
+    },
+    {
+     "name": "ischium",
+     "latin": "os ischii",
+     "kind": "region",
+     "on": "hip bone",
+     "page": 231,
+     "words": "The ischium is the lowest and strongest portion of the bone; it proceeds downward from the acetabulum, expands into a large tuberosity"
+    },
+    {
+     "name": "pubis",
+     "latin": "os pubis",
+     "kind": "region",
+     "on": "hip bone",
+     "page": 231,
+     "words": "The pubis extends medialward and downward from the acetabulum and articulates in the middle line with the bone of the opposite side"
+    },
+    {
+     "name": "acetabulum",
+     "latin": "cotyloid cavity",
+     "kind": "region",
+     "on": "hip bone",
+     "page": 231,
+     "words": "a large cup-shaped articular cavity, the acetabulum, which is situated near the middle of the outer surface of the bone"
+    },
+    {
+     "name": "obturator foramen",
+     "latin": "foramen obturatum; thyroid foramen",
+     "kind": "ring",
+     "on": "hip bone",
+     "page": 237,
+     "words": "The obturator foramen is a large aperture, situated between the ischium and pubis."
+    },
+    {
+     "name": "body of the ilium",
+     "latin": "corpus oss. ilii",
+     "kind": "region",
+     "on": "ilium",
+     "page": 231,
+     "words": "The body enters into the formation of the acetabulum, of which it forms rather less than two-fifths."
+    },
+    {
+     "name": "ala of the ilium",
+     "latin": "ala oss. ilii",
+     "kind": "sheet",
+     "on": "ilium",
+     "page": 232,
+     "words": "The ala is the large expanded portion which bounds the greater pelvis laterally."
+    },
+    {
+     "name": "arcuate line",
+     "kind": "curve",
+     "on": "ilium",
+     "page": 231,
+     "words": "indicated on the internal surface by a curved line, the arcuate line, and on the external surface by the margin of the acetabulum"
+    },
+    {
+     "name": "external surface of the ala (dorsum ilii)",
+     "latin": "dorsum ilii",
+     "kind": "region",
+     "on": "ala of the ilium",
+     "page": 232,
+     "words": "The external surface (Fig. 235), known as the dorsum ilii, is directed backward and lateralward behind"
+    },
+    {
+     "name": "posterior gluteal line",
+     "latin": "superior curved line",
+     "kind": "curve",
+     "on": "external surface of the ala",
+     "page": 232,
+     "words": "The posterior gluteal line (superior curved line), the shortest of the three, begins at the crest"
+    },
+    {
+     "name": "anterior gluteal line",
+     "latin": "middle curved line",
+     "kind": "curve",
+     "on": "external surface of the ala",
+     "page": 233,
+     "words": "The anterior gluteal line (middle curved line), the longest of the three, begins at the crest, about 4 cm. behind its anterior extremity"
+    },
+    {
+     "name": "inferior gluteal line",
+     "latin": "inferior curved line",
+     "kind": "curve",
+     "on": "external surface of the ala",
+     "page": 233,
+     "words": "The inferior gluteal line (inferior curved line), the least distinct of the three, begins in front at the notch on the anterior border"
+    },
+    {
+     "name": "semilunar surface behind the posterior gluteal line",
+     "kind": "region",
+     "on": "external surface of the ala",
+     "page": 233,
+     "words": "Behind this line is a narrow semilunar surface, the upper part of which is rough and gives origin to a portion of the Gluteus maximus"
+    },
+    {
+     "name": "groove for the reflected tendon of the Rectus femoris",
+     "kind": "curve",
+     "on": "external surface of the ala",
+     "page": 234,
+     "words": "the upper part of the acetabulum is a rough, shallow groove, from which the reflected tendon of the Rectus femoris arises"
+    },
+    {
+     "name": "internal surface of the ala",
+     "kind": "region",
+     "on": "ala of the ilium",
+     "page": 234,
+     "words": "The internal surface (Fig. 236) of the ala is bounded above by the crest, below, by the arcuate line"
+    },
+    {
+     "name": "iliac fossa",
+     "kind": "region",
+     "on": "internal surface of the ala",
+     "page": 234,
+     "words": "a large, smooth, concave surface, called the iliac fossa, which gives origin to the Iliacus"
+    },
+    {
+     "name": "auricular surface",
+     "kind": "region",
+     "on": "internal surface of the ala",
+     "page": 234,
+     "words": "The anterior surface (auricular surface), so called from its resemblance in shape to the ear, is coated with cartilage in the fresh state"
+    },
+    {
+     "name": "iliac tuberosity",
+     "kind": "region",
+     "on": "internal surface of the ala",
+     "page": 234,
+     "words": "The posterior portion, known as the iliac tuberosity, is elevated and rough, for the attachment of the posterior sacroiliac ligaments"
+    },
+    {
+     "name": "preauricular sulcus",
+     "kind": "curve",
+     "on": "internal surface of the ala",
+     "page": 234,
+     "words": "Below and in front of the auricular surface is the preauricular sulcus, more commonly present and better marked in the female than in the male"
+    },
+    {
+     "name": "crest of the ilium",
+     "kind": "curve",
+     "on": "ala of the ilium",
+     "page": 234,
+     "words": "The crest of the ilium is convex in its general outline but is sinuously curved, being concave inward in front, concave outward behind."
+    },
+    {
+     "name": "external lip of the crest",
+     "kind": "curve",
+     "on": "crest of the ilium",
+     "page": 234,
+     "words": "The surface of the crest is broad, and divided into external and internal lips, and an intermediate line."
+    },
+    {
+     "name": "internal lip of the crest",
+     "kind": "curve",
+     "on": "crest of the ilium",
+     "page": 234,
+     "words": "The surface of the crest is broad, and divided into external and internal lips, and an intermediate line."
+    },
+    {
+     "name": "intermediate line of the crest",
+     "kind": "curve",
+     "on": "crest of the ilium",
+     "page": 234,
+     "words": "The surface of the crest is broad, and divided into external and internal lips, and an intermediate line."
+    },
+    {
+     "name": "tubercle of the crest",
+     "kind": "point",
+     "on": "external lip of the crest",
+     "page": 234,
+     "words": "About 5 cm. behind the anterior superior iliac spine there is a prominent tubercle on the outer lip."
+    },
+    {
+     "name": "anterior border of the ala",
+     "kind": "curve",
+     "on": "ala of the ilium",
+     "page": 234,
+     "words": "The anterior border of the ala is concave. It presents two projections, separated by a notch."
+    },
+    {
+     "name": "anterior superior iliac spine",
+     "kind": "point",
+     "on": "anterior border of the ala",
+     "page": 234,
+     "words": "the uppermost, situated at the junction of the crest and anterior border, is called the anterior superior iliac spine"
+    },
+    {
+     "name": "notch below the anterior superior iliac spine",
+     "kind": "ring",
+     "on": "anterior border of the ala",
+     "page": 234,
+     "words": "Beneath this eminence is a notch from which the Sartorius takes origin and across which the lateral femoral cutaneous nerve passes."
+    },
+    {
+     "name": "anterior inferior iliac spine",
+     "kind": "point",
+     "on": "anterior border of the ala",
+     "page": 234,
+     "words": "Below the notch is the anterior inferior iliac spine, which ends in the upper lip of the acetabulum"
+    },
+    {
+     "name": "groove medial to the anterior inferior spine",
+     "kind": "curve",
+     "on": "anterior border of the ala",
+     "page": 234,
+     "words": "Medial to the anterior inferior spine is a broad, shallow groove, over which the Iliacus and Psoas major pass."
+    },
+    {
+     "name": "iliopectineal eminence",
+     "kind": "point",
+     "on": "anterior border of the ala",
+     "page": 234,
+     "words": "medially by an eminence, the iliopectineal eminence, which marks the point of union of the ilium and pubis"
+    },
+    {
+     "name": "posterior border of the ala",
+     "kind": "curve",
+     "on": "ala of the ilium",
+     "page": 234,
+     "words": "The posterior border of the ala, shorter than the anterior, also presents two projections separated by a notch"
+    },
+    {
+     "name": "posterior superior iliac spine",
+     "kind": "point",
+     "on": "posterior border of the ala",
+     "page": 234,
+     "words": "also presents two projections separated by a notch, the posterior superior iliac spine and the posterior inferior iliac spine."
+    },
+    {
+     "name": "posterior inferior iliac spine",
+     "kind": "point",
+     "on": "posterior border of the ala",
+     "page": 234,
+     "words": "also presents two projections separated by a notch, the posterior superior iliac spine and the posterior inferior iliac spine."
+    },
+    {
+     "name": "body of the ischium",
+     "latin": "corpus oss. ischii",
+     "kind": "region",
+     "on": "ischium",
+     "page": 234,
+     "words": "The body enters into and constitutes a little more than two-fifths of the acetabulum."
+    },
+    {
+     "name": "posterior obturator tubercle",
+     "kind": "point",
+     "on": "body of the ischium",
+     "page": 235,
+     "words": "Its anterior border projects as the posterior obturator tubercle"
+    },
+    {
+     "name": "ischial spine",
+     "kind": "point",
+     "on": "body of the ischium",
+     "page": 235,
+     "words": "there extends backward a thin and pointed triangular eminence, the ischial spine, more or less elongated in different subjects"
+    },
+    {
+     "name": "greater sciatic notch",
+     "kind": "ring",
+     "on": "hip bone",
+     "page": 235,
+     "words": "Above the spine is a large notch, the greater sciatic notch, converted into a foramen by the sacrospinous ligament"
+    },
+    {
+     "name": "lesser sciatic notch",
+     "kind": "ring",
+     "on": "body of the ischium",
+     "page": 235,
+     "words": "Below the spine is a smaller notch, the lesser sciatic notch; it is smooth, coated in the recent state with cartilage"
+    },
+    {
+     "name": "superior ramus of the ischium",
+     "latin": "ramus superior oss. ischii; descending ramus",
+     "kind": "region",
+     "on": "ischium",
+     "page": 235,
+     "words": "The superior ramus projects downward and backward from the body and presents for examination three surfaces"
+    },
+    {
+     "name": "groove for the tendon of the Obturator externus",
+     "kind": "curve",
+     "on": "external surface of the superior ramus of the ischium",
+     "page": 235,
+     "words": "It is bounded above by a groove which lodges the tendon of the Obturator externus"
+    },
+    {
+     "name": "tuberosity of the ischium",
+     "kind": "region",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "Posteriorly the ramus forms a large swelling, the tuberosity of the ischium, which is divided into two portions"
+    },
+    {
+     "name": "external surface of the superior ramus of the ischium",
+     "kind": "region",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "The external surface is quadrilateral in shape."
+    },
+    {
+     "name": "internal surface of the superior ramus of the ischium",
+     "kind": "region",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "The internal surface forms part of the bony wall of the lesser pelvis."
+    },
+    {
+     "name": "prominent margin between the external and posterior surfaces of the superior ramus",
+     "kind": "curve",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "behind, a prominent margin separates it from the posterior surface."
+    },
+    {
+     "name": "sharp ridge below the internal surface of the superior ramus",
+     "kind": "curve",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "Below, it is bounded by a sharp ridge which gives attachment to a falciform prolongation of the sacrotuberous ligament"
+    },
+    {
+     "name": "lower portion of the tuberosity of the ischium",
+     "kind": "region",
+     "on": "tuberosity of the ischium",
+     "page": 235,
+     "words": "a lower, rough, somewhat triangular part, and an upper, smooth, quadrilateral portion."
+    },
+    {
+     "name": "upper portion of the tuberosity of the ischium",
+     "kind": "region",
+     "on": "tuberosity of the ischium",
+     "page": 235,
+     "words": "a lower, rough, somewhat triangular part, and an upper, smooth, quadrilateral portion."
+    },
+    {
+     "name": "longitudinal ridge of the lower portion of the tuberosity",
+     "kind": "curve",
+     "on": "tuberosity of the ischium",
+     "page": 235,
+     "words": "The lower portion is subdivided by a prominent longitudinal ridge, passing from base to apex, into two parts"
+    },
+    {
+     "name": "oblique ridge of the upper portion of the tuberosity",
+     "kind": "curve",
+     "on": "tuberosity of the ischium",
+     "page": 235,
+     "words": "The upper portion is subdivided into two areas by an oblique ridge, which runs downward and outward"
+    },
+    {
+     "name": "outer surface of the inferior ramus of the ischium",
+     "kind": "region",
+     "on": "inferior ramus of the ischium",
+     "page": 235,
+     "words": "The outer surface is uneven for the origin of the Obturator externus and some of the fibers of the Adductor magnus"
+    },
+    {
+     "name": "inferior ramus of the ischium",
+     "latin": "ramus inferior oss. ischii; ascending ramus",
+     "kind": "region",
+     "on": "ischium",
+     "page": 235,
+     "words": "The inferior ramus is the thin, flattened part of the ischium, which ascends from the superior ramus"
+    },
+    {
+     "name": "raised line of junction of the ischial and pubic inferior rami",
+     "kind": "curve",
+     "on": "inferior ramus of the ischium",
+     "page": 235,
+     "words": "joins the inferior ramus of the pubis the junction being indicated in the adult by a raised line."
+    },
+    {
+     "name": "medial border of the inferior ramus of the ischium, with its two ridges",
+     "kind": "curve",
+     "on": "inferior ramus of the ischium",
+     "page": 235,
+     "words": "Its medial border is thick, rough, slightly everted, forms part of the outlet of the pelvis, and presents two ridges and an intervening space."
+    },
+    {
+     "name": "lateral border of the inferior ramus of the ischium",
+     "kind": "curve",
+     "on": "inferior ramus of the ischium",
+     "page": 236,
+     "words": "Its lateral border is thin and sharp, and forms part of the medial margin of the obturator foramen."
+    },
+    {
+     "name": "body of the pubis",
+     "latin": "corpus oss. pubis",
+     "kind": "region",
+     "on": "pubis",
+     "page": 236,
+     "words": "The body forms one-fifth of the acetabulum, contributing by its external surface both to the lunate surface and the acetabular fossa."
+    },
+    {
+     "name": "superior ramus of the pubis",
+     "latin": "ramus superior oss. pubis; ascending ramus",
+     "kind": "region",
+     "on": "pubis",
+     "page": 236,
+     "words": "The superior ramus extends from the body to the median plane where it articulates with its fellow of the opposite side."
+    },
+    {
+     "name": "medial portion of the superior ramus",
+     "kind": "region",
+     "on": "superior ramus of the pubis",
+     "page": 236,
+     "words": "The Medial Portion of the superior ramus, formerly described as the body of the pubis, is somewhat quadrilateral in shape"
+    },
+    {
+     "name": "anterior surface of the medial portion of the pubis",
+     "kind": "region",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "The anterior surface is rough, directed downward and outward, and serves for the origin of various muscles."
+    },
+    {
+     "name": "posterior surface of the medial portion of the pubis",
+     "kind": "region",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "The posterior surface, convex from above downward, concave from side to side, is smooth, and forms part of the anterior wall of the pelvis."
+    },
+    {
+     "name": "pubic tubercle",
+     "latin": "pubic spine",
+     "kind": "point",
+     "on": "upper border of the medial portion of the pubis",
+     "page": 236,
+     "words": "The upper border presents a prominent tubercle, the pubic tubercle (pubic spine), which projects forward"
+    },
+    {
+     "name": "pectineal line",
+     "kind": "curve",
+     "on": "superior ramus of the pubis",
+     "page": 236,
+     "words": "a well-defined ridge, forming a part of the pectineal line which marks the brim of the lesser pelvis"
+    },
+    {
+     "name": "crest of the pubis",
+     "kind": "curve",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "Medial to the pubic tubercle is the crest, which extends from this process to the medial end of the bone."
+    },
+    {
+     "name": "angle of the pubis",
+     "kind": "point",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "The point of junction of the crest with the medial border of the bone is called the angle"
+    },
+    {
+     "name": "medial (articular) border of the pubis",
+     "kind": "curve",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "The medial border is articular; it is oval, and is marked by eight or nine transverse ridges"
+    },
+    {
+     "name": "lateral border of the medial portion of the pubis (obturator crest)",
+     "kind": "curve",
+     "on": "medial portion of the superior ramus",
+     "page": 236,
+     "words": "The lateral border presents a sharp margin, the obturator crest, which forms part of the circumference of the obturator foramen"
+    },
+    {
+     "name": "lateral portion of the superior ramus of the pubis",
+     "kind": "region",
+     "on": "superior ramus of the pubis",
+     "page": 236,
+     "words": "The Lateral Portion of the ascending ramus has three surfaces: superior, inferior, and posterior."
+    },
+    {
+     "name": "superior surface of the lateral portion of the pubis",
+     "kind": "region",
+     "on": "lateral portion of the superior ramus of the pubis",
+     "page": 236,
+     "words": "The superior surface presents a continuation of the pectineal line, already mentioned as commencing at the pubic tubercle."
+    },
+    {
+     "name": "ridge from the acetabular notch to the pubic tubercle",
+     "kind": "curve",
+     "on": "superior surface of the lateral portion of the pubis",
+     "page": 236,
+     "words": "and below by a prominent ridge which extends from the acetabular notch to the pubic tubercle."
+    },
+    {
+     "name": "inferior surface of the lateral portion of the pubis",
+     "kind": "region",
+     "on": "lateral portion of the superior ramus of the pubis",
+     "page": 236,
+     "words": "The inferior surface forms the upper boundary of the obturator"
+    },
+    {
+     "name": "obturator crest",
+     "kind": "curve",
+     "on": "inferior surface of the lateral portion of the pubis",
+     "page": 236,
+     "words": "a sharp margin, the obturator crest, forming part of the circumference of the obturator foramen"
+    },
+    {
+     "name": "posterior surface of the lateral portion of the pubis",
+     "kind": "region",
+     "on": "lateral portion of the superior ramus of the pubis",
+     "page": 237,
+     "words": "tutes part of the anterior boundary of the lesser pelvis. It is smooth, convex from above downward"
+    },
+    {
+     "name": "inferior ramus of the pubis",
+     "latin": "ramus inferior oss. pubis; descending ramus",
+     "kind": "region",
+     "on": "pubis",
+     "page": 237,
+     "words": "The inferior ramus is thin and flattened. It passes lateralward and downward from the medial end of the superior ramus"
+    },
+    {
+     "name": "medial border of the inferior ramus of the pubis, with its two ridges",
+     "kind": "curve",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "The medial border is thick, rough, and everted, especially in females. It presents two ridges, separated by an intervening space."
+    },
+    {
+     "name": "lateral border of the inferior ramus of the pubis",
+     "kind": "curve",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "The lateral border is thin and sharp, forms part of the circumference of the obturator foramen"
+    },
+    {
+     "name": "rim of the acetabulum",
+     "kind": "curve",
+     "on": "acetabulum",
+     "page": 237,
+     "words": "It is bounded by a prominent uneven rim, which is thick and strong above"
+    },
+    {
+     "name": "acetabular notch",
+     "kind": "ring",
+     "on": "acetabulum",
+     "page": 237,
+     "words": "It presents below a deep notch, the acetabular notch, which is continuous with a circular non-articular depression, the acetabular fossa"
+    },
+    {
+     "name": "acetabular fossa",
+     "kind": "region",
+     "on": "acetabulum",
+     "page": 237,
+     "words": "a circular non-articular depression, the acetabular fossa, at the bottom of the cavity: this depression is perforated by numerous apertures"
+    },
+    {
+     "name": "lunate surface",
+     "kind": "region",
+     "on": "acetabulum",
+     "page": 237,
+     "words": "The rest of the acetabulum is formed by a curved articular surface, the lunate surface, for articulation with the head of the femur."
+    },
+    {
+     "name": "obturator groove",
+     "kind": "curve",
+     "on": "obturator foramen",
+     "page": 237,
+     "words": "presents, superiorly, a deep groove, the obturator groove, which runs from the pelvis obliquely medialward and downward"
+    },
+    {
+     "name": "anterior obturator tubercle",
+     "kind": "point",
+     "on": "obturator crest of the superior ramus of the pubis",
+     "page": 237,
+     "words": "the other, the anterior obturator tubercle, on the obturator crest of the superior ramus of the pubis"
+    },
+    {
+     "name": "obturator canal",
+     "kind": "ring",
+     "on": "obturator groove",
+     "page": 237,
+     "words": "This groove is converted into a canal by a ligamentous band, a specialized part of the obturator membrane"
+    },
+    {
+     "name": "nutrient foramen of the external surface of the ala (near the middle of the anterior gluteal line)",
+     "kind": "ring",
+     "on": "external surface of the ala",
+     "page": 233,
+     "words": "Near the middle of this line a nutrient foramen is often seen."
+    },
+    {
+     "name": "nutrient canal of the iliac fossa",
+     "kind": "ring",
+     "on": "iliac fossa",
+     "page": 234,
+     "words": "which gives origin to the Iliacus and is perforated at its inner part by a nutrient canal"
+    },
+    {
+     "name": "notch between the posterior superior and posterior inferior iliac spines",
+     "kind": "ring",
+     "on": "posterior border of the ala",
+     "page": 234,
+     "words": "also presents two projections separated by a notch, the posterior superior iliac spine and the posterior inferior iliac spine"
+    },
+    {
+     "name": "os acetabuli (pubic part of the acetabulum, in the Y-shaped cartilage)",
+     "kind": "region",
+     "on": "acetabulum",
+     "page": 238,
+     "words": "One of these, the os acetabuli, appears about the age of twelve, between the ilium and pubis"
+    },
+    {
+     "name": "internal surface of the body of the ilium",
+     "kind": "region",
+     "on": "body of the ilium",
+     "page": 231,
+     "words": "The internal surface of the body is part of the wall of the lesser pelvis"
+    },
+    {
+     "name": "internal surface of the body of the ischium",
+     "kind": "region",
+     "on": "body of the ischium",
+     "page": 234,
+     "words": "Its internal surface is part of the wall of the lesser pelvis; it gives origin to some fibers of the"
+    },
+    {
+     "name": "internal surface of the body of the pubis",
+     "kind": "region",
+     "on": "body of the pubis",
+     "page": 236,
+     "words": "Its internal surface enters into the formation of the wall of the lesser pelvis"
+    },
+    {
+     "name": "posterior surface of the superior ramus of the ischium",
+     "kind": "region",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "behind, a prominent margin separates it from the posterior surface"
+    },
+    {
+     "name": "internal surface of the inferior ramus of the ischium",
+     "kind": "region",
+     "on": "inferior ramus of the ischium",
+     "page": 235,
+     "words": "its inner surface forms part of the anterior wall of the pelvis"
+    },
+    {
+     "name": "anterior surface of the inferior ramus of the pubis",
+     "kind": "region",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "Its anterior surface is rough, for the origin of muscles"
+    },
+    {
+     "name": "posterior surface of the inferior ramus of the pubis",
+     "kind": "region",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "The posterior surface is smooth, and gives origin to the Obturator internus"
+    },
+    {
+     "name": "attachment: Obturator externus origin on anterior surface of medial portion of pubis",
+     "kind": "region",
+     "on": "medial portion of the pubis",
+     "page": 236,
+     "words": "lower down, the Obturator externus, the Adductor brevis, and the upper part of the Gracilis take origin"
+    },
+    {
+     "name": "attachment: Obturator internus origin on posterior surface of medial portion of pubis",
+     "kind": "region",
+     "on": "medial portion of the pubis",
+     "page": 236,
+     "words": "It gives origin to the Levator ani and Obturator internus"
+    },
+    {
+     "name": "attachment: puboprostatic ligaments on posterior surface of pubis",
+     "kind": "region",
+     "on": "pubis",
+     "page": 236,
+     "words": "attachment to the puboprostatic ligaments and to a few muscular fibers prolonged from the bladder"
+    },
+    {
+     "name": "attachment: Adductor magnus and Obturator externus origins on anterior surface of inferior ramus of pubis",
+     "kind": "region",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "between these two, the Adductores brevis and magnus, the former being the more medial"
+    },
+    {
+     "name": "attachment: Constrictor urethrae on posterior surface of inferior ramus of pubis",
+     "kind": "region",
+     "on": "inferior ramus of the pubis",
+     "page": 237,
+     "words": "and, close to the medial margin, to the Constrictor urethrae"
+    },
+    {
+     "name": "attachment: fascia of Colles and inferior fascia of the urogenital diaphragm on medial borders of the inferior rami",
+     "kind": "curve",
+     "on": "inferior rami of the pubis and ischium",
+     "page": 237,
+     "words": "to the external is attached the fascia of Colles, and to the internal the inferior fascia of the urogenital diaphragm"
+    },
+    {
+     "name": "attachment: fascia iliaca on internal lip of the crest",
+     "kind": "curve",
+     "on": "crest of the ilium",
+     "page": 234,
+     "words": "to the internal lip, the fascia iliaca, the Transversus abdominis"
+    },
+    {
+     "name": "ridges of the lesser sciatic notch (for the subdivisions of the Obturator internus tendon)",
+     "kind": "curve",
+     "on": "lesser sciatic notch",
+     "page": 235,
+     "words": "presents two or three ridges corresponding to the subdivisions of the tendon of the Obturator internus"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "hip_bone",
+     "page": 238,
+     "words": "The hip bone articulates with its fellow of the opposite side, and with the sacrum and femur."
+    },
+    {
+     "with": "sacrum",
+     "page": 238,
+     "words": "The hip bone articulates with its fellow of the opposite side, and with the sacrum and femur."
+    },
+    {
+     "with": "femur",
+     "page": 238,
+     "words": "The hip bone articulates with its fellow of the opposite side, and with the sacrum and femur."
+    },
+    {
+     "with": "sacrum (auricular surface)",
+     "page": 234,
+     "words": "is coated with cartilage in the fresh state, and articulates with a similar surface on the side of the sacrum."
+    },
+    {
+     "with": "femur (head, by the lunate surface)",
+     "page": 237,
+     "words": "curved articular surface, the lunate surface, for articulation with the head of the femur."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Obturator internus",
+     "where": "body of the ilium, internal surface",
+     "page": 231
+    },
+    {
+     "what": "Gluteus maximus",
+     "where": "semilunar surface behind the posterior gluteal line",
+     "page": 233
+    },
+    {
+     "what": "Gluteus medius",
+     "where": "space between the anterior and posterior gluteal lines and the crest",
+     "page": 233
+    },
+    {
+     "what": "Gluteus minimus",
+     "where": "surface between the anterior and inferior gluteal lines",
+     "page": 234
+    },
+    {
+     "what": "Rectus femoris (reflected tendon)",
+     "where": "groove above the acetabulum",
+     "page": 234
+    },
+    {
+     "what": "Rectus femoris (straight tendon)",
+     "where": "anterior inferior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "iliofemoral ligament",
+     "where": "anterior inferior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "Iliacus",
+     "where": "iliac fossa",
+     "page": 234
+    },
+    {
+     "what": "posterior sacroiliac ligaments",
+     "where": "iliac tuberosity",
+     "page": 234
+    },
+    {
+     "what": "Sacrospinalis",
+     "where": "iliac tuberosity",
+     "page": 234
+    },
+    {
+     "what": "Multifidus",
+     "where": "iliac tuberosity",
+     "page": 234
+    },
+    {
+     "what": "anterior sacroiliac ligament",
+     "where": "preauricular sulcus",
+     "page": 234
+    },
+    {
+     "what": "Tensor fasciae latae",
+     "where": "outer border of the anterior superior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "fascia lata",
+     "where": "outer border of the anterior superior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "inguinal ligament",
+     "where": "anterior superior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "Sartorius",
+     "where": "anterior superior iliac spine and the notch beneath it",
+     "page": 234
+    },
+    {
+     "what": "Obliquus externus abdominis",
+     "where": "external lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "Latissimus dorsi",
+     "where": "external lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "Obliquus internus abdominis",
+     "where": "intermediate line of the crest",
+     "page": 234
+    },
+    {
+     "what": "Transversus abdominis",
+     "where": "internal lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "Quadratus lumborum",
+     "where": "internal lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "Iliacus",
+     "where": "internal lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "posterior sacroiliac ligaments (oblique portion)",
+     "where": "posterior superior iliac spine",
+     "page": 234
+    },
+    {
+     "what": "Obturator internus",
+     "where": "body of the ischium, internal surface",
+     "page": 235
+    },
+    {
+     "what": "Gemellus superior",
+     "where": "external surface of the ischial spine",
+     "page": 235
+    },
+    {
+     "what": "Coccygeus",
+     "where": "internal surface of the ischial spine",
+     "page": 235
+    },
+    {
+     "what": "Levator ani",
+     "where": "internal surface of the ischial spine",
+     "page": 235
+    },
+    {
+     "what": "sacrospinous ligament",
+     "where": "pointed extremity of the ischial spine",
+     "page": 235
+    },
+    {
+     "what": "Quadratus femoris",
+     "where": "external surface of the superior ramus of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Obturator externus",
+     "where": "external surface of the superior ramus of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Adductor magnus",
+     "where": "lower part of the external surface of the superior ramus of the ischium",
+     "page": 235
+    },
+    {
+     "what": "sacrotuberous ligament",
+     "where": "inner part of the lower portion of the tuberosity of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Semimembranosus",
+     "where": "upper and outer area of the tuberosity of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Biceps femoris (long head)",
+     "where": "lower and inner area of the upper portion of the tuberosity of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Semitendinosus",
+     "where": "lower and inner area of the upper portion of the tuberosity of the ischium",
+     "page": 235
+    },
+    {
+     "what": "Transversus perinaei",
+     "where": "medial border of the inferior ramus of the ischium",
+     "page": 236
+    },
+    {
+     "what": "Ischiocavernosus",
+     "where": "medial border of the inferior ramus of the ischium",
+     "page": 236
+    },
+    {
+     "what": "Adductor longus",
+     "where": "upper and medial angle of the pubis, below the crest",
+     "page": 236
+    },
+    {
+     "what": "Adductor brevis",
+     "where": "anterior surface of the medial portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Gracilis",
+     "where": "anterior surface of the medial portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Levator ani",
+     "where": "posterior surface of the medial portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "inguinal ligament (Poupart's)",
+     "where": "pubic tubercle",
+     "page": 236
+    },
+    {
+     "what": "lacunar ligament (Gimbernat's)",
+     "where": "pectineal line",
+     "page": 236
+    },
+    {
+     "what": "inguinal falx (conjoined tendon)",
+     "where": "pectineal line and crest of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Rectus abdominis",
+     "where": "crest of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Pyramidalis",
+     "where": "crest of the pubis",
+     "page": 236
+    },
+    {
+     "what": "obturator membrane",
+     "where": "obturator crest",
+     "page": 236
+    },
+    {
+     "what": "Pectineus",
+     "where": "superior surface of the lateral portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "glenoidal labrum (cotyloid ligament)",
+     "where": "rim of the acetabulum",
+     "page": 237
+    },
+    {
+     "what": "transverse ligament",
+     "where": "acetabular notch",
+     "page": 237
+    },
+    {
+     "what": "ligamentum teres",
+     "where": "margins of the acetabular notch",
+     "page": 237
+    },
+    {
+     "what": "reflected inguinal ligament (triangular fascia)",
+     "where": "pectineal line",
+     "page": 236
+    },
+    {
+     "what": "superior and inferior crura of the subcutaneous inguinal ring",
+     "where": "angle, symphysis and pubic tubercle of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Obturator internus",
+     "where": "internal surface of the body of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Obturator internus",
+     "where": "posterior surface of the inferior ramus of the pubis",
+     "page": 237
+    },
+    {
+     "what": "crus penis vel clitoridis",
+     "where": "internal surface of the inferior ramus of the ischium, in front of the Transversus perinei",
+     "page": 236
+    },
+    {
+     "what": "pelvic fascia",
+     "where": "internal surface of the ischial spine",
+     "page": 235
+    },
+    {
+     "what": "falciform prolongation of the sacrotuberous ligament",
+     "where": "sharp ridge below the internal surface of the superior ramus",
+     "page": 235
+    },
+    {
+     "what": "Multifidus",
+     "where": "posterior superior iliac spine",
+     "page": 234
+    }
+   ],
+   "measures": [
+    {
+     "what": "share of the acetabulum formed by the ilium, ischium and pubis",
+     "value": "ilium a little less than two-fifths, ischium a little more than two-fifths, pubis one-fifth",
+     "page": 237,
+     "words": "a little less than two-fifths is contributed by the ilium, a little more than twofifths by the ischium, and the remaining fifth"
+    },
+    {
+     "what": "origin of the posterior gluteal line behind the front of the crest",
+     "value": "about 5 cm. in front of the posterior extremity of the crest",
+     "page": 232,
+     "words": "the shortest of the three, begins at the crest, about 5 cm. in front of its posterior"
+    },
+    {
+     "what": "origin of the anterior gluteal line",
+     "value": "about 4 cm. behind the anterior extremity of the crest",
+     "page": 233,
+     "words": "begins at the crest, about 4 cm. behind its anterior extremity"
+    },
+    {
+     "what": "tubercle of the crest behind the anterior superior iliac spine",
+     "value": "about 5 cm.",
+     "page": 234,
+     "words": "About 5 cm. behind the anterior superior iliac spine there is a prominent tubercle on the outer lip."
+    },
+    {
+     "what": "comparative length of the gluteal lines",
+     "value": "posterior shortest, anterior longest, inferior least distinct",
+     "page": 233,
+     "words": "The anterior gluteal line (middle curved line), the longest of the three"
+    },
+    {
+     "what": "hip bone ossified from eight centers",
+     "value": "three primary, five secondary",
+     "page": 237,
+     "words": "The hip bone is ossified from eight centers: three primary"
+    },
+    {
+     "what": "body of the ilium forms of the acetabulum",
+     "value": "rather less than two-fifths",
+     "page": 231,
+     "words": "of which it forms rather less than two-fifths"
+    },
+    {
+     "what": "medial border of the pubis ridges",
+     "value": "eight or nine transverse ridges",
+     "page": 236,
+     "words": "marked by eight or nine transverse ridges"
+    }
+   ],
+   "sex": [
+    {
+     "what": "obturator foramen of the male: large and oval, its longest diameter slanting obliquely from before backward",
+     "page": 237,
+     "words": "In the male it is large and of an oval form, its longest diameter slanting obliquely from before backward"
+    },
+    {
+     "what": "obturator foramen of the female: smaller and more triangular",
+     "page": 237,
+     "words": "in the female it is smaller, and more triangular"
+    },
+    {
+     "what": "preauricular sulcus more commonly present and better marked in the female",
+     "page": 234,
+     "words": "preauricular sulcus, more commonly present and better marked in the female than in the male"
+    },
+    {
+     "what": "medial border of the inferior ramus of the pubis everted especially in females",
+     "page": 237,
+     "words": "The medial border is thick, rough, and everted, especially in females."
+    },
+    {
+     "what": "separate center for the anterior inferior spine said to be more frequent in the male",
+     "page": 237,
+     "words": "the anterior inferior spine (said to occur more frequently in the male than in the female)"
+    },
+    {
+     "what": "center for the pubic symphysis more frequent in the female",
+     "page": 237,
+     "words": "the pubic symphysis (more frequent in the female than in the male)"
+    }
+   ]
+  },
+  {
+   "id": "pelvis_as_a_whole",
+   "applies_to": [
+    "hip_bone",
+    "sacrum",
+    "coccyx"
+   ],
+   "gray_name": "The Pelvis",
+   "pages": [
+    238,
+    242
+   ],
+   "figures": [
+    {
+     "fig": 238,
+     "page": 239,
+     "caption": "Diameters of superior aperture of lesser pelvis (female).",
+     "view": "superior",
+     "shows": [
+      "hip_bone",
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 239,
+     "page": 240,
+     "caption": "Diameters of inferior aperture of lesser pelvis (female).",
+     "view": "inferior",
+     "shows": [
+      "hip_bone",
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 240,
+     "page": 240,
+     "caption": "Median sagittal section of pelvis.",
+     "view": "section",
+     "shows": [
+      "hip_bone",
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 241,
+     "page": 241,
+     "caption": "Male pelvis.",
+     "view": "articulated",
+     "shows": [
+      "hip_bone",
+      "sacrum",
+      "coccyx"
+     ]
+    },
+    {
+     "fig": 242,
+     "page": 242,
+     "caption": "Female pelvis.",
+     "view": "articulated",
+     "shows": [
+      "hip_bone",
+      "sacrum",
+      "coccyx"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "pelvis",
+     "kind": "ring",
+     "on": "trunk",
+     "page": 238,
+     "words": "The pelvis, so called from its resemblance to a basin, is a bony ring, interposed between the movable vertebrae of the vertebral column"
+    },
+    {
+     "name": "pelvic brim (linea terminalis)",
+     "latin": "linea terminalis",
+     "kind": "curve",
+     "on": "pelvis",
+     "page": 238,
+     "words": "The circumference of this plane is termed the linea terminalis or pelvic brim."
+    },
+    {
+     "name": "greater or false pelvis",
+     "latin": "pelvis major",
+     "kind": "region",
+     "on": "pelvis",
+     "page": 238,
+     "words": "The greater pelvis is the expanded portion of the cavity situated above and in front of the pelvic brim."
+    },
+    {
+     "name": "lesser or true pelvis",
+     "latin": "pelvis minor",
+     "kind": "region",
+     "on": "pelvis",
+     "page": 239,
+     "words": "The lesser pelvis is that part of the pelvic cavity which is situated below and behind the pelvic brim."
+    },
+    {
+     "name": "superior circumference of the lesser pelvis",
+     "kind": "curve",
+     "on": "lesser pelvis",
+     "page": 239,
+     "words": "The superior circumference forms the brim of the pelvis, the included space being called the superior aperture or inlet"
+    },
+    {
+     "name": "superior aperture (inlet)",
+     "latin": "apertura pelvis [minoris] superior",
+     "kind": "ring",
+     "on": "lesser pelvis",
+     "page": 239,
+     "words": "The superior aperture is somewhat heart-shaped, obtusely pointed in front, diverging on either side"
+    },
+    {
+     "name": "sacrovertebral angle",
+     "kind": "point",
+     "on": "superior circumference",
+     "page": 239,
+     "words": "behind by the anterior margin of the base of the sacrum and sacrovertebral angle"
+    },
+    {
+     "name": "promontory of the sacrum",
+     "kind": "point",
+     "on": "superior aperture",
+     "page": 239,
+     "words": "encroached upon behind by the projection forward of the promontory of the sacrum"
+    },
+    {
+     "name": "conjugate diameter (antero-posterior diameter of the superior aperture)",
+     "kind": "curve",
+     "on": "superior aperture",
+     "page": 239,
+     "words": "The anteroposterior or conjugate diameter extends from the sacrovertebral angle to the sym-"
+    },
+    {
+     "name": "transverse diameter of the superior aperture",
+     "kind": "curve",
+     "on": "superior aperture",
+     "page": 239,
+     "words": "The transverse diameter extends across the greatest width of the superior aperture"
+    },
+    {
+     "name": "oblique diameter of the superior aperture",
+     "kind": "curve",
+     "on": "superior aperture",
+     "page": 239,
+     "words": "The oblique diameter extends from the iliopectineal eminence of one side to the sacroiliac articulation of the opposite side"
+    },
+    {
+     "name": "cavity of the lesser pelvis",
+     "kind": "region",
+     "on": "lesser pelvis",
+     "page": 239,
+     "words": "is bounded in front and below by the pubic symphysis and the superior rami of the pubes"
+    },
+    {
+     "name": "inferior circumference of the lesser pelvis",
+     "kind": "curve",
+     "on": "lesser pelvis",
+     "page": 240,
+     "words": "The lower circumference of the pelvis is very irregular; the space enclosed by it is named the inferior aperture or outlet"
+    },
+    {
+     "name": "inferior aperture (outlet)",
+     "latin": "apertura pelvis [minoris] inferior",
+     "kind": "ring",
+     "on": "lesser pelvis",
+     "page": 240,
+     "words": "the space enclosed by it is named the inferior aperture or outlet"
+    },
+    {
+     "name": "pubic arch",
+     "kind": "curve",
+     "on": "inferior aperture",
+     "page": 240,
+     "words": "one in front, the pubic arch, formed by the convergence of the inferior"
+    },
+    {
+     "name": "sciatic notches",
+     "kind": "ring",
+     "on": "inferior aperture",
+     "page": 240,
+     "words": "they are called the sciatic notches; in the natural state they are converted into foramina by the sacrotuberous and sacrospinous ligaments."
+    },
+    {
+     "name": "antero-posterior diameter of the outlet",
+     "kind": "curve",
+     "on": "inferior aperture",
+     "page": 240,
+     "words": "The antero-posterior diameter extends from the tip of the coccyx to the lower part of the pubic symphysis"
+    },
+    {
+     "name": "transverse diameter of the outlet",
+     "kind": "curve",
+     "on": "inferior aperture",
+     "page": 240,
+     "words": "The transverse diameter, measured between the posterior parts of the ischial tuberosities"
+    },
+    {
+     "name": "axis of the superior aperture",
+     "kind": "curve",
+     "on": "pelvis",
+     "page": 240,
+     "words": "the axis of the superior aperture is therefore directed downward and backward"
+    },
+    {
+     "name": "axis of the inferior aperture",
+     "kind": "curve",
+     "on": "pelvis",
+     "page": 240,
+     "words": "The axis of the inferior aperture, produced upward, would touch the base of the sacrum"
+    },
+    {
+     "name": "axis of the cavity",
+     "kind": "curve",
+     "on": "pelvis",
+     "page": 240,
+     "words": "The axis of the cavity i. e., an axis at right angles to a series of planes between those of the superior and inferior apertures"
+    },
+    {
+     "name": "symphysis pubis",
+     "latin": "pubic symphysis",
+     "kind": "region",
+     "on": "pelvis",
+     "page": 238,
+     "words": "the arcuate and pectineal lines, and the upper margin of the symphysis pubis"
+    },
+    {
+     "name": "deep notch on either side between the ilium and the base of the sacrum (behind the greater pelvis)",
+     "kind": "ring",
+     "on": "greater or false pelvis",
+     "page": 239,
+     "words": "behind is a deep notch on either side between the ilium and the base of the sacrum"
+    },
+    {
+     "name": "lateral wall of the lesser pelvis (broad smooth quadrangular area of bone below the arcuate line)",
+     "kind": "region",
+     "on": "lesser pelvis",
+     "page": 239,
+     "words": "laterally, by a broad, smooth, quadrangular area of bone, corresponding to the inner surfaces"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "hip_bone",
+     "page": 238,
+     "words": "composed of four bones: the two hip bones laterally and in front and the sacrum and coccyx behind."
+    },
+    {
+     "with": "sacrum",
+     "page": 238,
+     "words": "composed of four bones: the two hip bones laterally and in front and the sacrum and coccyx behind."
+    },
+    {
+     "with": "coccyx",
+     "page": 238,
+     "words": "composed of four bones: the two hip bones laterally and in front and the sacrum and coccyx behind."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "sacrotuberous ligament",
+     "where": "converts the sciatic notches into foramina; bounds the inferior aperture behind",
+     "page": 240
+    },
+    {
+     "what": "sacrospinous ligament",
+     "where": "converts the sciatic notches into foramina",
+     "page": 240
+    },
+    {
+     "what": "pubic arcuate ligament",
+     "where": "bounds the inferior aperture in front",
+     "page": 240
+    }
+   ],
+   "measures": [
+    {
+     "what": "antero-posterior (conjugate) diameter of the superior aperture, female",
+     "value": "about 110 mm.",
+     "page": 239,
+     "words": "its average measurement is about 110 mm. in the female"
+    },
+    {
+     "what": "transverse diameter of the superior aperture, female",
+     "value": "about 135 mm.",
+     "page": 239,
+     "words": "its average measurement is about 135 mm. in the female"
+    },
+    {
+     "what": "oblique diameter of the superior aperture, female",
+     "value": "about 125 mm.",
+     "page": 239,
+     "words": "its average measurement is about 125 mm. in the female"
+    },
+    {
+     "what": "antero-posterior diameter of the outlet, female",
+     "value": "from 90 to 115 mm.",
+     "page": 240,
+     "words": "its measurement is from 90 to 115 mm. in the female"
+    },
+    {
+     "what": "transverse diameter of the outlet, female",
+     "value": "about 115 mm.",
+     "page": 240,
+     "words": "the posterior parts of the ischial tuberosities, is about 115 mm. in the female."
+    },
+    {
+     "what": "inclination of the plane of the superior aperture to the horizontal in the erect posture",
+     "value": "50 to 60 degrees",
+     "page": 241,
+     "words": "the plane of the superior aperture forms an angle of from 50° to 60°"
+    },
+    {
+     "what": "inclination of the plane of the inferior aperture to the horizontal",
+     "value": "about 15 degrees",
+     "page": 241,
+     "words": "and that of the inferior aperture one of about 15° with the horizontal plane."
+    },
+    {
+     "what": "pelvis equally contracted in all dimensions",
+     "value": "all diameters 12.5 mm. less than the average",
+     "page": 242,
+     "words": "all its diameters measure 12.5 mm. less than the average"
+    },
+    {
+     "what": "pelvis composed of",
+     "value": "four bones: two hip bones, sacrum, coccyx",
+     "page": 238,
+     "words": "and is composed of four bones: the two hip bones laterally and in front and the sacrum and coccyx behind."
+    },
+    {
+     "what": "erect position of the pelvis",
+     "value": "anterior superior iliac spines and front of top of the symphysis in one vertical plane",
+     "page": 241,
+     "words": "the anterior superior iliac spines and the front of the top of the symphysis pubis are in the same vertical plane."
+    },
+    {
+     "what": "outlet antero-posterior diameter varies with",
+     "value": "length of the coccyx",
+     "page": 240,
+     "words": "It varies with the length of the coccyx, and is capable of increase or diminution"
+    },
+    {
+     "what": "lesser pelvis cavity, posterior wall against anterior wall",
+     "value": "considerably deeper on the posterior wall than on the anterior",
+     "page": 239,
+     "words": "is a short, curved canal, considerably deeper on its posterior than on its anterior wall"
+    },
+    {
+     "what": "axis of the superior aperture",
+     "value": "passes through the umbilicus above and the middle of the coccyx below",
+     "page": 240,
+     "words": "pass through the umbilicus above and the middle of the coccyx below"
+    }
+   ],
+   "sex": [
+    {
+     "what": "female pelvis: bones more delicate, depth less",
+     "page": 241,
+     "words": "is distinguished from that of the male (Fig. 241) by its bones being more delicate and its depth less."
+    },
+    {
+     "what": "whole pelvis less massive, muscular impressions slightly marked",
+     "page": 241,
+     "words": "The whole pelvis is less massive, and its muscular impressions are slightly marked."
+    },
+    {
+     "what": "ilia less sloped, anterior iliac spines more widely separated, greater lateral prominence of the hips",
+     "page": 241,
+     "words": "The ilia are less sloped, and the anterior iliac spines more widely separated; hence the greater lateral prominence of the hips."
+    },
+    {
+     "what": "preauricular sulcus more commonly present and better marked in the female",
+     "page": 241,
+     "words": "The preauricular sulcus is more commonly present and better marked."
+    },
+    {
+     "what": "superior aperture larger, more nearly circular, obliquity greater in the female",
+     "page": 241,
+     "words": "is larger in the female than in the male; it is more nearly circular, and its obliquity is greater."
+    },
+    {
+     "what": "cavity shallower and wider; sacrum shorter, wider, upper part less curved in the female",
+     "page": 241,
+     "words": "The cavity is shallower and wider; the sacrum is shorter wider, and its upper part is less curved"
+    },
+    {
+     "what": "obturator foramina triangular and smaller in the female",
+     "page": 241,
+     "words": "the obturator foramina are triangular in shape and smaller in size than in the male."
+    },
+    {
+     "what": "inferior aperture larger and coccyx more movable in the female",
+     "page": 241,
+     "words": "The inferior aperture is larger and the coccyx more movable."
+    },
+    {
+     "what": "sciatic notches wider and shallower; ischial spines project less inward in the female",
+     "page": 241,
+     "words": "The sciatic notches are wider and shallower, and the spines of the ischia project less inward."
+    },
+    {
+     "what": "acetabula smaller and look more distinctly forward in the female",
+     "page": 241,
+     "words": "The acetabula are smaller and look more distinctly forward"
+    },
+    {
+     "what": "ischial tuberosities and acetabula wider apart, tuberosities more everted in the female",
+     "page": 241,
+     "words": "The ischial tuberosities and the acetabula are wider apart, and the former are more everted."
+    },
+    {
+     "what": "pubic symphysis less deep; pubic arch wider and more rounded in the female, an angle rather than an arch in the male",
+     "page": 241,
+     "words": "the pubic arch is wider and more rounded than in the male, where it is an angle rather than an arch."
+    },
+    {
+     "what": "women of short stature have broad pelves",
+     "page": 242,
+     "words": "Women of short stature, as a rule, have broad pelves."
+    },
+    {
+     "what": "sex differences indicated as early as the fourth month of fetal life",
+     "page": 242,
+     "words": "The characteristic differences between the male and female pelvis are distinctly indicated as early as the fourth month of fetal life."
+    }
+   ]
+  },
+  {
+   "id": "femur",
+   "gray_name": "The Femur (Thigh Bone)",
+   "pages": [
+    242,
+    254
+   ],
+   "figures": [
+    {
+     "fig": 243,
+     "page": 243,
+     "caption": "Upper extremity of right femur viewed from behind and above.",
+     "view": "superior",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 244,
+     "page": 244,
+     "caption": "Right femur. Anterior surface.",
+     "view": "anterior",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 245,
+     "page": 245,
+     "caption": "Right femur. Posterior surface.",
+     "view": "posterior",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 246,
+     "page": 247,
+     "caption": "Lower extremity of right femur viewed from below.",
+     "view": "inferior",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 247,
+     "page": 249,
+     "caption": "Frontal longitudinal midsection of upper femur.",
+     "view": "section",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 248,
+     "page": 250,
+     "caption": "Diagram of the lines of stress in the upper femur",
+     "view": "section",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 249,
+     "page": 251,
+     "caption": "Frontal longitudinal midsection of left femur.",
+     "view": "section",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 250,
+     "page": 251,
+     "caption": "Diagram of the computed lines of maximum stress in the normal femur.",
+     "view": "section",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 251,
+     "page": 252,
+     "caption": "Intensity of the maximum tensile and compressive stresses in the upper femur.",
+     "view": "section",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 252,
+     "page": 254,
+     "caption": "Plan of ossification of the femur",
+     "view": "other",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 253,
+     "page": 254,
+     "caption": "Epiphysial lines of femur in a young adult. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "femur"
+     ]
+    },
+    {
+     "fig": 254,
+     "page": 254,
+     "caption": "Epiphysial lines of femur in a young adult. Posterior aspect.",
+     "view": "posterior",
+     "shows": [
+      "femur"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity",
+     "latin": "proximal extremity",
+     "kind": "region",
+     "on": "femur",
+     "page": 243,
+     "words": "The upper extremity presents for examination a head, a neck, a greater and a lesser trochanter."
+    },
+    {
+     "name": "head",
+     "latin": "caput femoris",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 243,
+     "words": "The head which is globular and forms rather more than a hemisphere, is directed upward, medialward, and a little forward"
+    },
+    {
+     "name": "fovea capitis femoris",
+     "kind": "region",
+     "on": "head",
+     "page": 243,
+     "words": "except over an ovoid depression, the fovea capitis femoris, which is situated a little below and behind the center of the head"
+    },
+    {
+     "name": "neck",
+     "latin": "collum femoris",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 243,
+     "words": "The neck is a flattened pyramidal process of bone, connecting the head with the body, and forming with the latter a wide angle opening medialward."
+    },
+    {
+     "name": "groove along the junction of the anterior surface of the neck with the head",
+     "kind": "curve",
+     "on": "neck",
+     "page": 243,
+     "words": "Along the upper part of the line of junction of the anterior surface with the head is a shallow groove, best marked"
+    },
+    {
+     "name": "anterior surface of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 243,
+     "words": "The anterior surface of the neck is perforated by numerous vascular"
+    },
+    {
+     "name": "posterior surface of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 244,
+     "words": "The posterior surface is smooth, and is broader and more concave than the anterior"
+    },
+    {
+     "name": "superior border of the neck",
+     "kind": "curve",
+     "on": "neck",
+     "page": 244,
+     "words": "The superior border is short and thick, and ends laterally at the greater trochanter"
+    },
+    {
+     "name": "inferior border of the neck",
+     "kind": "curve",
+     "on": "neck",
+     "page": 244,
+     "words": "The inferior border, long and narrow, curves a little backward, to end at the lesser trochanter."
+    },
+    {
+     "name": "greater trochanter",
+     "latin": "trochanter major; great trochanter",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 244,
+     "words": "is a large, irregular, quadrilateral eminence, situated at the junction of the neck with the upper part of the body."
+    },
+    {
+     "name": "lateral surface of the greater trochanter",
+     "kind": "region",
+     "on": "greater trochanter",
+     "page": 244,
+     "words": "The lateral surface, quadrilateral in form, is broad, rough, convex, and marked by a diagonal impression"
+    },
+    {
+     "name": "diagonal impression",
+     "kind": "region",
+     "on": "lateral surface of the greater trochanter",
+     "page": 244,
+     "words": "marked by a diagonal impression, which extends from the postero-superior to the antero-inferior angle"
+    },
+    {
+     "name": "medial surface of the greater trochanter",
+     "kind": "region",
+     "on": "greater trochanter",
+     "page": 244,
+     "words": "The medial surface, of much less extent than the lateral, presents at its base a deep depression"
+    },
+    {
+     "name": "trochanteric fossa",
+     "latin": "digital fossa",
+     "kind": "region",
+     "on": "medial surface of the greater trochanter",
+     "page": 244,
+     "words": "the trochanteric fossa (digital fossa), for the insertion of the tendon of the Obturator externus"
+    },
+    {
+     "name": "superior border of the greater trochanter",
+     "kind": "curve",
+     "on": "greater trochanter",
+     "page": 245,
+     "words": "The superior border is free; it is thick and irregular, and marked near the center by an impression for the insertion of the Piriformis."
+    },
+    {
+     "name": "inferior border of the greater trochanter",
+     "kind": "curve",
+     "on": "greater trochanter",
+     "page": 245,
+     "words": "The inferior border corresponds to the line of junction of the base of the trochanter with the lateral surface of the body"
+    },
+    {
+     "name": "anterior border of the greater trochanter",
+     "kind": "curve",
+     "on": "greater trochanter",
+     "page": 245,
+     "words": "The anterior border is prominent and"
+    },
+    {
+     "name": "posterior border of the greater trochanter",
+     "kind": "curve",
+     "on": "greater trochanter",
+     "page": 245,
+     "words": "The posterior border is very prominent and appears as a free, rounded edge, which bounds the back part of the trochanteric fossa."
+    },
+    {
+     "name": "lesser trochanter",
+     "latin": "trochanter minor; small trochanter",
+     "kind": "point",
+     "on": "upper extremity",
+     "page": 245,
+     "words": "The Lesser Trochanter (trochanter minor; small trochanter) is a conical eminence, which varies in size in different subjects"
+    },
+    {
+     "name": "tubercle of the femur",
+     "kind": "point",
+     "on": "junction of the upper part of the neck with the greater trochanter",
+     "page": 245,
+     "words": "occurs at the junction of the upper part of the neck with the greater trochanter, and is called the tubercle of the femur"
+    },
+    {
+     "name": "intertrochanteric line",
+     "latin": "spiral line of the femur",
+     "kind": "curve",
+     "on": "body and neck",
+     "page": 245,
+     "words": "the intertrochanteric line (spiral line of the femur); it winds around the medial side of the body of the bone"
+    },
+    {
+     "name": "intertrochanteric crest",
+     "kind": "curve",
+     "on": "posterior surface of the neck",
+     "page": 246,
+     "words": "on the posterior surface of the neck is a prominent ridge, the intertrochanteric crest."
+    },
+    {
+     "name": "linea quadrata",
+     "kind": "curve",
+     "on": "intertrochanteric crest",
+     "page": 246,
+     "words": "it is called the linea quadrata, and gives attachment to the Quadratus femoris and a few fibers of the Adductor magnus."
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus femoris",
+     "kind": "region",
+     "on": "femur",
+     "page": 246,
+     "words": "The body, almost cylindrical in form, is a little broader above than in the center"
+    },
+    {
+     "name": "linea aspera",
+     "kind": "curve",
+     "on": "body",
+     "page": 246,
+     "words": "The linea aspera (Fig. 245) is a prominent longitudinal ridge or crest, on the middle third of the bone"
+    },
+    {
+     "name": "medial lip of the linea aspera",
+     "kind": "curve",
+     "on": "linea aspera",
+     "page": 246,
+     "words": "presenting a medial and a lateral lip, and a narrow rough, intermediate line."
+    },
+    {
+     "name": "lateral lip of the linea aspera",
+     "kind": "curve",
+     "on": "linea aspera",
+     "page": 246,
+     "words": "presenting a medial and a lateral lip, and a narrow rough, intermediate line."
+    },
+    {
+     "name": "intermediate line of the linea aspera",
+     "kind": "curve",
+     "on": "linea aspera",
+     "page": 246,
+     "words": "presenting a medial and a lateral lip, and a narrow rough, intermediate line."
+    },
+    {
+     "name": "gluteal tuberosity",
+     "kind": "region",
+     "on": "lateral ridge above the linea aspera",
+     "page": 246,
+     "words": "It is termed the gluteal tuberosity, and gives attachment to part of the Gluteus maximus"
+    },
+    {
+     "name": "third trochanter",
+     "kind": "point",
+     "on": "gluteal tuberosity",
+     "page": 246,
+     "words": "a more or less well-marked, rounded tubercle, the third trochanter, is occasionally developed."
+    },
+    {
+     "name": "pectineal line",
+     "kind": "curve",
+     "on": "intermediate ridge above the linea aspera",
+     "page": 246,
+     "words": "The intermediate ridge or pectineal line is continued to the base of the lesser trochanter and gives attachment to the Pectineus"
+    },
+    {
+     "name": "medial ridge above the linea aspera",
+     "kind": "curve",
+     "on": "linea aspera",
+     "page": 246,
+     "words": "the medial ridge is lost in the intertrochanteric line"
+    },
+    {
+     "name": "popliteal surface",
+     "kind": "region",
+     "on": "body, below the linea aspera",
+     "page": 246,
+     "words": "enclosing between them a triangular area, the popliteal surface, upon which the popliteal artery rests."
+    },
+    {
+     "name": "lateral ridge below the linea aspera",
+     "kind": "curve",
+     "on": "popliteal surface",
+     "page": 246,
+     "words": "Of these two ridges, the lateral is the more prominent, and descends to the summit of the lateral condyle."
+    },
+    {
+     "name": "medial ridge below the linea aspera",
+     "kind": "curve",
+     "on": "popliteal surface",
+     "page": 246,
+     "words": "The medial is less marked, especially at its upper part, where it is crossed by the femoral artery."
+    },
+    {
+     "name": "adductor tubercle",
+     "kind": "point",
+     "on": "summit of the medial condyle",
+     "page": 246,
+     "words": "in a small tubercle, the adductor tubercle, which affords insertion to the tendon of the Adductor magnus."
+    },
+    {
+     "name": "nutrient canal",
+     "kind": "ring",
+     "on": "linea aspera",
+     "page": 246,
+     "words": "The linea aspera is perforated a little below its center by the nutrient canal, which is directed obliquely upward."
+    },
+    {
+     "name": "lateral border of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 246,
+     "words": "the lateral border extends from the antero-inferior angle of the greater trochanter to the anterior extremity of the lateral condyle"
+    },
+    {
+     "name": "medial border of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 246,
+     "words": "the medial border from the intertrochanteric line, at a point opposite the lesser trochanter, to the anterior extremity of the medial condyle."
+    },
+    {
+     "name": "anterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 246,
+     "words": "The anterior surface includes that portion of the shaft which is situated between the lateral and medial borders."
+    },
+    {
+     "name": "lateral surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 247,
+     "words": "The lateral surface includes the portion between the lateral border and the linea aspera"
+    },
+    {
+     "name": "medial surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 247,
+     "words": "The medial surface includes the portion between the medial border and the linea aspera"
+    },
+    {
+     "name": "lower extremity",
+     "latin": "distal extremity",
+     "kind": "region",
+     "on": "femur",
+     "page": 247,
+     "words": "The lower extremity, larger than the upper, is somewhat cuboid in form"
+    },
+    {
+     "name": "condyles",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "it consists of two oblong eminences known as the condyles."
+    },
+    {
+     "name": "lateral condyle",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "The lateral condyle is the more prominent and is the broader both in its antero-posterior and transverse diameters"
+    },
+    {
+     "name": "medial condyle",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "the medial condyle is the longer and, when the femur is held with its body perpendicular, projects to a lower"
+    },
+    {
+     "name": "patellar surface",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "separated from one another by a smooth shallow articular depression called the patellar surface"
+    },
+    {
+     "name": "intercondyloid fossa",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "the interval between them forms a deep notch, the intercondyloid fossa."
+    },
+    {
+     "name": "intercondyloid line",
+     "kind": "curve",
+     "on": "intercondyloid fossa",
+     "page": 247,
+     "words": "This fossa is limited above by a ridge, the intercondyloid line, and below by the central part of the posterior margin of the patellar surface."
+    },
+    {
+     "name": "epicondyle",
+     "kind": "point",
+     "on": "condyle",
+     "page": 247,
+     "words": "Each condyle is surmounted by an elevation, the epicondyle."
+    },
+    {
+     "name": "medial epicondyle",
+     "kind": "point",
+     "on": "medial condyle",
+     "page": 247,
+     "words": "The medial epicondyle is a large convex eminence to which the tibial collateral ligament of the knee-joint is attached."
+    },
+    {
+     "name": "lateral epicondyle",
+     "kind": "point",
+     "on": "lateral condyle",
+     "page": 247,
+     "words": "The lateral epicondyle, smaller and less prominent than the medial, gives attachment to the fibular collateral ligament of the knee-joint."
+    },
+    {
+     "name": "depression below the lateral epicondyle",
+     "kind": "region",
+     "on": "lateral epicondyle",
+     "page": 247,
+     "words": "Directly below it is a small depression from which a smooth well-marked groove curves obliquely upward and backward"
+    },
+    {
+     "name": "oblique groove below the lateral epicondyle",
+     "kind": "curve",
+     "on": "lateral condyle",
+     "page": 247,
+     "words": "The Popliteus arises from the depression; its tendon lies in the oblique groove when the knee is flexed and in the vertical"
+    },
+    {
+     "name": "vertical groove below the lateral epicondyle",
+     "kind": "curve",
+     "on": "lateral condyle",
+     "page": 247,
+     "words": "across which a second, shallower groove runs vertically downward from the depression."
+    },
+    {
+     "name": "rough impression behind the medial epicondyle",
+     "kind": "region",
+     "on": "medial epicondyle",
+     "page": 247,
+     "words": "behind it is a rough impression which gives origin to the medial head of the Gastrocnemius."
+    },
+    {
+     "name": "articular surface of the lower end",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 248,
+     "words": "The articular surface of the lower end of the femur occupies the anterior, inferior, and posterior surfaces of the condyles."
+    },
+    {
+     "name": "tibial surfaces",
+     "kind": "region",
+     "on": "articular surface of the lower end",
+     "page": 248,
+     "words": "constitute the tibial surfaces for articulation with the corresponding condyles of the tibia and menisci."
+    },
+    {
+     "name": "median groove of the patellar surface",
+     "kind": "curve",
+     "on": "patellar surface",
+     "page": 248,
+     "words": "it presents a median groove which extends downward to the intercondyloid fossa and two convexities"
+    },
+    {
+     "name": "lateral groove (faint groove between the patellar and tibial surfaces)",
+     "kind": "curve",
+     "on": "articular surface of the lower end",
+     "page": 248,
+     "words": "The lateral groove is the better marked; it runs lateralward and forward from the front part of the intercondyloid fossa"
+    },
+    {
+     "name": "triangular depression",
+     "kind": "region",
+     "on": "lateral groove",
+     "page": 248,
+     "words": "and expands to form a triangular depression."
+    },
+    {
+     "name": "medial groove (faint groove between the patellar and tibial surfaces)",
+     "kind": "curve",
+     "on": "articular surface of the lower end",
+     "page": 248,
+     "words": "The medial groove is less distinct than the lateral."
+    },
+    {
+     "name": "semilunar area",
+     "kind": "region",
+     "on": "patellar surface",
+     "page": 248,
+     "words": "continued backward as a semilunar area close to the anterior part of the intercondyloid fossa"
+    },
+    {
+     "name": "triangular surface above the diagonal impression (greater trochanter, lateral surface)",
+     "kind": "region",
+     "on": "lateral surface of the greater trochanter",
+     "page": 244,
+     "words": "Above the impression is a triangular surface, sometimes rough for part of the tendon of the same muscle"
+    },
+    {
+     "name": "smooth triangular surface below and behind the diagonal impression (bursa under Gluteus maximus)",
+     "kind": "region",
+     "on": "lateral surface of the greater trochanter",
+     "page": 244,
+     "words": "Below and behind the diagonal impression is a smooth, triangular surface, over which the tendon of the Gluteus maximus plays"
+    },
+    {
+     "name": "opposed surfaces of the condyles (walls of the intercondyloid fossa)",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 247,
+     "words": "Their opposed surfaces are small, rough, and concave, and form the walls of the intercondyloid fossa"
+    },
+    {
+     "name": "prominent lip between the oblique groove and the articular surface of the lateral condyle",
+     "kind": "curve",
+     "on": "lateral condyle",
+     "page": 247,
+     "words": "separated from the articular surface of the condyle by a prominent lip across which a second, shallower groove runs"
+    },
+    {
+     "name": "lateral and medial convexities of the patellar surface",
+     "kind": "region",
+     "on": "patellar surface",
+     "page": 248,
+     "words": "it presents a median groove which extends downward to the intercondyloid fossa and two convexities, the lateral of which is broader"
+    },
+    {
+     "name": "lesser trochanter: medial border, lateral border and inferior border",
+     "kind": "curve",
+     "on": "lesser trochanter",
+     "page": 245,
+     "words": "a medial continuous with the lower border of the neck, a lateral with the intertrochanteric crest"
+    },
+    {
+     "name": "vascular foramina of the anterior surface of the neck",
+     "kind": "ring",
+     "on": "anterior surface of the neck",
+     "page": 243,
+     "words": "The anterior surface of the neck is perforated by numerous vascular foramina"
+    },
+    {
+     "name": "secondary compressive group of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 249,
+     "words": "This group of trabecular leaves the inner border of the shaft beginning at about the level of the lesser trochanter"
+    },
+    {
+     "name": "principal compressive group of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 250,
+     "words": "springs from the medial portion of the shaft just above the group above-described"
+    },
+    {
+     "name": "greater trochanter group of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 250,
+     "words": "rise from the outer part of the shaft just below the greater trochanter"
+    },
+    {
+     "name": "principal tensile group of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 252,
+     "words": "This group springs from the outer part of the shaft immediately below group c"
+    },
+    {
+     "name": "secondary tensile group of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 252,
+     "words": "This group consists of the trabecular which spring from the outer side of the shaft"
+    },
+    {
+     "name": "longitudinal and transverse trabecular systems of the distal femur (femur architecture)",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 253,
+     "words": "there are to be seen two main systems of trabecular, a longitudinal and a transverse system"
+    },
+    {
+     "name": "lateral (tensile) system of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 252,
+     "words": "This group is the most important of the lateral system (tensile)"
+    },
+    {
+     "name": "compressive system of trabeculae (femur architecture)",
+     "kind": "region",
+     "on": "femur",
+     "page": 253,
+     "words": "the compressive system of trabecular which rises on the medial portion of the shaft"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "hip_bone",
+     "page": 237,
+     "words": "curved articular surface, the lunate surface, for articulation with the head of the femur."
+    },
+    {
+     "with": "patella",
+     "page": 248,
+     "words": "Its front part is named the patellar surface and articulates with the patella"
+    },
+    {
+     "with": "tibia",
+     "page": 248,
+     "words": "constitute the tibial surfaces for articulation with the corresponding condyles of the tibia and menisci."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "ligamentum teres",
+     "where": "fovea capitis femoris",
+     "page": 243
+    },
+    {
+     "what": "orbicular fibers of the capsule of the hip-joint",
+     "where": "groove on the anterior surface of the neck",
+     "page": 244
+    },
+    {
+     "what": "capsule of the hip-joint (posterior part)",
+     "where": "posterior surface of the neck, about 1 cm. above the intertrochanteric crest",
+     "page": 244
+    },
+    {
+     "what": "Gluteus medius",
+     "where": "diagonal impression on the lateral surface of the greater trochanter",
+     "page": 244
+    },
+    {
+     "what": "Obturator externus",
+     "where": "trochanteric fossa",
+     "page": 244
+    },
+    {
+     "what": "Obturator internus and Gemelli",
+     "where": "impression above and in front of the trochanteric fossa",
+     "page": 244
+    },
+    {
+     "what": "Piriformis",
+     "where": "impression on the superior border of the greater trochanter",
+     "page": 245
+    },
+    {
+     "what": "Vastus lateralis",
+     "where": "ridge on the inferior border of the greater trochanter",
+     "page": 245
+    },
+    {
+     "what": "Gluteus minimus",
+     "where": "anterior border of the greater trochanter",
+     "page": 245
+    },
+    {
+     "what": "Psoas major",
+     "where": "summit of the lesser trochanter",
+     "page": 245
+    },
+    {
+     "what": "iliofemoral ligament",
+     "where": "upper half of the intertrochanteric line",
+     "page": 246
+    },
+    {
+     "what": "Vastus medialis",
+     "where": "lower half of the intertrochanteric line",
+     "page": 246
+    },
+    {
+     "what": "Quadratus femoris",
+     "where": "linea quadrata, or thickening of the intertrochanteric crest",
+     "page": 246
+    },
+    {
+     "what": "Adductor magnus",
+     "where": "linea quadrata; linea aspera; lateral prolongation above and medial prolongation below",
+     "page": 246
+    },
+    {
+     "what": "Gluteus maximus",
+     "where": "gluteal tuberosity",
+     "page": 246
+    },
+    {
+     "what": "Pectineus",
+     "where": "pectineal line",
+     "page": 246
+    },
+    {
+     "what": "Iliacus",
+     "where": "between the pectineal line and the medial ridge",
+     "page": 246
+    },
+    {
+     "what": "Vastus medialis",
+     "where": "medial lip of the linea aspera and its prolongations above and below",
+     "page": 246
+    },
+    {
+     "what": "Vastus lateralis",
+     "where": "lateral lip of the linea aspera and its upward prolongation",
+     "page": 246
+    },
+    {
+     "what": "Biceps femoris (short head)",
+     "where": "lateral lip of the linea aspera, below",
+     "page": 246
+    },
+    {
+     "what": "Adductor brevis",
+     "where": "linea aspera, below",
+     "page": 246
+    },
+    {
+     "what": "Adductor longus",
+     "where": "linea aspera, below",
+     "page": 246
+    },
+    {
+     "what": "Vastus intermedius",
+     "where": "upper three-fourths of the anterior surface and of the lateral surface",
+     "page": 246
+    },
+    {
+     "what": "Articularis genu",
+     "where": "upper part of the anterior surface",
+     "page": 247
+    },
+    {
+     "what": "tibial collateral ligament",
+     "where": "medial epicondyle",
+     "page": 247
+    },
+    {
+     "what": "Gastrocnemius (medial head)",
+     "where": "rough impression behind the adductor tubercle",
+     "page": 247
+    },
+    {
+     "what": "fibular collateral ligament",
+     "where": "lateral epicondyle",
+     "page": 247
+    },
+    {
+     "what": "Popliteus",
+     "where": "depression below the lateral epicondyle",
+     "page": 247
+    },
+    {
+     "what": "Gastrocnemius (lateral head)",
+     "where": "area above and behind the lateral epicondyle",
+     "page": 248
+    },
+    {
+     "what": "Plantaris",
+     "where": "above and to the medial side of the area for the lateral head of the Gastrocnemius",
+     "page": 248
+    },
+    {
+     "what": "posterior cruciate ligament",
+     "where": "lower and front part of the medial wall of the intercondyloid fossa",
+     "page": 247
+    },
+    {
+     "what": "anterior cruciate ligament",
+     "where": "upper and back part of the lateral wall of the intercondyloid fossa",
+     "page": 247
+    },
+    {
+     "what": "lateral meniscus",
+     "where": "triangular depression of the lateral groove",
+     "page": 248
+    },
+    {
+     "what": "medial meniscus",
+     "where": "medial groove",
+     "page": 248
+    }
+   ],
+   "measures": [
+    {
+     "what": "neck-shaft angle in the adult",
+     "value": "about 125 degrees",
+     "page": 243,
+     "words": "In the adult, the neck forms an angle of about 125° with the body"
+    },
+    {
+     "what": "forward projection of the neck",
+     "value": "on an average from 12 to 14 degrees",
+     "page": 243,
+     "words": "the amount of this forward projection is extremely variable, but on an average is from 12° to 14°."
+    },
+    {
+     "what": "vertical diameter of the lateral half of the neck",
+     "value": "one-third more than the antero-posterior diameter",
+     "page": 243,
+     "words": "so that it measures one-third more than the antero-posterior diameter."
+    },
+    {
+     "what": "height of the greater trochanter relative to the head in the adult",
+     "value": "about 1 cm. lower than the head",
+     "page": 244,
+     "words": "and, in the adult, is about 1 cm. lower than the head."
+    },
+    {
+     "what": "attachment of the hip capsule above the intertrochanteric crest",
+     "value": "about 1 cm.",
+     "page": 244,
+     "words": "the posterior part of the capsule of the hip-joint is attached to it about 1 cm. above the intertrochanteric crest."
+    },
+    {
+     "what": "end of the intertrochanteric line below the lesser trochanter",
+     "value": "about 5 cm. below the eminence, in the linea aspera",
+     "page": 245,
+     "words": "and ends about 5 cm. below this eminence in the linea aspera."
+    },
+    {
+     "what": "length of the linea quadrata",
+     "value": "about 5 cm.",
+     "page": 246,
+     "words": "reaching vertically downward for about 5 cm. along the back part"
+    },
+    {
+     "what": "the femur compared with other bones",
+     "value": "the longest and strongest bone in the skeleton",
+     "page": 242,
+     "words": "the longest and strongest bone in the skeleton, is almost perfectly cylindrical in the greater part of its extent."
+    },
+    {
+     "what": "trochanters",
+     "value": "two in number, the greater and the lesser",
+     "page": 244,
+     "words": "They are two in number, the greater and the lesser."
+    },
+    {
+     "what": "greater trochanter surfaces and borders",
+     "value": "two surfaces and four borders",
+     "page": 244,
+     "words": "It has two surfaces and four borders."
+    },
+    {
+     "what": "borders and surfaces of the body",
+     "value": "three borders separating three surfaces",
+     "page": 246,
+     "words": "It presents for examination three borders, separating three surfaces."
+    },
+    {
+     "what": "share of the anterior surface giving origin to Vastus intermedius",
+     "value": "upper three-fourths",
+     "page": 246,
+     "words": "From the upper three-fourths of this surface the Vastus intermedius arises"
+    },
+    {
+     "what": "transverse against antero-posterior diameter of the lower extremity",
+     "value": "transverse greater",
+     "page": 247,
+     "words": "but its transverse diameter is greater than its antero-posterior"
+    },
+    {
+     "what": "lateral condyle against medial condyle",
+     "value": "lateral more prominent and broader; medial longer and lower",
+     "page": 247,
+     "words": "The lateral condyle is the more prominent and is the broader"
+    },
+    {
+     "what": "femur ossified from",
+     "value": "five centers",
+     "page": 254,
+     "words": "The femur is ossified from five centers: one for the body"
+    },
+    {
+     "what": "femoral head forms more than a hemisphere",
+     "value": "rather more than a hemisphere",
+     "page": 243,
+     "words": "The head which is globular and forms rather more than a hemisphere"
+    },
+    {
+     "what": "secondary compressive group: trabeculae make an angle of about 15 degrees with the shaft",
+     "value": "about 15 degrees",
+     "page": 249,
+     "words": "make an angle of about 15 degrees"
+    },
+    {
+     "what": "secondary compressive group: runs almost 2 inches along the shaft",
+     "value": "almost 2 inches",
+     "page": 249,
+     "words": "for a distance of almost 2 inches along the curving shaft"
+    },
+    {
+     "what": "lateral (tensile) trabeculae begin about 1 inch below the lower border of the greater trochanter",
+     "value": "about 1 inch below the lower border of the greater trochanter",
+     "page": 250,
+     "words": "Beginning at a point about 1 inch below the level of the lower border of the greater trochanter"
+    },
+    {
+     "what": "distal 6 inches of the femur in frontal section (longitudinal and transverse trabecular systems)",
+     "value": "two main systems, a longitudinal and a transverse system",
+     "page": 253,
+     "words": "in the distal 6 inches of the femur"
+    },
+    {
+     "what": "thickened area at the cruciate ligament attachments, about 0.4 inch in diameter",
+     "value": "about 0.4 inch in diameter",
+     "page": 254,
+     "words": "0.4 inch in diameter and consists of compact bone from which a"
+    },
+    {
+     "what": "stress multipliers for standing, walking and running on a 100 lb femur-head load",
+     "value": "standing x0.6, walking x1.6, running x3.2 of the stresses for a 100 pound load on the femur-head",
+     "page": 251,
+     "words": "these stresses are multiplied by 0.6, for walking by 1.6 and for running by 3.2"
+    },
+    {
+     "what": "maximum vertical shear, 90 pounds (90 per cent of the femur-head load)",
+     "value": "maximum 90 pounds, 90 per cent of the load on the femur-head",
+     "page": 253,
+     "words": "varies almost uniformly from a maximum of 90 pounds"
+    },
+    {
+     "what": "maximum tensile stress 771 and compressive stress 954 pounds per square inch at section 8",
+     "value": "tensile 771 and compressive 954 pounds per square inch at section 8",
+     "page": 252,
+     "words": "the maximum tensile stress at section 8 (Fig. 251) in the outermost fiber is 771 pounds per square inch"
+    }
+   ],
+   "sex": [
+    {
+     "what": "femur inclination downward and medialward greater in the female than in the male, on account of the greater breadth of the pelvis",
+     "page": 242,
+     "words": "The degree of this inclination varies in different persons, and is greater in the female than in the male"
+    },
+    {
+     "what": "neck of the femur forms more nearly a right angle with the body in the female",
+     "page": 243,
+     "words": "the neck of the femur forms more nearly a right angle with the body than it does in the male."
+    }
+   ]
+  },
+  {
+   "id": "patella",
+   "gray_name": "The Patella (Knee Cap)",
+   "pages": [
+    255,
+    256
+   ],
+   "figures": [
+    {
+     "fig": 255,
+     "page": 255,
+     "caption": "Right patella. Anterior surface.",
+     "view": "anterior",
+     "shows": [
+      "patella"
+     ]
+    },
+    {
+     "fig": 256,
+     "page": 255,
+     "caption": "Right patella. Posterior surface.",
+     "view": "posterior",
+     "shows": [
+      "patella"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "patella",
+     "page": 255,
+     "words": "The anterior surface is convex, perforated by small apertures for the passage of nutrient vessels"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "patella",
+     "page": 255,
+     "words": "The posterior surface presents above a smooth, oval, articular area, divided into two facets by a vertical ridge"
+    },
+    {
+     "name": "vertical ridge of the articular area",
+     "kind": "curve",
+     "on": "posterior surface",
+     "page": 255,
+     "words": "divided into two facets by a vertical ridge; the ridge corresponds to the groove on the patellar surface of the femur"
+    },
+    {
+     "name": "medial facet",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 255,
+     "words": "and the facets to the medial and lateral parts of the same surface"
+    },
+    {
+     "name": "lateral facet",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 255,
+     "words": "the lateral facet is the broader and deeper."
+    },
+    {
+     "name": "non-articular area",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 255,
+     "words": "Below the articular surface is a rough, convex, non-articular area, the lower half of which gives attachment to the ligamentum patellae"
+    },
+    {
+     "name": "base or superior border",
+     "kind": "curve",
+     "on": "patella",
+     "page": 255,
+     "words": "The base or superior border is thick, and sloped from behind, downward, and forward"
+    },
+    {
+     "name": "medial and lateral borders",
+     "kind": "curve",
+     "on": "patella",
+     "page": 256,
+     "words": "The medial and lateral borders are thinner and converge below"
+    },
+    {
+     "name": "apex",
+     "kind": "point",
+     "on": "patella",
+     "page": 256,
+     "words": "The apex is pointed, and gives attachment to the ligamentum patellae."
+    },
+    {
+     "name": "nutrient apertures of the anterior surface",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 255,
+     "words": "perforated by small apertures for the passage of nutrient vessels"
+    },
+    {
+     "name": "articular area of the posterior surface",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 255,
+     "words": "presents above a smooth, oval, articular area, divided into two facets by a vertical ridge"
+    },
+    {
+     "name": "longitudinal striae of the anterior surface",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 255,
+     "words": "marked by numerous rough, longitudinal stride"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "femur",
+     "page": 256,
+     "words": "The patella articulates with the femur."
+    },
+    {
+     "with": "femur (patellar surface)",
+     "page": 255,
+     "words": "the ridge corresponds to the groove on the patellar surface of the femur, and the facets to the medial"
+    },
+    {
+     "with": "femur",
+     "page": 248,
+     "words": "this semilunar area articulates with the medial vertical facet of the patella in forced flexion of the knee-joint"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Quadriceps femoris (expansion over the anterior surface)",
+     "where": "anterior surface",
+     "page": 255
+    },
+    {
+     "what": "ligamentum patellae",
+     "where": "lower half of the non-articular area",
+     "page": 255
+    },
+    {
+     "what": "Quadriceps femoris (portion from the Rectus femoris and Vastus intermedius)",
+     "where": "base or superior border",
+     "page": 255
+    },
+    {
+     "what": "Quadriceps femoris (portions from the Vasti lateralis and medialis)",
+     "where": "medial and lateral borders",
+     "page": 256
+    },
+    {
+     "what": "ligamentum patellae",
+     "where": "apex",
+     "page": 256
+    }
+   ],
+   "measures": [
+    {
+     "what": "shape of the patella",
+     "value": "a flat, triangular bone, situated on the front of the knee-joint",
+     "page": 255,
+     "words": "is a flat, triangular bone, situated on the front of the knee-joint."
+    },
+    {
+     "what": "number of surfaces, borders and apex",
+     "value": "an anterior and a posterior surface, three borders, and an apex",
+     "page": 255,
+     "words": "anterior and a posterior surface three borders, and an apex"
+    },
+    {
+     "what": "lateral facet against medial facet",
+     "value": "lateral broader and deeper",
+     "page": 255,
+     "words": "the lateral facet is the broader and deeper."
+    },
+    {
+     "what": "the patella as a sesamoid",
+     "value": "developed in the tendon of the Quadriceps femoris",
+     "page": 255,
+     "words": "It is usually regarded as a sesamoid bone, developed in the"
+    },
+    {
+     "what": "patella ossified from a single center (second or third year, rarely two centers)",
+     "value": "single center, usually in the second or third year; more rarely two centers",
+     "page": 256,
+     "words": "The patella is ossified from a single center, which usually makes its appearance in the second or third year"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "tibia",
+   "gray_name": "The Tibia (Shin Bone)",
+   "pages": [
+    256,
+    260
+   ],
+   "figures": [
+    {
+     "fig": 257,
+     "page": 256,
+     "caption": "Upper surface of right tibia.",
+     "view": "superior",
+     "shows": [
+      "tibia"
+     ]
+    },
+    {
+     "fig": 258,
+     "page": 257,
+     "caption": "Bones of the right leg. Anterior surface.",
+     "view": "anterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    },
+    {
+     "fig": 259,
+     "page": 258,
+     "caption": "Bones of the right leg. Posterior surface.",
+     "view": "posterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    },
+    {
+     "fig": 260,
+     "page": 259,
+     "caption": "Plan of ossification of the tibia",
+     "view": "other",
+     "shows": [
+      "tibia"
+     ]
+    },
+    {
+     "fig": 261,
+     "page": 259,
+     "caption": "Epiphysial lines of tibia and fibula in a young adult. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity",
+     "latin": "proximal extremity",
+     "kind": "region",
+     "on": "tibia",
+     "page": 256,
+     "words": "The upper extremity is large, and expanded into two eminences, the medial and lateral condyles."
+    },
+    {
+     "name": "medial condyle",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "The upper extremity is large, and expanded into two eminences, the medial and lateral condyles."
+    },
+    {
+     "name": "lateral condyle",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "The upper extremity is large, and expanded into two eminences, the medial and lateral condyles."
+    },
+    {
+     "name": "superior articular surface",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "The superior articular surface presents two smooth articular facets"
+    },
+    {
+     "name": "medial articular facet",
+     "kind": "region",
+     "on": "superior articular surface",
+     "page": 256,
+     "words": "The medial facet, oval in shape, is slightly concave from side to side, and from before backward."
+    },
+    {
+     "name": "lateral articular facet",
+     "kind": "region",
+     "on": "superior articular surface",
+     "page": 256,
+     "words": "The lateral, nearly circular, is concave from side to side, but slightly convex from before backward"
+    },
+    {
+     "name": "intercondyloid eminence",
+     "latin": "spine of tibia",
+     "kind": "point",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "is the intercondyloid eminence (spine of tibia), surmounted on either side by a prominent tubercle"
+    },
+    {
+     "name": "tubercles of the intercondyloid eminence",
+     "kind": "point",
+     "on": "intercondyloid eminence",
+     "page": 256,
+     "words": "surmounted on either side by a prominent tubercle, on to the sides of which the articular facets are prolonged"
+    },
+    {
+     "name": "rough depressions in front of and behind the intercondyloid eminence",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "in front of and behind the intercondyloid eminence are rough depressions for the attachment of the anterior and posterior cruciate ligaments and the menisci."
+    },
+    {
+     "name": "anterior surfaces of the condyles",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "The anterior surfaces of the condyles are continuous with one another, forming a large somewhat flattened area"
+    },
+    {
+     "name": "tuberosity of the tibia",
+     "kind": "region",
+     "on": "anterior surfaces of the condyles",
+     "page": 256,
+     "words": "a large oblong elevation, the tuberosity of the tibia, which gives attachment to the ligamentum patellae"
+    },
+    {
+     "name": "posterior intercondyloid fossa",
+     "kind": "region",
+     "on": "upper extremity",
+     "page": 256,
+     "words": "a shallow depression, the posterior intercondyloid fossa, which gives attachment to part of the posterior cruciate ligament"
+    },
+    {
+     "name": "transverse groove on the back of the medial condyle",
+     "kind": "curve",
+     "on": "medial condyle",
+     "page": 256,
+     "words": "The medial condyle presents posteriorly a deep transverse groove, for the insertion of the tendon of"
+    },
+    {
+     "name": "medial surface of the medial condyle",
+     "kind": "region",
+     "on": "medial condyle",
+     "page": 257,
+     "words": "Its medial surface is convex, rough, and prominent; it gives attachment to the tibial collateral ligament."
+    },
+    {
+     "name": "articular facet for the head of the fibula",
+     "kind": "region",
+     "on": "lateral condyle",
+     "page": 257,
+     "words": "The lateral condyle presents posteriorly a flat articular facet, nearly circular in form"
+    },
+    {
+     "name": "lateral surface of the lateral condyle",
+     "kind": "region",
+     "on": "lateral condyle",
+     "page": 257,
+     "words": "Its lateral surface is convex, rough, and prominent in front"
+    },
+    {
+     "name": "eminence for the iliotibial band",
+     "kind": "point",
+     "on": "lateral surface of the lateral condyle",
+     "page": 257,
+     "words": "on it is an eminence, situated on a level with the upper border of the tuberosity and at the junction of its anterior"
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus tibiae",
+     "kind": "region",
+     "on": "tibia",
+     "page": 257,
+     "words": "The body has three borders and three surfaces."
+    },
+    {
+     "name": "anterior crest or border",
+     "kind": "curve",
+     "on": "body",
+     "page": 257,
+     "words": "The anterior crest or border, the most prominent of the three, commences above at the tuberosity"
+    },
+    {
+     "name": "medial border",
+     "kind": "curve",
+     "on": "body",
+     "page": 257,
+     "words": "The medial border is smooth and rounded above and below, but more prominent in the center"
+    },
+    {
+     "name": "interosseous crest or lateral border",
+     "kind": "curve",
+     "on": "body",
+     "page": 257,
+     "words": "The interosseous crest or lateral border is thin and prominent, especially its central part"
+    },
+    {
+     "name": "triangular rough surface at the lower end of the interosseous crest",
+     "kind": "region",
+     "on": "interosseous crest",
+     "page": 258,
+     "words": "bifurcates below, to form the boundaries of a triangular rough surface, for the attachment of the interosseous ligament connecting the tibia and fibula."
+    },
+    {
+     "name": "medial surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 258,
+     "words": "The medial surface is smooth, convex, and broader above than below"
+    },
+    {
+     "name": "lateral surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 258,
+     "words": "The lateral surface is narrower than the medial"
+    },
+    {
+     "name": "posterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 258,
+     "words": "The posterior surface (Fig. 259) presents, at its upper part, a prominent ridge, the popliteal line"
+    },
+    {
+     "name": "popliteal line",
+     "kind": "curve",
+     "on": "posterior surface of the body",
+     "page": 258,
+     "words": "prominent ridge, the popliteal line, which extends obliquely downward from the back part of the articular facet for the fibula"
+    },
+    {
+     "name": "triangular area above the popliteal line",
+     "kind": "region",
+     "on": "posterior surface of the body",
+     "page": 258,
+     "words": "The triangular area, above this line, gives insertion to the Popliteus."
+    },
+    {
+     "name": "vertical ridge on the posterior surface",
+     "kind": "curve",
+     "on": "posterior surface of the body",
+     "page": 258,
+     "words": "The middle third of the posterior surface is divided by a vertical ridge into two parts"
+    },
+    {
+     "name": "nutrient foramen",
+     "kind": "ring",
+     "on": "posterior surface of the body",
+     "page": 259,
+     "words": "Immediately below the popliteal line is the nutrient foramen, which is large and directed obliquely downward."
+    },
+    {
+     "name": "lower extremity",
+     "latin": "distal extremity",
+     "kind": "region",
+     "on": "tibia",
+     "page": 259,
+     "words": "The lower extremity, much smaller than the upper, presents five surfaces"
+    },
+    {
+     "name": "inferior articular surface",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "The inferior articular surface is quadrilateral, and smooth for articulation with the talus."
+    },
+    {
+     "name": "anterior surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "The anterior surface of the lower extremity is smooth and rounded above, and covered by the tendons of the Extensor muscles"
+    },
+    {
+     "name": "posterior surface of the lower extremity (groove for Flexor hallucis longus)",
+     "kind": "curve",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "The posterior surface is traversed by a shallow groove directed obliquely downward and medialward"
+    },
+    {
+     "name": "lateral surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "The lateral surface presents a triangular rough depression for the attachment of the inferior interosseous ligament connecting it with the fibula"
+    },
+    {
+     "name": "medial surface of the lower extremity",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "The medial surface is prolonged downward to form a strong pyramidal process"
+    },
+    {
+     "name": "medial malleolus",
+     "latin": "malleolus medialis",
+     "kind": "region",
+     "on": "lower extremity",
+     "page": 259,
+     "words": "a strong pyramidal process, flattened from without inward the medial malleolus."
+    },
+    {
+     "name": "anterior border of the medial malleolus",
+     "kind": "curve",
+     "on": "medial malleolus",
+     "page": 260,
+     "words": "the attachment of the anterior fibers of the deltoid ligament of the ankle-joint"
+    },
+    {
+     "name": "malleolar sulcus",
+     "kind": "curve",
+     "on": "medial malleolus",
+     "page": 260,
+     "words": "its posterior border presents a broad groove, the malleolar sulcus, directed obliquely downward and medialward"
+    },
+    {
+     "name": "summit of the medial malleolus",
+     "kind": "point",
+     "on": "medial malleolus",
+     "page": 260,
+     "words": "The summit of the medial malleolus is marked by a rough depression behind, for the attachment of the deltoid ligament."
+    },
+    {
+     "name": "vascular foramina of the anterior surfaces of the condyles",
+     "kind": "ring",
+     "on": "anterior surfaces of the condyles",
+     "page": 256,
+     "words": "this area is triangular, broad above, and perforated by large vascular foramina"
+    },
+    {
+     "name": "two prominent borders of the lateral surface of the lower extremity",
+     "kind": "curve",
+     "on": "lateral surface of the lower extremity",
+     "page": 259,
+     "words": "The surface is bounded by two prominent borders, continuous above with the interosseous crest"
+    },
+    {
+     "name": "articular surface of the medial malleolus",
+     "kind": "region",
+     "on": "medial malleolus",
+     "page": 259,
+     "words": "its lateral or articular surface is smooth and slightly concave, and articulates with the talus"
+    },
+    {
+     "name": "shallow groove for the origin of the Tibialis anterior on the lateral surface of the body",
+     "kind": "curve",
+     "on": "lateral surface of the body",
+     "page": 258,
+     "words": "its upper two-thirds present a shallow groove for the origin of the Tibialis anterior"
+    },
+    {
+     "name": "lower third of the lateral surface of the body (smooth, convex, covered by the tendons of Tibialis anterior, Extensor hallucis longus and Extensor digitorum longus)",
+     "kind": "region",
+     "on": "lateral surface of the body",
+     "page": 258,
+     "words": "its lower third is smooth, convex, curves gradually forward to the anterior aspect of the bone"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "femur",
+     "page": 256,
+     "words": "The central portions of these facets articulate with the condyles of the femur"
+    },
+    {
+     "with": "fibula (head, by the facet on the lateral condyle)",
+     "page": 257,
+     "words": "directed downward, backward, and lateralward, for articulation with the head of the fibula."
+    },
+    {
+     "with": "fibula (lower end)",
+     "page": 259,
+     "words": "the lower part of this depression is smooth, covered with cartilage in the fresh state, and articulates with the fibula."
+    },
+    {
+     "with": "talus (inferior articular surface)",
+     "page": 259,
+     "words": "The inferior articular surface is quadrilateral, and smooth for articulation with the talus."
+    },
+    {
+     "with": "talus (medial malleolus)",
+     "page": 259,
+     "words": "its lateral or articular surface is smooth and slightly concave, and articulates with the talus"
+    },
+    {
+     "with": "menisci of the knee-joint",
+     "page": 256,
+     "words": "their peripheral portions support the menisci of the knee-joint, which here intervene between the two bones."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "anterior and posterior cruciate ligaments and menisci",
+     "where": "rough depressions in front of and behind the intercondyloid eminence",
+     "page": 256
+    },
+    {
+     "what": "ligamentum patellae",
+     "where": "tuberosity of the tibia",
+     "page": 256
+    },
+    {
+     "what": "posterior cruciate ligament",
+     "where": "posterior intercondyloid fossa",
+     "page": 256
+    },
+    {
+     "what": "Semimembranosus",
+     "where": "transverse groove on the back of the medial condyle",
+     "page": 257
+    },
+    {
+     "what": "tibial collateral ligament",
+     "where": "medial surface of the medial condyle; upper part of the medial border",
+     "page": 257
+    },
+    {
+     "what": "iliotibial band",
+     "where": "eminence on the lateral surface of the lateral condyle",
+     "page": 257
+    },
+    {
+     "what": "Extensor digitorum longus",
+     "where": "just below the eminence on the lateral condyle",
+     "page": 257
+    },
+    {
+     "what": "Biceps femoris (slip from the tendon)",
+     "where": "just below the eminence on the lateral condyle",
+     "page": 257
+    },
+    {
+     "what": "deep fascia of the leg",
+     "where": "anterior crest",
+     "page": 257
+    },
+    {
+     "what": "Popliteus",
+     "where": "medial border (some fibers inserted); triangular area above the popliteal line",
+     "page": 257
+    },
+    {
+     "what": "Soleus",
+     "where": "middle third of the medial border; popliteal line",
+     "page": 257
+    },
+    {
+     "what": "Flexor digitorum longus",
+     "where": "middle third of the medial border; popliteal line; medial portion of the posterior surface",
+     "page": 257
+    },
+    {
+     "what": "interosseous membrane",
+     "where": "interosseous crest",
+     "page": 257
+    },
+    {
+     "what": "interosseous ligament connecting the tibia and fibula",
+     "where": "triangular rough surface",
+     "page": 258
+    },
+    {
+     "what": "Sartorius (aponeurosis)",
+     "where": "upper third of the medial surface",
+     "page": 258
+    },
+    {
+     "what": "Gracilis",
+     "where": "upper third of the medial surface",
+     "page": 258
+    },
+    {
+     "what": "Semitendinosus",
+     "where": "upper third of the medial surface",
+     "page": 258
+    },
+    {
+     "what": "Tibialis anterior",
+     "where": "upper two-thirds of the lateral surface",
+     "page": 258
+    },
+    {
+     "what": "Tibialis posterior",
+     "where": "popliteal line; lateral portion of the posterior surface",
+     "page": 258
+    },
+    {
+     "what": "fascia covering the Popliteus",
+     "where": "popliteal line",
+     "page": 258
+    },
+    {
+     "what": "articular capsule of the ankle-joint",
+     "where": "lower margin of the anterior surface of the lower extremity",
+     "page": 259
+    },
+    {
+     "what": "inferior interosseous ligament",
+     "where": "triangular rough depression on the lateral surface of the lower extremity",
+     "page": 259
+    },
+    {
+     "what": "anterior and posterior ligaments of the lateral malleolus",
+     "where": "two prominent borders of the lateral surface of the lower extremity",
+     "page": 259
+    },
+    {
+     "what": "deltoid ligament of the ankle-joint",
+     "where": "anterior border and summit of the medial malleolus",
+     "page": 260
+    },
+    {
+     "what": "Tibialis posterior and Flexor digitorum longus (tendons)",
+     "where": "malleolar sulcus",
+     "page": 260
+    },
+    {
+     "what": "Flexor hallucis longus (tendon)",
+     "where": "groove on the posterior surface of the lower extremity",
+     "page": 259
+    }
+   ],
+   "measures": [
+    {
+     "what": "position and length",
+     "value": "situated at the medial side of the leg and, excepting the femur, the longest bone of the skeleton",
+     "page": 256,
+     "words": "is situated at the medial side of the leg, and, excepting the femur, is the longest bone of the skeleton."
+    },
+    {
+     "what": "form",
+     "value": "prismoid, expanded above, contracted in the lower third, and again enlarged below",
+     "page": 256,
+     "words": "It is prismoid in form, expanded above, where it enters into the"
+    },
+    {
+     "what": "borders and surfaces of the body",
+     "value": "three borders and three surfaces",
+     "page": 257,
+     "words": "The body has three borders and three surfaces."
+    },
+    {
+     "what": "extent of attachment of the tibial collateral ligament on the medial border",
+     "value": "about 5 cm.",
+     "page": 257,
+     "words": "to the extent of about 5 cm."
+    },
+    {
+     "what": "surfaces of the lower extremity",
+     "value": "five",
+     "page": 259,
+     "words": "The lower extremity, much smaller than the upper, presents five surfaces"
+    },
+    {
+     "what": "thickest part of the compact wall of the body",
+     "value": "junction of the middle and lower thirds",
+     "page": 260,
+     "words": "The compact wall of the body is thickest at the junction of the middle and lower thirds of the bone."
+    },
+    {
+     "what": "tibia ossified from",
+     "value": "three centers",
+     "page": 260,
+     "words": "The tibia is ossified from three centers"
+    }
+   ],
+   "sex": [
+    {
+     "what": "in the male the direction of the tibia is vertical and parallel with its fellow",
+     "page": 256,
+     "words": "In the male, its direction is vertical, and parallel with the bone of the opposite side"
+    },
+    {
+     "what": "in the female the tibia has a slightly oblique direction downward and lateralward, to compensate for the greater obliquity of the femur",
+     "page": 256,
+     "words": "but in the female it has a slightly oblique direction downward and lateralward"
+    }
+   ]
+  },
+  {
+   "id": "fibula",
+   "gray_name": "The Fibula (Calf Bone)",
+   "pages": [
+    260,
+    262
+   ],
+   "figures": [
+    {
+     "fig": 258,
+     "page": 257,
+     "caption": "Bones of the right leg. Anterior surface.",
+     "view": "anterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    },
+    {
+     "fig": 259,
+     "page": 258,
+     "caption": "Bones of the right leg. Posterior surface.",
+     "view": "posterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    },
+    {
+     "fig": 261,
+     "page": 259,
+     "caption": "Epiphysial lines of tibia and fibula in a young adult. Anterior aspect.",
+     "view": "anterior",
+     "shows": [
+      "tibia",
+      "fibula"
+     ]
+    },
+    {
+     "fig": 262,
+     "page": 261,
+     "caption": "Lower extremity of right fibula. Medial aspect.",
+     "view": "medial",
+     "shows": [
+      "fibula"
+     ]
+    },
+    {
+     "fig": 263,
+     "page": 261,
+     "caption": "Plan of ossification of the fibula.",
+     "view": "other",
+     "shows": [
+      "fibula"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "upper extremity or head",
+     "latin": "capitulum fibulae; proximal extremity",
+     "kind": "region",
+     "on": "fibula",
+     "page": 260,
+     "words": "The upper extremity is of an irregular quadrate form, presenting above a flattened articular surface"
+    },
+    {
+     "name": "articular surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 260,
+     "words": "presenting above a flattened articular surface, directed upward, forward, and medialward"
+    },
+    {
+     "name": "apex (styloid process)",
+     "latin": "apex; styloid process",
+     "kind": "point",
+     "on": "head",
+     "page": 260,
+     "words": "a pointed eminence, the apex (styloid process), which projects upward from the posterior part of the head."
+    },
+    {
+     "name": "lateral prominence of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 260,
+     "words": "On the lateral side is a thick and rough prominence continued behind into a pointed eminence"
+    },
+    {
+     "name": "anterior tubercle of the head",
+     "kind": "point",
+     "on": "head",
+     "page": 260,
+     "words": "It presents in front a tubercle for the origin of the upper and anterior fibers of the Peronaeus longus"
+    },
+    {
+     "name": "posterior tubercle of the head",
+     "kind": "point",
+     "on": "head",
+     "page": 260,
+     "words": "and behind, another tubercle, for the attachment of the posterior ligament of the head and the origin of the upper fibers of the Soleus."
+    },
+    {
+     "name": "body or shaft",
+     "latin": "corpus fibulae",
+     "kind": "region",
+     "on": "fibula",
+     "page": 260,
+     "words": "The body presents four borders the antero-lateral, the antero-medial, the postero-lateral, and the postero-medial"
+    },
+    {
+     "name": "antero-lateral border",
+     "kind": "curve",
+     "on": "body",
+     "page": 260,
+     "words": "The antero-lateral border begins above in front of the head, runs vertically downward to a little below the middle of the bone"
+    },
+    {
+     "name": "triangular subcutaneous surface above the lateral malleolus",
+     "kind": "region",
+     "on": "antero-lateral border",
+     "page": 260,
+     "words": "bifurcates so as to embrace a triangular subcutaneous surface immediately above the lateral malleolus."
+    },
+    {
+     "name": "antero-medial border (interosseous crest)",
+     "latin": "interosseous crest",
+     "kind": "curve",
+     "on": "body",
+     "page": 260,
+     "words": "The antero-medial border, or interosseous crest, is situated close to the medial side of the preceding"
+    },
+    {
+     "name": "rough triangular surface above the articular facet of the lateral malleolus",
+     "kind": "region",
+     "on": "interosseous crest",
+     "page": 260,
+     "words": "ends at the apex of a rough triangular surface immediately above the"
+    },
+    {
+     "name": "postero-lateral border",
+     "kind": "curve",
+     "on": "body",
+     "page": 261,
+     "words": "The postero-lateral border is prominent; it begins above at the apex, and ends below in the posterior border of the lateral malleolus."
+    },
+    {
+     "name": "postero-medial border (oblique line)",
+     "latin": "oblique line",
+     "kind": "curve",
+     "on": "body",
+     "page": 261,
+     "words": "The postero-medial border, sometimes called the oblique line, begins above at the medial side of the head"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 261,
+     "words": "The anterior surface is the interval between the antero-lateral and antero-medial borders."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 261,
+     "words": "The posterior surface is the space included between the postero-lateral and the postero-medial borders"
+    },
+    {
+     "name": "triangular surface of the posterior surface connected to the tibia by an interosseous ligament",
+     "kind": "region",
+     "on": "posterior surface",
+     "page": 261,
+     "words": "its lower part presents a triangular surface, connected to the tibia by a strong interosseous ligament"
+    },
+    {
+     "name": "nutrient foramen",
+     "kind": "ring",
+     "on": "posterior surface",
+     "page": 261,
+     "words": "Near the middle of this surface is the nutrient foramen, which is directed downward."
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "body",
+     "page": 261,
+     "words": "The medial surface is the interval included between the antero-medial and the postero-medial borders."
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "body",
+     "page": 262,
+     "words": "The lateral surface is the space between the antero-lateral and postero-lateral borders."
+    },
+    {
+     "name": "lower extremity or lateral malleolus",
+     "latin": "malleolus lateralis; distal extremity; external malleolus",
+     "kind": "region",
+     "on": "fibula",
+     "page": 262,
+     "words": "The lower extremity is of a pyramidal form, and somewhat flattened from side to side"
+    },
+    {
+     "name": "lateral surface of the lateral malleolus",
+     "kind": "region",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "The lateral surface is convex, subcutaneous, and continuous with the triangular, subcutaneous surface on the lateral side of the body."
+    },
+    {
+     "name": "medial surface of the lateral malleolus (triangular articular surface for the talus)",
+     "kind": "region",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "presents in front a smooth triangular surface, convex from above downward, which articulates with a corresponding surface on the lateral side of the talus."
+    },
+    {
+     "name": "rough depression behind and beneath the articular surface",
+     "kind": "region",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "Behind and beneath the articular surface is a rough depression, which gives attachment to the posterior talofibular ligament."
+    },
+    {
+     "name": "anterior border of the lateral malleolus",
+     "kind": "curve",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "The anterior border is thick and rough, and marked below by a depression for the attachment of the anterior talofibular ligament."
+    },
+    {
+     "name": "posterior border of the lateral malleolus",
+     "kind": "curve",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "The posterior border is broad and presents the shallow malleolar sulcus"
+    },
+    {
+     "name": "malleolar sulcus",
+     "kind": "curve",
+     "on": "posterior border of the lateral malleolus",
+     "page": 262,
+     "words": "presents the shallow malleolar sulcus, for the passage of the tendons of the Peronaei longus and brevis."
+    },
+    {
+     "name": "summit of the lateral malleolus",
+     "kind": "point",
+     "on": "lateral malleolus",
+     "page": 262,
+     "words": "The summit is rounded, and give attachment to the calcaneofibular ligament."
+    },
+    {
+     "name": "groove on the lower third of the anterior surface",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 261,
+     "words": "broader and grooved longitudinally in its lower third"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tibia (upper end)",
+     "page": 260,
+     "words": "for articulation with a corresponding surface on the lateral condyle of the tibia."
+    },
+    {
+     "with": "tibia (lower end)",
+     "page": 260,
+     "words": "is placed on the lateral side of the tibia, with which it is connected above and below."
+    },
+    {
+     "with": "talus",
+     "page": 262,
+     "words": "which articulates with a corresponding surface on the lateral side of the talus."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Biceps femoris (tendon)",
+     "where": "prominence at the upper and lateral part of the head",
+     "page": 260
+    },
+    {
+     "what": "fibular collateral ligament of the knee-joint",
+     "where": "prominence at the upper and lateral part of the head",
+     "page": 260
+    },
+    {
+     "what": "Peronaeus longus",
+     "where": "anterior tubercle of the head; lateral surface",
+     "page": 260
+    },
+    {
+     "what": "anterior ligament of the head",
+     "where": "surface in front of the head",
+     "page": 260
+    },
+    {
+     "what": "posterior ligament of the head",
+     "where": "posterior tubercle of the head",
+     "page": 260
+    },
+    {
+     "what": "Soleus",
+     "where": "posterior tubercle of the head; upper third of the posterior surface",
+     "page": 260
+    },
+    {
+     "what": "intermuscular septum",
+     "where": "antero-lateral border",
+     "page": 260
+    },
+    {
+     "what": "interosseous membrane",
+     "where": "antero-medial border (interosseous crest)",
+     "page": 261
+    },
+    {
+     "what": "aponeurosis separating the Peronaei from the Flexor muscles",
+     "where": "postero-lateral border",
+     "page": 261
+    },
+    {
+     "what": "aponeurosis separating the Tibialis posterior from the Soleus and Flexor hallucis longus",
+     "where": "postero-medial border",
+     "page": 261
+    },
+    {
+     "what": "Extensor digitorum longus",
+     "where": "anterior surface",
+     "page": 261
+    },
+    {
+     "what": "Extensor hallucis longus",
+     "where": "anterior surface",
+     "page": 261
+    },
+    {
+     "what": "Peronaeus tertius",
+     "where": "anterior surface",
+     "page": 261
+    },
+    {
+     "what": "Flexor hallucis longus",
+     "where": "posterior surface, intervening part",
+     "page": 261
+    },
+    {
+     "what": "Tibialis posterior",
+     "where": "medial surface",
+     "page": 261
+    },
+    {
+     "what": "Peronaeus brevis",
+     "where": "lateral surface",
+     "page": 262
+    },
+    {
+     "what": "posterior talofibular ligament",
+     "where": "rough depression behind and beneath the articular surface of the lateral malleolus",
+     "page": 262
+    },
+    {
+     "what": "anterior talofibular ligament",
+     "where": "depression on the anterior border of the lateral malleolus",
+     "page": 262
+    },
+    {
+     "what": "calcaneofibular ligament",
+     "where": "summit of the lateral malleolus",
+     "page": 262
+    },
+    {
+     "what": "interosseous ligament connecting the fibula with the tibia",
+     "where": "triangular surface of the lower part of the posterior surface",
+     "page": 261
+    }
+   ],
+   "measures": [
+    {
+     "what": "proportion",
+     "value": "the smaller of the two bones and, in proportion to its length, the most slender of all the long bones",
+     "page": 260,
+     "words": "It is the smaller of the two bones, and, in proportion to its length, the most slender of all the long bones."
+    },
+    {
+     "what": "borders and surfaces of the body",
+     "value": "four borders and four surfaces",
+     "page": 260,
+     "words": "and four surfaces anterior, posterior, medial, and lateral."
+    },
+    {
+     "what": "indistinct part of the interosseous crest below the head",
+     "value": "about 2.5 cm.",
+     "page": 260,
+     "words": "sometimes it is quite indistinct for about 2.5 cm. below the head"
+    },
+    {
+     "what": "level of the lower extremity",
+     "value": "descends to a lower level than the medial malleolus",
+     "page": 262,
+     "words": "it descends to a lower level than the medial malleolus."
+    },
+    {
+     "what": "fibula ossified from",
+     "value": "three centers",
+     "page": 262,
+     "words": "The fibula is ossified from three centers"
+    }
+   ],
+   "sex": []
+  }
+ ]
+}

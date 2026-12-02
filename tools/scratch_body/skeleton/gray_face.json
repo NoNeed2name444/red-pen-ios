@@ -1,0 +1,3632 @@
+{
+ "unit": "face",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "nasal",
+   "gray_name": "The Nasal Bones (Ossa Nasalia)",
+   "pages": [
+    156,
+    157
+   ],
+   "figures": [
+    {
+     "fig": 154,
+     "page": 157,
+     "caption": "Articulation of nasal and lacrimal bones with maxilla.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 155,
+     "page": 157,
+     "caption": "Right nasal bone. Outer surface.",
+     "view": "anterior",
+     "shows": [
+      "nasal"
+     ]
+    },
+    {
+     "fig": 156,
+     "page": 157,
+     "caption": "Right nasal bone. Inner surface.",
+     "view": "posterior",
+     "shows": [
+      "nasal"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "outer surface",
+     "kind": "region",
+     "on": "nasal bone",
+     "page": 156,
+     "words": "The outer surface (Fig. 155) is concavoconvex from above downward, convex from side to side"
+    },
+    {
+     "name": "foramen of the outer surface",
+     "kind": "ring",
+     "on": "outer surface",
+     "page": 156,
+     "words": "perforated about its center by a foramen, for the transmission of a small vein"
+    },
+    {
+     "name": "inner surface",
+     "kind": "region",
+     "on": "nasal bone",
+     "page": 156,
+     "words": "is concave from side to side, and is traversed from above downward, by a groove for the passage of a branch of the nasociliary nerve"
+    },
+    {
+     "name": "groove for the nasociliary nerve",
+     "kind": "curve",
+     "on": "inner surface",
+     "page": 156,
+     "words": "traversed from above downward, by a groove for the passage of a branch of the nasociliary nerve"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "nasal bone",
+     "page": 156,
+     "words": "The superior border is narrow, thick, and serrated for articulation with the nasal notch of the frontal bone"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "nasal bone",
+     "page": 156,
+     "words": "The inferior border is thin, and gives attach"
+    },
+    {
+     "name": "notch of the inferior border",
+     "kind": "ring",
+     "on": "inferior border",
+     "page": 157,
+     "words": "near its middle is a notch which marks the end of the groove just referred to"
+    },
+    {
+     "name": "lateral border",
+     "kind": "curve",
+     "on": "nasal bone",
+     "page": 157,
+     "words": "The lateral border is serrated, bevelled at the expense of the inner surface above, and of the outer below"
+    },
+    {
+     "name": "medial border",
+     "kind": "curve",
+     "on": "nasal bone",
+     "page": 157,
+     "words": "articulates with its fellow of the opposite side, and is prolonged behind into a vertical crest, which forms part of the nasal septum"
+    },
+    {
+     "name": "vertical crest",
+     "kind": "curve",
+     "on": "medial border",
+     "page": 157,
+     "words": "this crest articulates, from above downward, with the spine of the frontal, the perpendicular plate of the ethmoid, and the septal cartilage of the nose"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "frontal",
+     "page": 156,
+     "words": "serrated for articulation with the nasal notch of the frontal bone"
+    },
+    {
+     "with": "maxilla",
+     "page": 157,
+     "words": "to articulate with the frontal process of the maxilla"
+    },
+    {
+     "with": "nasal",
+     "page": 157,
+     "words": "articulates with its fellow of the opposite side, and is prolonged behind"
+    },
+    {
+     "with": "ethmoid",
+     "page": 157,
+     "words": "the perpendicular plate of the ethmoid, and the septal cartilage of the nose"
+    },
+    {
+     "with": "frontal",
+     "page": 157,
+     "words": "two of the cranium, the frontal and ethmoid, and two of the face, the opposite nasal and the maxilla"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Procerus",
+     "where": "outer surface",
+     "page": 156
+    },
+    {
+     "what": "Compressor naris",
+     "where": "outer surface",
+     "page": 156
+    },
+    {
+     "what": "lateral cartilage of the nose",
+     "where": "inferior border",
+     "page": 157
+    },
+    {
+     "what": "septal cartilage of the nose",
+     "where": "vertical crest",
+     "page": 157
+    }
+   ],
+   "measures": [
+    {
+     "what": "articulations",
+     "value": "four bones",
+     "page": 157,
+     "words": "The nasal articulates with four bones: two of the cranium, the frontal and ethmoid"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "one center for each bone",
+     "page": 157,
+     "words": "Each bone is ossified from one center, which appears at the beginning of the third month of fetal life"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "maxilla",
+   "gray_name": "The Maxillae (Upper Jaw)",
+   "pages": [
+    157,
+    163
+   ],
+   "figures": [
+    {
+     "fig": 154,
+     "page": 157,
+     "caption": "Articulation of nasal and lacrimal bones with maxilla.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 157,
+     "page": 158,
+     "caption": "Left maxilla. Outer surface.",
+     "view": "lateral",
+     "shows": [
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 158,
+     "page": 159,
+     "caption": "Left maxilla. Nasal surface.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "inferior_concha",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 159,
+     "page": 160,
+     "caption": "Left maxillary sinus opened from the exterior.",
+     "view": "section",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "inferior_concha",
+      "lacrimal"
+     ]
+    },
+    {
+     "fig": 160,
+     "page": 162,
+     "caption": "The bony palate and alveolar arch.",
+     "view": "inferior",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 161,
+     "page": 163,
+     "caption": "Anterior surface of maxilla at birth.",
+     "view": "anterior",
+     "shows": [
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 162,
+     "page": 163,
+     "caption": "Inferior surface of maxilla at birth.",
+     "view": "inferior",
+     "shows": [
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 167,
+     "page": 166,
+     "caption": "Articulation of left palatine bone with maxilla.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 170,
+     "page": 170,
+     "caption": "Lateral wall of right nasal cavity showing inferior concha in situ.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "inferior_concha",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 173,
+     "page": 171,
+     "caption": "Median wall of left nasal cavity showing vomer in situ.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "vomer",
+      "nasal"
+     ]
+    },
+    {
+     "fig": 187,
+     "page": 179,
+     "caption": "Base of skull. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus maxillae",
+     "kind": "region",
+     "on": "maxilla",
+     "page": 158,
+     "words": "Each bone consists of a body and four processes"
+    },
+    {
+     "name": "maxillary sinus",
+     "latin": "sinus maxillaris",
+     "kind": "region",
+     "on": "body",
+     "page": 158,
+     "words": "contains a large cavity, the maxillary sinus (antrum of Highmore)"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 158,
+     "words": "The anterior surface (Fig. 157) is directed forward and lateralward"
+    },
+    {
+     "name": "eminences over the roots of the teeth",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "It presents at its lower part a series of eminences corresponding to the positions of the roots of the teeth"
+    },
+    {
+     "name": "incisive fossa",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "Just above those of the incisor teeth is a depression, the incisive fossa"
+    },
+    {
+     "name": "canine fossa",
+     "kind": "region",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "Lateral to the incisive fossa is another depression, the canine fossa; it is larger and deeper than the incisive fossa"
+    },
+    {
+     "name": "canine eminence",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "separated from it by a vertical ridge, the canine eminence, corresponding to the socket of the canine tooth"
+    },
+    {
+     "name": "infraorbital foramen",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "Above the fossa is the infraorbital foramen, the end of the infraorbital canal"
+    },
+    {
+     "name": "margin of the orbit",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "Above the foramen is the margin of the orbit, which affords attachment to part of the Quadratus labii superioris"
+    },
+    {
+     "name": "nasal notch",
+     "kind": "ring",
+     "on": "anterior surface",
+     "page": 158,
+     "words": "the anterior surface is limited by a deep concavity, the nasal notch, the margin of which gives attachment to the Dilatator naris posterior"
+    },
+    {
+     "name": "anterior nasal spine",
+     "kind": "point",
+     "on": "nasal notch",
+     "page": 158,
+     "words": "ends below in a pointed process, which with its fellow of the opposite side forms the anterior nasal spine"
+    },
+    {
+     "name": "infratemporal surface",
+     "latin": "posterior or infratemporal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 158,
+     "words": "The infratemporal surface (Fig. 157) is convex, directed backward and lateralward, and forms part of the infratemporal fossa"
+    },
+    {
+     "name": "ridge above the first molar",
+     "kind": "curve",
+     "on": "infratemporal surface",
+     "page": 158,
+     "words": "by a strong ridge, extending upward from the socket of the first molar tooth"
+    },
+    {
+     "name": "apertures of the alveolar canals",
+     "kind": "ring",
+     "on": "infratemporal surface",
+     "page": 158,
+     "words": "It is pierced about its center by the apertures of the alveolar canals"
+    },
+    {
+     "name": "maxillary tuberosity",
+     "kind": "region",
+     "on": "infratemporal surface",
+     "page": 158,
+     "words": "At the lower part of this surface is a rounded eminence, the maxillary"
+    },
+    {
+     "name": "groove for the maxillary nerve",
+     "kind": "curve",
+     "on": "infratemporal surface",
+     "page": 159,
+     "words": "presents a groove, for the maxillary nerve; this groove is directed lateralward and slightly upward"
+    },
+    {
+     "name": "orbital surface",
+     "latin": "superior or orbital surface",
+     "kind": "region",
+     "on": "body",
+     "page": 159,
+     "words": "The orbital surface (Fig. 157) is smooth and triangular, and forms the greater part of the floor of the orbit"
+    },
+    {
+     "name": "lacrimal notch",
+     "kind": "ring",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "in front presents a notch, the lacrimal notch"
+    },
+    {
+     "name": "posterior edge of the orbital surface",
+     "kind": "curve",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "smooth rounded edge which forms the anterior margin of the inferior orbital fissure"
+    },
+    {
+     "name": "infraorbital groove",
+     "kind": "curve",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "Near the middle of the posterior part of the orbital surface is the infraorbital groove, for the passage of the infraorbital vessels and nerve"
+    },
+    {
+     "name": "infraorbital canal",
+     "kind": "ring",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "One of the canals, the infraorbital canal, opens just below the margin of the orbit"
+    },
+    {
+     "name": "canal for the anterior superior alveolar vessels",
+     "kind": "ring",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "runs downward in the substance of the anterior wall of the maxillary sinus, and transmits the anterior superior alveolar vessels and nerve"
+    },
+    {
+     "name": "canal for the middle alveolar nerve",
+     "kind": "ring",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "a second small canal is sometimes given off; it runs downward in the lateral wall of the sinus"
+    },
+    {
+     "name": "depression for the Obliquus oculi inferior",
+     "kind": "region",
+     "on": "orbital surface",
+     "page": 159,
+     "words": "just lateral to the lacrimal groove, is a depression, which gives origin to the Obliquus oculi inferior"
+    },
+    {
+     "name": "nasal surface",
+     "latin": "medial or nasal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 160,
+     "words": "The nasal surface (Fig. 158) presents a large, irregular opening leading into the maxillary sinus"
+    },
+    {
+     "name": "opening of the maxillary sinus",
+     "kind": "ring",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "presents a large, irregular opening leading into the maxillary sinus"
+    },
+    {
+     "name": "concavity of the inferior meatus",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "Below the aperture is a smooth concavity which forms part of the inferior meatus of the nasal cavity"
+    },
+    {
+     "name": "pterygopalatine groove and canal",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "the groove is converted into a canal, the pterygopalatine canal, by the palatine bone"
+    },
+    {
+     "name": "lacrimal groove",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "In front of the opening of the sinus is a deep groove, the lacrimal groove"
+    },
+    {
+     "name": "nasolacrimal canal",
+     "kind": "ring",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "converted into the nasolacrimal canal, by the lacrimal bone and inferior nasal concha"
+    },
+    {
+     "name": "conchal crest",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "More anteriorly is an oblique ridge, the conchal crest, for articulation with the inferior nasal concha"
+    },
+    {
+     "name": "atrium of the middle meatus",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "The shallow concavity above this ridge forms part of the atrium of the middle meatus of the nose"
+    },
+    {
+     "name": "walls of the maxillary sinus",
+     "kind": "sheet",
+     "on": "maxillary sinus",
+     "page": 160,
+     "words": "Its walls are everywhere exceedingly thin, and correspond to the nasal orbital, anterior, and infratemporal surfaces"
+    },
+    {
+     "name": "floor of the sinus",
+     "kind": "region",
+     "on": "maxillary sinus",
+     "page": 161,
+     "words": "The floor is formed by the alveolar process of the maxilla"
+    },
+    {
+     "name": "conical processes in the floor of the sinus",
+     "kind": "point",
+     "on": "maxillary sinus",
+     "page": 161,
+     "words": "Projecting into the floor of the antrum are several conical processes, corresponding to the roots of the first and second molar teeth"
+    },
+    {
+     "name": "ridge of the infraorbital canal in the sinus",
+     "kind": "curve",
+     "on": "maxillary sinus",
+     "page": 161,
+     "words": "The infraorbital canal usually projects into the cavity as a well-marked ridge extending from the roof to the anterior wall"
+    },
+    {
+     "name": "alveolar canals on the posterior wall of the sinus",
+     "kind": "ring",
+     "on": "maxillary sinus",
+     "page": 161,
+     "words": "On the posterior wall are the alveolar canals, transmitting the posterior superior alveolar vessels and nerves to the molar teeth"
+    },
+    {
+     "name": "zygomatic process",
+     "latin": "processus zygomaticus; malar process",
+     "kind": "region",
+     "on": "maxilla",
+     "page": 161,
+     "words": "The zygomatic process is a rough triangular eminence, situated at the angle of separation of the anterior, zygomatic, and orbital surfaces"
+    },
+    {
+     "name": "arched border below the zygomatic process",
+     "kind": "curve",
+     "on": "zygomatic process",
+     "page": 161,
+     "words": "below, it presents the prominent arched border which marks the division between the anterior and infratemporal surfaces"
+    },
+    {
+     "name": "frontal process",
+     "latin": "processus frontalis; nasal process",
+     "kind": "sheet",
+     "on": "maxilla",
+     "page": 161,
+     "words": "The frontal process is a strong plate, which projects upward, medialward, and backward, by the side of the nose"
+    },
+    {
+     "name": "lateral surface of the frontal process",
+     "kind": "region",
+     "on": "frontal process",
+     "page": 161,
+     "words": "Its lateral surface is smooth, continuous with the anterior surface of the body"
+    },
+    {
+     "name": "medial surface of the frontal process",
+     "kind": "region",
+     "on": "frontal process",
+     "page": 161,
+     "words": "Its medial surface forms part of the lateral wall of the nasal cavity"
+    },
+    {
+     "name": "ethmoidal crest",
+     "kind": "curve",
+     "on": "frontal process",
+     "page": 161,
+     "words": "below this is an oblique ridge, the ethmoidal crest, the posterior end of which articulates with the middle nasal concha"
+    },
+    {
+     "name": "agger nasi",
+     "kind": "curve",
+     "on": "ethmoidal crest",
+     "page": 161,
+     "words": "while the anterior part is termed the agger nasi"
+    },
+    {
+     "name": "groove of the posterior border of the frontal process",
+     "kind": "curve",
+     "on": "frontal process",
+     "page": 161,
+     "words": "the posterior border is thick, and hollowed into a groove, which is continuous below with the lacrimal groove on the nasal surface of the body"
+    },
+    {
+     "name": "lacrimal fossa",
+     "kind": "region",
+     "on": "frontal process",
+     "page": 161,
+     "words": "together they form the lacrimal fossa for the lodgement of the lacrimal sac"
+    },
+    {
+     "name": "anterior lacrimal crest",
+     "kind": "curve",
+     "on": "frontal process",
+     "page": 161,
+     "words": "The lateral margin of the groove is named the anterior lacrimal crest, and is continuous below with the orbital margin"
+    },
+    {
+     "name": "lacrimal tubercle",
+     "kind": "point",
+     "on": "anterior lacrimal crest",
+     "page": 161,
+     "words": "a small tubercle, the lacrimal tubercle, which serves as a guide to the position of the lacrimal sac"
+    },
+    {
+     "name": "alveolar process",
+     "latin": "processus alveolaris",
+     "kind": "region",
+     "on": "maxilla",
+     "page": 161,
+     "words": "The alveolar process is the thickest and most spongy part of the bone"
+    },
+    {
+     "name": "sockets for the teeth",
+     "kind": "region",
+     "on": "alveolar process",
+     "page": 161,
+     "words": "excavated into deep cavities for the reception of the teeth. These cavities are eight in number"
+    },
+    {
+     "name": "alveolar arch",
+     "kind": "curve",
+     "on": "alveolar process",
+     "page": 161,
+     "words": "their alveolar processes together form the alveolar arch"
+    },
+    {
+     "name": "alveolar point",
+     "kind": "point",
+     "on": "alveolar arch",
+     "page": 161,
+     "words": "the center of the anterior margin of this arch is named the alveolar point"
+    },
+    {
+     "name": "palatine process",
+     "latin": "processus palatinus; palatal process",
+     "kind": "sheet",
+     "on": "maxilla",
+     "page": 162,
+     "words": "The palatine process, thick and strong, is horizontal and projects medialward from the nasal surface of the bone"
+    },
+    {
+     "name": "inferior surface of the palatine process",
+     "kind": "region",
+     "on": "palatine process",
+     "page": 162,
+     "words": "Its inferior surface (Fig. 160) is concave, rough and uneven"
+    },
+    {
+     "name": "groove of the descending palatine vessels",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 162,
+     "words": "channelled at the back part of its lateral border by a groove, sometimes a canal, for the transmission of the descending palatine vessels"
+    },
+    {
+     "name": "incisive foramen",
+     "kind": "ring",
+     "on": "palatine process",
+     "page": 162,
+     "words": "a funnel-shaped opening, the incisive foramen, is seen in the middle line, immediately behind the incisor teeth"
+    },
+    {
+     "name": "incisive canals",
+     "kind": "ring",
+     "on": "incisive foramen",
+     "page": 162,
+     "words": "incisive canals or foramina of Stenson; through each of them passes the terminal branch of the descending palatine artery"
+    },
+    {
+     "name": "foramina of Scarpa",
+     "kind": "ring",
+     "on": "incisive foramen",
+     "page": 162,
+     "words": "they are termed the foramina of Scarpa, and when present transmit the nasopalatine nerves"
+    },
+    {
+     "name": "premaxillary suture",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 162,
+     "words": "a delicate linear suture, well seen in young skulls, may sometimes be noticed extending lateralward and forward on either side from the incisive foramen"
+    },
+    {
+     "name": "premaxilla",
+     "latin": "os incisivum",
+     "kind": "region",
+     "on": "palatine process",
+     "page": 162,
+     "words": "The small part in front of this suture constitutes the premaxilla (os incisivum)"
+    },
+    {
+     "name": "upper surface of the palatine process",
+     "kind": "region",
+     "on": "palatine process",
+     "page": 162,
+     "words": "The upper surface of the palatine process is concave from side to side, smooth, and forms the greater part of the floor"
+    },
+    {
+     "name": "upper orifice of the incisive canal",
+     "kind": "ring",
+     "on": "upper surface of the palatine process",
+     "page": 163,
+     "words": "upper orifice of the incisive canal"
+    },
+    {
+     "name": "nasal crest",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 163,
+     "words": "raised above into a ridge, the nasal crest, which, with the corresponding ridge of the opposite bone, forms a groove for the reception of"
+    },
+    {
+     "name": "incisor crest",
+     "kind": "curve",
+     "on": "nasal crest",
+     "page": 163,
+     "words": "The front part of this ridge rises to a considerable height, and is named the incisor crest"
+    },
+    {
+     "name": "posterior border of the palatine process",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 163,
+     "words": "The posterior border is serrated for articulation with the horizontal part of the palatine bone"
+    },
+    {
+     "name": "infratemporal fossa",
+     "kind": "region",
+     "on": "maxilla",
+     "page": 158,
+     "words": "it also enters into the formation of two fossae, the infratemporal and pterygopalatine"
+    },
+    {
+     "name": "pterygopalatine fossa",
+     "kind": "region",
+     "on": "maxilla",
+     "page": 159,
+     "words": "which forms the anterior boundary of the pterygopalatine fossa"
+    },
+    {
+     "name": "pterygomaxillary fissure",
+     "kind": "ring",
+     "on": "maxilla",
+     "page": 158,
+     "words": "two fissures, the inferior orbital and pterygomaxillary"
+    },
+    {
+     "name": "inferior orbital fissure",
+     "kind": "ring",
+     "on": "maxilla",
+     "page": 159,
+     "words": "which forms the anterior margin of the inferior orbital fissure"
+    },
+    {
+     "name": "lateral border",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 163,
+     "words": "The lateral border of the process is incorporated with the rest of the bone"
+    },
+    {
+     "name": "broken air cells at the upper border of the sinus opening",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "At the upper border of this aperture are some broken air cells"
+    },
+    {
+     "name": "apex and base of the maxillary sinus",
+     "kind": "region",
+     "on": "maxillary sinus",
+     "page": 160,
+     "words": "its apex, directed lateralward, is formed by the zygomatic process"
+    },
+    {
+     "name": "rough surface of the nasal surface for the perpendicular part of the palatine",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 160,
+     "words": "behind it is a rough surface for articulation with the perpendicular part of the palatine bone"
+    },
+    {
+     "name": "upper border and anterior border of the frontal process",
+     "kind": "curve",
+     "on": "frontal process",
+     "page": 161,
+     "words": "The upper border articulates with the frontal bone and the anterior with the nasal"
+    },
+    {
+     "name": "septa subdividing the tooth sockets of the alveolar process",
+     "kind": "curve",
+     "on": "alveolar process",
+     "page": 161,
+     "words": "those for the molars are the widest, and are subdivided into minor cavities by septa"
+    },
+    {
+     "name": "depressions for the palatine glands on the inferior surface of the palatine process",
+     "kind": "region",
+     "on": "palatine process",
+     "page": 162,
+     "words": "presents little depressions for the lodgement of the palatine glands"
+    },
+    {
+     "name": "medial border of the palatine process",
+     "kind": "curve",
+     "on": "palatine process",
+     "page": 163,
+     "words": "The medial border is thicker in front than behind"
+    },
+    {
+     "name": "rough uneven area of the frontal process",
+     "kind": "region",
+     "on": "frontal process",
+     "page": 161,
+     "words": "at its upper part is a rough, uneven area, which articulates with the ethmoid, closing in the anterior ethmoidal cells"
+    },
+    {
+     "name": "nutrient foramina of the palatine process",
+     "kind": "ring",
+     "on": "palatine process",
+     "page": 162,
+     "words": "It is perforated by numerous foramina for the passage of the nutrient vessels"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "frontal",
+     "page": 161,
+     "words": "The upper border articulates with the frontal bone and the anterior with the nasal"
+    },
+    {
+     "with": "ethmoid",
+     "page": 161,
+     "words": "a rough, uneven area, which articulates with the ethmoid, closing in the anterior ethmoidal cells"
+    },
+    {
+     "with": "nasal",
+     "page": 161,
+     "words": "The upper border articulates with the frontal bone and the anterior with the nasal"
+    },
+    {
+     "with": "zygomatic",
+     "page": 161,
+     "words": "above, it is rough and serrated for articulation with the zygomatic bone"
+    },
+    {
+     "with": "lacrimal",
+     "page": 159,
+     "words": "behind this notch the margin articulates with the lacrimal, the lamina papyracea of the ethmoid and the orbital process of the palatine"
+    },
+    {
+     "with": "palatine",
+     "page": 159,
+     "words": "it is rough on its lateral side for articulation with the pyramidal process of the palatine bone"
+    },
+    {
+     "with": "palatine",
+     "page": 160,
+     "words": "behind it is a rough surface for articulation with the perpendicular part of the palatine bone"
+    },
+    {
+     "with": "sphenoid",
+     "page": 159,
+     "words": "in some cases articulates with the lateral pterygoid plate of the sphenoid"
+    },
+    {
+     "with": "inferior_concha",
+     "page": 160,
+     "words": "an oblique ridge, the conchal crest, for articulation with the inferior nasal concha"
+    },
+    {
+     "with": "vomer",
+     "page": 163,
+     "words": "forms a groove for the reception of the vomer"
+    },
+    {
+     "with": "maxilla",
+     "page": 161,
+     "words": "When the maxillae are articulated with each other, their alveolar processes together form the alveolar arch"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Depressor alae nasi",
+     "where": "incisive fossa",
+     "page": 158
+    },
+    {
+     "what": "Orbicularis oris",
+     "where": "alveolar border below the incisive fossa",
+     "page": 158
+    },
+    {
+     "what": "Nasalis",
+     "where": "above and a little lateral to the incisive fossa",
+     "page": 158
+    },
+    {
+     "what": "Caninus",
+     "where": "canine fossa",
+     "page": 158
+    },
+    {
+     "what": "Quadratus labii superioris",
+     "where": "margin of the orbit",
+     "page": 158
+    },
+    {
+     "what": "Dilatator naris posterior",
+     "where": "margin of the nasal notch",
+     "page": 158
+    },
+    {
+     "what": "Pterygoideus internus",
+     "where": "maxillary tuberosity",
+     "page": 159
+    },
+    {
+     "what": "Obliquus oculi inferior",
+     "where": "orbital surface",
+     "page": 159
+    },
+    {
+     "what": "Quadratus labii superioris",
+     "where": "frontal process, lateral surface",
+     "page": 161
+    },
+    {
+     "what": "Orbicularis oculi",
+     "where": "frontal process, lateral surface",
+     "page": 161
+    },
+    {
+     "what": "medial palpebral ligament",
+     "where": "frontal process, lateral surface",
+     "page": 161
+    },
+    {
+     "what": "Buccinator",
+     "where": "outer surface of the alveolar process",
+     "page": 161
+    }
+   ],
+   "measures": [
+    {
+     "what": "sockets of the alveolar process",
+     "value": "eight in number",
+     "page": 161,
+     "words": "These cavities are eight in number, and vary in size and depth according to the teeth they contain"
+    },
+    {
+     "what": "size of the maxillary sinus",
+     "value": "height 1 1/2 inch, breadth 1 inch, depth 1 1/4 inch",
+     "page": 161,
+     "words": "vertical height opposite first molar tooth"
+    },
+    {
+     "what": "articulations",
+     "value": "nine bones",
+     "page": 163,
+     "words": "The maxilla articulates with nine bones"
+    },
+    {
+     "what": "floor of the sinus against the floor of the nose",
+     "value": "on a level with it in an average sinus",
+     "page": 161,
+     "words": "if the sinus be of an average size, is on a level with the floor of the nose"
+    },
+    {
+     "what": "processes of the body",
+     "value": "four: zygomatic, frontal, alveolar and palatine",
+     "page": 158,
+     "words": "Each bone consists of a body and four processes"
+    },
+    {
+     "what": "surfaces of the body",
+     "value": "four: anterior, posterior or infratemporal, superior or orbital, medial or nasal",
+     "page": 158,
+     "words": "an anterior, a posterior or infratemporal, a superior or orbital, and a medial or nasal"
+    },
+    {
+     "what": "diameters at birth",
+     "value": "transverse and antero-posterior each greater than the vertical",
+     "page": 163,
+     "words": "At birth the transverse and antero-posterior diameters of the bone are each greater than the vertical"
+    },
+    {
+     "what": "cavities bounded by the maxilla",
+     "value": "three: roof of the mouth, floor and lateral wall of the nose, floor of the orbit; with two fossae and two fissures",
+     "page": 158,
+     "words": "boundaries of three cavities, viz., the roof of the mouth"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "six, in the older description",
+     "page": 163,
+     "words": "The maxilla was formerly described as ossifying from six centers"
+    },
+    {
+     "what": "vertical diameter",
+     "value": "greatest in the adult",
+     "page": 163,
+     "words": "In the adult the vertical diameter is the greatest, owing to the development of the alveolar process and the increase in size of the sinus."
+    },
+    {
+     "what": "centers of ossification",
+     "value": "two in the modern account (Mall and Fawcett): maxilla proper and premaxilla",
+     "page": 163,
+     "words": "Mall and Fawcett maintain that it is ossified from tiro centers only, one for the maxilla proper and one for the premaxilla."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "lacrimal",
+   "gray_name": "The Lacrimal Bone (Os Lacrimale)",
+   "pages": [
+    163,
+    164
+   ],
+   "figures": [
+    {
+     "fig": 154,
+     "page": 157,
+     "caption": "Articulation of nasal and lacrimal bones with maxilla.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "maxilla"
+     ]
+    },
+    {
+     "fig": 159,
+     "page": 160,
+     "caption": "Left maxillary sinus opened from the exterior.",
+     "view": "section",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "inferior_concha",
+      "lacrimal"
+     ]
+    },
+    {
+     "fig": 163,
+     "page": 164,
+     "caption": "Left lacri",
+     "view": "lateral",
+     "shows": [
+      "lacrimal"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "bone",
+     "kind": "sheet",
+     "on": "face",
+     "page": 163,
+     "words": "The lacrimal bone, the smallest and most fragile bone of the face, is situated at the front part of the medial wall of the orbit"
+    },
+    {
+     "name": "lateral or orbital surface",
+     "kind": "region",
+     "on": "lacrimal bone",
+     "page": 164,
+     "words": "The lateral or orbital surface (Fig. 163) is divided by a vertical ridge, the posterior lacrimal crest, into two parts"
+    },
+    {
+     "name": "posterior lacrimal crest",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 164,
+     "words": "divided by a vertical ridge, the posterior lacrimal crest, into two parts"
+    },
+    {
+     "name": "lacrimal sulcus",
+     "latin": "sulcus lacrimalis",
+     "kind": "curve",
+     "on": "lateral surface",
+     "page": 164,
+     "words": "longitudinal groove, the lacrimal sulcus (sulcus lacrimalis), the inner margin of which unites with the frontal process"
+    },
+    {
+     "name": "lacrimal fossa",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 164,
+     "words": "the lacrimal fossa is thus completed. The upper part of this fossa lodges the lacrimal sac, the lower part, the nasolacrimal duct"
+    },
+    {
+     "name": "portion behind the crest",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 164,
+     "words": "The portion behind the crest is smooth, and forms part of the medial wall of the orbit"
+    },
+    {
+     "name": "lacrimal hamulus",
+     "kind": "point",
+     "on": "posterior lacrimal crest",
+     "page": 164,
+     "words": "ends below in a small, hook-like projection, the lacrimal hamulus, which articulates with the lacrimal tubercle of the maxilla"
+    },
+    {
+     "name": "lesser lacrimal bone",
+     "kind": "region",
+     "on": "lacrimal hamulus",
+     "page": 164,
+     "words": "separate piece, and is then called the lesser lacrimal bone"
+    },
+    {
+     "name": "medial or nasal surface",
+     "kind": "region",
+     "on": "lacrimal bone",
+     "page": 164,
+     "words": "The medial or nasal surface presents a longitudinal furrow, corresponding to the crest on the lateral surface"
+    },
+    {
+     "name": "borders",
+     "kind": "curve",
+     "on": "lacrimal bone",
+     "page": 164,
+     "words": "Of the four borders the anterior articulates with the frontal process of the maxilla"
+    },
+    {
+     "name": "descending process",
+     "kind": "sheet",
+     "on": "inferior border",
+     "page": 164,
+     "words": "anterior part is prolonged as the descending process, which articulates with the lacrimal process"
+    },
+    {
+     "name": "part of the canal for the nasolacrimal duct",
+     "kind": "ring",
+     "on": "descending process",
+     "page": 164,
+     "words": "and assists in forming the canal for the nasolacrimal duct"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "lacrimal bone",
+     "page": 164,
+     "words": "The inferior is divided by the lower edge of the posterior"
+    },
+    {
+     "name": "longitudinal furrow of the medial or nasal surface",
+     "kind": "curve",
+     "on": "medial or nasal surface",
+     "page": 164,
+     "words": "The medial or nasal surface presents a longitudinal furrow"
+    },
+    {
+     "name": "anterior border",
+     "kind": "curve",
+     "on": "borders",
+     "page": 164,
+     "words": "Of the four borders the anterior articulates with the frontal process of the maxilla"
+    },
+    {
+     "name": "posterior border",
+     "kind": "curve",
+     "on": "borders",
+     "page": 164,
+     "words": "the posterior with the lamina papyracea of the ethmoid"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "borders",
+     "page": 164,
+     "words": "the superior with the frontal bone"
+    },
+    {
+     "name": "area in front of the medial furrow",
+     "kind": "region",
+     "on": "medial or nasal surface",
+     "page": 164,
+     "words": "front of this furrow forms part of the middle meatus"
+    },
+    {
+     "name": "area behind the medial furrow",
+     "kind": "region",
+     "on": "medial or nasal surface",
+     "page": 164,
+     "words": "that behind it articulates with the ethmoid, and completes some of the anterior ethmoidal cells"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "maxilla",
+     "page": 164,
+     "words": "the anterior articulates with the frontal process of the maxilla"
+    },
+    {
+     "with": "ethmoid",
+     "page": 164,
+     "words": "the posterior with the lamina papyracea of the ethmoid"
+    },
+    {
+     "with": "frontal",
+     "page": 164,
+     "words": "the posterior with the lamina papyracea of the ethmoid; the superior with the frontal bone"
+    },
+    {
+     "with": "inferior_concha",
+     "page": 164,
+     "words": "which articulates with the lacrimal process of the inferior nasal concha"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Orbicularis oculi (lacrimal part)",
+     "where": "posterior lacrimal crest and the orbital surface behind it",
+     "page": 164
+    }
+   ],
+   "measures": [
+    {
+     "what": "size",
+     "value": "the smallest and most fragile bone of the face",
+     "page": 163,
+     "words": "the smallest and most fragile bone of the face"
+    },
+    {
+     "what": "surfaces and borders",
+     "value": "two surfaces and four borders",
+     "page": 163,
+     "words": "It has two surfaces and four borders"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "a single center",
+     "page": 164,
+     "words": "The lacrimal is ossified from a single center, which appears about the twelfth week"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "zygomatic",
+   "gray_name": "The Zygomatic Bone (Os Zygomaticum; Malar Bone)",
+   "pages": [
+    164,
+    166
+   ],
+   "figures": [
+    {
+     "fig": 164,
+     "page": 165,
+     "caption": "Left zygomatic bone in situ.",
+     "view": "lateral",
+     "shows": [
+      "zygomatic"
+     ]
+    },
+    {
+     "fig": 165,
+     "page": 165,
+     "caption": "Left zygomatic bone. Malar surface.",
+     "view": "lateral",
+     "shows": [
+      "zygomatic"
+     ]
+    },
+    {
+     "fig": 166,
+     "page": 165,
+     "caption": "Left zygomatic bone. Temporal surface.",
+     "view": "medial",
+     "shows": [
+      "zygomatic"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "bone",
+     "kind": "region",
+     "on": "face",
+     "page": 164,
+     "words": "it forms the prominence of the cheek, part of the lateral wall and floor of the orbit, and parts of the temporal and infratemporal fossae"
+    },
+    {
+     "name": "malar surface",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 164,
+     "words": "The malar surface (Fig. 165) is convex and perforated near its center by a small aperture"
+    },
+    {
+     "name": "zygomaticofacial foramen",
+     "kind": "ring",
+     "on": "malar surface",
+     "page": 164,
+     "words": "a small aperture, the zygomaticofacial foramen, for the passage of the zygomaticofacial nerve and vessels"
+    },
+    {
+     "name": "elevation for the Zygomaticus",
+     "kind": "region",
+     "on": "malar surface",
+     "page": 164,
+     "words": "below this foramen is a slight elevation, which gives origin to the Zygomaticus"
+    },
+    {
+     "name": "temporal surface",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 164,
+     "words": "The temporal surface (Fig. 166), directed backward and medialward, is concave"
+    },
+    {
+     "name": "rough triangular area for the maxilla",
+     "kind": "region",
+     "on": "temporal surface",
+     "page": 164,
+     "words": "presenting medially a rough, triangular area, for articulation with the maxilla"
+    },
+    {
+     "name": "smooth concave surface of the temporal surface",
+     "kind": "region",
+     "on": "temporal surface",
+     "page": 164,
+     "words": "laterally a smooth, concave surface, the upper part of which forms the anterior boundary of the temporal fossa"
+    },
+    {
+     "name": "zygomaticotemporal foramen",
+     "kind": "ring",
+     "on": "temporal surface",
+     "page": 164,
+     "words": "is the zygomaticotemporal foramen for the transmission of the zygomaticotemporal nerve"
+    },
+    {
+     "name": "frontosphenoidal process",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 164,
+     "words": "The frontosphenoidal process is thick and serrated, and articulates with the zygomatic process of the frontal bone"
+    },
+    {
+     "name": "orbital tubercle",
+     "kind": "point",
+     "on": "frontosphenoidal process",
+     "page": 164,
+     "words": "is a tubercle of varying size and form, but present in 95 per cent, of skulls"
+    },
+    {
+     "name": "orbital process",
+     "kind": "sheet",
+     "on": "zygomatic bone",
+     "page": 165,
+     "words": "The orbital process is a thick, strong plate, projecting backward and medialward from the orbital margin"
+    },
+    {
+     "name": "antero-medial surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 165,
+     "words": "Its antero-medial surface forms, by its junction with the orbital surface of the maxilla and with the great wing of the sphenoid"
+    },
+    {
+     "name": "zygomaticoorbital foramina",
+     "kind": "ring",
+     "on": "orbital process",
+     "page": 165,
+     "words": "the zygomaticoorbital foramina; one of these canals opens into the temporal fossa, the other on the malar surface of the bone"
+    },
+    {
+     "name": "postero-lateral surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 165,
+     "words": "smooth and convex, forms parts of the temporal and infratemporal fossse"
+    },
+    {
+     "name": "anterior margin of the orbital process",
+     "kind": "curve",
+     "on": "orbital process",
+     "page": 165,
+     "words": "Its anterior margin, smooth and rounded, is part of the circumference of the orbit"
+    },
+    {
+     "name": "superior margin of the orbital process",
+     "kind": "curve",
+     "on": "orbital process",
+     "page": 165,
+     "words": "Its superior margin, rough, and directed horizontally, articulates with the frontal bone behind the zygomatic process"
+    },
+    {
+     "name": "posterior margin of the orbital process",
+     "kind": "curve",
+     "on": "orbital process",
+     "page": 165,
+     "words": "Its posterior margin is serrated for articulation, with the great wing of the sphenoid and the orbital surface of the maxilla"
+    },
+    {
+     "name": "non-articular part forming the inferior orbital fissure",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 166,
+     "words": "this forms the anterior boundary of the inferior orbital fissure"
+    },
+    {
+     "name": "maxillary process",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "The maxillary process presents a rough, triangular surface which articulates with the maxilla"
+    },
+    {
+     "name": "temporal process",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "The temporal process, long, narrow, and serrated, articulates with the zygomatic process of the temporal"
+    },
+    {
+     "name": "antero-superior or orbital border",
+     "kind": "curve",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "The antero-superior or orbital border is smooth, concave, and forms a considerable part of the circumference of the orbit"
+    },
+    {
+     "name": "antero-inferior or maxillary border",
+     "kind": "curve",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "The antero-inferior or maxillary border is rough, and bevelled at the expense of its inner table, to articulate with the maxilla"
+    },
+    {
+     "name": "postero-superior or temporal border",
+     "kind": "curve",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "curved like an italic letter f, is continuous above with the commencement of the temporal line, and below with the upper border"
+    },
+    {
+     "name": "postero-inferior or zygomatic border",
+     "kind": "curve",
+     "on": "zygomatic bone",
+     "page": 166,
+     "words": "affords attachment by its rough edge to the Masseter"
+    },
+    {
+     "name": "temporal fossa",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 164,
+     "words": "and parts of the temporal and infratemporal fossae"
+    },
+    {
+     "name": "infratemporal fossa",
+     "kind": "region",
+     "on": "zygomatic bone",
+     "page": 164,
+     "words": "and parts of the temporal and infratemporal fossae"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "frontal",
+     "page": 164,
+     "words": "articulates with the zygomatic process of the frontal bone"
+    },
+    {
+     "with": "maxilla",
+     "page": 164,
+     "words": "presenting medially a rough, triangular area, for articulation with the maxilla"
+    },
+    {
+     "with": "sphenoid",
+     "page": 165,
+     "words": "Its posterior margin is serrated for articulation, with the great wing of the sphenoid and the orbital surface of the maxilla"
+    },
+    {
+     "with": "temporal",
+     "page": 166,
+     "words": "articulates with the zygomatic process of the temporal"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Zygomaticus",
+     "where": "elevation below the zygomaticofacial foramen of the malar surface",
+     "page": 164
+    },
+    {
+     "what": "check ligament of the Rectus lateralis",
+     "where": "orbital tubercle",
+     "page": 164
+    },
+    {
+     "what": "lateral end of the aponeurosis of the Levator palpebrae superioris",
+     "where": "orbital tubercle",
+     "page": 164
+    },
+    {
+     "what": "suspensory ligament of the eye (Lockwood)",
+     "where": "orbital tubercle",
+     "page": 164
+    },
+    {
+     "what": "lateral extremities of the superior and inferior tarsi",
+     "where": "orbital tubercle",
+     "page": 164
+    },
+    {
+     "what": "Quadratus labii superioris",
+     "where": "maxillary border, near the orbital margin",
+     "page": 166
+    },
+    {
+     "what": "temporal fascia",
+     "where": "postero-superior or temporal border",
+     "page": 166
+    },
+    {
+     "what": "Masseter",
+     "where": "postero-inferior or zygomatic border",
+     "page": 166
+    }
+   ],
+   "measures": [
+    {
+     "what": "orbital tubercle: position",
+     "value": "about 11 mm below the zygomaticofrontal suture",
+     "page": 164,
+     "words": "just within the orbital margin and about 11 mm. below the zygomaticofrontal suture is a tubercle"
+    },
+    {
+     "what": "orbital tubercle: frequency",
+     "value": "95 per cent of skulls",
+     "page": 164,
+     "words": "a tubercle of varying size and form, but present in 95 per cent, of skulls"
+    },
+    {
+     "what": "articulations",
+     "value": "four bones",
+     "page": 166,
+     "words": "The zygomatic articulates with four bones"
+    },
+    {
+     "what": "processes and borders",
+     "value": "four processes and four borders",
+     "page": 164,
+     "words": "It presents a malar and a temporal surface; four processes, the frontosphenoidal, orbital, maxillary, and temporal; and four borders."
+    },
+    {
+     "what": "centers of ossification",
+     "value": "three",
+     "page": 166,
+     "words": "The zygomatic bone is generally described as ossifying from three centers"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "one (Mall's account), just beneath and to the lateral side of the orbit",
+     "page": 166,
+     "words": "Mall describes it as being ossified from one center which appears just beneath and to the lateral side of the orbit."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "palatine",
+   "gray_name": "The Palatine Bone (Os Palatinum; Palate Bone)",
+   "pages": [
+    166,
+    169
+   ],
+   "figures": [
+    {
+     "fig": 159,
+     "page": 160,
+     "caption": "Left maxillary sinus opened from the exterior.",
+     "view": "section",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "inferior_concha",
+      "lacrimal"
+     ]
+    },
+    {
+     "fig": 160,
+     "page": 162,
+     "caption": "The bony palate and alveolar arch.",
+     "view": "inferior",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 167,
+     "page": 166,
+     "caption": "Articulation of left palatine bone with maxilla.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 168,
+     "page": 167,
+     "caption": "Left palatine bone. Enlarged. Nasal aspect.",
+     "view": "medial",
+     "shows": [
+      "palatine"
+     ]
+    },
+    {
+     "fig": 169,
+     "page": 167,
+     "caption": "Posterior aspect.",
+     "view": "posterior",
+     "shows": [
+      "palatine"
+     ]
+    },
+    {
+     "fig": 170,
+     "page": 170,
+     "caption": "Lateral wall of right nasal cavity showing inferior concha in situ.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "inferior_concha",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 173,
+     "page": 171,
+     "caption": "Median wall of left nasal cavity showing vomer in situ.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "vomer",
+      "nasal"
+     ]
+    },
+    {
+     "fig": 187,
+     "page": 179,
+     "caption": "Base of skull. Inferior surface.",
+     "view": "inferior",
+     "shows": [
+      "maxilla",
+      "palatine"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "L shape: horizontal and vertical parts",
+     "kind": "region",
+     "on": "palatine bone",
+     "page": 166,
+     "words": "The palatine bone somewhat resembles the letter L, and consists of a horizontal and a vertical part"
+    },
+    {
+     "name": "horizontal part",
+     "latin": "pars horizontalis; horizontal plate",
+     "kind": "sheet",
+     "on": "palatine bone",
+     "page": 167,
+     "words": "The horizontal part is quadrilateral, and has two surfaces and four borders"
+    },
+    {
+     "name": "superior surface of the horizontal part",
+     "kind": "region",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "The superior surface, concave from side to side, forms the back part of the floor of the nasal cavity"
+    },
+    {
+     "name": "inferior surface of the horizontal part",
+     "kind": "region",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "forms, with the corresponding surface of the opposite bone, the posterior fourth of the hard palate"
+    },
+    {
+     "name": "transverse ridge for the Tensor veli palatini",
+     "kind": "curve",
+     "on": "inferior surface of the horizontal part",
+     "page": 167,
+     "words": "a more or less marked transverse ridge for the attachment of part of the aponeurosis of the Tensor veli"
+    },
+    {
+     "name": "greater palatine foramen",
+     "kind": "ring",
+     "on": "horizontal part",
+     "page": 162,
+     "words": "Greater palatine foramen Lesser palatine foramina"
+    },
+    {
+     "name": "anterior border of the horizontal part",
+     "kind": "curve",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "The anterior border is serrated, and articulates with the palatine process of the maxilla"
+    },
+    {
+     "name": "posterior border of the horizontal part",
+     "kind": "curve",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "The posterior border is concave, free, and serves for the attachment of the soft palate"
+    },
+    {
+     "name": "posterior nasal spine",
+     "kind": "point",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "forms a projecting process, the posterior nasal spine for the attachment of the Musculus uvulae"
+    },
+    {
+     "name": "lateral border of the horizontal part",
+     "kind": "curve",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "The lateral border is united with the lower margin of the perpendicular part, and is grooved by the lower end of the pterygopalatine canal"
+    },
+    {
+     "name": "medial border of the horizontal part",
+     "kind": "curve",
+     "on": "horizontal part",
+     "page": 167,
+     "words": "The medial border, the thickest, is serrated for articulation with its fellow of the opposite side"
+    },
+    {
+     "name": "nasal crest",
+     "kind": "curve",
+     "on": "medial border",
+     "page": 167,
+     "words": "forms the nasal crest for articulation with the posterior part of the lower edge of the vomer"
+    },
+    {
+     "name": "vertical part",
+     "latin": "pars perpendicularis; perpendicular plate",
+     "kind": "sheet",
+     "on": "palatine bone",
+     "page": 167,
+     "words": "The vertical part is thin, of an oblong form, and presents two surfaces and four borders"
+    },
+    {
+     "name": "nasal surface",
+     "kind": "region",
+     "on": "vertical part",
+     "page": 167,
+     "words": "The nasal surface exhibits at its lower part a broad, shallow depression, which forms part of the inferior meatus of the nose"
+    },
+    {
+     "name": "conchal crest",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 167,
+     "words": "a well-marked horizontal ridge, the conchal crest, for articulation with the inferior nasal concha"
+    },
+    {
+     "name": "depression of the middle meatus",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 167,
+     "words": "still higher is a second broad, shallow depression, which forms part of the middle meatus"
+    },
+    {
+     "name": "ethmoidal crest",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 167,
+     "words": "a horizontal crest less prominent than the inferior, the ethmoidal crest, for articulation with the middle nasal concha"
+    },
+    {
+     "name": "groove of the superior meatus",
+     "kind": "curve",
+     "on": "nasal surface",
+     "page": 167,
+     "words": "Above the ethmoidal crest is a narrow, horizontal groove, which forms part of the superior meatus"
+    },
+    {
+     "name": "maxillary surface",
+     "kind": "region",
+     "on": "vertical part",
+     "page": 168,
+     "words": "The maxillary surface is rough and irregular throughout the greater part of its extent, for articulation with the nasal surface of the maxilla"
+    },
+    {
+     "name": "smooth part forming the medial wall of the maxillary sinus",
+     "kind": "region",
+     "on": "maxillary surface",
+     "page": 168,
+     "words": "it is also smooth in front, where it forms the posterior part of the medial wall of the maxillary sinus"
+    },
+    {
+     "name": "pterygopalatine groove and canal",
+     "kind": "curve",
+     "on": "maxillary surface",
+     "page": 168,
+     "words": "a deep vertical groove, converted into the pterygopalatine canal, by articulation with the maxilla"
+    },
+    {
+     "name": "anterior border of the vertical part",
+     "kind": "curve",
+     "on": "vertical part",
+     "page": 168,
+     "words": "The anterior border is thin and irregular"
+    },
+    {
+     "name": "maxillary process",
+     "kind": "sheet",
+     "on": "anterior border",
+     "page": 168,
+     "words": "a pointed, projecting lamina, the maxillary process, which is directed forward, and closes in the lower and back part of the opening"
+    },
+    {
+     "name": "posterior border of the vertical part",
+     "kind": "curve",
+     "on": "vertical part",
+     "page": 168,
+     "words": "presents a deep groove, the edges of which are serrated for articulation with the medial pterygoid plate of the sphenoid"
+    },
+    {
+     "name": "superior border of the vertical part",
+     "kind": "curve",
+     "on": "vertical part",
+     "page": 168,
+     "words": "The superior border supports the orbital process in front and the sphenoidal process behind"
+    },
+    {
+     "name": "sphenopalatine notch",
+     "kind": "ring",
+     "on": "superior border",
+     "page": 167,
+     "words": "separated by a deep notch, the sphenopalatine notch"
+    },
+    {
+     "name": "sphenopalatine foramen",
+     "kind": "ring",
+     "on": "superior border",
+     "page": 168,
+     "words": "which is converted into the sphenopalatine foramen by the under surface of the body of the sphenoid"
+    },
+    {
+     "name": "inferior border of the vertical part",
+     "kind": "curve",
+     "on": "vertical part",
+     "page": 168,
+     "words": "The inferior border is fused with the lateral edge of the horizontal part"
+    },
+    {
+     "name": "pyramidal process or tuberosity",
+     "latin": "processus pyramidalis",
+     "kind": "region",
+     "on": "palatine bone",
+     "page": 168,
+     "words": "The pyramidal process projects backward and lateralward from the junction of the horizontal and vertical parts"
+    },
+    {
+     "name": "posterior surface of the pyramidal process",
+     "kind": "region",
+     "on": "pyramidal process",
+     "page": 168,
+     "words": "On its posterior surface is a smooth, grooved, triangular area, limited on either side by a rough articular furrow"
+    },
+    {
+     "name": "lateral surface of the pyramidal process",
+     "kind": "region",
+     "on": "pyramidal process",
+     "page": 168,
+     "words": "The anterior part of the lateral surface is rough, for articulation with the tuberosity of the maxilla"
+    },
+    {
+     "name": "lesser palatine foramina",
+     "kind": "ring",
+     "on": "pyramidal process",
+     "page": 168,
+     "words": "are the lesser palatine foramina for the transmission of the posterior and middle palatine nerves"
+    },
+    {
+     "name": "orbital process",
+     "latin": "processus orbitalis",
+     "kind": "sheet",
+     "on": "vertical part",
+     "page": 168,
+     "words": "The orbital process is placed on a higher level than the sphenoidal, and is directed upward and lateralward"
+    },
+    {
+     "name": "five surfaces and air cell of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "It presents five surfaces, which enclose an air cell. Of these surfaces, three are articular and two non-articular"
+    },
+    {
+     "name": "superior or orbital surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "the superior or orbital, directed upward and lateralward; it is triangular in shape, and forms the back part of the floor of the orbit"
+    },
+    {
+     "name": "lateral surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "the lateral, of an oblong form, directed toward the pterygopalatine fossa"
+    },
+    {
+     "name": "sphenoidal process",
+     "latin": "processus sphenoidalis",
+     "kind": "sheet",
+     "on": "vertical part",
+     "page": 169,
+     "words": "The sphenoidal process is a thin, compressed plate, much smaller than the orbital, and directed upward and medialward"
+    },
+    {
+     "name": "superior surface of the sphenoidal process",
+     "kind": "region",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "The superior surface articulates with the root of the pterygoid process and the under surface of the sphenoidal concha"
+    },
+    {
+     "name": "groove for the pharyngeal canal",
+     "kind": "curve",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "it presents a groove which contributes to the formation of the pharyngeal canal"
+    },
+    {
+     "name": "medial surface of the sphenoidal process",
+     "kind": "region",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "The medial surface is concave, and forms part of the lateral wall of the nasal cavity"
+    },
+    {
+     "name": "lateral surface of the sphenoidal process",
+     "kind": "region",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "The lateral surface is divided into an articular and a non-articular portion"
+    },
+    {
+     "name": "anterior border of the sphenoidal process",
+     "kind": "curve",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "The anterior border forms the posterior boundary of the sphenopalatine notch"
+    },
+    {
+     "name": "pterygopalatine fossa",
+     "kind": "region",
+     "on": "palatine bone",
+     "page": 166,
+     "words": "the pterygopalatine and pterygoid fossae; and one fissure"
+    },
+    {
+     "name": "pterygoid fossa",
+     "kind": "region",
+     "on": "palatine bone",
+     "page": 166,
+     "words": "the pterygopalatine and pterygoid fossae; and one fissure"
+    },
+    {
+     "name": "inferior orbital fissure",
+     "kind": "ring",
+     "on": "palatine bone",
+     "page": 166,
+     "words": "and one fissure, the inferior orbital fissure"
+    },
+    {
+     "name": "articular portion of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface of the sphenoidal process",
+     "page": 169,
+     "words": "the former is rough, for articulation with the medial pterygoid plate"
+    },
+    {
+     "name": "non-articular portion of the lateral surface",
+     "kind": "region",
+     "on": "lateral surface of the sphenoidal process",
+     "page": 169,
+     "words": "the latter is smooth, and forms part of the pterygopalatine fossa"
+    },
+    {
+     "name": "depression of the inferior meatus on the nasal surface of the vertical part",
+     "kind": "region",
+     "on": "nasal surface",
+     "page": 167,
+     "words": "a broad, shallow depression, which forms part of the inferior meatus of the nose"
+    },
+    {
+     "name": "anterior or maxillary articular surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "the anterior or maxillary, directed forward, lateralward, and downward, of an oblong form"
+    },
+    {
+     "name": "posterior or sphenoidal articular surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "the posterior or sphenoidal, directed backward, upward, and medialward"
+    },
+    {
+     "name": "medial or ethmoidal articular surface of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "the medial or ethmoidal, directed forward, articulates with the labyrinth of the ethmoid"
+    },
+    {
+     "name": "opening of the air cell of the orbital process",
+     "kind": "ring",
+     "on": "orbital process",
+     "page": 168,
+     "words": "it presents the opening of the air cell, which usually communicates with the sphenoidal sinus"
+    },
+    {
+     "name": "constricted neck of the orbital process",
+     "kind": "region",
+     "on": "orbital process",
+     "page": 168,
+     "words": "to which it is connected by a constricted neck"
+    },
+    {
+     "name": "rounded border between the lateral and orbital surfaces of the orbital process",
+     "kind": "curve",
+     "on": "orbital process",
+     "page": 169,
+     "words": "from the orbital surface by a rounded border, which enters into the formation of the inferior orbital fissure"
+    },
+    {
+     "name": "articular furrows and grooved triangular area on the posterior surface of the pyramidal process",
+     "kind": "region",
+     "on": "pyramidal process",
+     "page": 168,
+     "words": "On its posterior surface is a smooth, grooved, triangular area, limited on either side by a rough articular furrow"
+    },
+    {
+     "name": "posterior border of the sphenoidal process",
+     "kind": "curve",
+     "on": "sphenoidal process",
+     "page": 169,
+     "words": "The posterior border, serrated at the expense of the outer table, articulates with the medial pterygoid plate"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "maxilla",
+     "page": 167,
+     "words": "The anterior border is serrated, and articulates with the palatine process of the maxilla"
+    },
+    {
+     "with": "palatine",
+     "page": 167,
+     "words": "The medial border, the thickest, is serrated for articulation with its fellow of the opposite side"
+    },
+    {
+     "with": "vomer",
+     "page": 167,
+     "words": "forms the nasal crest for articulation with the posterior part of the lower edge of the vomer"
+    },
+    {
+     "with": "inferior_concha",
+     "page": 167,
+     "words": "the conchal crest, for articulation with the inferior nasal concha"
+    },
+    {
+     "with": "ethmoid",
+     "page": 167,
+     "words": "for articulation with the middle nasal concha"
+    },
+    {
+     "with": "sphenoid",
+     "page": 168,
+     "words": "serrated for articulation with the medial pterygoid plate of the sphenoid"
+    },
+    {
+     "with": "sphenoid",
+     "page": 168,
+     "words": "The furrows articulate with the pterygoid plates"
+    },
+    {
+     "with": "sphenoid",
+     "page": 169,
+     "words": "its medial border reaching as far as the ala of the vomer"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tensor veli palatini (aponeurosis)",
+     "where": "transverse ridge near the posterior margin of the inferior surface",
+     "page": 167
+    },
+    {
+     "what": "soft palate",
+     "where": "posterior border of the horizontal part",
+     "page": 167
+    },
+    {
+     "what": "Musculus uvulae",
+     "where": "posterior nasal spine",
+     "page": 167
+    },
+    {
+     "what": "Pterygoideus internus",
+     "where": "grooved area of the pyramidal process",
+     "page": 168
+    }
+   ],
+   "measures": [
+    {
+     "what": "share of the hard palate",
+     "value": "posterior fourth",
+     "page": 167,
+     "words": "forms, with the corresponding surface of the opposite bone, the posterior fourth of the hard palate"
+    },
+    {
+     "what": "height of vertical part against width of horizontal part",
+     "value": "equal at birth, about twice as much in the adult",
+     "page": 169,
+     "words": "the height of the vertical part is about equal to the transverse width of the horizontal part"
+    },
+    {
+     "what": "articulations",
+     "value": "six bones",
+     "page": 169,
+     "words": "The palatine articulates with six bones"
+    },
+    {
+     "what": "processes",
+     "value": "three outstanding processes (pyramidal, orbital, sphenoidal)",
+     "page": 166,
+     "words": "consists of a horizontal and a vertical part and three outstanding processes"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "a single center (other authorities give four)",
+     "page": 169,
+     "words": "The palatine bone is ossified in membrane from a single center"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "inferior_concha",
+   "gray_name": "The Inferior Nasal Concha (Concha Nasalis Inferior; Inferior Turbinated Bone)",
+   "pages": [
+    169,
+    170
+   ],
+   "figures": [
+    {
+     "fig": 158,
+     "page": 159,
+     "caption": "Left maxilla. Nasal surface.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "inferior_concha",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 159,
+     "page": 160,
+     "caption": "Left maxillary sinus opened from the exterior.",
+     "view": "section",
+     "shows": [
+      "maxilla",
+      "palatine",
+      "inferior_concha",
+      "lacrimal"
+     ]
+    },
+    {
+     "fig": 170,
+     "page": 170,
+     "caption": "Lateral wall of right nasal cavity showing inferior concha in situ.",
+     "view": "medial",
+     "shows": [
+      "maxilla",
+      "inferior_concha",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 171,
+     "page": 170,
+     "caption": "Right inferior nasal concha. Medial surface.",
+     "view": "medial",
+     "shows": [
+      "inferior_concha"
+     ]
+    },
+    {
+     "fig": 172,
+     "page": 170,
+     "caption": "Right inferior nasal concha. Lateral surface.",
+     "view": "lateral",
+     "shows": [
+      "inferior_concha"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "scroll",
+     "kind": "sheet",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "consists of a lamina of spongy bone, curled upon itself like a scroll"
+    },
+    {
+     "name": "medial surface",
+     "kind": "region",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "The medial surface (Fig. 171) is convex, perforated by numerous apertures, and traversed by longitudinal grooves for the lodgement of vessels"
+    },
+    {
+     "name": "lateral surface",
+     "kind": "region",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "The lateral surface is concave (Fig. 172), and forms part of the inferior meatus"
+    },
+    {
+     "name": "upper border",
+     "kind": "curve",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "Its upper border is thin, irregular, and connected to various bones along the lateral wall of the nasal cavity"
+    },
+    {
+     "name": "anterior portion of the upper border",
+     "kind": "curve",
+     "on": "upper border",
+     "page": 169,
+     "words": "the anterior articulates with the conchal crest of the maxilla; the posterior with the conchal crest of the palatine"
+    },
+    {
+     "name": "lacrimal process",
+     "kind": "point",
+     "on": "upper border",
+     "page": 169,
+     "words": "the anterior or lacrimal process is small and pointed and is situated at the junction of the anterior fourth with the posterior three-fourths"
+    },
+    {
+     "name": "ethmoidal process",
+     "kind": "sheet",
+     "on": "upper border",
+     "page": 169,
+     "words": "a broad, thin plate, the ethmoidal process, ascends to join the uncinate process of the ethmoid"
+    },
+    {
+     "name": "maxillary process",
+     "kind": "sheet",
+     "on": "ethmoidal process",
+     "page": 169,
+     "words": "a thin lamina, the maxillary process, curves downward and lateralward"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "The inferior border is free, thick, and cellular in structure, more especially in the middle of the bone"
+    },
+    {
+     "name": "extremities",
+     "kind": "point",
+     "on": "inferior nasal concha",
+     "page": 169,
+     "words": "Both extremities are more or less pointed, the posterior being the more tapering"
+    },
+    {
+     "name": "posterior and middle portions of the upper border",
+     "kind": "region",
+     "on": "upper border",
+     "page": 169,
+     "words": "the middle portion presents three well-marked processes"
+    },
+    {
+     "name": "longitudinal grooves and apertures of the medial surface",
+     "kind": "curve",
+     "on": "medial surface",
+     "page": 169,
+     "words": "traversed by longitudinal grooves for the lodgement of vessels"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "maxilla",
+     "page": 169,
+     "words": "the anterior articulates with the conchal crest of the maxilla"
+    },
+    {
+     "with": "palatine",
+     "page": 169,
+     "words": "the posterior with the conchal crest of the palatine"
+    },
+    {
+     "with": "lacrimal",
+     "page": 169,
+     "words": "it articulates, by its apex, with the descending process of the lacrimal bone"
+    },
+    {
+     "with": "ethmoid",
+     "page": 169,
+     "words": "ascends to join the uncinate process of the ethmoid"
+    },
+    {
+     "with": "maxilla",
+     "page": 169,
+     "words": "it articulates with the maxilla and forms a part of the medial wall of the maxillary sinus"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "position of the lacrimal process",
+     "value": "junction of the anterior fourth with the posterior three-fourths",
+     "page": 169,
+     "words": "situated at the junction of the anterior fourth with the posterior three-fourths of the bone"
+    },
+    {
+     "what": "articulations",
+     "value": "four bones",
+     "page": 170,
+     "words": "The inferior nasal concha articulates with four bones"
+    },
+    {
+     "what": "surfaces, borders and extremities",
+     "value": "two surfaces, two borders and two extremities",
+     "page": 169,
+     "words": "It has two surfaces, two borders, and two extremities."
+    },
+    {
+     "what": "centers of ossification",
+     "value": "a single center",
+     "page": 170,
+     "words": "The inferior nasal concha is ossified from a single center"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "vomer",
+   "gray_name": "The Vomer",
+   "pages": [
+    170,
+    172
+   ],
+   "figures": [
+    {
+     "fig": 173,
+     "page": 171,
+     "caption": "Median wall of left nasal cavity showing vomer in situ.",
+     "view": "medial",
+     "shows": [
+      "vomer",
+      "nasal",
+      "maxilla",
+      "palatine"
+     ]
+    },
+    {
+     "fig": 174,
+     "page": 171,
+     "caption": "The vomer.",
+     "view": "lateral",
+     "shows": [
+      "vomer"
+     ]
+    },
+    {
+     "fig": 175,
+     "page": 171,
+     "caption": "Vomer of infant.",
+     "view": "other",
+     "shows": [
+      "vomer"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "plate",
+     "kind": "sheet",
+     "on": "vomer",
+     "page": 170,
+     "words": "It is thin, somewhat quadrilateral in shape, and forms the hinder and lower part of the nasal septum"
+    },
+    {
+     "name": "surfaces",
+     "kind": "region",
+     "on": "vomer",
+     "page": 170,
+     "words": "The surfaces (Fig. 174) are marked by small furrows for bloodvessels"
+    },
+    {
+     "name": "nasopalatine groove",
+     "kind": "curve",
+     "on": "surface",
+     "page": 170,
+     "words": "on each is the nasopalatine groove, which runs obliquely downward and forward, and lodges the nasopalatine nerve and vessels"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "vomer",
+     "page": 170,
+     "words": "The superior border, the thickest, presents a deep furrow, bounded on either side by a horizontal projecting ala of bone"
+    },
+    {
+     "name": "alae",
+     "kind": "sheet",
+     "on": "superior border",
+     "page": 170,
+     "words": "bounded on either side by a horizontal projecting ala of bone"
+    },
+    {
+     "name": "furrow for the rostrum of the sphenoid",
+     "kind": "curve",
+     "on": "superior border",
+     "page": 170,
+     "words": "the furrow receives the rostrum of the sphenoid"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "vomer",
+     "page": 170,
+     "words": "The inferior border articulates with the crest formed bv the maxillae"
+    },
+    {
+     "name": "anterior border",
+     "kind": "curve",
+     "on": "vomer",
+     "page": 171,
+     "words": "The anterior border is the longest and slopes downward and forward"
+    },
+    {
+     "name": "groove for the septal cartilage",
+     "kind": "curve",
+     "on": "anterior border",
+     "page": 171,
+     "words": "its lower half is grooved for the inferior margin of the septal cartilage of the nose"
+    },
+    {
+     "name": "posterior border",
+     "kind": "curve",
+     "on": "vomer",
+     "page": 171,
+     "words": "The posterior border is free, concave, and separates the choanse. It is thick and bifid above, thin below"
+    },
+    {
+     "name": "small furrows for bloodvessels on the surfaces",
+     "kind": "curve",
+     "on": "surfaces",
+     "page": 170,
+     "words": "are marked by small furrows for bloodvessels"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "sphenoid",
+     "page": 170,
+     "words": "the margins of the alae articulate with the vaginal processes of the medial pterygoid plates of the sphenoid behind"
+    },
+    {
+     "with": "palatine",
+     "page": 170,
+     "words": "and with the sphenoidal processes of the palatine bones in front"
+    },
+    {
+     "with": "maxilla",
+     "page": 170,
+     "words": "The inferior border articulates with the crest formed bv the maxillae"
+    },
+    {
+     "with": "ethmoid",
+     "page": 171,
+     "words": "Its upper half is fused with the perpendicular plate of the ethmoid"
+    },
+    {
+     "with": "septal cartilage of the nose",
+     "page": 172,
+     "words": "it also articulates with the septal cartilage of the nose"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "articulations",
+     "value": "six bones",
+     "page": 172,
+     "words": "The vomer articulates with six bones"
+    },
+    {
+     "what": "origin from two lamellae",
+     "value": "united by the age of puberty",
+     "page": 171,
+     "words": "By the age of puberty the lamellae are almost completely united to form a median plate"
+    },
+    {
+     "what": "surfaces and borders",
+     "value": "two surfaces and four borders",
+     "page": 170,
+     "words": "it has two surfaces and four borders"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "two, one on either side of the middle line",
+     "page": 171,
+     "words": "Two ossific centers, one on either side of the middle line, appear about the eighth week of fetal life"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "mandible",
+   "gray_name": "The Mandible (Mandibula; Inferior Maxillary Bone; Lower Jaw)",
+   "pages": [
+    172,
+    177
+   ],
+   "figures": [
+    {
+     "fig": 176,
+     "page": 172,
+     "caption": "Mandible. Outer surface. Side view.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 177,
+     "page": 173,
+     "caption": "Mandible. Inner surface. Side view.",
+     "view": "medial",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 178,
+     "page": 175,
+     "caption": "Mandible of human embryo 24 mm. long. Outer aspect.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 179,
+     "page": 175,
+     "caption": "Mandible of human embryo 24 mm. long. Inner aspect.",
+     "view": "medial",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 180,
+     "page": 175,
+     "caption": "Mandible of human embryo 95 mm. long. Outer aspect.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 181,
+     "page": 175,
+     "caption": "Mandible of human embryo 95 mm. long. Inner aspect.",
+     "view": "medial",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 182,
+     "page": 176,
+     "caption": "At birth.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 183,
+     "page": 176,
+     "caption": "In childhood.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 184,
+     "page": 176,
+     "caption": "In the adult.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 185,
+     "page": 176,
+     "caption": "In old age.",
+     "view": "lateral",
+     "shows": [
+      "mandible"
+     ]
+    },
+    {
+     "fig": 190,
+     "page": 186,
+     "caption": "The skull from the front.",
+     "view": "anterior",
+     "shows": [
+      "nasal",
+      "lacrimal",
+      "zygomatic",
+      "maxilla",
+      "inferior_concha",
+      "mandible"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus mandibulae",
+     "kind": "region",
+     "on": "mandible",
+     "page": 172,
+     "words": "a curved, horizontal portion, the body, and two perpendicular portions, the rami"
+    },
+    {
+     "name": "external surface",
+     "kind": "region",
+     "on": "body",
+     "page": 172,
+     "words": "The external surface (Fig. 176) is marked in the median line by a faint ridge, indicating the symphysis"
+    },
+    {
+     "name": "symphysis",
+     "kind": "curve",
+     "on": "external surface",
+     "page": 172,
+     "words": "a faint ridge, indicating the symphysis or line of junction of the two pieces of which the bone is composed"
+    },
+    {
+     "name": "mental protuberance",
+     "kind": "region",
+     "on": "external surface",
+     "page": 172,
+     "words": "encloses a triangular eminence, the mental protuberance"
+    },
+    {
+     "name": "mental tubercle",
+     "kind": "point",
+     "on": "mental protuberance",
+     "page": 172,
+     "words": "pressed in the center but raised on either side to form the mental tubercle"
+    },
+    {
+     "name": "incisive fossa",
+     "kind": "region",
+     "on": "external surface",
+     "page": 172,
+     "words": "is a depression, the incisive fossa, which gives origin to the Mentalis and a small portion of the Orbicularis oris"
+    },
+    {
+     "name": "mental foramen",
+     "kind": "ring",
+     "on": "external surface",
+     "page": 172,
+     "words": "Below the second premolar tooth, on either side, midway between the upper and lower borders of the body, is the mental foramen"
+    },
+    {
+     "name": "oblique line",
+     "kind": "curve",
+     "on": "external surface",
+     "page": 172,
+     "words": "Running backward and upward from each mental tubercle is a faint ridge, the oblique line, which is continuous with the anterior border of the ramus"
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 172,
+     "words": "The internal surface (Fig. 177) is concave from side to side"
+    },
+    {
+     "name": "mental spines",
+     "kind": "point",
+     "on": "internal surface",
+     "page": 172,
+     "words": "a pair of laterally placed spines, termed the mental spines, which give origin to the Genioglossi"
+    },
+    {
+     "name": "second pair of spines or median ridge for the Geniohyoidei",
+     "kind": "point",
+     "on": "internal surface",
+     "page": 172,
+     "words": "a second pair of spines, or more frequently a median ridge or impression, for the origin of the Geniohyoidei"
+    },
+    {
+     "name": "median foramen and furrow",
+     "kind": "ring",
+     "on": "internal surface",
+     "page": 172,
+     "words": "Above the mental spines a median foramen and furrow are sometimes seen"
+    },
+    {
+     "name": "digastric fossa",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 173,
+     "words": "an oval depression for the attachment of the anterior belly of the Digastricus"
+    },
+    {
+     "name": "mylohyoid line",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 173,
+     "words": "Extending upward and backward on either side from the lower part of the symphysis is the mylohyoid line, which gives origin to the Mylohyoideus"
+    },
+    {
+     "name": "triangular area for the sublingual gland",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 173,
+     "words": "Above the anterior part of this line is a smooth triangular area against which the sublingual gland rests"
+    },
+    {
+     "name": "fossa for the submaxillary gland",
+     "kind": "region",
+     "on": "internal surface",
+     "page": 173,
+     "words": "below the hinder part, an oval fossa for the submaxillary gland"
+    },
+    {
+     "name": "superior or alveolar border",
+     "kind": "curve",
+     "on": "body",
+     "page": 173,
+     "words": "The superior or alveolar border, wider behind than in front, is hollowed into cavities, for the reception of the teeth"
+    },
+    {
+     "name": "sockets for the teeth",
+     "kind": "region",
+     "on": "alveolar border",
+     "page": 173,
+     "words": "these cavities are sixteen in number, and vary in depth and size according to the teeth which they contain"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 173,
+     "words": "The inferior border is rounded, longer than the superior, and thicker in front than behind"
+    },
+    {
+     "name": "groove for the external maxillary artery",
+     "kind": "curve",
+     "on": "inferior border",
+     "page": 173,
+     "words": "a shallow groove; for the external maxillary artery, may be present"
+    },
+    {
+     "name": "ramus",
+     "latin": "ramus mandibulae; perpendicular portion",
+     "kind": "region",
+     "on": "mandible",
+     "page": 173,
+     "words": "The Ramus is quadrilateral in shape, and has two surfaces, four borders, and two processes"
+    },
+    {
+     "name": "lateral surface of the ramus",
+     "kind": "region",
+     "on": "ramus",
+     "page": 173,
+     "words": "is flat and marked by oblique ridges at its lower part; it gives attachment throughout nearly the whole of its extent to the Masseter"
+    },
+    {
+     "name": "medial surface of the ramus",
+     "kind": "region",
+     "on": "ramus",
+     "page": 173,
+     "words": "presents about its center the oblique mandibular foramen, for the entrance of the inferior alveolar vessels and nerve"
+    },
+    {
+     "name": "mandibular foramen",
+     "kind": "ring",
+     "on": "medial surface of the ramus",
+     "page": 173,
+     "words": "the oblique mandibular foramen, for the entrance of the inferior alveolar vessels and nerve"
+    },
+    {
+     "name": "lingula",
+     "latin": "lingula mandibulae",
+     "kind": "point",
+     "on": "mandibular foramen",
+     "page": 173,
+     "words": "surmounted by a sharp spine, the lingula mandibulae, which gives attachment to the sphenomandibular ligament"
+    },
+    {
+     "name": "mylohyoid groove",
+     "kind": "curve",
+     "on": "medial surface of the ramus",
+     "page": 173,
+     "words": "at its lower and back part is a notch from which the mylohyoid groove runs obliquely downward and forward"
+    },
+    {
+     "name": "rough surface for the Pterygoideus internus",
+     "kind": "region",
+     "on": "medial surface of the ramus",
+     "page": 173,
+     "words": "Behind this groove is a rough surface, for the insertion of the Pterygoideus internus"
+    },
+    {
+     "name": "mandibular canal",
+     "kind": "ring",
+     "on": "ramus and body",
+     "page": 173,
+     "words": "The mandibular canal runs obliquely downward and forward in the ramus, and then horizontally forward in the body"
+    },
+    {
+     "name": "lower border of the ramus",
+     "kind": "curve",
+     "on": "ramus",
+     "page": 174,
+     "words": "The lower border of the ramus is thick, straight, and continuous with the inferior border of the body of the bone"
+    },
+    {
+     "name": "angle of the mandible",
+     "kind": "point",
+     "on": "ramus",
+     "page": 174,
+     "words": "At its junction with the posterior border is the angle of the mandible, which may be either inverted or everted"
+    },
+    {
+     "name": "anterior border of the ramus",
+     "kind": "curve",
+     "on": "ramus",
+     "page": 174,
+     "words": "The anterior border is thin above, thicker below, and continuous with the oblique line"
+    },
+    {
+     "name": "posterior border of the ramus",
+     "kind": "curve",
+     "on": "ramus",
+     "page": 174,
+     "words": "The posterior border is thick, smooth, rounded, and covered by the parotid gland"
+    },
+    {
+     "name": "upper border of the ramus",
+     "kind": "curve",
+     "on": "ramus",
+     "page": 174,
+     "words": "The upper border is thin, and is surmounted by two processes, the coronoid in front and the condyloid behind"
+    },
+    {
+     "name": "coronoid process",
+     "latin": "processus coronoideus",
+     "kind": "sheet",
+     "on": "ramus",
+     "page": 174,
+     "words": "The Coronoid Process is a thin, triangular eminence, which is flattened from side to side and varies in shape and size"
+    },
+    {
+     "name": "anterior border of the coronoid process",
+     "kind": "curve",
+     "on": "coronoid process",
+     "page": 174,
+     "words": "Its anterior border is convex and is continuous below with the anterior border of the ramus"
+    },
+    {
+     "name": "posterior border of the coronoid process",
+     "kind": "curve",
+     "on": "coronoid process",
+     "page": 174,
+     "words": "its posterior border is concave and forms the anterior boundary of the mandibular notch"
+    },
+    {
+     "name": "lateral surface of the coronoid process",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 174,
+     "words": "Its lateral surface is smooth, and affords insertion to the Temporalis and"
+    },
+    {
+     "name": "medial surface and ridge of the coronoid process",
+     "kind": "curve",
+     "on": "coronoid process",
+     "page": 174,
+     "words": "presents a ridge which begins near the apex of the process and runs downward and forward to the inner side of the last molar tooth"
+    },
+    {
+     "name": "grooved triangular area",
+     "kind": "region",
+     "on": "coronoid process",
+     "page": 174,
+     "words": "Between this ridge and the anterior border is a grooved triangular area"
+    },
+    {
+     "name": "condyloid process",
+     "latin": "processus condyloideus",
+     "kind": "region",
+     "on": "ramus",
+     "page": 174,
+     "words": "The Condyloid Process is thicker than the coronoid, and consists of two portions: the condyle, and the constricted portion which supports it, the neck"
+    },
+    {
+     "name": "condyle",
+     "kind": "region",
+     "on": "condyloid process",
+     "page": 174,
+     "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
+    },
+    {
+     "name": "tubercle for the temporomandibular ligament",
+     "kind": "point",
+     "on": "condyle",
+     "page": 174,
+     "words": "At the lateral extremity of the condyle is a small tubercle for the attachment of the temporomandibular ligament"
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "condyloid process",
+     "page": 174,
+     "words": "The neck is flattened from before backward, and strengthened by ridges which descend from the forepart and sides of the condyle"
+    },
+    {
+     "name": "depression for the Pterygoideus externus",
+     "kind": "region",
+     "on": "neck",
+     "page": 174,
+     "words": "its anterior presents a depression for the attachment of the Pterygoideus externus"
+    },
+    {
+     "name": "mandibular notch",
+     "kind": "ring",
+     "on": "ramus",
+     "page": 174,
+     "words": "The mandibular notch, separating the two processes, is a deep semilunar depression, and is crossed by the masseteric vessels and nerve"
+    },
+    {
+     "name": "articular surface",
+     "kind": "region",
+     "on": "condyle",
+     "page": 174,
+     "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
+    },
+    {
+     "name": "notch at the lower and back part of the mandibular foramen margin",
+     "kind": "ring",
+     "on": "mandibular foramen",
+     "page": 173,
+     "words": "at its lower and back part is a notch from which the mylohyoid groove runs obliquely downward"
+    },
+    {
+     "name": "oblique ridges on the lateral surface of the ramus",
+     "kind": "curve",
+     "on": "lateral surface of the ramus",
+     "page": 173,
+     "words": "is flat and marked by oblique ridges at its lower part"
+    },
+    {
+     "name": "ridges descending from the condyle on the neck",
+     "kind": "curve",
+     "on": "neck",
+     "page": 174,
+     "words": "strengthened by ridges which descend from the forepart and sides of the condyle"
+    },
+    {
+     "name": "posterior surface of the neck (convex)",
+     "kind": "region",
+     "on": "condyloid process",
+     "page": 174,
+     "words": "Its posterior surface is convex; its anterior presents a depression for the attachment of the Pterygoideus externus."
+    },
+    {
+     "name": "masseteric vessels and nerve crossing the mandibular notch",
+     "kind": "ring",
+     "on": "ramus",
+     "page": 174,
+     "words": "is crossed by the masseteric vessels and nerve"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "temporal",
+     "page": 174,
+     "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
+    },
+    {
+     "with": "temporal",
+     "page": 175,
+     "words": "Articulations. The mandible articulates with the two temporal bones"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Mentalis",
+     "where": "incisive fossa",
+     "page": 172
+    },
+    {
+     "what": "Orbicularis oris",
+     "where": "incisive fossa",
+     "page": 172
+    },
+    {
+     "what": "Quadratus labii inferioris",
+     "where": "oblique line",
+     "page": 172
+    },
+    {
+     "what": "Triangularis",
+     "where": "oblique line",
+     "page": 172
+    },
+    {
+     "what": "Platysma",
+     "where": "below the oblique line",
+     "page": 172
+    },
+    {
+     "what": "Genioglossi",
+     "where": "mental spines",
+     "page": 172
+    },
+    {
+     "what": "Geniohyoidei",
+     "where": "second pair of spines or median ridge",
+     "page": 172
+    },
+    {
+     "what": "anterior belly of the Digastricus",
+     "where": "digastric fossa",
+     "page": 173
+    },
+    {
+     "what": "Mylohyoideus",
+     "where": "mylohyoid line",
+     "page": 173
+    },
+    {
+     "what": "Constrictor pharyngis superior",
+     "where": "posterior part of the mylohyoid line",
+     "page": 173
+    },
+    {
+     "what": "pterygomandibular raphe",
+     "where": "posterior part of the mylohyoid line",
+     "page": 173
+    },
+    {
+     "what": "Buccinator",
+     "where": "outer lip of the superior border, as far forward as the first molar tooth",
+     "page": 173
+    },
+    {
+     "what": "Masseter",
+     "where": "lateral surface of the ramus",
+     "page": 173
+    },
+    {
+     "what": "sphenomandibular ligament",
+     "where": "lingula",
+     "page": 173
+    },
+    {
+     "what": "Pterygoideus internus",
+     "where": "rough surface behind the mylohyoid groove",
+     "page": 173
+    },
+    {
+     "what": "Masseter",
+     "where": "angle, laterally",
+     "page": 174
+    },
+    {
+     "what": "Pterygoideus internus",
+     "where": "angle, medially",
+     "page": 174
+    },
+    {
+     "what": "stylomandibular ligament",
+     "where": "angle, between the two muscles",
+     "page": 174
+    },
+    {
+     "what": "Temporalis",
+     "where": "coronoid process, lateral and medial surfaces",
+     "page": 174
+    },
+    {
+     "what": "Masseter",
+     "where": "coronoid process, lateral surface",
+     "page": 174
+    },
+    {
+     "what": "Buccinator",
+     "where": "coronoid process, lower part of the grooved triangular area",
+     "page": 174
+    },
+    {
+     "what": "temporomandibular ligament",
+     "where": "tubercle at the lateral extremity of the condyle",
+     "page": 174
+    },
+    {
+     "what": "Pterygoideus externus",
+     "where": "depression on the anterior surface of the neck",
+     "page": 174
+    }
+   ],
+   "measures": [
+    {
+     "what": "sockets of the alveolar border",
+     "value": "sixteen",
+     "page": 173,
+     "words": "these cavities are sixteen in number, and vary in depth and size"
+    },
+    {
+     "what": "angle at birth",
+     "value": "175 degrees",
+     "page": 175,
+     "words": "The angle is obtuse (175°), and the condyloid portion is nearly in line with the body"
+    },
+    {
+     "what": "angle about the fourth year",
+     "value": "140 degrees",
+     "page": 177,
+     "words": "The angle becomes less obtuse, owing to the separation of the jaws by the teeth; about the fourth year it is 140"
+    },
+    {
+     "what": "angle in the adult",
+     "value": "110 to 120 degrees",
+     "page": 177,
+     "words": "The ramus is almost vertical in direction, the angle measuring from 110° to 120°"
+    },
+    {
+     "what": "angle in old age",
+     "value": "about 140 degrees",
+     "page": 177,
+     "words": "The ramus is oblique in direction, the angle measures about 140°"
+    },
+    {
+     "what": "axis of the condyle",
+     "value": "meets that of the opposite condyle near the anterior margin of the foramen magnum",
+     "page": 174,
+     "words": "will meet that of the opposite condyle near the anterior margin of the foramen magnum"
+    },
+    {
+     "what": "mandibular canal: position",
+     "value": "nearer the inner surface in the posterior two-thirds, nearer the outer in the anterior third",
+     "page": 174,
+     "words": "In the posterior two-thirds of the bone the canal is situated nearer the internal surface of the mandible"
+    },
+    {
+     "what": "depth of the body in the adult",
+     "value": "alveolar and subdental portions of equal depth",
+     "page": 177,
+     "words": "the alveolar and subdental portions of the body are usually of equal depth"
+    },
+    {
+     "what": "body",
+     "value": "two surfaces and two borders; two perpendicular portions (rami)",
+     "page": 172,
+     "words": "and two perpendicular portions, the rami, which unite with the ends of the body nearly at right angles"
+    },
+    {
+     "what": "ramus",
+     "value": "two surfaces, four borders and two processes",
+     "page": 173,
+     "words": "has two surfaces, four borders, and two processes"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "each half ossified from a single center",
+     "page": 174,
+     "words": "each half of the bone is formed from a single center which appears, near the mental foramen"
+    },
+    {
+     "what": "mental foramen at birth",
+     "value": "opens beneath the socket of the first deciduous molar",
+     "page": 175,
+     "words": "the mental foramen opens beneath the socket of the first deciduous molar tooth."
+    },
+    {
+     "what": "coronoid process at birth",
+     "value": "projects above the level of the condyle",
+     "page": 175,
+     "words": "The coronoid process is of comparatively large size, and projects above the level of the condyle."
+    },
+    {
+     "what": "condyloid portion at birth",
+     "value": "nearly in line with the body",
+     "page": 175,
+     "words": "The angle is obtuse (175°), and the condyloid portion is nearly in line with the body."
+    },
+    {
+     "what": "mandibular canal after the second dentition",
+     "value": "just above the level of the mylohyoid line",
+     "page": 177,
+     "words": "The mandibular canal, after the second dentition, is situated just above the level of the mylohyoid line."
+    },
+    {
+     "what": "mental foramen in the adult",
+     "value": "midway between the upper and lower borders of the bone",
+     "page": 177,
+     "words": "The mental foramen opens midway between the upper and lower borders of the bone"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "hyoid",
+   "gray_name": "The Hyoid Bone (Os Hyoideum; Lingual Bone)",
+   "pages": [
+    177,
+    178
+   ],
+   "figures": [
+    {
+     "fig": 186,
+     "page": 177,
+     "caption": "Hyoid bone. Anterior surface. Enlarged.",
+     "view": "anterior",
+     "shows": [
+      "hyoid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "hyoid bone as a whole",
+     "kind": "region",
+     "on": "hyoid",
+     "page": 177,
+     "words": "shaped like a horseshoe, and is suspended from the tips of the styloid processes of the temporal bones by the stylohyoid ligaments"
+    },
+    {
+     "name": "body or basihyal",
+     "latin": "corpus ossis hyoidei",
+     "kind": "region",
+     "on": "hyoid",
+     "page": 177,
+     "words": "The body or central part is of a quadrilateral form"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 177,
+     "words": "is convex and directed forward and upward"
+    },
+    {
+     "name": "transverse ridge",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 177,
+     "words": "crossed in its upper half by a well-marked transverse ridge with a slight downward convexity"
+    },
+    {
+     "name": "vertical median ridge",
+     "kind": "curve",
+     "on": "anterior surface",
+     "page": 177,
+     "words": "and in many cases a vertical median ridge divides"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "body",
+     "page": 177,
+     "words": "The posterior surface is smooth, concave, directed backward and downward"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 177,
+     "words": "The superior border is rounded, and gives attachment to the hyothyroid membrane"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 177,
+     "words": "The inferior border affords insertion medially to the Sternohyoideus and laterally to the Omohyoideus"
+    },
+    {
+     "name": "lateral borders",
+     "kind": "curve",
+     "on": "body",
+     "page": 177,
+     "words": "the lateral borders are connected to the greater cornua by synchondroses"
+    },
+    {
+     "name": "greater cornua or thyrohyals",
+     "latin": "cornua majora",
+     "kind": "sheet",
+     "on": "hyoid",
+     "page": 178,
+     "words": "The greater cornua project backward from the lateral borders of the body; they are flattened from above downward"
+    },
+    {
+     "name": "tubercle of the greater cornu",
+     "kind": "point",
+     "on": "greater cornu",
+     "page": 178,
+     "words": "each ends in a tubercle to which is fixed the lateral hyothyroid ligament"
+    },
+    {
+     "name": "upper surface of the greater cornu",
+     "kind": "region",
+     "on": "greater cornu",
+     "page": 178,
+     "words": "The upper surface is rough close to its lateral border, for muscular attachments"
+    },
+    {
+     "name": "medial border of the greater cornu",
+     "kind": "curve",
+     "on": "greater cornu",
+     "page": 178,
+     "words": "To the medial border the hyothyroid membrane is attached"
+    },
+    {
+     "name": "lateral border of the greater cornu",
+     "kind": "curve",
+     "on": "greater cornu",
+     "page": 178,
+     "words": "the anterior half of the lateral border gives insertion to the Thyreohyoideus"
+    },
+    {
+     "name": "lesser cornua or ceratohyals",
+     "latin": "cornua minora",
+     "kind": "point",
+     "on": "hyoid",
+     "page": 178,
+     "words": "The lesser cornu are two small, conical eminences, attached by their bases to the angles of junction between the body and greater cornua"
+    },
+    {
+     "name": "apex of the lesser cornu",
+     "kind": "point",
+     "on": "lesser cornu",
+     "page": 178,
+     "words": "The apex of each cornu gives attachment to the stylohyoid ligament"
+    },
+    {
+     "name": "base of the lesser cornu and the angles of junction of body and greater cornua",
+     "kind": "region",
+     "on": "lesser cornua",
+     "page": 178,
+     "words": "attached by their bases to the angles of junction between the body and greater cornua"
+    },
+    {
+     "name": "bursa between the posterior surface of the body and the hyothyroid membrane",
+     "kind": "region",
+     "on": "body",
+     "page": 177,
+     "words": "a bursa intervenes between it and the hyothyroid membrane"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "lesser cornu / greater cornu",
+     "page": 178,
+     "words": "occasionally to the greater cornua by distinct diarthrodial joints, which usually persist throughout life"
+    },
+    {
+     "with": "body / greater cornu",
+     "page": 177,
+     "words": "In early life the lateral borders are connected to the greater cornua by synchondroses; after middle life usually by bony union"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "stylohyoid ligaments",
+     "where": "tips of the styloid processes (suspension); apex of the lesser cornu",
+     "page": 177
+    },
+    {
+     "what": "Geniohyoideus",
+     "where": "anterior surface of the body",
+     "page": 177
+    },
+    {
+     "what": "Hyoglossus",
+     "where": "anterior surface of the body (notches the Geniohyoideus attachment)",
+     "page": 177
+    },
+    {
+     "what": "Mylohyoideus",
+     "where": "anterior surface below the transverse ridge",
+     "page": 177
+    },
+    {
+     "what": "Sternohyoideus",
+     "where": "anterior surface below the transverse ridge; inferior border medially",
+     "page": 177
+    },
+    {
+     "what": "Omohyoideus",
+     "where": "anterior surface below the transverse ridge; inferior border laterally",
+     "page": 177
+    },
+    {
+     "what": "hyothyroid membrane",
+     "where": "superior border of the body",
+     "page": 177
+    },
+    {
+     "what": "Genioglossus",
+     "where": "superior border of the body",
+     "page": 177
+    },
+    {
+     "what": "Thyreohyoideus",
+     "where": "inferior border (occasionally)",
+     "page": 177
+    },
+    {
+     "what": "Levator glandulae thyreoideae",
+     "where": "inferior border",
+     "page": 177
+    },
+    {
+     "what": "Hyoglossus",
+     "where": "upper surface of the greater cornu",
+     "page": 178
+    },
+    {
+     "what": "Constrictor pharyngis medius",
+     "where": "upper surface of the greater cornu",
+     "page": 178
+    },
+    {
+     "what": "Digastricus",
+     "where": "upper surface of the greater cornu near the junction with the body",
+     "page": 178
+    },
+    {
+     "what": "Stylohyoideus",
+     "where": "upper surface of the greater cornu near the junction with the body",
+     "page": 178
+    },
+    {
+     "what": "hyothyroid membrane",
+     "where": "medial border of the greater cornu",
+     "page": 178
+    },
+    {
+     "what": "Thyreohyoideus",
+     "where": "anterior half of the lateral border of the greater cornu",
+     "page": 178
+    },
+    {
+     "what": "lateral hyothyroid ligament",
+     "where": "tubercle of the greater cornu",
+     "page": 178
+    },
+    {
+     "what": "stylohyoid ligament",
+     "where": "apex of the lesser cornu",
+     "page": 178
+    },
+    {
+     "what": "Chondroglossus",
+     "where": "medial side of the base of the lesser cornu",
+     "page": 178
+    }
+   ],
+   "measures": [
+    {
+     "what": "segments",
+     "value": "five: a body, two greater cornua and two lesser cornua",
+     "page": 177,
+     "words": "It consists of five segments, viz., a body, two greater cornua, and two lesser cornua"
+    },
+    {
+     "what": "lesser cornua in line with the transverse ridge",
+     "value": "morphological continuations of it",
+     "page": 178,
+     "words": "The lesser cornua are situated in the line of the transverse ridge on the body"
+    },
+    {
+     "what": "centers of ossification",
+     "value": "six: two for the body, one for each cornu",
+     "page": 178,
+     "words": "The hyoid is ossified from six centers: two for the body, and one for each cornu."
+    }
+   ],
+   "sex": []
+  }
+ ]
+}

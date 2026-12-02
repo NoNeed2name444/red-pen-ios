@@ -1,0 +1,2117 @@
+{
+ "unit": "cranial_b",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "sphenoid",
+   "gray_name": "The Sphenoid Bone (Os Sphenoidale), with body (corpus sphenoidale), great wings (alae magnae), small wings (alae parvae), pterygoid processes (processus pterygoidei) and the sphenoidal conchae (conchae sphenoidales)",
+   "pages": [
+    147,
+    153
+   ],
+   "figures": [
+    {
+     "fig": 145,
+     "page": 148,
+     "caption": "Sphenoid bone. Upper surface.",
+     "view": "superior",
+     "shows": [
+      "sphenoid"
+     ]
+    },
+    {
+     "fig": 146,
+     "page": 148,
+     "caption": "Sphenoid bone. Anterior and inferior surfaces.",
+     "view": "anterior",
+     "shows": [
+      "sphenoid"
+     ]
+    },
+    {
+     "fig": 147,
+     "page": 149,
+     "caption": "Sphenoid bone. Upper and posterior surfaces.",
+     "view": "posterior",
+     "shows": [
+      "sphenoid"
+     ]
+    },
+    {
+     "fig": 148,
+     "page": 152,
+     "caption": "Sphenoid bone at birth. Posterior aspect.",
+     "view": "posterior",
+     "shows": [
+      "sphenoid"
+     ]
+    },
+    {
+     "fig": 153,
+     "page": 155,
+     "caption": "Lateral wall of nasal cavity, showing ethmoid bone in position.",
+     "view": "medial",
+     "shows": [
+      "sphenoid",
+      "ethmoid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus sphenoidale",
+     "kind": "region",
+     "on": "sphenoid bone",
+     "page": 147,
+     "words": "The body, more or less cubical in shape, is hollowed out in its interior to form two large cavities"
+    },
+    {
+     "name": "sphenoidal air sinuses",
+     "kind": "region",
+     "on": "body",
+     "page": 147,
+     "words": "the sphenoidal air sinuses, which are separated from each other by a septum"
+    },
+    {
+     "name": "septum of the sphenoidal sinuses",
+     "kind": "sheet",
+     "on": "body",
+     "page": 149,
+     "words": "separated from one another by a bony septum, which is commonly bent to one or the other side"
+    },
+    {
+     "name": "opening into the sphenoidal air sinus",
+     "kind": "ring",
+     "on": "anterior surface of the body",
+     "page": 149,
+     "words": "On either side of the crest is an irregular opening leading into the corresponding sphenoidal air sinus"
+    },
+    {
+     "name": "superior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 147,
+     "words": "The superior surface of the body (Fig. 145) presents in front a prominent spine"
+    },
+    {
+     "name": "ethmoidal spine",
+     "kind": "point",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "a prominent spine, the ethmoidal spine, for articulation with the cribriform plate of the ethmoid"
+    },
+    {
+     "name": "groove for the olfactory lobes",
+     "kind": "curve",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "grooved on either side for the olfactory lobes of the brain"
+    },
+    {
+     "name": "chiasmatic groove",
+     "latin": "sulcus chiasmatis; optic groove",
+     "kind": "curve",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "a narrow, transverse groove, the chiasmatic groove (optic groove), above and behind which lies the optic chiasma"
+    },
+    {
+     "name": "optic foramen",
+     "kind": "ring",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "the groove ends on either side in the optic foramen, which transmits the optic nerve and ophthalmic artery into the orbital cavity"
+    },
+    {
+     "name": "tuberculum sellae",
+     "kind": "point",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "Behind the chiasmatic groove is an elevation, the tuberculum sellae"
+    },
+    {
+     "name": "sella turcica",
+     "kind": "region",
+     "on": "superior surface of the body",
+     "page": 147,
+     "words": "a deep depression, the sella turcica, the deepest part of which lodges the hypophysis cerebri"
+    },
+    {
+     "name": "fossa hypophyseos",
+     "kind": "region",
+     "on": "sella turcica",
+     "page": 147,
+     "words": "the deepest part of which lodges the hypophysis cerebri and is known as the fossa hypophyseos"
+    },
+    {
+     "name": "middle clinoid processes",
+     "kind": "point",
+     "on": "anterior boundary of the sella turcica",
+     "page": 147,
+     "words": "two small eminences, one on either side, called the middle clinoid processes"
+    },
+    {
+     "name": "dorsum sellae",
+     "kind": "sheet",
+     "on": "posterior boundary of the sella turcica",
+     "page": 147,
+     "words": "the posterior boundary is formed by a squareshaped plate of bone, the dorsum sellae, ending at its superior angles in two tubercles"
+    },
+    {
+     "name": "posterior clinoid processes",
+     "kind": "point",
+     "on": "dorsum sellae",
+     "page": 147,
+     "words": "two tubercles, the posterior clinoid processes, the size and form of which vary considerably in different individuals"
+    },
+    {
+     "name": "notch for the abducent nerve",
+     "kind": "ring",
+     "on": "side of the dorsum sellae",
+     "page": 147,
+     "words": "On either side of the dorsum sells is a notch for the passage of the abducent nerve"
+    },
+    {
+     "name": "petrosal process",
+     "kind": "point",
+     "on": "side of the dorsum sellae",
+     "page": 147,
+     "words": "a sharp process, the petrosal process, which articulates with the apex of the petrous portion of the temporal bone"
+    },
+    {
+     "name": "clivus",
+     "kind": "region",
+     "on": "body, behind the dorsum sellae",
+     "page": 148,
+     "words": "Behind the dorsum sellse is a shallow depression, the clivus, which slopes obliquely backward"
+    },
+    {
+     "name": "lateral surfaces of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 148,
+     "words": "The lateral surfaces of the body are united with the great wings and the medial pterygoid plates."
+    },
+    {
+     "name": "carotid groove",
+     "kind": "curve",
+     "on": "lateral surface of the body",
+     "page": 148,
+     "words": "it lodges the internal carotid artery and the cavernous sinus, and is named the carotid groove"
+    },
+    {
+     "name": "lingula",
+     "kind": "curve",
+     "on": "lateral margin of the carotid groove",
+     "page": 148,
+     "words": "is a ridge of bone, called the lingula"
+    },
+    {
+     "name": "posterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 148,
+     "words": "The posterior surface, quadrilateral in form (Fig. 147), is joined, during infancy and adolescence, to the basilar part of the occipital bone"
+    },
+    {
+     "name": "anterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 149,
+     "words": "The anterior surface of the body (Fig. 14()) presents, in the middle line, a vertical crest, the sphenoidal crest"
+    },
+    {
+     "name": "sphenoidal crest",
+     "kind": "curve",
+     "on": "anterior surface of the body",
+     "page": 149,
+     "words": "a vertical crest, the sphenoidal crest, which articulates with the perpendicular plate of the ethmoid"
+    },
+    {
+     "name": "inferior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 149,
+     "words": "The inferior surface presents, in the middle line, a triangular spine, the sphenoidal rostrum"
+    },
+    {
+     "name": "sphenoidal rostrum",
+     "latin": "rostrum sphenoidale",
+     "kind": "point",
+     "on": "inferior surface of the body",
+     "page": 149,
+     "words": "a triangular spine, the sphenoidal rostrum, which is continuous with the sphenoidal crest on the anterior surface"
+    },
+    {
+     "name": "jugum sphenoidale",
+     "kind": "region",
+     "on": "body, above the presphenoid",
+     "page": 153,
+     "words": "extend inward above the anterior part of the body, and, meeting with each other in the middle hne, form an elevated smooth surface"
+    },
+    {
+     "name": "canalis pharyngeus",
+     "kind": "ring",
+     "on": "body, between pre- and postsphenoid",
+     "page": 153,
+     "words": "the remains of a canal, the canalis pharyngeus, through which, in early fetal life, the hypophyseal diverticulum"
+    },
+    {
+     "name": "great wings",
+     "latin": "alae magnae",
+     "kind": "sheet",
+     "on": "sphenoid bone",
+     "page": 149,
+     "words": "The great wings, or ali-sphenoids, are two strong processes of bone, which arise from the sides of the body"
+    },
+    {
+     "name": "triangular process of the great wing (posterior part)",
+     "kind": "point",
+     "on": "great wing",
+     "page": 149,
+     "words": "the posterior part of each projects as a triangular process which fits into the angle between the squama and the petrous"
+    },
+    {
+     "name": "spina angularis",
+     "kind": "point",
+     "on": "great wing",
+     "page": 150,
+     "words": "presents at its apex a downwardly directed process, the spina angularis (sphenoidal spine)"
+    },
+    {
+     "name": "superior or cerebral surface of the great wing",
+     "kind": "region",
+     "on": "great wing",
+     "page": 150,
+     "words": "The superior or cerebral surface of each great wing (Fig. 145) forms part of the middle fossa of the skull"
+    },
+    {
+     "name": "foramen rotundum",
+     "kind": "ring",
+     "on": "cerebral surface of the great wing",
+     "page": 150,
+     "words": "At its anterior and medial part is a circular aperture, the foramen rotiindum, for the transmission of the maxillary nerve"
+    },
+    {
+     "name": "foramen ovale",
+     "kind": "ring",
+     "on": "cerebral surface of the great wing",
+     "page": 150,
+     "words": "Behind and lateral to this is the foramen ovale, for the transmission of the mandibular nerve"
+    },
+    {
+     "name": "foramen Vesalii",
+     "kind": "ring",
+     "on": "cerebral surface of the great wing",
+     "page": 150,
+     "words": "a small aperture, the foramen Vesalii, may occasionally be seen opposite the root of the pterygoid process"
+    },
+    {
+     "name": "foramen spinosum",
+     "kind": "ring",
+     "on": "cerebral surface of the great wing",
+     "page": 150,
+     "words": "is a short canal, sometimes double, the foramen spinosum, which transmits the middle meningeal vessels"
+    },
+    {
+     "name": "canaliculus innominatus",
+     "kind": "ring",
+     "on": "medial to the foramen spinosum",
+     "page": 150,
+     "words": "canal (canaliculus innominatus of Arnold) situated medial to the foramen spinosum"
+    },
+    {
+     "name": "lateral surface of the great wing",
+     "kind": "region",
+     "on": "great wing",
+     "page": 150,
+     "words": "The lateral surface (Fig. 146) is convex, and divided by a transverse ridge, the infratemporal crest, into two portions"
+    },
+    {
+     "name": "infratemporal crest",
+     "kind": "curve",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "divided by a transverse ridge, the infratemporal crest, into two portions"
+    },
+    {
+     "name": "temporal portion",
+     "kind": "region",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "The superior or temporal portion, convex from above downward, concave from before backward, forms a part of the temporal fossa"
+    },
+    {
+     "name": "infratemporal portion",
+     "kind": "region",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "the inferior or infratemporal, smaller in size and concave, enters into the formation of the infratemporal fossa"
+    },
+    {
+     "name": "triangular process medial to the infratemporal crest",
+     "kind": "point",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "Medial to the anterior extremity of the infratemporal crest is a triangular process which serves to increase the attachment of the Pterygoideus externus"
+    },
+    {
+     "name": "ridge forming the anterior limit of the infratemporal surface",
+     "kind": "curve",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "is a ridge which forms the anterior limit of the infratemporal surface, and, in the articulated skull, the posterior boundary of the pterygomaxillary fissure"
+    },
+    {
+     "name": "orbital surface of the great wing",
+     "kind": "region",
+     "on": "great wing",
+     "page": 150,
+     "words": "The orbital surface of the great wing (Fig. 146), smooth, and quadrilateral in shape, is directed forward and medialward"
+    },
+    {
+     "name": "inferior border of the orbital surface",
+     "kind": "curve",
+     "on": "orbital surface of the great wing",
+     "page": 150,
+     "words": "Its inferior rounded border forms the postero-lateral boundary of the inferior orbital fissure."
+    },
+    {
+     "name": "medial margin of the orbital surface",
+     "kind": "curve",
+     "on": "orbital surface of the great wing",
+     "page": 150,
+     "words": "Its medial sharp margin forms the lower boundary of the superior orbital fissure"
+    },
+    {
+     "name": "tubercle for the Rectus lateralis",
+     "kind": "point",
+     "on": "medial margin of the orbital surface",
+     "page": 150,
+     "words": "has projecting from about its center a little tubercle which gives attachment to the inferior head of the Rectus lateralis oculi"
+    },
+    {
+     "name": "notch for the lacrimal artery",
+     "kind": "ring",
+     "on": "medial margin of the orbital surface",
+     "page": 150,
+     "words": "at the upper part of this margin is a notch for the transmission of a recurrent branch of the lacrimal artery"
+    },
+    {
+     "name": "lateral margin of the orbital surface",
+     "kind": "curve",
+     "on": "orbital surface of the great wing",
+     "page": 150,
+     "words": "Its lateral margin is serrated and articulates with the zygomatic bone."
+    },
+    {
+     "name": "grooved surface forming the posterior wall of the pterygopalatine fossa",
+     "kind": "region",
+     "on": "orbital surface of the great wing",
+     "page": 150,
+     "words": "Below the medial end of the superior orbital fissure is a grooved surface, which forms the posterior wall of the pterygopalatine fossa"
+    },
+    {
+     "name": "margin of the great wing",
+     "kind": "curve",
+     "on": "great wing",
+     "page": 150,
+     "words": "that portion of the circumference of the great wing which extends from the body to the spine is irregular."
+    },
+    {
+     "name": "posterior aperture of the pterygoid canal",
+     "kind": "ring",
+     "on": "margin of the great wing",
+     "page": 150,
+     "words": "presents the posterior aperture of the pterygoid canal for the passage of the corresponding nerve and artery"
+    },
+    {
+     "name": "sulcus tubae",
+     "latin": "sulcus tubae",
+     "kind": "curve",
+     "on": "margin of the great wing",
+     "page": 150,
+     "words": "is a furrow, the sulcus tubse, for the lodgement of the cartilaginous part of the auditory tube"
+    },
+    {
+     "name": "serrated edge for the temporal squama",
+     "kind": "curve",
+     "on": "margin of the great wing",
+     "page": 150,
+     "words": "the circumference presents a concave, serrated edge, bevelled at the expense of the inner table below"
+    },
+    {
+     "name": "pterion",
+     "kind": "region",
+     "on": "tip of the great wing",
+     "page": 151,
+     "words": "for articulation with the sphenoidal angle of the parietal bone; this region is named the pterion"
+    },
+    {
+     "name": "triangular serrated surface for the frontal bone",
+     "kind": "region",
+     "on": "tip of the great wing",
+     "page": 151,
+     "words": "Medial to this is a triangular, serrated surface, for articulation with the frontal bone"
+    },
+    {
+     "name": "small wings",
+     "latin": "alae parvae",
+     "kind": "sheet",
+     "on": "sphenoid bone",
+     "page": 151,
+     "words": "The Small Wings (a/cp parvce). —The small wings or orbito-sphenoids are two thin triangular plates"
+    },
+    {
+     "name": "superior surface of the small wing",
+     "kind": "region",
+     "on": "small wing",
+     "page": 151,
+     "words": "The superior surface of each is flat, and supports part of the frontal lobe of the brain."
+    },
+    {
+     "name": "inferior surface of the small wing",
+     "kind": "region",
+     "on": "small wing",
+     "page": 151,
+     "words": "The inferior surface forms the back part of the roof of the orbit, and the upper boundary of the superior orbital fissure."
+    },
+    {
+     "name": "superior orbital fissure",
+     "kind": "ring",
+     "on": "between small wing and great wing",
+     "page": 151,
+     "words": "This fissure is of a triangular form, and leads from the cavity of the cranium into that of the orbit"
+    },
+    {
+     "name": "anterior border of the small wing",
+     "kind": "curve",
+     "on": "small wing",
+     "page": 151,
+     "words": "The anterior border is serrated for articulation with the frontal bone."
+    },
+    {
+     "name": "posterior border of the small wing",
+     "kind": "curve",
+     "on": "small wing",
+     "page": 151,
+     "words": "The posterior border, smooth and rounded, is received into the lateral fissure of the brain"
+    },
+    {
+     "name": "anterior clinoid process",
+     "kind": "point",
+     "on": "posterior border of the small wing",
+     "page": 151,
+     "words": "the medial end of this border forms the anterior clinoid process, which gives attachment to the tentorium cerebelli"
+    },
+    {
+     "name": "carotico-clinoid foramen",
+     "kind": "ring",
+     "on": "between anterior and middle clinoid processes",
+     "page": 151,
+     "words": "the termination of the groove for the internal carotid artery is converted into a foramen (carotico-clinoid)"
+    },
+    {
+     "name": "roots of the small wing",
+     "kind": "sheet",
+     "on": "small wing",
+     "page": 151,
+     "words": "The small wing is connected to the body by two roots, the upper thin and flat, the lower thick and triangular"
+    },
+    {
+     "name": "pterygoid processes",
+     "latin": "processus pterygoidei",
+     "kind": "sheet",
+     "on": "sphenoid bone",
+     "page": 151,
+     "words": "The pterygoid processes, one on either side, descend perpendicularly from the regions where the body and great wings unite."
+    },
+    {
+     "name": "pterygopalatine groove",
+     "kind": "curve",
+     "on": "front of the line of fusion of the pterygoid plates",
+     "page": 151,
+     "words": "a vertical sulcus, the pterygopalatine groove, descends on the front of the line of fusion"
+    },
+    {
+     "name": "pterygoid fissure",
+     "kind": "ring",
+     "on": "between the pterygoid plates, below",
+     "page": 151,
+     "words": "The plates are separated below by an angular cleft, the pterygoid fissure"
+    },
+    {
+     "name": "pterygoid fossa",
+     "kind": "region",
+     "on": "between the pterygoid plates",
+     "page": 151,
+     "words": "enclose between them a V-shaped fossa, the pterygoid fossa, which contains the Pterygoideus internus and Tensor veli palatini"
+    },
+    {
+     "name": "scaphoid fossa",
+     "kind": "region",
+     "on": "above the pterygoid fossa",
+     "page": 151,
+     "words": "a small, oval, shallow depression, the scaphoid fossa, which gives origin to the Tensor veli palatini"
+    },
+    {
+     "name": "anterior surface of the pterygoid process",
+     "kind": "region",
+     "on": "pterygoid process",
+     "page": 151,
+     "words": "The anterior surface of the pterygoid process is broad and triangular near its root"
+    },
+    {
+     "name": "anterior orifice of the pterygoid canal",
+     "kind": "ring",
+     "on": "anterior surface of the pterygoid process",
+     "page": 151,
+     "words": "forms the posterior wall of the pterygopalatine fossa and presents the anterior orifice of the pterygoid canal"
+    },
+    {
+     "name": "lateral pterygoid plate",
+     "latin": "lamina lateralis processus pterygoidei",
+     "kind": "sheet",
+     "on": "pterygoid process",
+     "page": 151,
+     "words": "The lateral pterygoid plate is broad, thin, and everted"
+    },
+    {
+     "name": "medial pterygoid plate",
+     "latin": "lamina medialis processus pterygoidei",
+     "kind": "sheet",
+     "on": "pterygoid process",
+     "page": 151,
+     "words": "The medial pterygoid plate is narrower and longer than the lateral"
+    },
+    {
+     "name": "pterygoid hamulus",
+     "latin": "hamulus pterygoideus",
+     "kind": "point",
+     "on": "lower extremity of the medial pterygoid plate",
+     "page": 151,
+     "words": "it curves lateralward at its lower extremity into a hook-like process, the pterygoid hamulus"
+    },
+    {
+     "name": "medial surface of the medial pterygoid plate",
+     "kind": "region",
+     "on": "medial pterygoid plate",
+     "page": 151,
+     "words": "the medial surface constitutes the lateral boundary of the choana or posterior aperture of the corresponding nasal cavity"
+    },
+    {
+     "name": "vaginal process",
+     "kind": "sheet",
+     "on": "medial pterygoid plate",
+     "page": 151,
+     "words": "prolonged on to the under surface of the body as a thin lamina, named the vaginal process"
+    },
+    {
+     "name": "pterygoid tubercle",
+     "kind": "point",
+     "on": "between vaginal process and scaphoid fossa",
+     "page": 152,
+     "words": "of the vaginal process and the medial border of the scaphoid fossa is named the pterygoid tubercle"
+    },
+    {
+     "name": "furrow on the under surface of the vaginal process",
+     "kind": "curve",
+     "on": "vaginal process",
+     "page": 152,
+     "words": "On the under surface of the vaginal process is a furrow, which is converted into a canal by the sphenoidal process of the palatine bone"
+    },
+    {
+     "name": "posterior edge of the medial plate",
+     "kind": "curve",
+     "on": "medial pterygoid plate",
+     "page": 152,
+     "words": "The pharyngeal aponeurosis is attached to the entire length of the posterior edge of the medial plate"
+    },
+    {
+     "name": "processus tubarius",
+     "kind": "point",
+     "on": "posterior edge of the medial plate",
+     "page": 152,
+     "words": "an angular process, the processus tubarius, which supports the pharyngeal end of the auditory tube"
+    },
+    {
+     "name": "anterior margin of the medial plate",
+     "kind": "curve",
+     "on": "medial pterygoid plate",
+     "page": 152,
+     "words": "The anterior margin of the plate articulates with the posterior border of the vertical part of the palatine bone."
+    },
+    {
+     "name": "sphenoidal concha",
+     "latin": "concha sphenoidalis; sphenoidal turbinated process",
+     "kind": "sheet",
+     "on": "anterior and lower part of the body",
+     "page": 152,
+     "words": "are two thin, curved plates, situated at the anterior and lower part of the body of the sphenoid"
+    },
+    {
+     "name": "aperture of the sphenoidal concha",
+     "kind": "ring",
+     "on": "sphenoidal concha",
+     "page": 152,
+     "words": "An aperture of variable size exists in the anterior wall of each, and through this the sphenoidal sinus opens into the nasal cavity"
+    },
+    {
+     "name": "upper surface of the sphenoidal concha",
+     "kind": "region",
+     "on": "sphenoidal concha",
+     "page": 152,
+     "words": "Its upper surface is concave, and looks toward the cavity of the sinus"
+    },
+    {
+     "name": "under surface of the sphenoidal concha",
+     "kind": "region",
+     "on": "sphenoidal concha",
+     "page": 152,
+     "words": "its under surface is convex, and forms part of the roof of the corresponding nasal cavity"
+    },
+    {
+     "name": "posterior extremity of the sphenoidal concha",
+     "kind": "point",
+     "on": "sphenoidal concha",
+     "page": 152,
+     "words": "its pointed posterior extremity is placed above the vomer"
+    },
+    {
+     "name": "groove on the medial surface of the spina angularis for the chorda tympani nerve",
+     "kind": "curve",
+     "on": "spina angularis",
+     "page": 150,
+     "words": "the spina angularis, which is frequently grooved on its medial surface for the chorda tympani nerve"
+    },
+    {
+     "name": "upper serrated edge of the orbital surface of the great wing",
+     "kind": "curve",
+     "on": "orbital surface of the great wing",
+     "page": 150,
+     "words": "Its upper serrated edge articulates with the orbital plate of the frontal."
+    },
+    {
+     "name": "lateral margin of the anterior surface of the body (serrated)",
+     "kind": "curve",
+     "on": "anterior surface of the body",
+     "page": 149,
+     "words": "The lateral margin of the anterior surface is serrated, and articulates with the lamina papyracea of the ethmoid"
+    },
+    {
+     "name": "lower margin and upper margin of the anterior surface of the body",
+     "kind": "curve",
+     "on": "anterior surface of the body",
+     "page": 149,
+     "words": "the lower margin articulates with the orbital process of the palatine bone, and the upper with the orbital plate of the frontal bone"
+    },
+    {
+     "name": "lateral surface of the lateral pterygoid plate",
+     "kind": "region",
+     "on": "lateral pterygoid plate",
+     "page": 151,
+     "words": "its lateral surface forms part of the medial wall of the infratemporal fossa, and gives attachment to the Pterygoideus externus"
+    },
+    {
+     "name": "medial surface of the lateral pterygoid plate",
+     "kind": "region",
+     "on": "lateral pterygoid plate",
+     "page": 151,
+     "words": "its medial surface forms part of the pterygoid fossa, and gives attachment to the Pterygoideus internus"
+    },
+    {
+     "name": "lateral surface of the medial pterygoid plate",
+     "kind": "region",
+     "on": "medial pterygoid plate",
+     "page": 151,
+     "words": "The lateral surface of this plate forms part of the pterygoid fossa, the medial surface constitutes the lateral boundary of the choana"
+    },
+    {
+     "name": "upper root and lower root of the small wing",
+     "kind": "region",
+     "on": "small wing",
+     "page": 151,
+     "words": "connected to the body by two roots, the upper thin and flat, the lower thick and triangular"
+    },
+    {
+     "name": "presphenoid",
+     "kind": "region",
+     "on": "body",
+     "page": 152,
+     "words": "one in front of the tuberculum sellae, the presphenoid, with which the small wings are continuous"
+    },
+    {
+     "name": "postsphenoid",
+     "kind": "region",
+     "on": "body",
+     "page": 152,
+     "words": "comprising the sella turcica and dorsum sellae, the postsphenoid, with which are associated the great wings, and pterygoid processes"
+    },
+    {
+     "name": "foramen lacerum",
+     "kind": "ring",
+     "on": "margin of the great wing",
+     "page": 150,
+     "words": "Its medial half forms the anterior boundary of the foramen lacerum"
+    },
+    {
+     "name": "inferior orbital fissure",
+     "kind": "ring",
+     "on": "between great wing and maxilla",
+     "page": 150,
+     "words": "Its inferior rounded border forms the postero-lateral boundary of the inferior orbital fissure."
+    },
+    {
+     "name": "pterygomaxillary fissure",
+     "kind": "ring",
+     "on": "between great wing and maxilla",
+     "page": 150,
+     "words": "the posterior boundary of the pterygomaxillary fissure"
+    },
+    {
+     "name": "pterygopalatine fossa",
+     "kind": "region",
+     "on": "great wing",
+     "page": 150,
+     "words": "which forms the posterior wall of the pterygopalatine fossa"
+    },
+    {
+     "name": "infratemporal fossa",
+     "kind": "region",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "enters into the formation of the infratemporal fossa"
+    },
+    {
+     "name": "temporal fossa",
+     "kind": "region",
+     "on": "lateral surface of the great wing",
+     "page": 150,
+     "words": "forms a part of the temporal fossa, and gives attachment to the Temporalis"
+    },
+    {
+     "name": "middle fossa of the skull",
+     "kind": "region",
+     "on": "great wing",
+     "page": 150,
+     "words": "forms part of the middle fossa of the skull"
+    },
+    {
+     "name": "pterygoid canal",
+     "kind": "ring",
+     "on": "pterygoid process",
+     "page": 150,
+     "words": "presents the posterior aperture of the pterygoid canal for the passage of the corresponding nerve and artery"
+    },
+    {
+     "name": "choana",
+     "kind": "ring",
+     "on": "medial pterygoid plate",
+     "page": 151,
+     "words": "constitutes the lateral boundary of the choana or posterior aperture"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "ethmoid",
+     "page": 147,
+     "words": "a prominent spine, the ethmoidal spine, for articulation with the cribriform plate of the ethmoid"
+    },
+    {
+     "with": "ethmoid",
+     "page": 149,
+     "words": "a vertical crest, the sphenoidal crest, which articulates with the perpendicular plate of the ethmoid"
+    },
+    {
+     "with": "temporal",
+     "page": 147,
+     "words": "the petrosal process, which articulates with the apex of the petrous portion of the temporal bone"
+    },
+    {
+     "with": "temporal",
+     "page": 150,
+     "words": "Its lateral half articulates, by njeans of a synchondrosis, with the petrous portion of the temporal"
+    },
+    {
+     "with": "temporal",
+     "page": 150,
+     "words": "for articulation with the temporal squama"
+    },
+    {
+     "with": "occipital",
+     "page": 148,
+     "words": "is joined, during infancy and adolescence, to the basilar part of the occipital bone by a plate of cartilage"
+    },
+    {
+     "with": "vomer",
+     "page": 149,
+     "words": "and is received in a deep fissure between the ahe of the vomer"
+    },
+    {
+     "with": "vomer",
+     "page": 151,
+     "words": "which articulates in front with the sphenoidal process of the palatine and behind this with the ala of the vomer"
+    },
+    {
+     "with": "palatine",
+     "page": 149,
+     "words": "the lower margin articulates with the orbital process of the palatine bone"
+    },
+    {
+     "with": "palatine",
+     "page": 151,
+     "words": "the margins of which are rough for articulation with the pyramidal process of the palatine bone"
+    },
+    {
+     "with": "palatine",
+     "page": 152,
+     "words": "The anterior margin of the plate articulates with the posterior border of the vertical part of the palatine bone."
+    },
+    {
+     "with": "frontal",
+     "page": 149,
+     "words": "the upper with the orbital plate of the frontal bone"
+    },
+    {
+     "with": "frontal",
+     "page": 151,
+     "words": "Medial to this is a triangular, serrated surface, for articulation with the frontal bone"
+    },
+    {
+     "with": "parietal",
+     "page": 151,
+     "words": "for articulation with the sphenoidal angle of the parietal bone"
+    },
+    {
+     "with": "zygomatic",
+     "page": 150,
+     "words": "Its lateral margin is serrated and articulates with the zygomatic bone."
+    },
+    {
+     "with": "sphenoidal concha",
+     "page": 152,
+     "words": "its pointed posterior extremity is placed above the vomer"
+    },
+    {
+     "with": "lamina papyracea of the ethmoid",
+     "page": 149,
+     "words": "The lateral margin of the anterior surface is serrated, and articulates with the lamina papyracea of the ethmoid"
+    },
+    {
+     "with": "twelve bones",
+     "page": 153,
+     "words": "The sphenoid articulates with twelve bones: four single, the vomer, ethmoid, frontal, and occipital"
+    },
+    {
+     "with": "maxilla (tuberosity of the maxilla)",
+     "page": 153,
+     "words": "It also sometimes articulates with the tuberosity of the maxilla (see page 159)."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "tentorium cerebelli",
+     "where": "posterior clinoid processes",
+     "page": 147
+    },
+    {
+     "what": "tentorium cerebelli",
+     "where": "anterior clinoid process",
+     "page": 151
+    },
+    {
+     "what": "Temporalis",
+     "where": "temporal portion of the lateral surface of the great wing",
+     "page": 150
+    },
+    {
+     "what": "Pterygoideus externus",
+     "where": "infratemporal portion and infratemporal crest of the great wing",
+     "page": 150
+    },
+    {
+     "what": "Pterygoideus externus",
+     "where": "triangular process medial to the infratemporal crest",
+     "page": 150
+    },
+    {
+     "what": "sphenomandibular ligament",
+     "where": "spina angularis",
+     "page": 150
+    },
+    {
+     "what": "Tensor veli palatini",
+     "where": "spina angularis",
+     "page": 150
+    },
+    {
+     "what": "Rectus lateralis oculi (inferior head)",
+     "where": "tubercle on the medial margin of the orbital surface of the great wing",
+     "page": 150
+    },
+    {
+     "what": "Tensor tympani",
+     "where": "adjoining part of the great wing",
+     "page": 1046
+    },
+    {
+     "what": "Pterygoideus internus",
+     "where": "medial surface of the lateral pterygoid plate; pterygoid fossa",
+     "page": 151
+    },
+    {
+     "what": "Pterygoideus externus",
+     "where": "lateral surface of the lateral pterygoid plate",
+     "page": 151
+    },
+    {
+     "what": "Tensor veli palatini",
+     "where": "scaphoid fossa (origin); tendon glides around the pterygoid hamulus",
+     "page": 151
+    },
+    {
+     "what": "pharyngeal aponeurosis",
+     "where": "posterior edge of the medial pterygoid plate",
+     "page": 152
+    },
+    {
+     "what": "Constrictor pharyngis superior",
+     "where": "lower third of the posterior edge of the medial plate",
+     "page": 152
+    },
+    {
+     "what": "pterygospinous ligament",
+     "where": "between the spina angularis and the lateral pterygoid plate",
+     "page": 153
+    },
+    {
+     "what": "interclinoid ligament",
+     "where": "joins the anterior to the posterior clinoid process",
+     "page": 153
+    },
+    {
+     "what": "caroticoclinoid ligament",
+     "where": "connects the anterior to the middle clinoid process",
+     "page": 153
+    },
+    {
+     "what": "Tensor veli palatini",
+     "where": "pterygoid fossa (contained in it)",
+     "page": 151
+    }
+   ],
+   "measures": [
+    {
+     "what": "size and symmetry of the sphenoidal sinuses",
+     "value": "vary considerably in form and size, seldom symmetrical",
+     "page": 149,
+     "words": "They vary considerably in form and size, are seldom symmetrical, and are often partially subdivided by irregular bony lamina."
+    },
+    {
+     "what": "average measurements of the sphenoidal sinus (Aldren Turner)",
+     "value": "vertical height, antero-posterior depth and transverse breadth given in inches; the fractions are illegible in the scan",
+     "page": 149,
+     "words": "gives the following as their average measurements: vertical height"
+    },
+    {
+     "what": "medial pterygoid plate compared with the lateral",
+     "value": "narrower and longer than the lateral",
+     "page": 151,
+     "words": "The medial pterygoid plate is narrower and longer than the lateral"
+    },
+    {
+     "what": "lateral pterygoid plate",
+     "value": "broad, thin, and everted",
+     "page": 151,
+     "words": "The lateral pterygoid plate is broad, thin, and everted"
+    },
+    {
+     "what": "number of bones the sphenoid articulates with",
+     "value": "twelve: four single, four paired",
+     "page": 153,
+     "words": "The sphenoid articulates with twelve bones: four single, the vomer, ethmoid, frontal, and occipital"
+    },
+    {
+     "what": "sphenoidal sinuses occasionally extend into the basilar part of the occipital",
+     "value": "nearly as far as the foramen magnum",
+     "page": 149,
+     "words": "Occasionally, they extend into the basilar part of the occipital nearly as far as the"
+    },
+    {
+     "what": "septum of the sinuses bent to one side; sinuses partially subdivided by bony lamina",
+     "value": "septum commonly bent to one side; often partially subdivided",
+     "page": 149,
+     "words": "a bony septum, which is commonly bent to one or the other side"
+    },
+    {
+     "what": "size and form of the posterior clinoid processes vary",
+     "value": "vary considerably in different individuals",
+     "page": 147,
+     "words": "the size and form of which vary considerably in different individuals"
+    },
+    {
+     "what": "fourteen ossific centers of the sphenoid (six presphenoid, eight postsphenoid)",
+     "value": "fourteen in all: six presphenoid, eight postsphenoid",
+     "page": 152,
+     "words": "There are fourteen centers in all, six for the presphenoid and eight for the postsphenoid."
+    },
+    {
+     "what": "sphenoid in three pieces at birth (central body and small wings, two lateral each a great wing and pterygoid process)",
+     "value": "three pieces",
+     "page": 153,
+     "words": "at birth the bone is in three pieces (Fig. 148) : a central, consisting of the body and small wings, and two lateral"
+    },
+    {
+     "what": "age of ossification of the body-occipital cartilage (eighteenth to twenty-fifth year); full fusion by twenty-fifth year",
+     "value": "eighteenth to twenty-fifth year",
+     "page": 149,
+     "words": "Between the eighteenth and twenty-fifth years this becomes ossified, ossification commencing above and extending downward."
+    },
+    {
+     "what": "sphenoidal sinus development: present before birth, considerable size by age six, full size after puberty",
+     "value": "begin before birth; considerable size by age six",
+     "page": 149,
+     "words": "They begin to be developed before birth, and are of a considerable size by the age of six."
+    },
+    {
+     "what": "sphenoidal concha ossification: one center (Cleland four); fuse with ethmoid labyrinths about fourth year, unite with sphenoid ninth to twelfth years",
+     "value": "fuse with ethmoid about fourth year; unite with sphenoid ninth to twelfth years",
+     "page": 152,
+     "words": "about the fourth year they fuse with the labyrinths of the ethmoid, and between the ninth and twelfth years they unite with the sphenoid."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "ethmoid",
+   "gray_name": "The Ethmoid Bone (Os Ethmoidale)",
+   "pages": [
+    153,
+    156
+   ],
+   "figures": [
+    {
+     "fig": 149,
+     "page": 153,
+     "caption": "Ethmoid bone from above.",
+     "view": "superior",
+     "shows": [
+      "ethmoid"
+     ]
+    },
+    {
+     "fig": 150,
+     "page": 154,
+     "caption": "Perpendicular plate of ethmoid. Shown by removing the right labyrinth.",
+     "view": "lateral",
+     "shows": [
+      "ethmoid"
+     ]
+    },
+    {
+     "fig": 151,
+     "page": 154,
+     "caption": "Ethmoid bone from behind.",
+     "view": "posterior",
+     "shows": [
+      "ethmoid"
+     ]
+    },
+    {
+     "fig": 152,
+     "page": 155,
+     "caption": "Ethmoid bone from the right side.",
+     "view": "lateral",
+     "shows": [
+      "ethmoid"
+     ]
+    },
+    {
+     "fig": 153,
+     "page": 155,
+     "caption": "Lateral wall of nasal cavity, showing ethmoid bone in position.",
+     "view": "medial",
+     "shows": [
+      "ethmoid",
+      "sphenoid"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "cribriform plate",
+     "latin": "lamina cribrosa; horizontal lamina",
+     "kind": "sheet",
+     "on": "ethmoid bone",
+     "page": 153,
+     "words": "a horizontal or cribriform plate, forming part of the base of the cranium"
+    },
+    {
+     "name": "perpendicular plate",
+     "latin": "lamina perpendicularis; vertical plate",
+     "kind": "sheet",
+     "on": "ethmoid bone",
+     "page": 153,
+     "words": "a perpendicular plate, constituting part of the nasal septum"
+    },
+    {
+     "name": "labyrinth",
+     "latin": "labyrinthus ethmoidalis; lateral mass",
+     "kind": "region",
+     "on": "ethmoid bone",
+     "page": 153,
+     "words": "and two lateral masses or labyrinths"
+    },
+    {
+     "name": "crista galli",
+     "kind": "curve",
+     "on": "cribriform plate",
+     "page": 153,
+     "words": "a thick, smooth, triangular process, the crista galli, so called from its resemblance to a cock's comb"
+    },
+    {
+     "name": "posterior border of the crista galli",
+     "kind": "curve",
+     "on": "crista galli",
+     "page": 153,
+     "words": "The posterior border of the crista galli serves for the"
+    },
+    {
+     "name": "anterior border of the crista galli",
+     "kind": "curve",
+     "on": "crista galli",
+     "page": 153,
+     "words": "Its anterior border, short and thick, articulates with the frontal bone"
+    },
+    {
+     "name": "alae of the crista galli",
+     "kind": "point",
+     "on": "anterior border of the crista galli",
+     "page": 153,
+     "words": "presents two small projecting alae, which are received into corresponding depressions in the frontal bone and complete the foramen cecum"
+    },
+    {
+     "name": "foramen cecum",
+     "kind": "ring",
+     "on": "between ethmoid and frontal bone",
+     "page": 153,
+     "words": "into corresponding depressions in the frontal bone and complete the foramen cecum"
+    },
+    {
+     "name": "olfactory groove of the cribriform plate",
+     "kind": "curve",
+     "on": "cribriform plate",
+     "page": 153,
+     "words": "On either side of the crista galli, the cribriform plate is narrow and deeply"
+    },
+    {
+     "name": "foramina for the olfactory nerves",
+     "kind": "ring",
+     "on": "cribriform plate",
+     "page": 153,
+     "words": "is perforated by foramina for the passage of the olfactory nerves"
+    },
+    {
+     "name": "fissure for the process of dura mater",
+     "kind": "ring",
+     "on": "front part of the cribriform plate",
+     "page": 154,
+     "words": "is a small fissure which is occupied by a process of dura mater"
+    },
+    {
+     "name": "notch for the nasociliary nerve",
+     "kind": "ring",
+     "on": "front part of the cribriform plate",
+     "page": 154,
+     "words": "Lateral to this fissure is a notch or foramen which transmits the nasociliary nerve"
+    },
+    {
+     "name": "groove to the anterior ethmoidal foramen",
+     "kind": "curve",
+     "on": "cribriform plate",
+     "page": 154,
+     "words": "from this notch a groove extends backward to the anterior ethmoidal foramen"
+    },
+    {
+     "name": "anterior ethmoidal foramen",
+     "kind": "ring",
+     "on": "cribriform plate",
+     "page": 154,
+     "words": "from this notch a groove extends backward to the anterior ethmoidal foramen"
+    },
+    {
+     "name": "anterior border of the perpendicular plate",
+     "kind": "curve",
+     "on": "perpendicular plate",
+     "page": 154,
+     "words": "The anterior border articulates with the spine of the frontal bone and the crest of the nasal bones."
+    },
+    {
+     "name": "posterior border of the perpendicular plate",
+     "kind": "curve",
+     "on": "perpendicular plate",
+     "page": 154,
+     "words": "The posterior border articulates by its upper half with the sphenoidal crest, by its lower with the vomer."
+    },
+    {
+     "name": "inferior border of the perpendicular plate",
+     "kind": "curve",
+     "on": "perpendicular plate",
+     "page": 154,
+     "words": "The inferior border is thicker than the posterior, and serves for the attachment of the septal cartilage of the nose."
+    },
+    {
+     "name": "surfaces of the perpendicular plate",
+     "kind": "region",
+     "on": "perpendicular plate",
+     "page": 154,
+     "words": "The surfaces of the plate are smooth, except above, where numerous grooves and canals are seen"
+    },
+    {
+     "name": "ethmoidal cells",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 154,
+     "words": "consists of a number of thin-walled cellular cavities, the ethmoidal cells, arranged in three groups, anterior, middle, and posterior"
+    },
+    {
+     "name": "upper surface of the labyrinth",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 154,
+     "words": "The upper surface of the labyrinth (Fig. 149) presents a number of"
+    },
+    {
+     "name": "anterior and posterior ethmoidal canals",
+     "kind": "ring",
+     "on": "upper surface of the labyrinth",
+     "page": 154,
+     "words": "they are the anterior and posterior ethmoidal canals, and open on the inner wall of the orbit"
+    },
+    {
+     "name": "anterior and posterior ethmoidal grooves",
+     "kind": "curve",
+     "on": "upper surface of the labyrinth",
+     "page": 154,
+     "words": "Crossing this surface are two grooves, converted into canals by articulation with the frontal"
+    },
+    {
+     "name": "posterior surface of the labyrinth",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 154,
+     "words": "The posterior surface presents large irregular cellular cavities"
+    },
+    {
+     "name": "lateral surface of the labyrinth",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 155,
+     "words": "The lateral surface (Fig. 152) is formed of a thin, smooth, oblong plate, the lamina papyracea"
+    },
+    {
+     "name": "lamina papyracea",
+     "latin": "os planum",
+     "kind": "sheet",
+     "on": "lateral surface of the labyrinth",
+     "page": 155,
+     "words": "a thin, smooth, oblong plate, the lamina papyracea (os planum), which covers in the middle and posterior ethmoidal cells"
+    },
+    {
+     "name": "uncinate process",
+     "kind": "sheet",
+     "on": "labyrinth, in front of the lamina papyracea",
+     "page": 155,
+     "words": "curved lamina, the uncinate process, projects downward and backward from this part of the labyrinth"
+    },
+    {
+     "name": "medial surface of the labyrinth",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 156,
+     "words": "The medial surface of the labyrinth (Fig. 153) forms part of the lateral wall of the corresponding nasal cavity."
+    },
+    {
+     "name": "middle nasal concha",
+     "latin": "concha nasalis media",
+     "kind": "sheet",
+     "on": "medial surface of the labyrinth",
+     "page": 156,
+     "words": "ends below in a free, convoluted margin, the middle nasal concha"
+    },
+    {
+     "name": "superior nasal concha",
+     "latin": "concha nasalis superior",
+     "kind": "sheet",
+     "on": "medial surface of the labyrinth",
+     "page": 156,
+     "words": "bounded above by a thin, curved plate, the superior nasal concha"
+    },
+    {
+     "name": "superior meatus of the nose",
+     "kind": "region",
+     "on": "medial surface of the labyrinth",
+     "page": 156,
+     "words": "subdivided bya narrow oblique fissure, the superior meatus of the nose, bounded above by a thin, curved plate"
+    },
+    {
+     "name": "middle meatus of the nose",
+     "kind": "region",
+     "on": "lateral surface of the middle concha",
+     "page": 156,
+     "words": "The lateral surface of the middle concha is concave, and assists in forming the middle meatus of the nose."
+    },
+    {
+     "name": "infundibulum",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 156,
+     "words": "a sinuous passage, termed the infundibulum, extends upward and forward through the labyrinth"
+    },
+    {
+     "name": "frontonasal duct",
+     "kind": "ring",
+     "on": "infundibulum",
+     "page": 156,
+     "words": "in about 50 per cent, of skulls is continued upward as the frontonasal duct into the frontal sinus"
+    },
+    {
+     "name": "anterior, middle and posterior groups of ethmoidal cells",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 154,
+     "words": "the ethmoidal cells, arranged in three groups, anterior, middle, and posterior, and interposed between two vertical plates of bone"
+    },
+    {
+     "name": "lateral plate and medial plate of the labyrinth",
+     "kind": "sheet",
+     "on": "labyrinth",
+     "page": 154,
+     "words": "the lateral plate forms part of the orbit, the medial, part of the corresponding nasal cavity"
+    },
+    {
+     "name": "grooves and canals on the upper part of the perpendicular plate",
+     "kind": "curve",
+     "on": "perpendicular plate",
+     "page": 154,
+     "words": "except above, where numerous grooves and canals are seen; these lead from the medial foramina on the cribriform plate"
+    },
+    {
+     "name": "broken air cells in front of the lamina papyracea",
+     "kind": "region",
+     "on": "labyrinth",
+     "page": 155,
+     "words": "In front of the lamina papyracea are some broken air cells which are overlapped and completed by the lacrimal bone"
+    },
+    {
+     "name": "grooves on the medial surface of the labyrinth for olfactory branches",
+     "kind": "curve",
+     "on": "medial surface of the labyrinth",
+     "page": 156,
+     "words": "marked above by numerous grooves, directed nearly vertically downward from the cribriform plate; they lodge branches of the olfactory nerves"
+    },
+    {
+     "name": "small air sinus in the crista galli (sides of the cribriform process bulging)",
+     "kind": "region",
+     "on": "crista galli",
+     "page": 153,
+     "words": "Its sides are smooth, and sometimes bulging Cribriform plain from the presence of a small air sinus in the interior."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "frontal",
+     "page": 153,
+     "words": "is received into the ethmoidal notch of the frontal bone and roofs in the nasal cavities"
+    },
+    {
+     "with": "frontal",
+     "page": 153,
+     "words": "Its anterior border, short and thick, articulates with the frontal bone"
+    },
+    {
+     "with": "sphenoid",
+     "page": 154,
+     "words": "The posterior border articulates by its upper half with the sphenoidal crest, by its lower with the vomer."
+    },
+    {
+     "with": "vomer",
+     "page": 154,
+     "words": "The posterior border articulates by its upper half with the sphenoidal crest, by its lower with the vomer."
+    },
+    {
+     "with": "nasal",
+     "page": 154,
+     "words": "The anterior border articulates with the spine of the frontal bone and the crest of the nasal bones."
+    },
+    {
+     "with": "frontal",
+     "page": 154,
+     "words": "are two grooves, converted into canals by articulation with the frontal"
+    },
+    {
+     "with": "sphenoidal concha",
+     "page": 155,
+     "words": "by articulation with the sphenoidal concha and orbital process of the palatine"
+    },
+    {
+     "with": "palatine",
+     "page": 155,
+     "words": "below with the maxilla and orbital process of the palatine"
+    },
+    {
+     "with": "frontal",
+     "page": 155,
+     "words": "it articulates above with the orbital plate of the frontal bone"
+    },
+    {
+     "with": "lacrimal",
+     "page": 155,
+     "words": "in front with the lacrimal, and behind with the sphenoid"
+    },
+    {
+     "with": "maxilla",
+     "page": 155,
+     "words": "below with the maxilla and orbital process of the palatine"
+    },
+    {
+     "with": "inferior nasal concha",
+     "page": 155,
+     "words": "articulates with the ethmoidal process of the inferior nasal concha"
+    },
+    {
+     "with": "fifteen bones",
+     "page": 156,
+     "words": "The ethmoid articulates with fifteen bones: four of the cranium"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "falx cerebri",
+     "where": "posterior border of the crista galli",
+     "page": 153
+    },
+    {
+     "what": "septal cartilage of the nose",
+     "where": "inferior border of the perpendicular plate",
+     "page": 154
+    },
+    {
+     "what": "olfactory bulb",
+     "where": "supported by the cribriform plate",
+     "page": 153
+    }
+   ],
+   "measures": [
+    {
+     "what": "size of the foramina of the cribriform plate",
+     "value": "small in the middle of the groove; larger at the medial and lateral parts",
+     "page": 153,
+     "words": "and transmit the nerves to the roof of the nasal cavity; those at the medial and lateral parts of the groove are larger"
+    },
+    {
+     "what": "infundibulum continued into the frontal sinus",
+     "value": "in about 50 per cent of skulls",
+     "page": 156,
+     "words": "in about 50 per cent, of skulls is continued upward as the frontonasal duct into the frontal sinus"
+    },
+    {
+     "what": "number of bones the ethmoid articulates with",
+     "value": "fifteen: four of the cranium and eleven of the face",
+     "page": 156,
+     "words": "The ethmoid articulates with fifteen bones: four of the cranium"
+    },
+    {
+     "what": "number of parts of the ethmoid",
+     "value": "four parts: a cribriform plate, a perpendicular plate and two labyrinths",
+     "page": 153,
+     "words": "It consists of four parts: a horizontal or cribriform plate, forming part of the base of the cranium"
+    },
+    {
+     "what": "deflection of the perpendicular plate",
+     "value": "generally deflected a little to one or other side",
+     "page": 154,
+     "words": "it is generally deflected a little to one or other side"
+    },
+    {
+     "what": "ethmoidal cells arranged in three groups",
+     "value": "anterior, middle, and posterior",
+     "page": 154,
+     "words": "consists of a number of thin-walled cellular cavities, the ethmoidal cells, arranged in three groups, anterior, middle, and posterior"
+    },
+    {
+     "what": "ethmoid ossified by three centers (one perpendicular plate, one for each labyrinth)",
+     "value": "three centers",
+     "page": 156,
+     "words": "The ethmoid is ossified in the cartilage of the nasal capsule by three centers: one for the perpendicular plate, and one for each labyrinth."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "auditory_ossicles",
+   "applies_to": [
+    "malleus",
+    "incus",
+    "stapes"
+   ],
+   "gray_name": "The Auditory Ossicles (Ossicula Auditus)",
+   "pages": [
+    1044,
+    1046
+   ],
+   "figures": [
+    {
+     "fig": 919,
+     "page": 1046,
+     "caption": "seen from the front in a vertical, transverse section of the tympanum",
+     "view": "section",
+     "shows": [
+      "malleus",
+      "incus",
+      "stapes"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "chain of auditory ossicles",
+     "latin": "ossicula auditus",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 1044,
+     "words": "The tympanic cavity contains a chain of three movable ossicles, the malleus, incus, and stapes."
+    },
+    {
+     "name": "incudomalleolar joint",
+     "latin": "articulatio incudomallearis",
+     "kind": "region",
+     "on": "between malleus and incus",
+     "page": 1045,
+     "words": "The incudomalleolar joint is a saddle-shaped diarthrosis; it is surrounded by an articular capsule"
+    },
+    {
+     "name": "incudostapedial joint",
+     "latin": "articulatio incudostapedia",
+     "kind": "region",
+     "on": "between incus and stapes",
+     "page": 1045,
+     "words": "The incudostapedial joint is an enarthrosis, surrounded by an articular capsule"
+    },
+    {
+     "name": "articular disk or meniscus of the incudomalleolar joint",
+     "kind": "sheet",
+     "on": "incudomalleolar joint",
+     "page": 1045,
+     "words": "the joint cavity is incompletely divided into two by a wedgeshaped articular disk or meniscus"
+    },
+    {
+     "name": "pouch of Prussak",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 1046,
+     "words": "One of these pouches, the pouch of Prussak"
+    },
+    {
+     "name": "membrana flaccida",
+     "kind": "sheet",
+     "on": "tympanic membrane (far boundary of the pouch of Prussak)",
+     "page": 1046,
+     "words": "lies between the neck of the malleus and the membrana"
+    },
+    {
+     "name": "anterior and posterior recesses of Troltsch",
+     "kind": "region",
+     "on": "tympanic cavity",
+     "page": 1046,
+     "words": "they are named the anterior and posterior recesses of Troltsch"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "tympanic membrane",
+     "page": 1044,
+     "words": "The first is attached to the tympanic membrane, the last to the circumference of the fenestra vestibuli"
+    },
+    {
+     "with": "fenestra vestibuli",
+     "page": 1044,
+     "words": "the last to the circumference of the fenestra vestibuli, the incus being placed between and connected to both by delicate articulations"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "number of ligaments of the ossicles",
+     "value": "three for the malleus, and one each for the incus and stapes",
+     "page": 1045,
+     "words": "three for the malleus, and one each for the incus and stapes"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "malleus",
+   "gray_name": "The Malleus (Fig. 916), so named from its fancied resemblance to a hammer",
+   "pages": [
+    1044,
+    1046
+   ],
+   "figures": [
+    {
+     "fig": 916,
+     "page": 1044,
+     "caption": "Left malleus. A. From behind. B. From within.",
+     "view": "other",
+     "shows": [
+      "malleus"
+     ]
+    },
+    {
+     "fig": 919,
+     "page": 1046,
+     "caption": "seen from the front in a vertical, transverse section of the tympanum",
+     "view": "section",
+     "shows": [
+      "malleus",
+      "incus",
+      "stapes"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "head",
+     "latin": "capitulum mallei",
+     "kind": "region",
+     "on": "malleus",
+     "page": 1044,
+     "words": "The head (capituhim mallei) is the large upper extremity of the bone; it is oval in shape"
+    },
+    {
+     "name": "facet for articulation with the incus",
+     "kind": "region",
+     "on": "head of the malleus",
+     "page": 1044,
+     "words": "The facet for articulation with the incus is conHead stricted near the middle, and consists of an upper larger and lower smaller part"
+    },
+    {
+     "name": "cog-tooth or spur of the malleus",
+     "kind": "point",
+     "on": "lower margin of the facet on the head",
+     "page": 1044,
+     "words": "the lower margin of the facet projects in the form of a process, the cog-tooth or spur oi the malleus"
+    },
+    {
+     "name": "neck",
+     "latin": "collum mallei",
+     "kind": "region",
+     "on": "malleus",
+     "page": 1044,
+     "words": "The neck (collnm mallei) is the narrow contracted part just beneath the head"
+    },
+    {
+     "name": "prominence below the neck",
+     "kind": "point",
+     "on": "malleus",
+     "page": 1044,
+     "words": "a prominence, to which the various processes are attached"
+    },
+    {
+     "name": "manubrium",
+     "latin": "manubrium mallei",
+     "kind": "region",
+     "on": "malleus",
+     "page": 1044,
+     "words": "The manubrium mallei (handle) is connected by its lateral margin with the tympanic membrane."
+    },
+    {
+     "name": "lateral margin of the manubrium",
+     "kind": "curve",
+     "on": "manubrium",
+     "page": 1044,
+     "words": "The manubrium mallei (handle) is connected by its lateral margin with the tympanic membrane."
+    },
+    {
+     "name": "free end of the manubrium",
+     "kind": "point",
+     "on": "manubrium",
+     "page": 1044,
+     "words": "it decreases in size toward its free end, which is curved slightly forward, and flattened transversely"
+    },
+    {
+     "name": "projection for the Tensor tympani",
+     "kind": "point",
+     "on": "medial side of the manubrium, near its upper end",
+     "page": 1044,
+     "words": "On its medial side, near its upper end, is a slight projection, into which the tendon of the Tensor tympani is inserted."
+    },
+    {
+     "name": "anterior process",
+     "latin": "processus anterior [Folii]; processus gracilis",
+     "kind": "point",
+     "on": "malleus, below the neck",
+     "page": 1044,
+     "words": "The anterior process (processus anterior [Folii]; processus gracilis) is a delicate spicule, which springs from the eminence below the neck"
+    },
+    {
+     "name": "lateral process",
+     "latin": "processus lateralis; processus brevis",
+     "kind": "point",
+     "on": "root of the manubrium",
+     "page": 1044,
+     "words": "The lateral process (processus lateralis; processjis brevis) is a slight conical projection, which springs from the root of the manubrium"
+    },
+    {
+     "name": "upper larger part and lower smaller part of the facet on the head",
+     "kind": "region",
+     "on": "head",
+     "page": 1044,
+     "words": "consists of an upper larger and lower smaller part, which form nearly a right angle with each other"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "incus",
+     "page": 1044,
+     "words": "it is oval in shape, and articulates posteriorly with the incus, being free in the rest of its extent."
+    },
+    {
+     "with": "tympanic membrane",
+     "page": 1044,
+     "words": "The manubrium mallei (handle) is connected by its lateral margin with the tympanic membrane."
+    },
+    {
+     "with": "tympanic membrane",
+     "page": 1044,
+     "words": "it is directed laterally, and is attached to the upper part of the tympanic membrane"
+    },
+    {
+     "with": "petrotympanic fissure",
+     "page": 1044,
+     "words": "is directed forward to the petrotympanic fissure, to which it is connected by ligamentous fibers"
+    },
+    {
+     "with": "cartilage of Meckel",
+     "page": 1044,
+     "words": "In the fetus this is the longest process of the malleus, and is in direct continuity with the cartilage of"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Tensor tympani",
+     "where": "slight projection on the medial side of the manubrium, near its upper end",
+     "page": 1044
+    },
+    {
+     "what": "Tensor tympani",
+     "where": "manubrium of the malleus, near its root",
+     "page": 1046
+    },
+    {
+     "what": "anterior ligament of the malleus",
+     "where": "neck, just above the anterior process",
+     "page": 1045
+    },
+    {
+     "what": "superior ligament of the malleus",
+     "where": "head",
+     "page": 1045
+    },
+    {
+     "what": "lateral ligament of the malleus",
+     "where": "head",
+     "page": 1045
+    },
+    {
+     "what": "anterior and posterior malleolar folds",
+     "where": "lateral process, to the extremities of the notch of Rivinus",
+     "page": 1044
+    },
+    {
+     "what": "fibers of the anterior ligament of the malleus reaching the spina angularis",
+     "where": "spina angularis of the sphenoid",
+     "page": 1045
+    },
+    {
+     "what": "axis ligament of the malleus (formed by the anterior ligament and posterior part of the lateral ligament)",
+     "where": "the malleus, which rotates around it",
+     "page": 1045,
+     "words": "Helmholtz described the anterior ligament and the posterior part of the lateral ligament as forming together the axis ligament around which the malleus rotates"
+    }
+   ],
+   "measures": [
+    {
+     "what": "anterior process in the fetus",
+     "value": "the longest process of the malleus",
+     "page": 1044,
+     "words": "In the fetus this is the longest process of the malleus, and is in direct continuity with the cartilage of"
+    },
+    {
+     "what": "malleus has head, neck and three processes",
+     "value": "head, neck, and three processes",
+     "page": 1044,
+     "words": "consists of a head, neck, and three processes, viz., the manubrium, the anterior and lateral processes"
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "incus",
+   "gray_name": "The Incus (Fig. 917), named from its supposed resemblance to an anvil",
+   "pages": [
+    1044,
+    1046
+   ],
+   "figures": [
+    {
+     "fig": 917,
+     "page": 1045,
+     "caption": "Left incus.",
+     "view": "other",
+     "shows": [
+      "incus"
+     ]
+    },
+    {
+     "fig": 919,
+     "page": 1046,
+     "caption": "seen from the front in a vertical, transverse section of the tympanum",
+     "view": "section",
+     "shows": [
+      "malleus",
+      "incus",
+      "stapes"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "body",
+     "latin": "corpus incudis",
+     "kind": "region",
+     "on": "incus",
+     "page": 1044,
+     "words": "The body (corpus incudis) is somewhat cubical but compressed transversely."
+    },
+    {
+     "name": "facet for the head of the malleus",
+     "kind": "region",
+     "on": "anterior surface of the body",
+     "page": 1044,
+     "words": "On its anterior surface is a deeply concavo-convex facet, which articulates with the head of the malleus."
+    },
+    {
+     "name": "crura",
+     "kind": "curve",
+     "on": "incus",
+     "page": 1044,
+     "words": "The two crura diverge from one another nearly at right angles."
+    },
+    {
+     "name": "short crus",
+     "latin": "crus breve; short process",
+     "kind": "point",
+     "on": "incus",
+     "page": 1044,
+     "words": "The short cms (crus breve; short process), somewhat conical in shape, projects"
+    },
+    {
+     "name": "long crus",
+     "latin": "crus longum; long process",
+     "kind": "curve",
+     "on": "incus",
+     "page": 1045,
+     "words": "The long cms (cms longum; long process) descends nearly vertically behind and parallel to the manubrium of the malleus"
+    },
+    {
+     "name": "lenticular process",
+     "kind": "point",
+     "on": "end of the long crus",
+     "page": 1045,
+     "words": "ends in a rounded projection, the lenticular process, which is tipped with cartilage, and articulates with the head of the stapes."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "malleus",
+     "page": 1044,
+     "words": "On its anterior surface is a deeply concavo-convex facet, which articulates with the head of the malleus."
+    },
+    {
+     "with": "stapes",
+     "page": 1045,
+     "words": "which is tipped with cartilage, and articulates with the head of the stapes."
+    },
+    {
+     "with": "fossa incudis",
+     "page": 1045,
+     "words": "is attached to the fossa incudis, in the lower and back part of the epitympanic recess."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "posterior ligament of the incus",
+     "where": "end of the short crus, to the fossa incudis",
+     "page": 1045
+    },
+    {
+     "what": "superior ligament of the incus",
+     "where": "described; little more than a fold of mucous membrane",
+     "page": 1046
+    }
+   ],
+   "measures": [
+    {
+     "what": "form of the incus",
+     "value": "like a premolar tooth, with two roots which differ in length and are widely separated",
+     "page": 1044,
+     "words": "it is more like a premolar tooth, with two roots, which differ in length, and are widely separated from each other"
+    },
+    {
+     "what": "angle between the crura",
+     "value": "diverge nearly at right angles",
+     "page": 1044,
+     "words": "The two crura diverge from one another nearly at right angles."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "stapes",
+   "gray_name": "The Stapes (Fig. 918), so called from its resemblance to a stirrup",
+   "pages": [
+    1044,
+    1046
+   ],
+   "figures": [
+    {
+     "fig": 918,
+     "page": 1045,
+     "caption": "Left stapes.",
+     "view": "other",
+     "shows": [
+      "stapes"
+     ]
+    },
+    {
+     "fig": 919,
+     "page": 1046,
+     "caption": "seen from the front in a vertical, transverse section of the tympanum",
+     "view": "section",
+     "shows": [
+      "malleus",
+      "incus",
+      "stapes"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "head",
+     "latin": "capitulum stapedis",
+     "kind": "region",
+     "on": "stapes",
+     "page": 1045,
+     "words": "The head (capituhun stapedis) presents a depression, which is covered by cartilage"
+    },
+    {
+     "name": "depression of the head",
+     "kind": "region",
+     "on": "head of the stapes",
+     "page": 1045,
+     "words": "presents a depression, which is covered by cartilage, and articulates with the lenticular process of the incus."
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "stapes",
+     "page": 1045,
+     "words": "The neck, the constricted part of the bone succeeding the head, gives insertion to the tendon of the Stapedius muscle."
+    },
+    {
+     "name": "anterior crus",
+     "latin": "crus anterius",
+     "kind": "curve",
+     "on": "stapes",
+     "page": 1045,
+     "words": "The two crura (cms anterivs and cms posterivs) diverge from the neck"
+    },
+    {
+     "name": "posterior crus",
+     "latin": "crus posterius",
+     "kind": "curve",
+     "on": "stapes",
+     "page": 1045,
+     "words": "Of the two crura the anterior is shorter and less curved than the posterior."
+    },
+    {
+     "name": "base",
+     "latin": "basis stapedis",
+     "kind": "sheet",
+     "on": "stapes",
+     "page": 1045,
+     "words": "are connected at their ends by a flattened oval plate, the base (basis stapedis), which forms the foot-plate of the stirrup"
+    },
+    {
+     "name": "vestibular surface of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 1046,
+     "words": "The vestibular surface and the circumference of the base of the stapes are covered with hyaline cartilage"
+    },
+    {
+     "name": "circumference of the base of the stapes",
+     "kind": "curve",
+     "on": "base",
+     "page": 1046,
+     "words": "The vestibular surface and the circumference of the base of the stapes are covered with hyaline cartilage"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "incus",
+     "page": 1045,
+     "words": "presents a depression, which is covered by cartilage, and articulates with the lenticular process of the incus."
+    },
+    {
+     "with": "fenestra vestibuli",
+     "page": 1045,
+     "words": "is fixed to the margin of the fenestra vestibuli by a ring of ligamentous fibers"
+    },
+    {
+     "with": "fenestra vestibuli",
+     "page": 1046,
+     "words": "that encircling the base is attached to the margin of the fenestra vestibuli by a fibrous ring"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Stapedius",
+     "where": "neck of the stapes (posterior surface of the neck)",
+     "page": 1045
+    },
+    {
+     "what": "Stapedius",
+     "where": "posterior surface of the neck of the stapes",
+     "page": 1046
+    },
+    {
+     "what": "annular ligament of the base of the stapes",
+     "where": "circumference of the base, to the margin of the fenestra vestibuli",
+     "page": 1046
+    }
+   ],
+   "measures": [
+    {
+     "what": "anterior crus compared with posterior",
+     "value": "anterior is shorter and less curved",
+     "page": 1045,
+     "words": "Of the two crura the anterior is shorter and less curved than the posterior."
+    }
+   ],
+   "sex": []
+  }
+ ]
+}

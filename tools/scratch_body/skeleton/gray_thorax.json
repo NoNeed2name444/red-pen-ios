@@ -1,0 +1,2298 @@
+{
+ "unit": "thorax",
+ "source": "Gray's Anatomy of the Human Body, 20th edition, 1918 (public domain)",
+ "entries": [
+  {
+   "id": "thorax_as_a_whole",
+   "applies_to": [
+    "sternum",
+    "rib1",
+    "rib2",
+    "rib3",
+    "rib4",
+    "rib5",
+    "rib6",
+    "rib7",
+    "rib8",
+    "rib9",
+    "rib10",
+    "rib11",
+    "rib12"
+   ],
+   "gray_name": "The Thorax",
+   "pages": [
+    116,
+    128
+   ],
+   "figures": [
+    {
+     "fig": 112,
+     "page": 116,
+     "caption": "The thorax from in front.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    },
+    {
+     "fig": 113,
+     "page": 117,
+     "caption": "The thorax from behind.",
+     "view": "posterior",
+     "shows": [
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    },
+    {
+     "fig": 114,
+     "page": 118,
+     "caption": "The thorax from the right.",
+     "view": "lateral",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "thorax",
+     "kind": "region",
+     "on": "trunk",
+     "page": 116,
+     "words": "is an osseo-cartilaginous cage, containing and protecting the principal organs of respiration and circulation."
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "thorax",
+     "page": 117,
+     "words": "The posterior surface is formed by the twelve thoracic vertebrae and the posterior parts of the ribs."
+    },
+    {
+     "name": "groove on either side of the middle line",
+     "kind": "curve",
+     "on": "posterior surface",
+     "page": 117,
+     "words": "presents on either side of the middle line a deep groove, in consequence of the lateral and backward direction which the ribs take"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "thorax",
+     "page": 117,
+     "words": "The anterior surface, formed by the sternum and costal cartilages, is flattened or slightly convex, and inclined from above downward and forward."
+    },
+    {
+     "name": "lateral surfaces",
+     "kind": "region",
+     "on": "thorax",
+     "page": 117,
+     "words": "The lateral surfaces are convex; they are formed by the ribs, separated from each other by the intercostal spaces"
+    },
+    {
+     "name": "intercostal spaces",
+     "kind": "region",
+     "on": "lateral surfaces",
+     "page": 117,
+     "words": "separated from each other by the intercostal spaces, eleven in number, which are occupied by the Intercostal muscles and membranes."
+    },
+    {
+     "name": "upper opening of the thorax",
+     "kind": "ring",
+     "on": "thorax",
+     "page": 117,
+     "words": "The upper opening of the thorax is reniform in shape, being broader from side to side than from before backward."
+    },
+    {
+     "name": "lower opening of the thorax",
+     "kind": "ring",
+     "on": "thorax",
+     "page": 118,
+     "words": "The lower opening is formed by the twelfth thoracic vertebra behind, by the eleventh and twelfth ribs at the sides"
+    },
+    {
+     "name": "subcostal angle",
+     "kind": "point",
+     "on": "lower opening",
+     "page": 118,
+     "words": "which ascend on either side and form an angle, the subcostal angle, into the apex of which the"
+    },
+    {
+     "name": "diaphragm (floor of the thorax)",
+     "kind": "sheet",
+     "on": "lower opening",
+     "page": 118,
+     "words": "it is closed by the diaphragm which forms the floor of the thorax."
+    },
+    {
+     "name": "cervical rib (clinical, derived from the seventh cervical vertebra; head, neck, tubercle)",
+     "kind": "region",
+     "on": "cervical region (clinical)",
+     "page": 128,
+     "words": "Cervical ribs derived from the seventh cervical vertebra (page 83) are of not infrequent occurrence, and are important clinically"
+    },
+    {
+     "name": "rickety rosary",
+     "kind": "region",
+     "on": "thorax (clinical)",
+     "page": 128,
+     "words": "the ends of the ribs, where they join the costal cartilages, become enlarged, giving rise to the so-called rickety rosary"
+    },
+    {
+     "name": "Harrison's sulcus",
+     "kind": "curve",
+     "on": "lower ribs",
+     "page": 128,
+     "words": "the lower ribs may be pushed outward, causing a transverse groove (Harrison's sulcus) just above the costal arch"
+    },
+    {
+     "name": "pigeon breast",
+     "kind": "region",
+     "on": "sternum",
+     "page": 128,
+     "words": "forward projection of the sternum, often asymmetrical, is known as pigeon breast"
+    },
+    {
+     "name": "funnel breast",
+     "kind": "region",
+     "on": "sternum",
+     "page": 128,
+     "words": "producing an oval hollow in the lower sternal and upper epigastric regions. This is known as funnel breast"
+    },
+    {
+     "name": "barrel-shaped chest",
+     "kind": "region",
+     "on": "thorax (clinical)",
+     "page": 128,
+     "words": "It has received the name of the barrel-shaped chest"
+    },
+    {
+     "name": "phthisical chest",
+     "kind": "region",
+     "on": "thorax (clinical)",
+     "page": 128,
+     "words": "The phthisical chest is often long and narrow, and with great obliquity of the ribs"
+    },
+    {
+     "name": "body (cervical rib)",
+     "kind": "region",
+     "on": "cervical rib",
+     "page": 128,
+     "words": "it consists of a defined head, neck, and tubercle, with or without a body"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "first thoracic vertebra, upper margin of sternum, first rib (boundaries of the upper opening)",
+     "page": 117,
+     "words": "It is formed by the first thoracic vertebra behind, the upper margin of the sternum in front, and the first rib on either side."
+    },
+    {
+     "with": "twelfth thoracic vertebra, eleventh and twelfth ribs, cartilages of tenth to seventh (boundaries of the lower opening)",
+     "page": 118,
+     "words": "formed by the twelfth thoracic vertebra behind, by the eleventh and twelfth ribs at the sides, and in front by the cartilages of the tenth"
+    },
+    {
+     "with": "first thoracic rib, first costal cartilage, sternum (cervical rib, free end or joined)",
+     "page": 128,
+     "words": "may terminate in a free end or may join the first thoracic rib, the first costal cartilage, or the sternum"
+    },
+    {
+     "with": "transverse process of the vertebra (cervical rib, seventh cervical vertebra)",
+     "page": 128,
+     "words": "The cervical rib may be a mere epiphysis articulating only with the transverse process"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Intercostal muscles and membranes",
+     "where": "intercostal spaces",
+     "page": 117
+    },
+    {
+     "what": "diaphragm",
+     "where": "lower opening of the thorax (floor)",
+     "page": 118
+    }
+   ],
+   "measures": [
+    {
+     "what": "shape of the thorax",
+     "value": "conical, narrow above and broad below, flattened from before backward, longer behind than in front",
+     "page": 117,
+     "words": "It is conical in shape, being narrow above and broad below, flattened from before backward, and longer behind than in front."
+    },
+    {
+     "what": "number of intercostal spaces",
+     "value": "eleven",
+     "page": 117,
+     "words": "separated from each other by the intercostal spaces, eleven in number"
+    },
+    {
+     "what": "upper opening, breadth",
+     "value": "broader from side to side than from before backward",
+     "page": 117,
+     "words": "being broader from side to side than from before backward."
+    },
+    {
+     "what": "upper opening, antero-posterior diameter",
+     "value": "about 5 cm.",
+     "page": 118,
+     "words": "Its antero-posterior diameter is about 5 cm., and its transverse diameter about 10 cm."
+    },
+    {
+     "what": "upper opening, transverse diameter",
+     "value": "about 10 cm.",
+     "page": 118,
+     "words": "Its antero-posterior diameter is about 5 cm., and its transverse diameter about 10 cm."
+    },
+    {
+     "what": "upper opening, slope",
+     "value": "downward and forward; anterior part lower than the posterior",
+     "page": 118,
+     "words": "It slopes downward and forward, so that the anterior part of the opening is on a lower level than the posterior."
+    },
+    {
+     "what": "lower opening, slope",
+     "value": "obliquely downward and backward",
+     "page": 118,
+     "words": "The lower opening is wider transversely than from before backward, and slopes obliquely downward and backward"
+    },
+    {
+     "what": "lower opening, proportion",
+     "value": "wider transversely than from before backward",
+     "page": 118,
+     "words": "The lower opening is wider transversely than from before backward, and slopes obliquely downward and backward"
+    },
+    {
+     "what": "reniform on transverse section from projection of vertebral bodies",
+     "value": "somewhat reniform",
+     "page": 117,
+     "words": "somewhat reniform on transverse section on account of the projection of the vertebral bodies into the"
+    },
+    {
+     "what": "posterior surface convex from above downward; anterior surface flattened or slightly convex, inclined downward and forward",
+     "value": "posterior convex; anterior flattened or slightly convex and inclined downward and forward",
+     "page": 117,
+     "words": "is flattened or slightly convex, and inclined from above downward and forward."
+    },
+    {
+     "what": "lateral surfaces convex",
+     "value": "convex, formed by the ribs",
+     "page": 117,
+     "words": "The lateral surfaces are convex; they are formed by the ribs, separated from each other by the intercostal spaces"
+    },
+    {
+     "what": "ribs affected by rickets (rickety changes)",
+     "value": "second to the eighth",
+     "page": 128,
+     "words": "The ribs affected are the second to the eighth, the lower ones being prevented from falling in"
+    }
+   ],
+   "sex": [
+    {
+     "what": "capacity",
+     "page": 118,
+     "words": "The thorax of the female differs from that of the male as follows: 1. Its capacity is less."
+    },
+    {
+     "what": "sternum length",
+     "page": 118,
+     "words": "2. The sternum is shorter. 3. The upper margin of the sternum"
+    },
+    {
+     "what": "level of the upper margin of the sternum",
+     "page": 118,
+     "words": "is on a level with the lower part of the body of the third thoracic vertebra, whereas in the male it is on a level"
+    },
+    {
+     "what": "upper ribs",
+     "page": 118,
+     "words": "The upper ribs are more movable, and so allow a greater enlargement of the upper part of the thorax."
+    }
+   ]
+  },
+  {
+   "id": "sternum",
+   "gray_name": "The Sternum (Breast Bone)",
+   "pages": [
+    119,
+    123
+   ],
+   "figures": [
+    {
+     "fig": 115,
+     "page": 119,
+     "caption": "Anterior surface of sternum and costal cartilages.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10"
+     ]
+    },
+    {
+     "fig": 116,
+     "page": 120,
+     "caption": "Posterior surface of sternum.",
+     "view": "posterior",
+     "shows": [
+      "sternum"
+     ]
+    },
+    {
+     "fig": 117,
+     "page": 120,
+     "caption": "Lateral border of sternum.",
+     "view": "lateral",
+     "shows": [
+      "sternum"
+     ]
+    },
+    {
+     "fig": 112,
+     "page": 116,
+     "caption": "The thorax from in front.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    },
+    {
+     "fig": 114,
+     "page": 118,
+     "caption": "The thorax from the right.",
+     "view": "lateral",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    },
+    {
+     "fig": 118,
+     "page": 122,
+     "caption": "Ossification of the sternum.",
+     "view": "other",
+     "shows": [
+      "sternum"
+     ]
+    },
+    {
+     "fig": 119,
+     "page": 122,
+     "caption": "Between puberty and the 25th year",
+     "view": "other",
+     "shows": [
+      "sternum"
+     ]
+    },
+    {
+     "fig": 120,
+     "page": 122,
+     "caption": "Peculiarities.",
+     "view": "other",
+     "shows": [
+      "sternum"
+     ]
+    },
+    {
+     "fig": 121,
+     "page": 122,
+     "caption": "Arrest of ossification of lateral pieces, producing: Sternal fissure, and Sternal foramen",
+     "view": "other",
+     "shows": [
+      "sternum"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "sternum",
+     "kind": "region",
+     "on": "anterior wall of the thorax",
+     "page": 119,
+     "words": "The sternum (Figs. 115 to 117) is an elongated, flattened bone, forming the middle portion of the anterior wall of the thorax.",
+     "latin": "sternum"
+    },
+    {
+     "name": "manubrium",
+     "kind": "region",
+     "on": "sternum",
+     "page": 119,
+     "words": "It consists of three parts, named from above downward, the manubrium, the body or gladiolus, and the xiphoid process",
+     "latin": "manubrium sterni"
+    },
+    {
+     "name": "body (gladiolus)",
+     "kind": "region",
+     "on": "sternum",
+     "page": 119,
+     "words": "the manubrium, the body or gladiolus, and the xiphoid process; in early life the body consists of four segments or sternebrae.",
+     "latin": "corpus sterni"
+    },
+    {
+     "name": "xiphoid process",
+     "kind": "region",
+     "on": "sternum",
+     "page": 119,
+     "words": "the body or gladiolus, and the xiphoid process; in early life the body consists of four segments or sternebrae.",
+     "latin": "processus xiphoideus"
+    },
+    {
+     "name": "sternebrae",
+     "kind": "region",
+     "on": "body",
+     "page": 119,
+     "words": "in early life the body consists of four segments or sternebrae."
+    },
+    {
+     "name": "anterior surface of the manubrium",
+     "kind": "region",
+     "on": "manubrium",
+     "page": 120,
+     "words": "Its anterior surface, convex from side to side, concave from above downward, is smooth"
+    },
+    {
+     "name": "posterior surface of the manubrium",
+     "kind": "region",
+     "on": "manubrium",
+     "page": 120,
+     "words": "Its posterior surface, concave and smooth, affords attachment on either side to the Sternohyoideus and Sternothyreoideus."
+    },
+    {
+     "name": "ridges limiting the attachments of the muscles",
+     "kind": "curve",
+     "on": "anterior surface of the manubrium",
+     "page": 120,
+     "words": "Sometimes the ridges limiting the attachments of these muscles are very distinct."
+    },
+    {
+     "name": "superior border of the manubrium",
+     "kind": "curve",
+     "on": "manubrium",
+     "page": 120,
+     "words": "The superior border is the thickest and presents at its center the jugular or presternal notch"
+    },
+    {
+     "name": "jugular notch",
+     "kind": "ring",
+     "on": "superior border of the manubrium",
+     "page": 120,
+     "words": "presents at its center the jugular or presternal notch; on either side of the notch is an oval articular surface"
+    },
+    {
+     "name": "articular surface for the clavicle",
+     "kind": "region",
+     "on": "superior border of the manubrium",
+     "page": 120,
+     "words": "oval articular surface, directed upward, backward, and lateralward, for articulation with the sternal end of the clavicle."
+    },
+    {
+     "name": "inferior border of the manubrium",
+     "kind": "curve",
+     "on": "manubrium",
+     "page": 120,
+     "words": "The inferior border, oval and rough, is covered in a fresh state with a thin layer of cartilage, for articulation with the body."
+    },
+    {
+     "name": "lateral borders of the manubrium",
+     "kind": "curve",
+     "on": "manubrium",
+     "page": 120,
+     "words": "The lateral borders are each marked above by a depression for the first costal cartilage"
+    },
+    {
+     "name": "depression for the first costal cartilage",
+     "kind": "region",
+     "on": "lateral border of the manubrium",
+     "page": 120,
+     "words": "each marked above by a depression for the first costal cartilage, and below by a small facet"
+    },
+    {
+     "name": "demi-facet for the second costal cartilage",
+     "kind": "region",
+     "on": "lateral border of the manubrium",
+     "page": 120,
+     "words": "below by a small facet, which, with a similar facet on the upper angle of the body, forms a notch for the reception"
+    },
+    {
+     "name": "curved edge between the depression for the first costal cartilage and the demi-facet for the second",
+     "kind": "curve",
+     "on": "lateral border of the manubrium",
+     "page": 120,
+     "words": "is a narrow, curved edge, which slopes from above downward and medialward."
+    },
+    {
+     "name": "anterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 120,
+     "words": "Its anterior surface is nearly flat, directed upward and forward, and marked by three transverse ridges"
+    },
+    {
+     "name": "transverse ridges (anterior)",
+     "kind": "curve",
+     "on": "anterior surface of the body",
+     "page": 120,
+     "words": "marked by three transverse ridges which cross the bone opposite the third,"
+    },
+    {
+     "name": "sternal foramen",
+     "kind": "ring",
+     "on": "body",
+     "page": 121,
+     "words": "At the junction of the third and fourth pieces of the body is occasionally seen an orifice, the sternal foramen"
+    },
+    {
+     "name": "posterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 121,
+     "words": "The posterior surface, slightly concave, is also marked by three transverse lines, less distinct, however, than those in front"
+    },
+    {
+     "name": "transverse lines (posterior)",
+     "kind": "curve",
+     "on": "posterior surface of the body",
+     "page": 121,
+     "words": "also marked by three transverse lines, less distinct, however, than those in front"
+    },
+    {
+     "name": "superior border of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 121,
+     "words": "The superior border is oval and articulates with the manubrium, the junction of the two forming the sternal angle"
+    },
+    {
+     "name": "sternal angle",
+     "kind": "point",
+     "on": "junction of manubrium and body",
+     "page": 121,
+     "words": "the junction of the two forming the sternal angle (angulus Ludovici",
+     "latin": "angulus Ludovici"
+    },
+    {
+     "name": "inferior border of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 121,
+     "words": "The inferior border is narrow, and articulates with the xiphoid process."
+    },
+    {
+     "name": "lateral borders of the body",
+     "kind": "curve",
+     "on": "body",
+     "page": 121,
+     "words": "Each lateral border (Fig. 117), at its superior angle, has a small facet"
+    },
+    {
+     "name": "facet for the second costal cartilage (body)",
+     "kind": "region",
+     "on": "lateral border of the body",
+     "page": 121,
+     "words": "has a small facet, which with a similar facet on the manubrium, forms a cavity for the cartilage of the second rib"
+    },
+    {
+     "name": "angular depressions for the third, fourth, fifth and sixth costal cartilages",
+     "kind": "region",
+     "on": "lateral border of the body",
+     "page": 121,
+     "words": "below this are four angular depressions which receive the cartilages of the third, fourth, fifth, and sixth ribs"
+    },
+    {
+     "name": "facet for the seventh costal cartilage (body)",
+     "kind": "region",
+     "on": "lateral border of the body",
+     "page": 121,
+     "words": "while the inferior angle has a small facet, which, with a corresponding one on the xiphoid process, forms a notch for the cartilage"
+    },
+    {
+     "name": "interarticular intervals",
+     "kind": "curve",
+     "on": "lateral border of the body",
+     "page": 121,
+     "words": "These articular depressions are separated by a series of curved interarticular intervals, which diminish in length from above downward"
+    },
+    {
+     "name": "anterior surface of the xiphoid process",
+     "kind": "region",
+     "on": "xiphoid process",
+     "page": 121,
+     "words": "Its anterior surface affords attachment on either side to the anterior costoxiphoid ligament and a small part of the Rectus abdominis"
+    },
+    {
+     "name": "posterior surface of the xiphoid process",
+     "kind": "region",
+     "on": "xiphoid process",
+     "page": 121,
+     "words": "its posterior surface, to the posterior costoxiphoid ligament and to some of the fibers of the diaphragm and Transversus thoracis"
+    },
+    {
+     "name": "lateral borders of the xiphoid process",
+     "kind": "curve",
+     "on": "xiphoid process",
+     "page": 121,
+     "words": "its lateral borders, to the aponeuroses of the abdominal muscles."
+    },
+    {
+     "name": "facet on the superior angle of the xiphoid process for the seventh costal cartilage",
+     "kind": "region",
+     "on": "xiphoid process",
+     "page": 121,
+     "words": "on the front of each superior angle presents a facet for part of the cartilage of the seventh rib"
+    },
+    {
+     "name": "pointed extremity of the xiphoid process",
+     "kind": "point",
+     "on": "xiphoid process",
+     "page": 121,
+     "words": "below, by its pointed extremity, it gives attachment to the linea alba."
+    },
+    {
+     "name": "episternal centers",
+     "kind": "point",
+     "on": "sternum (near the jugular notch)",
+     "page": 121,
+     "words": "two small episternal centers, which make their appearance one on either side of the jugular notch"
+    },
+    {
+     "name": "sternal fissure",
+     "latin": "fissura sterni",
+     "kind": "region",
+     "on": "body of the sternum",
+     "page": 123,
+     "words": "the vertical fissure which occasionally intersects this part of the bone constituting the malformation known as fissura sterni"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "clavicle",
+     "page": 119,
+     "words": "Its upper end supports the clavicles, and its margins articulate with the cartilages of the first seven pairs of ribs."
+    },
+    {
+     "with": "costal_cartilages (upper seven pairs only)",
+     "page": 123,
+     "words": "The sternum articulates on either side with the clavicle and upper seven costal cartilages."
+    },
+    {
+     "with": "sternum (body)",
+     "page": 120,
+     "words": "The inferior border, oval and rough, is covered in a fresh state with a thin layer of cartilage, for articulation with the body."
+    },
+    {
+     "with": "sternum (xiphoid process)",
+     "page": 121,
+     "words": "The inferior border is narrow, and articulates with the xiphoid process."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Pectoralis major",
+     "where": "anterior surface of the manubrium (sternal origin)",
+     "page": 120
+    },
+    {
+     "what": "Sternocleidomastoideus",
+     "where": "anterior surface of the manubrium (sternal origin)",
+     "page": 120
+    },
+    {
+     "what": "Sternohyoideus",
+     "where": "posterior surface of the manubrium",
+     "page": 120
+    },
+    {
+     "what": "Sternothyreoideus",
+     "where": "posterior surface of the manubrium",
+     "page": 120
+    },
+    {
+     "what": "Pectoralis major",
+     "where": "anterior surface of the body (sternal origin)",
+     "page": 121
+    },
+    {
+     "what": "Transversus thoracis",
+     "where": "posterior surface of the body, lower part",
+     "page": 121
+    },
+    {
+     "what": "anterior costoxiphoid ligament",
+     "where": "anterior surface of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "Rectus abdominis",
+     "where": "anterior surface of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "posterior costoxiphoid ligament",
+     "where": "posterior surface of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "diaphragm",
+     "where": "posterior surface of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "Transversus thoracis",
+     "where": "posterior surface of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "aponeuroses of the abdominal muscles",
+     "where": "lateral borders of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "linea alba",
+     "where": "pointed extremity of the xiphoid process",
+     "page": 121
+    },
+    {
+     "what": "Subclavius",
+     "where": "(figure label) anterior surface, costal cartilage of the first rib",
+     "page": 119
+    },
+    {
+     "what": "Sternocleidomastoideus",
+     "where": "(figure label) anterior surface",
+     "page": 119
+    }
+   ],
+   "measures": [
+    {
+     "what": "average length in the adult",
+     "value": "about 17 cm., rather greater in the male than in the female",
+     "page": 120,
+     "words": "Its average length in the adult is about 17 cm., and is rather greater in the male than in the female."
+    },
+    {
+     "what": "inclination",
+     "value": "oblique from above, downward and forward",
+     "page": 119,
+     "words": "In its natural position the inclination of the bone is oblique from above, downward and forward."
+    },
+    {
+     "what": "curvature",
+     "value": "slightly convex in front and concave behind",
+     "page": 119,
+     "words": "It is slightly convex in front and concave"
+    },
+    {
+     "what": "outline",
+     "value": "broad above, narrowed where the manubrium joins the body, widening a little below the middle of the body, then narrowing to the lower extremity",
+     "page": 120,
+     "words": "broad above, becoming narrowed at the point where the manubrium joins the body, after which it again widens a little"
+    },
+    {
+     "what": "body compared with manubrium",
+     "value": "considerably longer, narrower and thinner; greatest breadth close to the lower end",
+     "page": 120,
+     "words": "The body, considerably longer, narrower, and thinner than the manubrium, attains its greatest breadth close to the lower end."
+    },
+    {
+     "what": "xiphoid process",
+     "value": "the smallest of the three pieces, thin and elongated",
+     "page": 121,
+     "words": "The xiphoid process is the smallest of the three pieces: it is thin and elongated"
+    },
+    {
+     "what": "transverse ridges absent",
+     "value": "in 26.7 per cent. of 521 specimens (Paterson)",
+     "page": 121,
+     "words": "examined 521 specimens, points out that these ridges are altogether absent in 26.7 per cent."
+    },
+    {
+     "what": "manubrium shape (quadrangular, broad and thick above, narrow below)",
+     "value": "somewhat quadrangular; broad and thick above, narrow below at its junction with the body",
+     "page": 120,
+     "words": "The manubrium is of a somewhat quadrangular form, broad and thick above, narrow below at its junction with the body."
+    },
+    {
+     "what": "sternum variation of xiphoid form (broad, pointed, bifid, perforated, curved, deflected)",
+     "value": "varies much in form: broad and thin, pointed, bifid, perforated, curved, or deflected to one side",
+     "page": 121,
+     "words": "The xiphoid process varies much in form; it may be broad and thin, pointed, bifid, perforated, curved, or deflected considerably"
+    },
+    {
+     "what": "Paterson percentages of transverse ridge opposite 3rd, 4th, 5th costal attachment",
+     "value": "39 per cent opposite the fourth; 4 per cent only opposite the fifth",
+     "page": 121,
+     "words": "in 39 per cent, opposite the fourth; and in 4 per cent, only, opposite the fifth."
+    },
+    {
+     "what": "cartilage of the second rib received in notch formed by facets of manubrium and body; interarticular intervals diminish in length from above downward",
+     "value": "intervals diminish in length from above downward",
+     "page": 121,
+     "words": "These articular depressions are separated by a series of curved interarticular intervals, which diminish in length from above downward"
+    },
+    {
+     "what": "ossification centers of the sternum (six: one manubrium, four body, one xiphoid process) and their timing",
+     "value": "six centers: manubrium 1, body 4, xiphoid process 1",
+     "page": 121,
+     "words": "ossified from six centers: one for the manubrium, four for the body, and one for the xiphoid process"
+    },
+    {
+     "what": "timing of appearance of the sternal centers (6th/7th fetal month, 1st year, xiphoid 5th to 18th year)",
+     "value": "manubrium and first body piece 6th fetal month; second and third body pieces 7th month; fourth piece 1st year after birth; xiphoid 5th to 18th year",
+     "page": 121,
+     "words": "in the manubrium and first piece of the body, during the sixth month ; in the second and third pieces of the body, during the seventh"
+    },
+    {
+     "what": "union of the sternal centers (begins at puberty, from below upward, all united by 25; xiphoid joins body before 30 or after 40; manubrium-body bony union in old age)",
+     "value": "body pieces united by 25; xiphoid joins body before 30, more often after 40",
+     "page": 123,
+     "words": "of the various centers of the body begins about puberty, and proceeds from below upward (Fig. 119) ; by the age of twenty-five"
+    },
+    {
+     "what": "variation in center number (first piece two, three or six; second one; third to fifth two lateral) explaining the sternal foramen",
+     "value": "third to fifth pieces often from two lateral centers",
+     "page": 123,
+     "words": "the third, fourth, and fifth pieces are often formed from two centers placed laterally, the irregular union of which explains the rare"
+    },
+    {
+     "what": "structure: cancellous tissue, compact layer thickest in the manubrium",
+     "value": "highly vascular cancellous tissue with thin compact layer",
+     "page": 121,
+     "words": "The sternum is composed of highly vascular cancellous tissue, covered by a thin layer of compact bone which is thickest in the manubrium"
+    },
+    {
+     "what": "origin: two cartilaginous bars joined to cartilages of the upper nine ribs",
+     "value": "two bars, one each side of the median plane",
+     "page": 121,
+     "words": "originally consists of two cartilaginous bars, situated one on either side of the median plane and connected with the cartilages of the upper"
+    },
+    {
+     "what": "Paterson: transverse ridges opposite the third, fourth and fifth costal attachments",
+     "value": "9 per cent opposite the third (scan reads 09); 39 per cent opposite the fourth; 4 per cent only opposite the fifth",
+     "page": 121,
+     "words": "in 09 per cent, a ridge exists opposite the third co.-itiil attachment"
+    },
+    {
+     "what": "fourth body center count (Paterson, 141 sterna)",
+     "value": "present in 38 of 141 sterna, 26.9 per cent",
+     "page": 121,
+     "words": "found the fourth or lowest center for the body present only in thirty-eight cases"
+    },
+    {
+     "what": "first piece center count",
+     "value": "may have two, three or even six centers; second piece seldom more than one",
+     "page": 121,
+     "words": "Thus, the first piece may have two, three, or even six centers."
+    },
+    {
+     "what": "xiphoid process union in old age",
+     "value": "sometimes remains ununited in old age",
+     "page": 123,
+     "words": "on the other hand, it sometimes remains ununited in old age"
+    }
+   ],
+   "sex": [
+    {
+     "what": "length of the sternum greater in the male",
+     "page": 120,
+     "words": "Its average length in the adult is about 17 cm., and is rather greater in the male than in the female."
+    }
+   ]
+  },
+  {
+   "id": "rib_common",
+   "applies_to": [
+    "rib1",
+    "rib2",
+    "rib3",
+    "rib4",
+    "rib5",
+    "rib6",
+    "rib7",
+    "rib8",
+    "rib9",
+    "rib10",
+    "rib11",
+    "rib12"
+   ],
+   "gray_name": "The Ribs (Costae): common characteristics",
+   "pages": [
+    123,
+    127
+   ],
+   "figures": [
+    {
+     "fig": 122,
+     "page": 124,
+     "caption": "A central rib of the left side. Inferior aspect.",
+     "view": "inferior",
+     "shows": []
+    },
+    {
+     "fig": 123,
+     "page": 125,
+     "caption": "A central rib of the left side, viewed from behind.",
+     "view": "posterior",
+     "shows": []
+    },
+    {
+     "fig": 115,
+     "page": 119,
+     "caption": "Anterior surface of sternum and costal cartilages.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "ribs",
+     "kind": "region",
+     "on": "thoracic skeleton",
+     "page": 123,
+     "words": "The ribs are elastic arches of bone, which form a large part of the thoracic skeleton.",
+     "latin": "costae"
+    },
+    {
+     "name": "true or vertebro-sternal ribs",
+     "kind": "region",
+     "on": "ribs",
+     "page": 123,
+     "words": "they are called true or vertebro-sternal ribs."
+    },
+    {
+     "name": "false ribs",
+     "kind": "region",
+     "on": "ribs",
+     "page": 123,
+     "words": "The remaining five are false ribs; of these, the first three have their cartilages attached to the cartilage of the rib above (vertebro-chondral)"
+    },
+    {
+     "name": "floating or vertebral ribs",
+     "kind": "region",
+     "on": "false ribs",
+     "page": 123,
+     "words": "the last two are free at their anterior extremities and are termed floating or vertebral ribs."
+    },
+    {
+     "name": "intercostal spaces",
+     "kind": "region",
+     "on": "between the ribs",
+     "page": 123,
+     "words": "spaces called intercostal spaces are left between them."
+    },
+    {
+     "name": "posterior or vertebral extremity",
+     "kind": "region",
+     "on": "rib",
+     "page": 123,
+     "words": "Each rib has two extremities, a posterior or vertebral, and an anterior or sternal, and an intervening portion"
+    },
+    {
+     "name": "anterior or sternal extremity",
+     "kind": "region",
+     "on": "rib",
+     "page": 123,
+     "words": "Each rib has two extremities, a posterior or vertebral, and an anterior or sternal, and an intervening portion"
+    },
+    {
+     "name": "body or shaft",
+     "kind": "region",
+     "on": "rib",
+     "page": 123,
+     "words": "and an intervening portion — the body or shaft."
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "posterior extremity",
+     "page": 123,
+     "words": "presents for examination a head, neck, and tubercle."
+    },
+    {
+     "name": "articular surface of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 123,
+     "words": "The head is marked by a kidney-shaped articular surface, divided by a horizontal crest into two facets"
+    },
+    {
+     "name": "crest of the head (interarticular crest)",
+     "kind": "curve",
+     "on": "head",
+     "page": 123,
+     "words": "divided by a horizontal crest into two facets for articulation with the depression formed on the bodies of two adjacent thoracic vertebrae"
+    },
+    {
+     "name": "upper and lower facets of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 123,
+     "words": "the upper facet is the smaller; to the crest is attached the interarticular ligament."
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "posterior extremity",
+     "page": 123,
+     "words": "The neck is the flattened portion which extends lateralward from the head"
+    },
+    {
+     "name": "anterior surface of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 123,
+     "words": "Its anterior surface is flat and smooth, its posterior rough for the attachment of the ligament of the neck"
+    },
+    {
+     "name": "posterior surface of the neck",
+     "kind": "region",
+     "on": "neck",
+     "page": 123,
+     "words": "its posterior rough for the attachment of the ligament of the neck, and perforated by numerous foramina."
+    },
+    {
+     "name": "superior border of the neck",
+     "kind": "curve",
+     "on": "neck",
+     "page": 123,
+     "words": "Of its two borders the superior presents a rough crest (crista colli costae) for the attachment of the anterior costotransverse ligament"
+    },
+    {
+     "name": "crest of the neck",
+     "kind": "curve",
+     "on": "superior border of the neck",
+     "page": 123,
+     "words": "the superior presents a rough crest (crista colli costae) for the attachment of the anterior costotransverse ligament",
+     "latin": "crista colli costae"
+    },
+    {
+     "name": "inferior border of the neck",
+     "kind": "curve",
+     "on": "neck",
+     "page": 123,
+     "words": "its inferior border is rounded. On the posterior surface"
+    },
+    {
+     "name": "tubercle",
+     "kind": "point",
+     "on": "junction of neck and body",
+     "page": 123,
+     "words": "On the posterior surface at the junction of the neck and body, and nearer the lower than the upper border, is an eminence"
+    },
+    {
+     "name": "articular portion of the tubercle",
+     "kind": "region",
+     "on": "tubercle",
+     "page": 124,
+     "words": "The articular portion, the lower and more medial of the two, presents a small, oval surface for articulation"
+    },
+    {
+     "name": "non-articular portion of the tubercle",
+     "kind": "region",
+     "on": "tubercle",
+     "page": 124,
+     "words": "The non-articular portion is a rough elevation, and affords attachment to the ligament of the tubercle."
+    },
+    {
+     "name": "body or shaft (description)",
+     "kind": "region",
+     "on": "rib",
+     "page": 124,
+     "words": "The body or shaft is thin and flat, with two surfaces, an external and an internal; and two borders, a superior and an inferior."
+    },
+    {
+     "name": "external surface",
+     "kind": "region",
+     "on": "body",
+     "page": 124,
+     "words": "The external surface is convex, smooth, and marked, a little in front of the tubercle, by a prominent line"
+    },
+    {
+     "name": "angle",
+     "kind": "point",
+     "on": "external surface",
+     "page": 124,
+     "words": "directed downward and lateralward; this gives attachment to a tendon of the Iliocostalis, and is called the angle."
+    },
+    {
+     "name": "portion between the angle and the tubercle",
+     "kind": "region",
+     "on": "external surface",
+     "page": 124,
+     "words": "The portion between the angle and the tubercle is rounded, rough, and irregular"
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 124,
+     "words": "The internal surface is concave, smooth, directed a little upward behind the angle, a little downward in front of it"
+    },
+    {
+     "name": "ridge of the internal surface",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 124,
+     "words": "and is marked by a ridge which commences at the lower extremity of the head"
+    },
+    {
+     "name": "costal groove",
+     "kind": "curve",
+     "on": "internal surface and inferior border",
+     "page": 124,
+     "words": "is a groove, the costal groove, for the intercostal vessels and nerve."
+    },
+    {
+     "name": "superior edge of the groove",
+     "kind": "curve",
+     "on": "costal groove",
+     "page": 125,
+     "words": "The superior edge of the groove is rounded and serves for the attachment of an Intercostalis internus"
+    },
+    {
+     "name": "inferior edge of the groove",
+     "kind": "curve",
+     "on": "costal groove",
+     "page": 125,
+     "words": "the inferior edge corresponds to the lower margin of the rib, and gives attachment to an Intercostalis externus."
+    },
+    {
+     "name": "nutrient foramina",
+     "kind": "ring",
+     "on": "costal groove",
+     "page": 125,
+     "words": "Within the groove are seen the orifices of numerous small foramina for nutrient vessels which traverse the shaft obliquely"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 125,
+     "words": "The superior border, thick and rounded, is marked by an external and an internal lip"
+    },
+    {
+     "name": "external and internal lips of the superior border",
+     "kind": "curve",
+     "on": "superior border",
+     "page": 125,
+     "words": "is marked by an external and an internal lip, more distinct behind than in front"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "body",
+     "page": 125,
+     "words": "The inferior border is thin, and has attached to it an Intercostalis externus."
+    },
+    {
+     "name": "concave depression of the anterior extremity",
+     "kind": "region",
+     "on": "anterior extremity",
+     "page": 125,
+     "words": "The anterior or sternal extremity is flattened, and presents a porous, oval, concave depression, into which the costal cartilage is received."
+    },
+    {
+     "name": "foramina on the posterior surface of the neck",
+     "kind": "ring",
+     "on": "posterior surface of the neck",
+     "page": 123,
+     "words": "its posterior rough for the attachment of the ligament of the neck, and perforated by numerous foramina."
+    },
+    {
+     "name": "vertebro-chondral ribs (first three false ribs, cartilages attached to the cartilage above)",
+     "kind": "region",
+     "on": "false ribs",
+     "page": 123,
+     "words": "of these, the first three have their cartilages attached to the cartilage of the rib above (vertebro-chondral)"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "thoracic vertebrae (bodies of two adjacent)",
+     "page": 123,
+     "words": "two facets for articulation with the depression formed on the bodies of two adjacent thoracic vertebrae"
+    },
+    {
+     "with": "thoracic vertebra (transverse process)",
+     "page": 124,
+     "words": "articulation with the end of the transverse process of the lower of the two vertebrae to which the head is connected."
+    },
+    {
+     "with": "costal_cartilages",
+     "page": 125,
+     "words": "presents a porous, oval, concave depression, into which the costal cartilage is received."
+    },
+    {
+     "with": "sternum",
+     "page": 123,
+     "words": "in front, through the intervention of the costal cartilages, with the sternum (Fig. 115)"
+    }
+   ],
+   "attachments": [
+    {
+     "what": "interarticular ligament",
+     "where": "crest of the head",
+     "page": 123
+    },
+    {
+     "what": "ligament of the neck",
+     "where": "posterior surface of the neck",
+     "page": 123
+    },
+    {
+     "what": "anterior costotransverse ligament",
+     "where": "crest of the neck",
+     "page": 123
+    },
+    {
+     "what": "ligament of the tubercle",
+     "where": "non-articular portion of the tubercle",
+     "page": 124
+    },
+    {
+     "what": "Iliocostalis",
+     "where": "angle",
+     "page": 124
+    },
+    {
+     "what": "Longissimus dorsi",
+     "where": "portion between the angle and the tubercle",
+     "page": 124
+    },
+    {
+     "what": "Intercostalis internus",
+     "where": "superior edge of the costal groove",
+     "page": 125
+    },
+    {
+     "what": "Intercostalis externus",
+     "where": "inferior edge of the costal groove",
+     "page": 125
+    },
+    {
+     "what": "Intercostales externus and internus",
+     "where": "external and internal lips of the superior border",
+     "page": 125
+    },
+    {
+     "what": "Intercostalis externus",
+     "where": "inferior border",
+     "page": 125
+    }
+   ],
+   "measures": [
+    {
+     "what": "number of ribs",
+     "value": "twelve on either side",
+     "page": 123,
+     "words": "They are twelve in number on either side"
+    },
+    {
+     "what": "true ribs",
+     "value": "first seven",
+     "page": 123,
+     "words": "The first seven are connected behind with the vertebral column"
+    },
+    {
+     "what": "obliquity",
+     "value": "upper ribs less oblique; maximum at the ninth rib, decreasing to the twelfth",
+     "page": 123,
+     "words": "the obliquity reaches its maximum at the ninth rib, and gradually decreases from that rib to the twelfth."
+    },
+    {
+     "what": "length",
+     "value": "increases from the first to the seventh, then diminishes to the twelfth",
+     "page": 123,
+     "words": "The ribs increase in length from the first to the seventh, below which they diminish to the twelfth."
+    },
+    {
+     "what": "breadth",
+     "value": "decreases from above downward; in the upper ten greatest at the sternal extremity",
+     "page": 123,
+     "words": "In breadth they decrease from above downward; in the upper ten the greatest breadth is at the sternal extremity."
+    },
+    {
+     "what": "intercostal space breadth",
+     "value": "greater in front than behind, and between the upper than the lower ribs",
+     "page": 123,
+     "words": "the breadth is greater in front than behind, and between the upper than the lower ribs."
+    },
+    {
+     "what": "length of the neck",
+     "value": "about 2.5 cm.",
+     "page": 123,
+     "words": "it is about 2.5 cm. long, and is placed in front of the transverse process of the lower of the two vertebrae"
+    },
+    {
+     "what": "tubercle prominence",
+     "value": "much more prominent in the upper than in the lower ribs",
+     "page": 124,
+     "words": "tubercle is much more prominent in the upper than in the lower ribs."
+    },
+    {
+     "what": "distance between angle and tubercle",
+     "value": "progressively greater from the second to the tenth ribs",
+     "page": 124,
+     "words": "The distance between the angle and the tubercle is progressively greater from the second to the tenth ribs."
+    },
+    {
+     "what": "variation of rib number (cervical or lumbar rib, or eleven)",
+     "value": "remaining five are false ribs; number may be increased by a cervical or lumbar rib, or diminished to eleven",
+     "page": 123,
+     "words": "may be increased by the development of a cervical or lumbar rib, or may be diminished to eleven."
+    },
+    {
+     "what": "bending and twisting of the body at the angle (a central rib; not true of the second rib)",
+     "value": "bent in two directions, twisted on its long axis; the second rib is not twisted (p.126)",
+     "page": 124,
+     "words": "At this point the rib is bent in two directions, and at the same time twisted on its long axis."
+    },
+    {
+     "what": "direction of the external and internal surfaces behind and in front of the angle",
+     "value": "external surface behind the angle looks downward, in front slightly upward",
+     "page": 124,
+     "words": "the external surface, behind the angle, looks downward, and in front of the angle, slightly upward."
+    },
+    {
+     "what": "ridge of internal surface lost at junction of anterior and middle thirds; costal groove deepest and broadest just in front of the angle",
+     "value": "groove deepest and broadest just in front of the angle, on the internal surface",
+     "page": 125,
+     "words": "just in front of the angle, where it is deepest and broadest, it is on the internal surface."
+    },
+    {
+     "what": "sometimes the eighth rib cartilage articulates with the sternum (more often on the right)",
+     "value": "more frequent on the right than on the left",
+     "page": 123,
+     "words": "Sometimes the eighth rib cartilage articulates with the sternum; this condition occurs more frequently on the right than on the left side."
+    },
+    {
+     "what": "exceptions to the common characters",
+     "value": "eleventh and twelfth have no necks or tubercles; the first has no angle; the twelfth has no angle (pages 125-127)",
+     "page": 127,
+     "words": "have 710 necks or tubercles, and are pointed at their anterior ends."
+    },
+    {
+     "what": "rib structure: cancellous tissue in a thin compact layer",
+     "value": "highly vascular cancellous tissue in thin compact bone",
+     "page": 127,
+     "words": "The ribs consist of highly vascular cancellous tissue, enclosed in a thin layer of compact bone."
+    },
+    {
+     "what": "rib ossification: four centers (body, head, articular and non-articular tubercle); eleventh and twelfth have two; begins near the angle at end of second month; epiphyses appear 16th-20th year, unite about 25th",
+     "value": "four centers per rib; epiphyses 16th-20th year, united about 25th",
+     "page": 127,
+     "words": "Each rib, with the exception of the last two, is ossified from four centers; a primary center for the body, and three epiphysial centers"
+    },
+    {
+     "what": "length of each intercostal space",
+     "value": "corresponds to that of the adjacent ribs and their cartilages",
+     "page": 123,
+     "words": "The length of each space corresponds to that of the adjacent ribs and their cartilages"
+    },
+    {
+     "what": "free anterior ends of the last two ribs",
+     "value": "free at their anterior extremities; termed floating or vertebral ribs",
+     "page": 123,
+     "words": "the last two are free at their anterior extremities and are termed floating or vertebral ribs"
+    },
+    {
+     "what": "size of the upper facet of the rib head",
+     "value": "upper facet smaller than the lower",
+     "page": 123,
+     "words": "two facets for articulation with the depression formed on the bodies of two adjacent thoracic vertebrae; the upper facet is the smaller"
+    }
+   ],
+   "sex": [],
+   "figure_note": "Figs. 122 and 123 are captioned 'A central rib of the left side'; shows is empty because they illustrate one central rib, not a named peculiar rib (the first, second, tenth, eleventh and twelfth are on pages 125-127)."
+  },
+  {
+   "id": "rib1",
+   "gray_name": "First Rib",
+   "pages": [
+    125,
+    126
+   ],
+   "figures": [
+    {
+     "fig": 124,
+     "page": 126,
+     "caption": "Peculiar ribs.",
+     "view": "other",
+     "shows": [
+      "rib1"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "first rib",
+     "kind": "region",
+     "on": "ribs",
+     "page": 125,
+     "words": "The first rib (Fig. 124) is the most curved and usually the shortest of all the ribs"
+    },
+    {
+     "name": "head",
+     "kind": "region",
+     "on": "first rib",
+     "page": 125,
+     "words": "The head is small, rounded, and possesses only a single articular facet"
+    },
+    {
+     "name": "single articular facet of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 125,
+     "words": "possesses only a single articular facet, for articulation with the body of the first thoracic vertebra."
+    },
+    {
+     "name": "neck",
+     "kind": "region",
+     "on": "first rib",
+     "page": 125,
+     "words": "The neck is narrow and rounded."
+    },
+    {
+     "name": "tubercle",
+     "kind": "point",
+     "on": "first rib",
+     "page": 125,
+     "words": "The tubercle, thick and prominent, is placed on the outer border."
+    },
+    {
+     "name": "upper surface",
+     "kind": "region",
+     "on": "body",
+     "page": 125,
+     "words": "The upper surface of the body is marked by two shallow grooves"
+    },
+    {
+     "name": "grooves of the upper surface",
+     "kind": "curve",
+     "on": "upper surface",
+     "page": 125,
+     "words": "marked by two shallow grooves, separated from each other by a slight ridge prolonged internally into a tubercle"
+    },
+    {
+     "name": "scalene tubercle",
+     "kind": "point",
+     "on": "inner border",
+     "page": 125,
+     "words": "a slight ridge prolonged internally into a tubercle, the scalene tubercle, for the attachment of the Scalenus anterior"
+    },
+    {
+     "name": "groove for the subclavian vein (anterior)",
+     "kind": "curve",
+     "on": "upper surface",
+     "page": 125,
+     "words": "the anterior groove transmits the subclavian vein"
+    },
+    {
+     "name": "groove for the subclavian artery (posterior)",
+     "kind": "curve",
+     "on": "upper surface",
+     "page": 125,
+     "words": "the posterior the subclavian artery and the lowest trunk of the brachial plexus."
+    },
+    {
+     "name": "rough area for the Scalenus medius",
+     "kind": "region",
+     "on": "upper surface",
+     "page": 125,
+     "words": "Behind the posterior groove is a rough area for the attachment of the Scalenus medius."
+    },
+    {
+     "name": "under surface",
+     "kind": "region",
+     "on": "body",
+     "page": 125,
+     "words": "The under surface is smooth, and destitute of a costal groove."
+    },
+    {
+     "name": "outer border",
+     "kind": "curve",
+     "on": "body",
+     "page": 125,
+     "words": "The outer border is convex, thick, and rounded"
+    },
+    {
+     "name": "inner border",
+     "kind": "curve",
+     "on": "body",
+     "page": 125,
+     "words": "the inner border is concave, thin, and sharp"
+    },
+    {
+     "name": "anterior extremity",
+     "kind": "region",
+     "on": "first rib",
+     "page": 125,
+     "words": "The anterior extremity is larger and thicker than that of any of the other ribs."
+    },
+    {
+     "name": "lowest trunk of the brachial plexus (carried by the posterior groove)",
+     "kind": "region",
+     "on": "groove for the subclavian artery (posterior)",
+     "page": 125,
+     "words": "the posterior the subclavian artery and the lowest trunk of the brachial plexus."
+    },
+    {
+     "name": "slight ridge separating the two grooves of the upper surface",
+     "kind": "curve",
+     "on": "upper surface of the body",
+     "page": 125,
+     "words": "two shallow grooves, separated from each other by a slight ridge prolonged internally into a tubercle, the scalene tubercle"
+    }
+   ],
+   "articulations": [
+    {
+     "with": "thoracic vertebra 1",
+     "page": 125,
+     "words": "possesses only a single articular facet, for articulation with the body of the first thoracic vertebra."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "Scalenus anterior",
+     "where": "scalene tubercle",
+     "page": 125
+    },
+    {
+     "what": "Scalenus medius",
+     "where": "rough area behind the posterior groove",
+     "page": 125
+    },
+    {
+     "what": "Serratus anterior",
+     "where": "outer border, first digitation, posterior part",
+     "page": 125
+    }
+   ],
+   "measures": [
+    {
+     "what": "curvature and length",
+     "value": "the most curved and usually the shortest of all the ribs",
+     "page": 125,
+     "words": "is the most curved and usually the shortest of all the ribs; it is broad and flat"
+    },
+    {
+     "what": "angle",
+     "value": "none; slight bend at the tubercle with the convexity upward",
+     "page": 125,
+     "words": "There is no angle, but at the tubercle the rib is slightly bent, with the convexity upward"
+    },
+    {
+     "what": "first rib broad and flat, surfaces look upward and downward, borders inward and outward",
+     "value": "broad and flat",
+     "page": 125,
+     "words": "it is broad and flat, its surfaces looking upward and downward, and its borders inward and outward."
+    },
+    {
+     "what": "anterior extremity larger and thicker than that of any other rib",
+     "value": "larger and thicker than any other rib",
+     "page": 125,
+     "words": "The anterior extremity is larger and thicker than that of any of the other ribs."
+    },
+    {
+     "what": "head of the first rib directed downward (bend at tubercle)",
+     "value": "slightly bent at the tubercle, convexity upward; no angle",
+     "page": 125,
+     "words": "slightly bent, with the convexity upward, so that the head of the bone is directed downward."
+    },
+    {
+     "what": "under surface smooth and without a costal groove",
+     "value": "smooth, no costal groove",
+     "page": 125,
+     "words": "The imder surface is smooth, and destitute of a costal groove."
+    },
+    {
+     "what": "head small and rounded; neck narrow and rounded",
+     "value": "head small, rounded, single facet; neck narrow, rounded",
+     "page": 125,
+     "words": "The head is small, rounded, and possesses only a single articular facet, for articulation with the body of the first thoracic vertebra."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "rib2",
+   "gray_name": "Second Rib",
+   "pages": [
+    125,
+    126
+   ],
+   "figures": [
+    {
+     "fig": 125,
+     "page": 126,
+     "caption": "Peculiar ribs.",
+     "view": "other",
+     "shows": [
+      "rib2"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "second rib",
+     "kind": "region",
+     "on": "ribs",
+     "page": 125,
+     "words": "The second rib (Fig. 125) is much longer than the first, but has a very similar curvature."
+    },
+    {
+     "name": "non-articular portion of the tubercle",
+     "kind": "region",
+     "on": "tubercle",
+     "page": 125,
+     "words": "The non-articular portion of the tubercle is occasionally"
+    },
+    {
+     "name": "angle",
+     "kind": "point",
+     "on": "second rib",
+     "page": 126,
+     "words": "The angle is slight, and situated close to the tubercle."
+    },
+    {
+     "name": "bend with convexity upward",
+     "kind": "curve",
+     "on": "body",
+     "page": 126,
+     "words": "but there is a bend, with its convexity upward, similar to, though smaller than that found in the first rib."
+    },
+    {
+     "name": "external surface",
+     "kind": "region",
+     "on": "body",
+     "page": 126,
+     "words": "Its external surface is convex, and looks upward and a little outward"
+    },
+    {
+     "name": "rough eminence on the external surface",
+     "kind": "point",
+     "on": "external surface",
+     "page": 126,
+     "words": "near the middle of it is a rough eminence for the origin of the lower part of the"
+    },
+    {
+     "name": "internal surface",
+     "kind": "region",
+     "on": "body",
+     "page": 126,
+     "words": "The internal surface, smooth, and concave, is directed downward and a little inward"
+    },
+    {
+     "name": "short costal groove",
+     "kind": "curve",
+     "on": "internal surface",
+     "page": 126,
+     "words": "on its posterior part there is a short costal groove."
+    },
+    {
+     "name": "tubercle",
+     "kind": "point",
+     "on": "second rib",
+     "page": 125,
+     "words": "The non-articular portion of the tubercle is occasionally"
+    }
+   ],
+   "articulations": [],
+   "attachments": [
+    {
+     "what": "Serratus anterior",
+     "where": "rough eminence, lower part of first and whole of second digitation",
+     "page": 126
+    },
+    {
+     "what": "Scalenus posterior",
+     "where": "behind and above the rough eminence",
+     "page": 126
+    }
+   ],
+   "measures": [
+    {
+     "what": "length",
+     "value": "much longer than the first rib",
+     "page": 125,
+     "words": "is much longer than the first, but has a very similar curvature."
+    },
+    {
+     "what": "twist",
+     "value": "body not twisted, both ends touch a plane surface",
+     "page": 126,
+     "words": "The body is not twisted, so that both ends touch any plane surface upon which it may be laid"
+    },
+    {
+     "what": "body not flattened horizontally like the first rib; external surface looks upward and a little outward; internal surface directed downward and a little inward",
+     "value": "external surface convex, upward and a little outward; internal downward and a little inward",
+     "page": 126,
+     "words": "The body is not flattened horizontally like that of the first rib. Its external surface is convex, and looks upward and a little outward"
+    },
+    {
+     "what": "angle slight and close to the tubercle; non-articular portion of tubercle occasionally feebly marked",
+     "value": "angle slight, near the tubercle",
+     "page": 126,
+     "words": "The angle is slight, and situated close to the tubercle."
+    },
+    {
+     "what": "curvature",
+     "value": "very similar to that of the first rib",
+     "page": 125,
+     "words": "The second rib (Fig. 125) is much longer than the first, but has a very similar curvature."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "rib10",
+   "gray_name": "Tenth Rib",
+   "pages": [
+    126,
+    126
+   ],
+   "figures": [
+    {
+     "fig": 126,
+     "page": 126,
+     "caption": "Peculiar ribs.",
+     "view": "other",
+     "shows": [
+      "rib10"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "single articular facet of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 126,
+     "words": "The tenth rib (Fig. 126) has only a single articular facet on its head."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "thoracic vertebra 10",
+     "page": 126,
+     "words": "The tenth rib (Fig. 126) has only a single articular facet on its head."
+    }
+   ],
+   "attachments": [],
+   "measures": [],
+   "sex": []
+  },
+  {
+   "id": "rib11",
+   "gray_name": "Eleventh Rib",
+   "pages": [
+    126,
+    127
+   ],
+   "figures": [
+    {
+     "fig": 127,
+     "page": 126,
+     "caption": "Peculiar ribs.",
+     "view": "other",
+     "shows": [
+      "rib11"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "single articular facet of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size"
+    },
+    {
+     "name": "pointed anterior end",
+     "kind": "point",
+     "on": "eleventh rib",
+     "page": 127,
+     "words": "have no necks or tubercles, and are pointed at their anterior ends."
+    },
+    {
+     "name": "angle",
+     "kind": "point",
+     "on": "eleventh rib",
+     "page": 127,
+     "words": "The eleventh has a slight angle and a shallow costal groove."
+    },
+    {
+     "name": "costal groove",
+     "kind": "curve",
+     "on": "eleventh rib",
+     "page": 127,
+     "words": "The eleventh has a slight angle and a shallow costal groove."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "thoracic vertebra 11",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "neck and tubercle",
+     "value": "wanting",
+     "page": 127,
+     "words": "have no necks or tubercles, and are pointed at their anterior ends."
+    },
+    {
+     "what": "head of eleventh and twelfth ribs rather large",
+     "value": "single articular facet on the head of rather large size",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size; they"
+    },
+    {
+     "what": "eleventh and twelfth ribs ossify from two centers only (tubercle centers wanting)",
+     "value": "two centers",
+     "page": 127,
+     "words": "The eleventh and twelfth ribs have each only two centers, those for the tubercles being wanting."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "rib12",
+   "gray_name": "Twelfth Rib",
+   "pages": [
+    126,
+    127
+   ],
+   "figures": [
+    {
+     "fig": 128,
+     "page": 126,
+     "caption": "Peculiar ribs.",
+     "view": "other",
+     "shows": [
+      "rib12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "single articular facet of the head",
+     "kind": "region",
+     "on": "head",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size"
+    },
+    {
+     "name": "pointed anterior end",
+     "kind": "point",
+     "on": "twelfth rib",
+     "page": 127,
+     "words": "have no necks or tubercles, and are pointed at their anterior ends."
+    },
+    {
+     "name": "head inclined slightly downward",
+     "kind": "region",
+     "on": "twelfth rib",
+     "page": 127,
+     "words": "it is much shorter than the eleventh, and its head is inclined slightly downward."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "thoracic vertebra 12",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size"
+    }
+   ],
+   "attachments": [],
+   "measures": [
+    {
+     "what": "length",
+     "value": "much shorter than the eleventh; sometimes even shorter than the first",
+     "page": 127,
+     "words": "it is much shorter than the eleventh, and its head is inclined slightly downward. Sometimes the twelfth rib is even shorter than the first."
+    },
+    {
+     "what": "angle and costal groove",
+     "value": "neither",
+     "page": 127,
+     "words": "The twelfth has neither; it is much shorter than the eleventh"
+    },
+    {
+     "what": "head of eleventh and twelfth ribs rather large",
+     "value": "single articular facet on the head of rather large size",
+     "page": 126,
+     "words": "have each a single articular facet on the head, which is of rather large size; they"
+    },
+    {
+     "what": "neck and tubercle",
+     "value": "none (no necks or tubercles; pointed at the anterior end)",
+     "page": 127,
+     "words": "necks or tubercles, and are pointed at their anterior ends"
+    },
+    {
+     "what": "ossification centers",
+     "value": "two centers; tubercle centers wanting",
+     "page": 127,
+     "words": "The eleventh and twelfth ribs have each only two centers, those for the tubercles being wanting."
+    }
+   ],
+   "sex": []
+  },
+  {
+   "id": "costal_cartilages",
+   "applies_to": [
+    "rib1",
+    "rib2",
+    "rib3",
+    "rib4",
+    "rib5",
+    "rib6",
+    "rib7",
+    "rib8",
+    "rib9",
+    "rib10",
+    "rib11",
+    "rib12"
+   ],
+   "gray_name": "The Costal Cartilages (Cartilagines Costales)",
+   "pages": [
+    127,
+    127
+   ],
+   "figures": [
+    {
+     "fig": 115,
+     "page": 119,
+     "caption": "Anterior surface of sternum and costal cartilages.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10"
+     ]
+    },
+    {
+     "fig": 112,
+     "page": 116,
+     "caption": "The thorax from in front.",
+     "view": "anterior",
+     "shows": [
+      "sternum",
+      "rib1",
+      "rib2",
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9",
+      "rib10",
+      "rib11",
+      "rib12"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "name": "costal cartilages",
+     "kind": "region",
+     "on": "ribs",
+     "page": 127,
+     "words": "The costal cartilages (Fig. 115) are bars of hyaline cartilage which serve to prolong the ribs forward",
+     "latin": "cartilagines costales"
+    },
+    {
+     "name": "anterior surface",
+     "kind": "region",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "The anterior surface is convex, and looks forward and upward"
+    },
+    {
+     "name": "posterior surface",
+     "kind": "region",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "The posterior surface is concave, and directed backward and downward"
+    },
+    {
+     "name": "superior border",
+     "kind": "curve",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "Of the two borders the superior is concave, the inferior convex"
+    },
+    {
+     "name": "inferior border",
+     "kind": "curve",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "Of the two borders the superior is concave, the inferior convex"
+    },
+    {
+     "name": "heel-like projections of the inferior borders",
+     "kind": "point",
+     "on": "inferior borders of sixth to ninth cartilages",
+     "page": 127,
+     "words": "present heel-like projections at the points of greatest convexity."
+    },
+    {
+     "name": "oblong facets on the projections",
+     "kind": "region",
+     "on": "heel-like projections",
+     "page": 127,
+     "words": "These projections carry smooth oblong facets which articulate respectively with facets on slight projections from the upper borders"
+    },
+    {
+     "name": "lateral end",
+     "kind": "region",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "The lateral end of each cartilage is continuous with the osseous tissue of the rib to which it belongs."
+    },
+    {
+     "name": "medial end",
+     "kind": "region",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "The medial end of the first is continuous with the sternum; the medial ends of the six succeeding ones are rounded"
+    },
+    {
+     "name": "shallow concavities on the lateral margins of the sternum",
+     "kind": "region",
+     "on": "sternum",
+     "page": 127,
+     "words": "are received into shallow concavities on the lateral margins of the sternum."
+    },
+    {
+     "name": "pointed medial ends of the eighth, ninth and tenth",
+     "kind": "point",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "The medial ends of the eighth, ninth, and tenth costal cartilages are pointed, and are connected each with the cartilage immediately above."
+    },
+    {
+     "name": "free pointed ends of the eleventh and twelfth",
+     "kind": "point",
+     "on": "costal cartilage",
+     "page": 127,
+     "words": "Those of the eleventh and twelfth are pointed and free."
+    },
+    {
+     "name": "slight projections from the upper borders of the seventh to tenth cartilages bearing facets",
+     "kind": "point",
+     "on": "upper borders of the seventh to tenth cartilages",
+     "page": 127,
+     "words": "smooth oblong facets which articulate respectively with facets on slight projections from the upper borders of the seventh, eighth, ninth, and tenth cartilages."
+    }
+   ],
+   "articulations": [
+    {
+     "with": "sternum",
+     "page": 127,
+     "words": "The first seven pairs are connected with the sternum"
+    },
+    {
+     "with": "costal_cartilages (cartilage above)",
+     "page": 127,
+     "words": "the next three are each articulated with the lower border of the cartilage of the preceding rib"
+    },
+    {
+     "with": "ribs",
+     "page": 127,
+     "words": "The lateral end of each cartilage is continuous with the osseous tissue of the rib to which it belongs."
+    }
+   ],
+   "attachments": [
+    {
+     "what": "costoclavicular ligament",
+     "where": "anterior surface of the first",
+     "page": 127
+    },
+    {
+     "what": "Subclavius",
+     "where": "anterior surface of the first",
+     "page": 127
+    },
+    {
+     "what": "Pectoralis major",
+     "where": "anterior surface of the first six or seven, sternal ends",
+     "page": 127
+    },
+    {
+     "what": "Sternothyroideus",
+     "where": "posterior surface of the first",
+     "page": 127
+    },
+    {
+     "what": "Transversus thoracis",
+     "where": "posterior surface of the third to the sixth",
+     "page": 127
+    },
+    {
+     "what": "Transversus abdominis",
+     "where": "posterior surface of the six or seven inferior ones",
+     "page": 127
+    },
+    {
+     "what": "diaphragm",
+     "where": "posterior surface of the six or seven inferior ones",
+     "page": 127
+    },
+    {
+     "what": "Intercostales interni",
+     "where": "superior and inferior borders",
+     "page": 127
+    },
+    {
+     "what": "Pectoralis major",
+     "where": "upper border of the sixth",
+     "page": 127
+    },
+    {
+     "what": "flat muscles of the abdomen",
+     "where": "anterior surface of the lower cartilages",
+     "page": 127
+    }
+   ],
+   "measures": [
+    {
+     "what": "length",
+     "value": "increase from the first to the seventh, then decrease to the twelfth",
+     "page": 127,
+     "words": "They increase in length from the first to the seventh, then gradually decrease to the twelfth."
+    },
+    {
+     "what": "breadth",
+     "value": "diminishes from the first to the last",
+     "page": 127,
+     "words": "Their breadth, as well as that of the intervals between them, diminishes from the first to the last."
+    },
+    {
+     "what": "direction",
+     "value": "first descends a little, second horizontal, third ascends slightly, others angular",
+     "page": 127,
+     "words": "the first descends a little, the second is horizontal, the third ascends slightly, while the others are angular"
+    },
+    {
+     "what": "true-rib cartilages",
+     "value": "first seven pairs connected with the sternum",
+     "page": 127,
+     "words": "The first seven pairs are connected with the sternum"
+    },
+    {
+     "what": "taper",
+     "value": "broad at the ribs, tapering to sternal ends, except first two and sixth to eighth",
+     "page": 127,
+     "words": "They are broad at their attachments to the ribs, and taper toward their sternal extremities"
+    },
+    {
+     "what": "medial end of the first continuous with the sternum; eighth, ninth, tenth each connected with cartilage above; last two end in abdominal wall",
+     "value": "first continuous with sternum; next six rounded; eighth to tenth pointed and joined to cartilage above; eleventh and twelfth pointed and free",
+     "page": 127,
+     "words": "The medial end of the first is continuous with the sternum; the medial ends of the six succeeding ones are rounded"
+    },
+    {
+     "what": "costal cartilages are bars of hyaline cartilage; superficial ossification in old age",
+     "value": "bars of hyaline cartilage; prone to superficial ossification in old age",
+     "page": 127,
+     "words": "are bars of hyaline cartilage which serve to prolong the ribs forward and contribute very materially to the elasticity of the walls"
+    }
+   ],
+   "sex": []
+  }
+ ]
+}
