@@ -1,0 +1,150 @@
+job nih started; numpy 2.5.3
+NIH entries that exist: 38 of 40; absent: [16804, 16818]
+surface files listed (STL): 145, listed bytes: 1160322485
+read 16799 MAXILLA.stl binary 28414084 pts 283912 faces 568280 closed True pieces 5 kind bone
+read 16800 MANDIBLE.stl binary 2517684 pts 25178 faces 50352 closed True pieces 1 kind bone
+read 16801 SKULL.stl ascii 170015221 pts 306736 faces 613916 closed True pieces 12 kind combined
+read 16807 Upper Left Extremity.stl ascii 131594354 pts 238270 faces 476412 closed True pieces 32 kind combined
+read 16808 Upper Right Extremity.stl ascii 137545577 pts 247236 faces 494348 closed True pieces 31 kind combined
+read 16809 HUMEROUS-RIGHT.stl binary 5466284 pts 54664 faces 109324 closed True pieces 1 kind bone
+read 16809 HUMEROUS-LEFT.stl binary 5368084 pts 53682 faces 107360 closed True pieces 1 kind bone
+read 16810 ULNA-RIGHT .stl binary 2905284 pts 29054 faces 58104 closed True pieces 1 kind bone
+read 16810 ULNA-LEFT.stl binary 2797684 pts 27978 faces 55952 closed True pieces 1 kind bone
+read 16811 RADIUS-LEFT .stl binary 2475484 pts 24756 faces 49508 closed True pieces 1 kind bone
+read 16811 RADIUS-RIGHT.stl binary 2630084 pts 26302 faces 52600 closed True pieces 1 kind bone
+read 16812 CLAVICLE - RIGHT.stl binary 1588284 pts 15884 faces 31764 closed True pieces 1 kind bone
+read 16812 CLAVICLE - LEFT.stl binary 1533284 pts 15334 faces 30664 closed True pieces 1 kind bone
+read 16813 SCAPULA-RIGHT.stl binary 5857684 pts 58578 faces 117152 closed True pieces 1 kind bone
+read 16813 SCAPULA-LEFT.stl binary 5504484 pts 55046 faces 110088 closed True pieces 1 kind bone
+read 16814 CAPITATE-LEFT.stl binary 229884 pts 2300 faces 4596 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX1-LEFT.stl binary 153284 pts 1534 faces 3064 closed True pieces 1 kind bone
+read 16814 METACARPALS5-LEFT .stl binary 359884 pts 3600 faces 7196 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX2-RIGHT.stl binary 80884 pts 810 faces 1616 closed True pieces 1 kind bone
+read 16814 METACARPALS2-LEFT.stl binary 564484 pts 5646 faces 11288 closed True pieces 1 kind bone
+read 16814 PROXIMAL PHALANX1-LEFT.stl binary 251884 pts 2520 faces 5036 closed True pieces 1 kind bone
+read 16814 PISIFORM-LEFT .stl binary 98484 pts 986 faces 1968 closed True pieces 1 kind bone
+read 16814 METACARPALS4-RIGHT .stl binary 386084 pts 3862 faces 7720 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX2-RIGHT .stl binary 152684 pts 1528 faces 3052 closed True pieces 1 kind bone
+read 16814 LUNATE-RIGHT.stl binary 159284 pts 1594 faces 3184 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX4-RIGHT.stl binary 93284 pts 934 faces 1864 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX4-LEFT .stl binary 188284 pts 1884 faces 3764 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX2-LEFT.stl binary 79684 pts 798 faces 1592 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX5-LEFT .stl binary 73484 pts 736 faces 1468 closed True pieces 1 kind bone
+read 16814 METACARPALS1-LEFT .stl binary 470884 pts 4710 faces 9416 closed True pieces 1 kind bone
+read 16814 PROXIMAL PHALANX2-RIGHT .stl binary 320884 pts 3210 faces 6416 closed True pieces 1 kind bone
+read 16814 METACARPALS2-RIGHT.stl binary 627884 pts 6280 faces 12556 closed True pieces 1 kind bone
+read 16814 METACARPALS4-LEFT .stl binary 370884 pts 3710 faces 7416 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX1-RIGHT.stl binary 147284 pts 1474 faces 2944 closed True pieces 1 kind bone
+read 16814 METACARPALS1-RIGHT .stl binary 512084 pts 5122 faces 10240 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX3-RIGHT.stl binary 91484 pts 916 faces 1828 closed True pieces 1 kind bone
+read 16814 METACARPALS3-RIGHT .stl binary 533084 pts 5332 faces 10660 closed True pieces 1 kind bone
+read 16814 METACARPALS5-RIGHT .stl binary 375484 pts 3756 faces 7508 closed True pieces 1 kind bone
+read 16814 METACARPALS3-LEFT .stl binary 513284 pts 5134 faces 10264 closed True pieces 1 kind bone
+read 16814 HAMATE-RIGHT.stl binary 234284 pts 2344 faces 4684 closed True pieces 1 kind bone
+read 16814 PROXIMAL PHALANX2-LEFT .stl binary 287084 pts 2872 faces 5740 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX4-RIGHT .stl binary 184884 pts 1850 faces 3696 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX5-RIGHT.stl binary 107684 pts 1078 faces 2152 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX5-LEFT .stl binary 110084 pts 1102 faces 2200 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX3-LEFT .stl binary 98484 pts 986 faces 1968 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX3-LEFT .stl binary 198884 pts 1990 faces 3976 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX3-RIGHT .stl binary 200284 pts 2004 faces 4004 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX4-LEFT .stl binary 88684 pts 888 faces 1772 closed True pieces 1 kind bone
+read 16814 PISIFORM-RIGHT .stl binary 94084 pts 942 faces 1880 closed True pieces 1 kind bone
+read 16814 HAMATE-LEFT.stl binary 228884 pts 2290 faces 4576 closed True pieces 1 kind bone
+read 16814 DISTAL PHALANX5-RIGHT.stl binary 72484 pts 726 faces 1448 closed True pieces 1 kind bone
+read 16814 LUNATE-LEFT .stl binary 145884 pts 1460 faces 2916 closed True pieces 1 kind bone
+read 16814 MIDDLE PHALANX2-LEFT.stl binary 150884 pts 1510 faces 3016 closed True pieces 1 kind bone
+read 16814 PROXIMAL PHALANX1-RIGHT .stl binary 260084 pts 2602 faces 5200 closed True pieces 1 kind bone
+read 16814 CAPITATE-RIGHT.stl binary 238884 pts 2390 faces 4776 closed True pieces 1 kind bone
+read 16815 Wrist Bones.stl ascii 69819317 pts 125822 faces 251428 closed True pieces 54 kind combined
+read 16819 Lower Left Extremity_0.stl binary 57647284 pts 576534 faces 1152944 closed True pieces 32 kind combined
+read 16820 Lower Right Extremity.stl binary 57328884 pts 573350 faces 1146576 closed True pieces 32 kind combined
+read 16821 MySegmenter_CALCANEUS B-L.stl binary 2666684 pts 26668 faces 53332 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL4-R .stl binary 805684 pts 8058 faces 16112 closed True pieces 1 kind bone
+read 16821 MySegmenter_INTERMEDIATE CUNEIFORM-R .st binary 404884 pts 4050 faces 8096 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx Great Toe-R . binary 310484 pts 3106 faces 6208 closed True pieces 1 kind bone
+read 16821 MySegmenter_MEDIAL CUNEIFORM-R .stl binary 696884 pts 6970 faces 13936 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL3-L.stl binary 879484 pts 8796 faces 17588 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx Great Toe-L.s binary 307484 pts 3076 faces 6148 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL5-R .stl binary 883684 pts 8838 faces 17672 closed True pieces 1 kind bone
+read 16821 MySegmenter_CUBOID B-L.stl binary 803084 pts 8032 faces 16060 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx2-L.stl binary 187484 pts 1876 faces 3748 closed True pieces 1 kind bone
+read 16821 MySegmenter_NAVICULAR B-L .stl binary 740284 pts 7404 faces 14804 closed True pieces 1 kind bone
+read 16821 MySegmenter_INTERMEDIATE CUNEIFORM-L.stl binary 398684 pts 3988 faces 7972 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL1-R .stl binary 1154084 pts 11542 faces 23080 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx4-L .stl binary 201084 pts 2012 faces 4020 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx2-L .stl binary 245084 pts 2452 faces 4900 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx5-L.stl binary 100084 pts 1002 faces 2000 closed True pieces 1 kind bone
+read 16821 MySegmenter_LATERAL CUNEIFORM-R .stl binary 475484 pts 4756 faces 9508 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx5-R .stl binary 110484 pts 1106 faces 2208 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx Great Toe-L binary 493484 pts 4936 faces 9868 closed True pieces 1 kind bone
+read 16821 MySegmenter_NAVICULAR B-R.stl binary 766884 pts 7670 faces 15336 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL2-L .stl binary 866684 pts 8668 faces 17332 closed True pieces 1 kind bone
+read 16821 MySegmenter_LATERAL CUNEIFORM-L.stl binary 479084 pts 4792 faces 9580 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL2-R.stl binary 893484 pts 8936 faces 17868 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx3-R.stl binary 152284 pts 1524 faces 3044 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL3-R .stl binary 910484 pts 9106 faces 18208 closed True pieces 1 kind bone
+read 16821 MySegmenter_CALCANEUS B-R.stl binary 2763684 pts 27638 faces 55272 closed True pieces 1 kind bone
+read 16821 MySegmenter_CUBOID B-R .stl binary 820284 pts 8204 faces 16404 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx2-R .stl binary 191884 pts 1920 faces 3836 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx3-R .stl binary 222084 pts 2222 faces 4440 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx3-L .stl binary 225484 pts 2256 faces 4508 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL1-L.stl binary 1196884 pts 11970 faces 23936 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx3-L .stl binary 135884 pts 1360 faces 2716 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL5-L .stl binary 845484 pts 8456 faces 16908 closed True pieces 1 kind bone
+read 16821 MySegmenter_METATARSAL4-L.stl binary 792084 pts 7922 faces 15840 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx4-L .stl binary 121684 pts 1218 faces 2432 closed True pieces 1 kind bone
+read 16821 MySegmenter_MEDIAL CUNEIFORM-L.stl binary 685284 pts 6854 faces 13704 closed True pieces 1 kind bone
+read 16821 MySegmenter_Distal Phalanx4-R .stl binary 123884 pts 1240 faces 2476 closed True pieces 1 kind bone
+read 16821 Foots.stl ascii 159351356 pts 289744 faces 579296 closed True pieces 48 kind combined
+read 16821 MySegmenter_Proximal Phalanx Great Toe-R binary 488884 pts 4890 faces 9776 closed True pieces 1 kind bone
+read 16821 MySegmenter_Proximal Phalanx2-R.stl binary 248684 pts 2488 faces 4972 closed True pieces 1 kind bone
+read 16822 MySegmenter_FEMUR-R.stl binary 14264684 pts 142648 faces 285292 closed True pieces 1 kind bone
+read 16823 MySegmenter_FEMUR-L.stl binary 14249484 pts 142496 faces 284988 closed True pieces 1 kind bone
+read 16824 MySegmenter_TIBIA-R.stl binary 10506484 pts 105066 faces 210128 closed True pieces 1 kind bone
+read 16825 MySegmenter_TIBIA-L.stl binary 10420484 pts 104206 faces 208408 closed True pieces 1 kind bone
+read 16826 MySegmenter_FIBULA-R .stl binary 4222684 pts 42228 faces 84452 closed True pieces 1 kind bone
+read 16827 MySegmenter_FIBULA-L .stl binary 4254084 pts 42542 faces 85080 closed True pieces 1 kind bone
+read 16828 MySegmenter_PATELLA-L .stl binary 1028684 pts 10288 faces 20572 closed True pieces 1 kind bone
+read 16828 MySegmenter_PATELLA-R.stl binary 1026884 pts 10270 faces 20536 closed True pieces 1 kind bone
+read 16829 MySegmenter_PELVIC.stl binary 26870884 pts 268708 faces 537416 closed True pieces 2 kind combined
+read 16830 MySegmenter_SACRUM.stl binary 8687484 pts 86838 faces 173748 closed True pieces 2 kind bone
+read 16830 MySegmenter_COCCYX .stl binary 374884 pts 3750 faces 7496 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-7.stl binary 857684 pts 8572 faces 17152 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-3.stl binary 712684 pts 7122 faces 14252 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-11.stl binary 1280884 pts 12808 faces 25616 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-1.stl binary 956684 pts 9566 faces 19132 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-10 .stl binary 1234884 pts 12348 faces 24696 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-1.stl binary 846484 pts 8460 faces 16928 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-4.stl binary 981884 pts 9818 faces 19636 closed True pieces 1 kind bone
+read 16835 LUMBAR VERTE-4 .stl binary 1803684 pts 18036 faces 36072 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-2 .stl binary 683284 pts 6828 faces 13664 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-5 .stl binary 1016684 pts 10166 faces 20332 closed True pieces 1 kind bone
+read 16835 Spine.stl binary 27531284 pts 275284 faces 550624 closed True pieces 24 kind combined
+read 16835 CERVICAL VERT-4.stl binary 882484 pts 8820 faces 17648 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-6 .stl binary 786684 pts 7862 faces 15732 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-3 .stl binary 971684 pts 9716 faces 19432 closed True pieces 1 kind bone
+read 16835 LUMBAR VERTE-1 .stl binary 1571684 pts 15716 faces 31432 closed True pieces 1 kind bone
+read 16835 LUMBAR VERTE-3.stl binary 1891484 pts 18914 faces 37828 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-8 .stl binary 1101484 pts 11014 faces 22028 closed True pieces 1 kind bone
+read 16835 LUMBAR VERTE-2 .stl binary 1760884 pts 17608 faces 35216 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-9 .stl binary 1114084 pts 11140 faces 22280 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-7.stl binary 1088684 pts 10886 faces 21772 closed True pieces 1 kind bone
+read 16835 LUMBAR VERTE-5 .stl binary 1880884 pts 18808 faces 37616 closed True pieces 1 kind bone
+read 16835 CERVICAL VERT-5.stl binary 713884 pts 7134 faces 14276 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-12 .stl binary 1335884 pts 13358 faces 26716 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-2.stl binary 989884 pts 9898 faces 19796 closed True pieces 1 kind bone
+read 16835 THORACIC VERT-6.stl binary 1068684 pts 10686 faces 21372 closed True pieces 1 kind bone
+read 16836 RIBCAGE_TRUE-FALSE RIBS.stl binary 28746484 pts 287480 faces 574928 closed True pieces 13 kind combined
+read 16836 FLOATING RIB-10_1.stl binary 1090484 pts 10906 faces 21808 closed True pieces 1 kind bone
+read 16836 STRENUM XIPHOID PROCESS.stl binary 138284 pts 1384 faces 2764 closed True pieces 1 kind bone
+read 16836 STRENUM_MANUBRIUM_BODY .stl binary 2072884 pts 20732 faces 41456 closed True pieces 2 kind bone
+read 16836 FLOATING RIB-12_2R.stl binary 318684 pts 3188 faces 6372 closed True pieces 1 kind bone
+read 16836 FLOATING RIB-10_2.stl binary 1098884 pts 10990 faces 21976 closed True pieces 1 kind bone
+read 16836 FLOATING RIB-12_2L .stl binary 729684 pts 7298 faces 14592 closed True pieces 1 kind bone
+read 16836 FLOATING RIB-12_1L .stl binary 724084 pts 7242 faces 14480 closed True pieces 1 kind bone
+read 16836 FLOATING RIB-12_1R .stl binary 322684 pts 3228 faces 6452 closed True pieces 1 kind bone
+read 16837 RibCage Spine.stl binary 62772684 pts 627732 faces 1255452 closed True pieces 46 kind combined
+read 16838 Skeleton.stl binary 26643984 pts 266437 faces 532878 closed True pieces 183 kind combined
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 148; violations: 0
+raw folder after the job: 0 entries []
