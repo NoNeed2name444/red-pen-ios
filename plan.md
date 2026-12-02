@@ -4817,6 +4817,17 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         after the pipe drains, free text withheld, harness refusals
         printed, A16 failing when a result has no timing.json, the STL
         signature needing its structure (ruled in CONSENSUS.md 13.4).
+        3 Dec, 00:35: T5a2 and T0b each failed one line after their
+        repairs; drafts saved unaccepted (1547451), now cut smaller.
+        T5a3: one shared finite check is the rule (a reader refuses
+        only records the finished array cannot show), MATLAB read by
+        its points and faces only, an inf array never taken for faces.
+        T0c: the role runs as a child process with its output piped to
+        the harness (a role could leave by os._exit or write to the
+        job's own output through an inherited descriptor), and the STL
+        pattern made linear (200 KB took 75 s); ruled in 13.4. T1e
+        running: the hand, spine and ossicles verdicts into the ledger
+        with the review queue's rulings; arm, thorax and leg follow.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
@@ -4830,7 +4841,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         surface is tagged by forward-facing normals and comes out about
         five times the posterior talar facet; T2c2 tags joint surfaces
         by contact with the partner bone, as the talar facets already
-        are.
+        are. T2c2 stopped itself on 3 Dec: contact tags, joint
+        assignment and words pass (cuboid surface now 201 mm2); some
+        pass lines contradicted the method's own limits. Ruled in
+        CONSENSUS.md 3.3: a detector finds its own tag within the
+        feature's least resolvable scale (2.25 mm) and moves with the
+        template; a feature under confidence 0.5 is replaced from
+        Gray's table; the flattening must remove the process; the
+        residual request stays under its cap. T2c2r running.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
     [x] P: T9 a GitHub machine reads the whole-skeleton sources and
