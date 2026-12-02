@@ -1,0 +1,12 @@
+{
+ "steps_s": {
+  "checks": 1.03,
+  "role": 0.0
+ },
+ "total_s": 1.0,
+ "peak_mb": 920,
+ "base_mb": 909,
+ "rise_mb": 11,
+ "samples": 2,
+ "period_s": 2.0
+}
