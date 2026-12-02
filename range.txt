@@ -1,0 +1,9 @@
+sha256 5570229d06f2e403894dca7a896d65982884f1c47ed6d56166a074b03f3a4128 sol001a-cal (the row names none)
+fetched sol001a-cal member_bytes=1964803 transferred=1044589 archive_bytes=698869762
+sha256 36f731b0c3982d5a486cb5017b73b2d0dee8d3a292b2c2e17bb0fad89edaae48 sol001a-tal (the row names none)
+fetched sol001a-tal member_bytes=1543343 transferred=939050 archive_bytes=698869762
+sha256 c02588a4e00498dbd0b540b9c558b31d8c1e0624e97cf417943fb732d688aea7 sol001a-tib (the row names none)
+fetched sol001a-tib member_bytes=1146471 transferred=847294 archive_bytes=698869762
+sol001a-cal bytes=1964803 sha256=5570229d06f2e403894dca7a896d65982884f1c47ed6d56166a074b03f3a4128
+sol001a-tal bytes=1543343 sha256=36f731b0c3982d5a486cb5017b73b2d0dee8d3a292b2c2e17bb0fad89edaae48
+sol001a-tib bytes=1146471 sha256=c02588a4e00498dbd0b540b9c558b31d8c1e0624e97cf417943fb732d688aea7
