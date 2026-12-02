@@ -207,9 +207,10 @@ class Judge:
                 REAL_OUT.write(printed + "\n")
             REAL_OUT.flush()
 
-    def too_long(self):
+    def too_long(self, head=""):
+        """A line over LONG_LINE: withheld whole. Its first LONG_LINE characters are still checked for a header word."""
         with OUT_LOCK:
-            self.withhold("long line")
+            self.withhold("long line", head)
             REAL_OUT.write("[withheld: long line]\n")
             REAL_OUT.flush()
 
@@ -239,13 +240,13 @@ class Lines:
             if nl < 0:
                 self.buf += text
                 if len(self.buf) > LONG_LINE:
-                    self.buf, self.skip = "", True
-                    self.judge.too_long()
+                    head, self.buf, self.skip = self.buf, "", True
+                    self.judge.too_long(head)
                 return
             line = self.buf + text[:nl]
             self.buf, text = "", text[nl + 1:]
             if len(line) > LONG_LINE:
-                self.judge.too_long()
+                self.judge.too_long(line)
             else:
                 self.judge.line(line.rstrip("\r"))
 

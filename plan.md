@@ -4828,6 +4828,29 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         pattern made linear (200 KB took 75 s); ruled in 13.4. T1e
         running: the hand, spine and ossicles verdicts into the ledger
         with the review queue's rulings; arm, thorax and leg follow.
+        3 Dec, 01:35: T5a3 and T0c accepted, each after its builder
+        stopped on a line of the packet, rightly. T5a3: the readers
+        pass 86 of 86, safety 18 of 18, and a MATLAB probe written here
+        (an all-inf variable refused, an all-NaN one skipped, a mixed
+        one refused); ruled in CONSENSUS.md 2.3 that skipping an
+        all-NaN variable chooses the data and is not a value check.
+        T0c: nine hostile roles written here (a header line, free text,
+        os._exit, a raw write to fd 1, SIGKILL, a grandchild printing
+        after the role ends, sys.exit(0), an error message, stderr):
+        no line leaked, every leak attempt and abnormal end failed the
+        job, and free text alone ended it with 0 and its count; ruled
+        in 13.4 (the packet had asked every mode to fail). T1e stopped
+        without a change: its builder lost the packet to a memory gap.
+    [ ] L: the build loop takes the two posts the owner sent (3 Dec):
+        checks a program runs, written before the build; return blocks
+        (UNIT, VERDICT, REASON, EVIDENCE, SCOPE) for the failed units
+        only; lanes by how far a wrong change reaches; one lens per
+        checker in its own context; the evidence order (checks,
+        trajectory, earlier failures, the builder's claim last); three
+        attempts, and a repair that turns no unit green ends the task;
+        TASK.md on disk; lessons (tools/scratch_body/LESSONS.md) copied
+        into every later task they apply to. Being tested by breaking
+        it in sandboxes before the ledger task runs on it again.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now

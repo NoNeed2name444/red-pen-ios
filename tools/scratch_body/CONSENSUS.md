@@ -139,6 +139,13 @@ and the surrounding tissue. It is not built in the pilot. It abstains until a re
 STL, OBJ and PLY are read with small numpy readers in `avg_fetch.py`. Surface points are sampled by area at 0.5 mm,
 with face normals. One file is one bone, or one labelled group (the CAD foot). Where the units are not stated, the scale
 is fitted and the source does not vote on size. A mesh with holes votes only where it has surface (3.4).
+Every value a reader returns passes one shared finite check on the finished points, which names the item it refuses.
+A reader tests values itself only where the shared check cannot see them: an OBJ vertex no face uses (dropped by the
+picking, so refused by its record number), an Inventor Coordinate3 node (refused by its node number), and the choice
+of which MATLAB variable is the surface: an (n,3) array whose every value is NaN is an unrelated variable and is
+skipped, which selects the data and does not validate it, so any inf or finite value keeps an array a candidate.
+`scipy.io.loadmat` can crash the process on a malformed file; a read of a downloaded file runs inside a job's role,
+which is a child process (13.4), so such a crash fails that job and nothing else.
 
 ### 2.4 Pictures
 
@@ -1057,7 +1064,10 @@ scan are read only after its pipe has been drained to the end.
 So the role runs as a child process whose stdout and stderr are pipes to the harness, and it holds no descriptor of
 the job's own output. The harness judges every line, drains the pipes, writes `timing.json` and `checks.txt`, runs
 the A2 scan and sets the job's exit code from the child's status: a child that ends by `os._exit`, a signal or any
-non-zero status makes the job fail, and no job exits 0 without those files and a finished scan. Every pattern of the A2
+non-zero status makes the job fail, and no job exits 0 without those files and a finished scan. A role that ends
+normally (it returns, or calls `sys.exit` with 0 or no number) having printed only lines the judge withholds as free
+text ends the job with 0, and the job prints the withheld counts; a header word in any line, from any process the role
+started, fails the job, so withholding is how text is kept out and failing is how a leak attempt is reported. Every pattern of the A2
 scan runs in time linear in its input (a 2 MB result of whitespace or repeated prefixes is scanned in under a second).
 
 **Downloads** go only to `$SCRATCH_OUT/raw`, never into `$SRC` or the working directory. Results are flat files in

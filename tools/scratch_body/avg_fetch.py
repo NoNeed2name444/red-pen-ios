@@ -621,12 +621,17 @@ def _read_obj(path, size):
     if faces:
         groups.append((name, faces))
     V = np.array(verts, dtype=np.float32).reshape(-1, 3)
-    # Checked before the faces pick their vertices: a NaN or infinite 'v' line is refused even when no
-    # face uses it, because the picking below would otherwise drop it without a word.
-    if not np.isfinite(V).all():
-        bad = int(np.flatnonzero(~np.isfinite(V).all(axis=1))[0]) + 1
+    # A 'v' line that no face uses is dropped by the picking below without a word, so it is refused here,
+    # by its record number. A referenced vertex is not refused here: it goes to the shared finite check
+    # (_check_points) with the points, which names the item.
+    used = np.zeros(len(V), dtype=bool)
+    for _, f in groups:
+        if f:
+            used[np.asarray(f, dtype=np.int64).reshape(-1)] = True
+    unused_bad = np.flatnonzero(~np.isfinite(V).all(axis=1) & ~used)
+    if unused_bad.size:
         raise ReadError("NaN or infinite coordinate in vertex record %d (counted among the v lines; "
-                        "refused even when no face uses it)" % bad)
+                        "no face uses it)" % (int(unused_bad[0]) + 1))
     groups = [(g, f) for g, f in groups if f]
     if not groups:
         return [("obj", V, None)]
@@ -870,6 +875,11 @@ def _mat_pairs(arrays):
         if a.shape[1] != 3 and a.shape[0] == 3:
             a = a.T
         if a.shape[1] != 3 or a.shape[0] < 3:
+            continue
+        # An (n,3) array whose every value is NaN is an unrelated variable, not a surface: it is skipped, so an
+        # all-NaN variable beside real points and faces does not refuse the file. An array holding any inf or
+        # finite value stays a points candidate, so the shared check refuses it (inf is never skipped here).
+        if a.dtype.kind == "f" and np.isnan(a).all():
             continue
         # A float array is face indices only when every value is a finite whole number. inf is whole
         # (inf == round(inf)), so without the isfinite test a points array holding inf would be taken for
