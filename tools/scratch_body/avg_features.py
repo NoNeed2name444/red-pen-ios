@@ -116,6 +116,14 @@ FEATURES = [
     dict(bone="calcaneus", name="anterior tubercle", kind="point",
          gray=("calcaneus", "prominent tubercle of the plantar surface"), rule="calc_anterior_tubercle",
          param="prominence"),
+    # ----------------------------------------------------- replacements (3.3): Gray parts that take the place of the
+    # talus's sulcus tali, the calcaneus's sulcus calcanei and its anterior tubercle, which the template does not show
+    # with confidence 0.5 (their confidences are printed by --detect). Each is one more part of Gray's own table.
+    dict(bone="talus", name="upper and medial surfaces of the neck", kind="region",
+         gray=("talus", "upper and medial surfaces of the neck"), rule="talus_neck_upper_medial",
+         param="area (checked only)"),
+    dict(bone="calcaneus", name="posterior surface", kind="region", gray=("calcaneus", "posterior surface"),
+         rule="calc_posterior_surface", param="area (checked only)"),
 ]
 
 
@@ -354,7 +362,10 @@ def _trochlea_edge_arcs(g, done):
     """The trochlea's outline ordered round it, split at its front and back ends into its two long sides: the arc on
     the medial side (larger x) and the arc on the lateral side. Each arc is a curve from end to end."""
     tro = _need(done, "talus/trochlea")["vertices"]
-    loop = _walk(g.boundary(tro), g.A, g.vb)
+    # the outline is ordered by its angle about its own centre, not walked along its edges: the mesh boundary has
+    # branch points where a walk along it stops early (137 of 312 vertices on the template), and an arc cut from a
+    # partial walk jumps 33 mm where it closes. The angle order is one closed ring with steps under 1 mm.
+    loop = _loop(g.boundary(tro), g.vb)
     if len(loop) < 8:
         raise Missing("the trochlea's outline has %d vertices" % len(loop))
     z = g.vb[loop, 2]
@@ -641,6 +652,22 @@ def rule_calc_cuboid_surface(g, done):
 def rule_calc_anterior_tubercle(g, done):
     cand = np.flatnonzero((g.nb[:, 1] < -0.3) & (g.vb[:, 2] > g.zlo + (1 - ANTERIOR_SHARE) * g.length))
     return _tag_point(g, _argmax(cand, -g.vb[:, 1], "the anterior tubercle"))
+
+
+def rule_talus_neck_upper_medial(g, done):
+    # the neck's upper and medial faces: the neck surface whose normal turns up and towards the medial side (+x in the
+    # talus's frame, where the medial trochlear edge lies). Gray puts this part on the neck, so it may share the neck's
+    # vertices.
+    neck = _need(done, "talus/neck")["vertices"]
+    m = _mask_of(g, neck)
+    return _tag_region(g, g.comp(m & (g.nb[:, 1] > 0.5) & (g.nb[:, 0] > 0.3)))
+
+
+def rule_calc_posterior_surface(g, done):
+    # the posterior surface: the calcaneus's surface facing back (-z in its frame, where the tuberosity lies), less the
+    # vertices the tuberosity holds (earlier in the table; a claimed vertex goes to the earlier tag, see _release)
+    tub = _need(done, "calcaneus/tuberosity")["vertices"]
+    return _tag_region(g, g.comp((g.nb[:, 2] < -0.5) & ~_mask_of(g, tub)))
 
 
 RULES = {name[len("rule_"):]: fn for name, fn in list(globals().items()) if name.startswith("rule_")}
@@ -1159,6 +1186,7 @@ NMS_MM = 2.0             # two point candidates closer than this are one candida
 RATIO_MIN = 1.5          # the ratio test (3.3): the second-best costs at least this multiple of the best
 PROM_FULL_MM = 1.0       # a point's prominence of this many mm gives confidence 1
 RESIDUAL_RADIUS_MM = 3.0 # a residual edit falls off to nothing over this distance from its tag (4.3)
+CURVE_FULL_MM = 0.5      # a crest or groove standing this far out of its strip gives a curve confidence of 1 (see CONF)
 RIGID_DEG, RIGID_SHIFT = 5.0, (1.0, 2.0, 2.0)   # the known rigid motion of the detector test: 5 degrees, 3 mm
 
 
@@ -1387,9 +1415,12 @@ def _det_curve(key, S, W, sign):
         raise Missing("no line matches the template curve (%.0f%% of its samples have a pick)" % (100 * share))
     on_line = float(np.mean(resp[path] >= np.percentile(resp[band], RIDGE_PCTL)))
     h = _curve_height(S, path, sign)
+    # confidence (CONF, printed by --detect): the share of samples matched, times how far the crest or groove stands
+    # out of its strip, as a share of CURVE_FULL_MM. A flat or reversed line has no confidence.
+    height_conf = 0.0 if not np.isfinite(h) else float(min(1.0, max(0.0, h) / CURVE_FULL_MM))
     P = S.v[path]
     return Hit(found=True, key=key, kind="curve", bone=S.bone, vertices=np.asarray(path, int), pos=P.mean(0),
-               pos_b=S.vb[path].mean(0), conf=float(on_line * share), param=h,
+               pos_b=S.vb[path].mean(0), conf=float(share * height_conf), param=h, on_line_share=on_line,
                param_name="ridge height (mm)" if sign > 0 else "groove depth (mm)",
                size=_polyline_length(P), on_line=on_line, coverage=float(share))
 
@@ -1499,11 +1530,19 @@ def _p_head(S, H, M, mm):
 
 
 def _p_neck(S, H, M, mm):
+    """The neck: the band between the trochlea and the head, less the vertices the three talar facets claim (they lie
+    under the neck, and tags() gives them to the facets, see _release)."""
     tro = _need_hit(H, "talus/trochlea")
     hd = _need_hit(H, "talus/head")
     z_lo = S.vb[tro["vertices"], 2].max() - NECK_BAND_MM
     z_hi = S.vb[hd["vertices"], 2].min() + NECK_BAND_MM
-    return (S.vb[:, 2] > z_lo) & (S.vb[:, 2] < z_hi) & ~_mask_of(S, tro["vertices"]) & ~_mask_of(S, hd["vertices"])
+    claimed = np.zeros(len(S.vb), bool)
+    for k in range(3):
+        h = H.get("talus/" + ("posterior", "middle", "anterior")[k] + " calcaneal facet")
+        if h is not None and h.get("found"):
+            claimed[h["vertices"]] = True
+    return ((S.vb[:, 2] > z_lo) & (S.vb[:, 2] < z_hi) & ~_mask_of(S, tro["vertices"]) & ~_mask_of(S, hd["vertices"])
+            & ~claimed)
 
 
 def _p_malleolar(side):
@@ -1577,6 +1616,18 @@ def _s_anterior_tubercle(S, H, M, mm):
     return (0, -1, 0), (0, -1, 0), 0.3, S.vb[:, 2] > S.zlo + (1 - ANTERIOR_SHARE) * S.length
 
 
+def _p_neck_upper_medial(S, H, M, mm):
+    """The neck's upper and medial faces, read on this surface: the neck's own hit, facing up and towards +x."""
+    neck = _need_hit(H, "talus/neck")
+    return _mask_of(S, neck["vertices"]) & (S.nb[:, 1] > 0.5) & (S.nb[:, 0] > 0.3)
+
+
+def _p_calc_posterior(S, H, M, mm):
+    """The calcaneus's posterior surface: facing back, less the tuberosity's hit (as the tag gives those to it)."""
+    tub = _need_hit(H, "calcaneus/tuberosity")
+    return (S.nb[:, 2] < -0.5) & ~_mask_of(S, tub["vertices"])
+
+
 # The detector of each found feature: ("region", predicate) | ("curve", sign: +1 ridge, -1 valley) | ("point", spec).
 # A predicate reads the bone's surface, the hits already made on this surface (H), the other meshes (M, group frame)
 # and the partner contact distances (mm). Frame constants (the head's ellipsoid, the facet outlines, the trochlea's
@@ -1607,6 +1658,8 @@ DET = {
     "calcaneus/anterior talar facet": ("region", _p_calc_facet(2)),
     "calcaneus/cuboid surface": ("region", _p_contact("cuboid", "calc_cub")),
     "calcaneus/anterior tubercle": ("point", _s_anterior_tubercle),
+    "talus/upper and medial surfaces of the neck": ("region", _p_neck_upper_medial),
+    "calcaneus/posterior surface": ("region", _p_calc_posterior),
 }
 
 
@@ -1693,10 +1746,55 @@ def _tag_of(tg, key):
     return None if tag is None or "missing" in tag else tag
 
 
+CONF_TEXT = {
+    "point": "margin of its directional extremum over the typical facing vertex of its window, in mm, over %.1f mm "
+             "(PROM_FULL_MM); 0 when the extremum lies outside 0.9 of the window" % PROM_FULL_MM,
+    "curve": "share of its samples matched by the dynamic programme, times min(1, height (ridge) or depth (groove) "
+             "across its 6 mm strip / %.1f mm (CURVE_FULL_MM)); the on-line share is a diagnostic" % CURVE_FULL_MM,
+    "region": "1 when its boundary is one closed loop and its area is at least 1 mm2, else 0",
+    "ring": "(no ring detector yet)",
+    "sheet": "(no sheet detector yet)",
+}
+CONF_MIN = 0.5           # a feature with confidence under this is listed missing (3.3)
+INVARIANT_MM = 0.1       # a moved template gives the moved hits to within this (3.3, A6)
+
+
+def _agree(feat, tag, hit, meshes, least):
+    """AGREE (3.3): on the template the detector finds its own tag within the least resolvable scale. A point: the hit
+    lies within it. A curve: the tag's vertices lie within 1.0 mm of the hit on average and within least everywhere.
+    A region: its centroid lies within least and its area within 25% of the tag's. Returns (ok, text)."""
+    if feat["kind"] == "point":
+        d = float(np.linalg.norm(hit["pos"] - tag["pos"]))
+        return d <= least, "point %.2f mm" % d
+    if feat["kind"] == "curve":
+        P = np.asarray(meshes[tag["bone"]][0], float)
+        tv, hv = P[tag["vertices"]], P[hit["vertices"]]
+        d = cKDTree(hv).query(tv, k=1)[0]
+        ok = d.mean() <= 1.0 and d.max() <= least
+        return ok, "curve mean %.2f mm, worst %.2f mm" % (d.mean(), d.max())
+    if feat["kind"] == "region":
+        dc = float(np.linalg.norm(hit["pos"] - tag["pos"]))
+        ar = float(hit["param"]) / float(tag["area"]) - 1.0
+        ok = dc <= least and abs(ar) <= 0.25
+        return ok, "region centroid %.2f mm, area %+.1f%%" % (dc, 100 * ar)
+    return False, "no agreement test for kind %s" % feat["kind"]
+
+
+def _invariant(h0, h1, Q, s):
+    """INVARIANT (3.3): the moved template's hit is the unmoved hit moved by (Q, s): same vertices, and the hit's
+    position within INVARIANT_MM of Q pos + s. Returns the worst error in mm (inf when the vertices differ)."""
+    if not (h0.get("found") and h1.get("found")):
+        return float("inf")
+    if not np.array_equal(np.sort(h0["vertices"]), np.sort(h1["vertices"])):
+        return float("inf")
+    return float(np.linalg.norm(h1["pos"] - (Q @ h0["pos"] + s)))
+
+
 def print_detect(code="tar", fields=None, meshes=None, log=print):
-    """--detect: every detector run on the template, then on the template moved by a known rigid motion (5 degrees,
-    3 mm): each hit's position against its tag (the moved tag for the moved run), per feature. Pass when every found
-    feature's hit is within 0.5 mm of its moved tag."""
+    """--detect (3.3): every detector run on the template, then on the template moved by a known rigid motion (5
+    degrees, 3 mm). Per feature: INVARIANT (the moved hit against the moved unmoved hit), AGREE (the unmoved hit
+    against its own tag, within the least resolvable scale), CONF (the definition printed once above). A feature under
+    CONF_MIN is printed MISSING with its reason. Pass when every kept feature passes INVARIANT and AGREE."""
     if fields is None:
         fields = avg_frame.template(code, log=lambda *a: None)
     if meshes is None:
@@ -1708,28 +1806,40 @@ def print_detect(code="tar", fields=None, meshes=None, log=print):
     Q, s = rigid_motion()
     m1, f1 = rigid_apply(meshes, frames, Q, s)
     h1 = detect_all(m1, f1, W)
+    least = 3.0 * avg_frame.FEATURE_SPACING * avg_frame.spacing_mm(code)
+    for kind, text in CONF_TEXT.items():
+        log("CONF %s: %s" % (kind, text))
+    log("CONF kept when confidence >= %.2f; INVARIANT within %.2f mm; AGREE within the least scale %.2f mm"
+        % (CONF_MIN, INVARIANT_MM, least))
     ok = True
-    worst = 0.0
+    worst_inv = 0.0
+    kept = 0
     for feat in FEATURES:
         key = feature_key(feat)
         tag = _tag_of(tg, key)
         if tag is None:
+            log("MISSING %-42s %s" % (key, tg[key]["missing"]))
             continue
         a, b = h0[key], h1[key]
-        e0 = float(np.linalg.norm(a["pos"] - tag["pos"])) if a.get("found") else float("nan")
-        moved = Q @ tag["pos"] + s
-        e1 = float(np.linalg.norm(b["pos"] - moved)) if b.get("found") else float("nan")
-        good = bool(b.get("found")) and e1 <= 0.5
+        if not a.get("found"):
+            log("MISSING %-42s not found on the template: %s" % (key, a.get("reason", "")))
+            continue
+        conf = float(a.get("conf", 0.0))
+        if conf < CONF_MIN:
+            log("MISSING %-42s conf %.2f under %.2f (%s): %s" % (key, conf, CONF_MIN, feat["kind"], "replaced by the "
+                "next part of its Gray table when the list is short (3.3)"))
+            continue
+        agree_ok, agree_txt = _agree(feat, tag, a, meshes, least)
+        inv = _invariant(a, b, Q, s)
+        worst_inv = max(worst_inv, inv) if np.isfinite(inv) else worst_inv
+        good = agree_ok and np.isfinite(inv) and inv <= INVARIANT_MM
         ok = ok and good
-        if np.isfinite(e1):
-            worst = max(worst, e1)
-        log("DETECT %-42s %-6s found %s conf %.2f %s %.3f  template err %.3f mm  moved err %.3f mm  %s"
-            % (key, feat["kind"], b.get("found"), b.get("conf", 0.0), b.get("param_name", "") or "-",
-               b.get("param", float("nan")), e0, e1, "PASS" if good else "FAIL"))
-        if not b.get("found"):
-            log("       reason: %s" % b.get("reason", ""))
-    log("DETECT moved template (rotation %.1f deg, shift %.1f mm): worst moved error %.3f mm: %s"
-        % (RIGID_DEG, float(np.linalg.norm(s)), worst, "PASS" if ok else "FAIL"))
+        kept += 1
+        log("DETECT %-42s %-6s conf %.2f %s %.3f  INVARIANT %.3f mm  AGREE %s  %s"
+            % (key, feat["kind"], conf, a.get("param_name", "") or "-", a.get("param", float("nan")),
+               inv if np.isfinite(inv) else float("nan"), agree_txt, "PASS" if good else "FAIL"))
+    log("DETECT kept %d features with confidence >= %.2f; worst INVARIANT %.3f mm (rotation %.1f deg, shift %.1f mm): %s"
+        % (kept, CONF_MIN, worst_inv, RIGID_DEG, float(np.linalg.norm(s)), "PASS" if ok else "FAIL"))
     return ok
 
 

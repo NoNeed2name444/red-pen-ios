@@ -4,18 +4,22 @@
   python3 avg_job.py --spec <spec.json> --work <dir> --out <dir>
   python3 avg_job.py selftest A2|A16|A17|LOG
 
-In order: read and validate spec.json; start the memory sampler and the logger
-(everything printed from here on, by this process or its children, passes the
-logger's filter on its way to the public run.log); run the stale checks before
-any role code (A17); call avg_role_<role>.main(spec, work, out) (or the
-built-in role "dummy"); write timing.json; scan the results (A2) and, on a
-fault, delete them and exit 1. Exit codes: 0 done, 1 role failed or results
-refused, 3 job refused before it started. A role's error is printed as its type
-and a withheld message; a role's line passes only as whitelisted key=value pairs.
+In order: read and validate spec.json; start the memory sampler (it reads the
+host's memory, so it counts every process of the job); run the stale checks
+before any role code (A17); run the role in a child process, whose stdout and
+stderr are pipes to this process and which holds no other descriptor of the job
+(close_fds); every line the child prints, and every line the job prints itself,
+is judged before it reaches the public run.log; the child ends with one
+completion record on a pipe of its own, and without it the job fails; write
+timing.json; scan the results (A2) and, on a fault, delete them and exit 1.
+Exit codes: 0 done, 1 role failed or results refused, 3 job refused before it
+started. A role's error is printed as its type and a withheld message; a role's
+line passes only as whitelisted key=value pairs. The child runs this same file
+(child_env), with the same arguments, and calls the role directly.
 
 Owns check_A2, check_A16 and check_A17. Standard library only.
 """
-import argparse, base64, collections, contextlib, importlib, importlib.util, io, json, math, os, re, shutil
+import argparse, base64, codecs, collections, contextlib, importlib, importlib.util, io, json, math, os, re, shutil
 import subprocess, sys, tarfile, tempfile, threading, time, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -74,7 +78,6 @@ LOG_MAX_NUMBERS = 16          # the logger withholds a line with more numbers (A
 
 TIMING = collections.OrderedDict()
 TEMPLATE = {}                 # the template fields built by the stale check, for the role to reuse
-LOGGER = None
 
 
 class Refuse(Exception):
@@ -168,110 +171,118 @@ def judge(line):
     return None, rounded(line)[:400]
 
 
-class Logger:
-    """Puts a filter between file descriptors 1 and 2 and the real output, so that print, tracebacks and child
-    processes all pass it. A role's line is judged (judge). A line of the harness itself (say) goes through the
-    same pipe behind a random tag, so it keeps its place in the order and is never judged. The logger keeps what
-    it passed (A2 reads it) and counts what it withheld. Its counts and passed lines are final only once stop()
-    has read the pipe to its end."""
+# The job's output is judged line by line, here in the job's own process. The role never writes to it: the role
+# runs in a child process whose stdout and stderr are pipes to this process (run_child), and which holds no other
+# descriptor of the job (close_fds). The job's own prints are judged too (JudgedStream), so no line of output
+# leaves the job unjudged.
+
+OUT_LOCK = threading.Lock()
+REAL_OUT, REAL_ERR = sys.__stdout__, sys.__stderr__      # the job's real output, under the judge
+LONG_LINE = 65536             # a longer line is withheld whole, and the rest of it is skipped unread
+DRAIN_S = 300                 # how long the pipes may take to reach their end once the child has ended
+
+
+class Judge:
+    """Judges each line that reaches the job's output. A passed line is printed with its numbers rounded; a
+    withheld one prints its reason and is counted. The passed lines are kept for the A2 scan."""
 
     def __init__(self):
         self.passed, self.withheld = [], collections.Counter()
         self.a2_withheld = 0        # withheld lines that hold an A2 header word: a fault, not only a hidden line
-        self.tag = "@harness-%s@ " % os.urandom(12).hex()     # a role cannot know it, so it cannot forge a line
-        self.running, self.drained_ok = False, None
-        self.drained = threading.Event()
-
-    def start(self):
-        sys.stdout.flush(); sys.stderr.flush()
-        self.real1, self.real2 = os.dup(1), os.dup(2)
-        self.r, self.w = os.pipe()
-        os.dup2(self.w, 1); os.dup2(self.w, 2)
-        sys.stdout.reconfigure(line_buffering=True); sys.stderr.reconfigure(line_buffering=True)
-        self.running = True
-        self.thread = threading.Thread(target=self.pump, daemon=True)
-        self.thread.start()
-
-    def write_harness(self, text):
-        os.write(self.w, (self.tag + text + "\n").encode())
+        self.drained_ok = None
 
     def withhold(self, why, line=""):
         self.withheld[why] += 1
         if A2_WORDS.search(line):
             self.a2_withheld += 1
 
-    def role_line(self, line):
-        why, text = judge(line)
-        if why:
-            self.withhold(why, line)
-            os.write(self.real1, ("[withheld: %s]\n" % why).encode())
-        else:
-            self.passed.append(text)
-            os.write(self.real1, (text + "\n").encode())
+    def line(self, text):
+        with OUT_LOCK:
+            why, printed = judge(text)
+            if why:
+                self.withhold(why, text)
+                REAL_OUT.write("[withheld: %s]\n" % why)
+            else:
+                self.passed.append(printed)
+                REAL_OUT.write(printed + "\n")
+            REAL_OUT.flush()
 
-    def feed(self, line):
-        """One line read from the pipe. True at the end marker."""
-        if self.tag not in line:
-            self.role_line(line)
-            return False
-        before, _, rest = line.partition(self.tag)
-        if before:                          # a role's partial line, ended by a harness line
-            self.role_line(before)
-        if rest == "END":
-            return True
-        self.passed.append(rest)
-        os.write(self.real1, (rest + "\n").encode())
-        return False
-
-    def pump(self):
-        buf = b""
-        while True:
-            chunk = os.read(self.r, 65536)
-            if not chunk:                   # EOF: every writer has closed
-                break
-            buf += chunk
-            *lines, buf = buf.split(b"\n")
-            for raw in lines:
-                if self.feed(raw.decode("utf-8", "replace").rstrip("\r")):
-                    self.drained.set()
-                    return
-        if buf:
-            self.feed(buf.decode("utf-8", "replace"))
-        self.drained.set()
-
-    def stop(self):
-        """Reads the pipe to its end (the end marker comes after everything written so far), then restores the
-        real descriptors. Returns True when the pipe was drained."""
-        if not self.running:
-            return bool(self.drained_ok)
-        sys.stdout.flush(); sys.stderr.flush()
-        self.write_harness("END")
-        self.thread.join(timeout=300)
-        ok = self.drained.is_set()
-        os.dup2(self.real1, 1); os.dup2(self.real2, 2)
-        os.close(self.w)
-        if ok:
-            os.close(self.r)
-        self.running, self.drained_ok = False, ok
-        return ok
+    def too_long(self):
+        with OUT_LOCK:
+            self.withhold("long line")
+            REAL_OUT.write("[withheld: long line]\n")
+            REAL_OUT.flush()
 
     def counts(self):
         kinds = " ".join("%s_withheld=%d" % (k.replace(" ", "_"), v) for k, v in sorted(self.withheld.items()))
         return ("logger withheld=%d %s" % (sum(self.withheld.values()), kinds)).rstrip()
 
 
+JUDGE = None                  # the job's Judge, set by job()
+
+
+class Lines:
+    """Cuts what one writer sends into lines and hands each line to the judge. A line longer than LONG_LINE is
+    withheld as a whole, and the rest of it, up to its end, is skipped unread."""
+
+    def __init__(self, judge):
+        self.judge, self.buf, self.skip = judge, "", False
+
+    def feed(self, text):
+        while text:
+            nl = text.find("\n")
+            if self.skip:
+                if nl < 0:
+                    return
+                self.skip, text = False, text[nl + 1:]
+                continue
+            if nl < 0:
+                self.buf += text
+                if len(self.buf) > LONG_LINE:
+                    self.buf, self.skip = "", True
+                    self.judge.too_long()
+                return
+            line = self.buf + text[:nl]
+            self.buf, text = "", text[nl + 1:]
+            if len(line) > LONG_LINE:
+                self.judge.too_long()
+            else:
+                self.judge.line(line.rstrip("\r"))
+
+    def end(self):
+        if self.buf and not self.skip:
+            self.judge.line(self.buf.rstrip("\r"))
+        self.buf, self.skip = "", False
+
+
+class JudgedStream:
+    """Stands in for sys.stdout and sys.stderr while the job runs, so the job's own prints are judged."""
+
+    def __init__(self, lines):
+        self.lines, self.encoding = lines, "utf-8"
+
+    def write(self, text):
+        self.lines.feed(str(text))
+        return len(str(text))
+
+    def flush(self):
+        pass
+
+    def writable(self):
+        return True
+
+
 def say(text):
-    """A line of the harness itself: one of its fixed messages, printed whole with its numbers rounded. It never
-    goes through the role's filter, so a refusal's reason and the logger's counts always print (A17)."""
+    """A line of the harness itself: one of its fixed messages, printed whole with its numbers rounded. It is not
+    judged, so a refusal's reason and the logger's counts always print (A17)."""
     text = rounded(str(text).replace("\n", " | "))
-    if LOGGER is not None and LOGGER.running:
-        LOGGER.write_harness(text)
-    else:
-        print(text, flush=True)
+    with OUT_LOCK:
+        REAL_OUT.write(text + "\n")
+        REAL_OUT.flush()
 
 
 def log(event, **kv):
-    """The way a role reports: an event word and whitelisted key=value pairs (the filter passes them)."""
+    """The way a role reports: an event word and whitelisted key=value pairs (the judge passes them)."""
     print(" ".join([event] + ["%s=%s" % (k, v) for k, v in kv.items()]))
 
 
@@ -282,7 +293,7 @@ def hlog(event, **kv):
 
 def reason_of(e):
     """The reason of a refusal or an error, as one line. A Refuse's text is the harness's own; any other
-    exception's message is text from a role or a library, so it passes the same filter as a role's line."""
+    exception's message is text from a role or a library, so it passes the same judge as a role's line."""
     if isinstance(e, Refuse):
         return str(e)
     first = (str(e).splitlines() or [""])[0][:300]
@@ -290,18 +301,34 @@ def reason_of(e):
     return "%s: %s" % (type(e).__name__, ("[withheld: %s]" % why) if why else text)
 
 
-def print_error(e):
-    """A role's error: its frames (file, line and function; no locals, no source text), its type, and its message.
-    The message is the role's text, so it passes the filter like any role line: free text, or a line with a header
-    word, is withheld with its reason and counted."""
-    for fs in traceback.extract_tb(e.__traceback__):
-        say("  at %s:%d in %s" % (os.path.basename(fs.filename), fs.lineno, fs.name))
-    say("error type=%s" % type(e).__name__)
-    for line in (str(e).splitlines() or [""])[:5]:
-        why, text = judge(line[:300])
+def error_of(e):
+    """A role's error as data: its frames (file, line and function; no locals, no source text), its type and the
+    first lines of its message. The parent judges every part before it prints anything."""
+    frames = ["%s:%d in %s" % (os.path.basename(fs.filename), fs.lineno, fs.name)
+              for fs in traceback.extract_tb(e.__traceback__)]
+    return {"type": type(e).__name__, "frames": frames,
+            "message": [l[:300] for l in (str(e).splitlines() or [""])[:5]]}
+
+
+def shown(text):
+    """A frame or a type name as it is printed. One that holds a header word, a description or a blob is withheld."""
+    text = str(text)
+    if LOG_WORDS.search(text) or A2_WORDS.search(text) or DESCRIPTION.search(text) or BASE64_RUN.search(text):
+        JUDGE.withhold("header")
+        return "[withheld: header]"
+    return text[:200]
+
+
+def report_error(err):
+    """Prints a role's error (the child's record, or the job's own): frames, type, then the message's lines, each
+    judged. A withheld line is counted under its reason."""
+    for fr in err.get("frames") or []:
+        say("  at %s" % shown(fr))
+    say("error type=%s" % shown(err.get("type") or "?"))
+    for line in (err.get("message") or [""])[:5]:
+        why, text = judge(str(line)[:300])
         if why:
-            if LOGGER is not None:
-                LOGGER.withhold(why, line)
+            JUDGE.withhold(why, str(line))
             say("[withheld: %s] error message" % why)
         else:
             say("error message: %s" % text)
@@ -536,7 +563,10 @@ def stale_checks(spec, work, out):
 
 # An ASCII STL is a facet: 'facet normal', then 'outer loop' and a 'vertex' line (CONSENSUS.md 9.3, A2). The bare
 # words are not enough: a sentence of a report ('Solid agreement ... the talar facet was read') is no mesh.
-STL_ASCII = re.compile(rb"facet[ \t]+normal\b[^\n]*\n\s*outer[ \t]+loop\s*\n\s*vertex\b", re.I)
+# The facet line may hold anything but a line end and 'f': the run stops at the next 'facet', so no two starts
+# scan the same text and the search is linear. (A '.*' to the line end is quadratic on a line of repeated
+# 'facet normal': 2 MB took over a minute.)
+STL_ASCII = re.compile(rb"facet[ \t]+normal\b[^\nf]*\n[ \t\r]*outer[ \t]+loop[ \t\r]*\n[ \t\r]*vertex\b", re.I)
 
 
 def signature(path, size):
@@ -695,23 +725,132 @@ def role_dummy(spec, work, out):
 # ----------------------------------------------------------------- the job
 
 def run_role(spec, work, out):
-    """Calls the role. Any way out of it (an exception, SystemExit with a message, KeyboardInterrupt, any other
-    BaseException) is an error of the job: printed as its type and a withheld message, exit code 1. A SystemExit
-    with a number, or none, is the role's own result (any nonzero number is a failed role)."""
+    """Calls the role, in whichever process this is (the job's child). Returns (exit code, error or None). Any way out
+    of the role (an exception, SystemExit with a message, KeyboardInterrupt, any other BaseException) is an error:
+    exit code 1, and the error kept as data for the job to judge. A SystemExit with a number, or none, is the
+    role's own result (any nonzero number is a failed role)."""
     try:
         if spec["role"] == "dummy":
             main_fn = role_dummy
         else:
             main_fn = importlib.import_module("avg_role_" + spec["role"]).main
-        return int(main_fn(spec, work, out) or 0)
+        return int(main_fn(spec, work, out) or 0), None
     except SystemExit as e:
         if e.code is None or isinstance(e.code, int):
-            return 0 if not e.code else 1         # the role's own number: any nonzero is a failed role
-        print_error(e)
-        return 1
+            return (0 if not e.code else 1), None
+        return 1, error_of(e)
     except BaseException as e:
-        print_error(e)
-        return 1
+        return 1, error_of(e)
+
+
+CHILD_ENV = "AVG_JOB_CHILD"    # set by the job for its child: the token its completion record must carry
+DONE_ENV = "AVG_JOB_DONE_FD"   # the descriptor of the child's completion pipe
+
+
+def child_env():
+    """(token, descriptor) when this process is a job's child, else None."""
+    tok, fd = os.environ.get(CHILD_ENV), os.environ.get(DONE_ENV, "")
+    return (tok, int(fd)) if tok and fd.isdigit() else None
+
+
+def child_job(spec_path, work, out):
+    """The child's side. It runs the role, then writes one completion record on the pipe of its own. A role that
+    ends any other way (os._exit, a signal, a crash) writes none, and the job fails. Nothing the role prints reaches
+    the job's output from here: the job's judge reads these pipes, not the role."""
+    token, fd = child_env()
+    os.environ.pop(CHILD_ENV, None); os.environ.pop(DONE_ENV, None)     # not visible to the role's own children
+    sys.stdout.reconfigure(line_buffering=True); sys.stderr.reconfigure(line_buffering=True)
+    try:
+        with open(spec_path) as f:
+            spec = json.load(f)
+        rc, err = run_role(spec, work, out)
+    except BaseException as e:
+        rc, err = 1, error_of(e)
+    rec = {"token": token, "rc": rc, "error": err, "steps": dict(TIMING)}
+    sys.stdout.flush(); sys.stderr.flush()
+    data = (json.dumps(rec) + "\n").encode()
+    while data:
+        data = data[os.write(fd, data):]
+    return 0
+
+
+def read_completion(data, token):
+    """(record, None) for the child's one completion line, else (None, reason). Any other byte on that pipe, even
+    before the record, fails the job: a role must not write there."""
+    if data.count(b"\n") != 1 or not data.endswith(b"\n"):
+        return None, "its completion pipe holds %s" % ("nothing" if not data else "other output")
+    try:
+        rec = json.loads(data.decode("utf-8", "replace"))
+    except ValueError:
+        return None, "its completion pipe holds other output"
+    if not isinstance(rec, dict) or rec.get("token") != token or type(rec.get("rc")) is not int:
+        return None, "its completion record is not the wrapper's"
+    return rec, None
+
+
+def how_ended(status):
+    return "exit status %d" % status if status >= 0 else "signal %d" % -status
+
+
+def run_child(spec_path, work, out):
+    """The role, run in a child process started with its stdout and stderr as pipes to here, and with no other
+    descriptor of this job (close_fds). Every line it prints is judged as it arrives, and both pipes are drained to
+    their end. Its completion record comes on a pipe of its own. Returns (exit code, faults): the faults are what the
+    job must fail on, and are empty for a role that ended normally."""
+    token = os.urandom(16).hex()
+    done_r, done_w = os.pipe()
+    env = dict(os.environ, **{CHILD_ENV: token, DONE_ENV: str(done_w)})
+    cmd = [sys.executable, os.path.abspath(sys.argv[0])] + sys.argv[1:]
+    proc = subprocess.Popen(cmd, env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                            close_fds=True, pass_fds=(done_w,))
+    os.close(done_w)
+    killer = threading.Timer(BUDGET_S, proc.kill)           # a role past the job's budget is stopped
+    killer.start()
+    done = bytearray()
+
+    def pump(fd, lines):
+        dec = codecs.getincrementaldecoder("utf-8")(errors="replace")
+        while True:
+            chunk = os.read(fd, 65536)
+            if not chunk:
+                break
+            lines.feed(dec.decode(chunk))
+        lines.feed(dec.decode(b"", final=True))
+        lines.end()
+
+    def collect(fd):
+        while True:
+            chunk = os.read(fd, 65536)
+            if not chunk:
+                break
+            if len(done) < 2 * MAX_FILE:            # more than this is other output anyway; it is not kept
+                done.extend(chunk[:2 * MAX_FILE - len(done)])
+
+    threads = [threading.Thread(target=pump, args=(proc.stdout.fileno(), Lines(JUDGE)), daemon=True),
+               threading.Thread(target=pump, args=(proc.stderr.fileno(), Lines(JUDGE)), daemon=True),
+               threading.Thread(target=collect, args=(done_r,), daemon=True)]
+    for t in threads:
+        t.start()
+    status = proc.wait()
+    killer.cancel()
+    for t in threads:
+        t.join(timeout=DRAIN_S)
+    drained = not any(t.is_alive() for t in threads)
+    JUDGE.drained_ok = drained
+    if drained:
+        os.close(done_r); proc.stdout.close(); proc.stderr.close()
+    faults = [] if drained else ["the role's output did not drain to its end"]
+    rec, why = read_completion(bytes(done), token)
+    if rec is None:
+        faults.append("the role ended without its completion message (%s; %s)" % (how_ended(status), why))
+        return 1, faults
+    TIMING.update(rec.get("steps") or {})
+    if rec.get("error"):
+        report_error(rec["error"])
+    if status != 0:
+        faults.append("the role's child ended with %s after its completion message" % how_ended(status))
+        return 1, faults
+    return rec["rc"], faults
 
 
 def a16_line(out, sampler, total_s):
@@ -721,29 +860,28 @@ def a16_line(out, sampler, total_s):
         "PASS" if ok else "FAIL", total_s, sampler.peak, sampler.peak - sampler.base, big // 1024, BUDGET_S, BUDGET_MB)
 
 
-def close_log():
-    """Ends the logger, once: the pipe is read to its end, then the counts are printed. Returns whether the pipe
-    was drained. A2 reads the log only after this (CONSENSUS.md 13.4)."""
-    if LOGGER.running:
-        LOGGER.stop()
-        say(LOGGER.counts())
-    return bool(LOGGER.drained_ok)
-
-
 def job(spec_path, work, out):
-    global LOGGER
+    """The job's entry. In a child (child_env) it runs the role and reports; in the job it judges every line of
+    output, runs the role in a child, and sets the exit code."""
+    global JUDGE
+    if child_env() is not None:
+        return child_job(spec_path, work, out)
     t0 = time.time()
     os.makedirs(work, exist_ok=True); os.makedirs(out, exist_ok=True)
     sampler = Sampler(); sampler.start()
-    LOGGER = Logger(); LOGGER.start()
+    JUDGE = Judge()
+    lines_out, lines_err = Lines(JUDGE), Lines(JUDGE)
+    real_out, real_err = sys.stdout, sys.stderr
+    sys.stdout, sys.stderr = JudgedStream(lines_out), JudgedStream(lines_err)
     try:
         return _job(spec_path, work, out, sampler, t0)
-    except BaseException as e:              # nothing else may end the job untold: printed as an error, exit 1
-        print_error(e)
+    except BaseException as e:              # nothing else may end the job untold: judged, exit 1
+        report_error(error_of(e))
         return 1
     finally:
         sampler.done.set()
-        close_log()
+        lines_out.end(); lines_err.end()
+        sys.stdout, sys.stderr = real_out, real_err
 
 
 def _job(spec_path, work, out, sampler, t0):
@@ -762,7 +900,7 @@ def _job(spec_path, work, out, sampler, t0):
         return 3
     hlog("start", role=spec["role"], build=spec["build"], group=spec["group"])
     with step("role"):
-        rc = run_role(spec, work, out)
+        rc, faults = run_child(spec_path, work, out)
     hlog("role", exit_code=rc)
     sampler.stop()
     total = time.time() - t0
@@ -770,11 +908,9 @@ def _job(spec_path, work, out, sampler, t0):
         json.dump({"steps_s": TIMING, "total_s": round(total, 1), "peak_mb": round(sampler.peak),
                    "base_mb": round(sampler.base), "rise_mb": round(sampler.peak - sampler.base),
                    "samples": sampler.n, "period_s": sampler.period}, f, indent=1)
-    drained = close_log()                   # the log is read only now, once the pipe has been drained (A2)
+    say(JUDGE.counts())
     with step("scan"):
-        faults = scan(out, LOGGER.passed, LOGGER.a2_withheld)
-    if not drained:
-        faults.insert(0, "the log did not drain to its end")
+        faults += scan(out, JUDGE.passed, JUDGE.a2_withheld)
     if faults:
         for x in faults:
             say("A2 fault: %s" % x)
@@ -782,7 +918,7 @@ def _job(spec_path, work, out, sampler, t0):
         with open(os.path.join(out, "checks.txt"), "w") as f:
             f.write("A2 FAIL %d faults: %s\n" % (len(faults), "; ".join(faults)))
         return 1
-    lines = ["A2 PASS %d files, 0 faults, %d log lines scanned" % (len(os.listdir(out)), len(LOGGER.passed)),
+    lines = ["A2 PASS %d files, 0 faults, %d log lines scanned" % (len(os.listdir(out)), len(JUDGE.passed)),
              a16_line(out, sampler, total)]
     with open(os.path.join(out, "checks.txt"), "a") as f:
         f.write("\n".join(lines) + "\n")
