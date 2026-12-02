@@ -1,0 +1,3 @@
+OTHERS: fetched member names (30 distinct) are listed in run.log; CT check PASS
+OTHERS: BoneDat records listed 8; surface-holding 1; archives not opened 7; smallest with surfaces: 15189761
+OTHERS: figshare KA25 files 84, total bytes 2083680498, surfaces read 28

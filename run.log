@@ -1,0 +1,42 @@
+job others started; numpy 2.5.3
+rate-limit header from zenodo.org: x-ratelimit-limit = 133
+rate-limit header from zenodo.org: x-ratelimit-remaining = 132
+rate-limit header from zenodo.org: x-ratelimit-reset = 1796248025
+rate-limit header from zenodo.org: retry-after = 60
+range support: HTTP 206, total size 3735101444 bytes
+range support: HTTP 206, total size 3735101444 bytes
+BONEDAT: parts listed 8; smallest part with surfaces: 15189761
+FIGSHARE KA25: files 84; OBJ read 28; total bytes 2083680498
+fetched member: C1.obj
+fetched member: C2.obj
+fetched member: C3.obj
+fetched member: C4.obj
+fetched member: C5.obj
+fetched member: C6.obj
+fetched member: C7.obj
+fetched member: Coccyx1.obj
+fetched member: Coccyx2-4.obj
+fetched member: L1.obj
+fetched member: L2.obj
+fetched member: L3.obj
+fetched member: L4.obj
+fetched member: L5.obj
+fetched member: Sacrum.obj
+fetched member: T1.obj
+fetched member: T10.obj
+fetched member: T11.obj
+fetched member: T12.obj
+fetched member: T13.obj
+fetched member: T2.obj
+fetched member: T3.obj
+fetched member: T4.obj
+fetched member: T5.obj
+fetched member: T6.obj
+fetched member: T7.obj
+fetched member: T8.obj
+fetched member: T9.obj
+fetched member: additional_data/mesh_quality.vtk
+fetched member: additional_data/registration_errors.vtk
+OTHERS CT check: 30 member reads, 30 distinct names, 0 a CT file: PASS
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 40; violations: 0
+raw folder after the job: 0 entries []
