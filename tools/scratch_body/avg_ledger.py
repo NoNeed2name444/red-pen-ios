@@ -343,11 +343,25 @@ def _write(doc, path=None):
         f.write(text)
 
 
+def _append_reason(old, new):
+    """Add a clause to a status_reason without losing what it says already (a repeat is not added twice)."""
+    old = (old or "").strip()
+    if not old:
+        return new
+    if new in old:
+        return old
+    return old + "; " + new
+
+
 def add_verdicts(dirpath, path=None):
     """Take in a directory of *.verify.json verdicts by the rules of 13.2. decisions.json in the directory gives
-    class, shapes, donor, donors, derived_from and region for each new id; without a decision a new id is held."""
+    class, shapes, donor, donors, derived_from, region and merge_into for each new id; without a decision a new id is
+    held. The rows are built on a copy and validate() runs on the whole result: when any rule breaks, nothing is
+    written, each reason is printed and the exit code is 1 (a hostile shape or a donor collision is refused here)."""
     doc = load(path)
-    rows = doc["rows"]
+    before = json.dumps(doc, sort_keys=True)
+    work = json.loads(before)
+    rows = work["rows"]
     idx = {}
     for r in rows:
         idx[r["id"]] = r
@@ -355,16 +369,17 @@ def add_verdicts(dirpath, path=None):
             idx[m] = r
     dec_path = os.path.join(dirpath, "decisions.json")
     dec = json.load(open(dec_path, encoding="utf-8")) if os.path.exists(dec_path) else {}
-    added, merged, refused, kept = [], [], [], []
-    before = json.dumps(doc, sort_keys=True)
+    added, merged, refused, kept, same_id = [], [], [], [], []
     for fname, v in _verdicts_in(dirpath):
         vid = v["id"]
-        lic = read_licence(v.get("licence_read", ""))
+        # the licence as the verdict itself reads it (its licence_read sentence), not a constant
+        lic = read_licence(v.get("licence_read") or "")
         target = (dec.get(vid) or {}).get("merge_into")
         if target and vid not in idx:
             # the same source found by another search: one row, the merge named in it (13.2)
             if target not in idx:
-                raise SystemExit("add-verdicts: %s says merge_into %s, which is not in the ledger" % (vid, target))
+                print("  REFUSED %s: merge_into %s is not in the ledger" % (vid, target))
+                return 1
             r = idx[target]
             r.setdefault("merged", []).append(vid)
             idx[vid] = r
@@ -373,12 +388,11 @@ def add_verdicts(dirpath, path=None):
             continue
         if vid in idx:
             r = idx[vid]
-            if vid != r["id"] and vid not in r.setdefault("merged", []):
-                r["merged"].append(vid)
-                merged.append((vid, r["id"]))
-                print("  merged  %s into %s" % (vid, r["id"]))
-            elif vid == r["id"]:
-                print("  present %s (no change)" % vid)
+            if vid == r["id"]:
+                same_id.append(vid)
+                print("  same id %s is already a row (counted, no change)" % vid)
+            else:
+                print("  already merged %s into %s (no change)" % (vid, r["id"]))
             if not v.get("admitted") and r["status"] in ("admitted", "probe"):
                 kept.append(r["id"])
                 print("  KEPT status %s of %s: the new verdict refuses it (%s)" % (
@@ -400,7 +414,7 @@ def add_verdicts(dirpath, path=None):
             "title": v.get("credit") or vid, "creators": None, "url": v.get("evidence_url"),
             "fetch": {"kind": "url", "address": v.get("evidence_url")} if v.get("evidence_url") else None,
             "sha256": None, "bytes": None, "licence": lic, "licence_url": LICENCE_URL.get(lic),
-            "licence_evidence": v.get("evidence_url"), "licence_read": "2026-12-02",
+            "licence_evidence": v.get("evidence_url"), "licence_read": v.get("licence_read"),
             "upstream": {"status": "none", "ids": []}, "sex": None, "age": None, "sides_in_view": None,
             "posture": None, "modality": None, "resolution_mm": None, "units_stated": None, "view": None,
             "calibrated_mm_per_px": None, "trace": None, "erase": [], "credit": v.get("credit"),
@@ -414,23 +428,31 @@ def add_verdicts(dirpath, path=None):
             refused.append(vid)
         added.append((vid, status))
         print("  added   %s as %s (%s)" % (vid, status, reason[:90]))
-    after = json.dumps(doc, sort_keys=True)
+    # every rule of 13.2 on the rows as they would be written (shape ids, donors, licences, derived and member rules)
+    errs = validate(rows)
+    if errs:
+        for rid, why in errs:
+            print("  REFUSED %s: %s" % (rid, why))
+        print("add-verdicts: nothing written; %d rule(s) broken" % len(errs))
+        return 1
+    after = json.dumps(work, sort_keys=True)
     if before != after:
-        _write(doc, path)
-    print("rows added %d, merged %d, refused %d, kept at a stronger status %d" % (
-        len(added), len(merged), len(refused), len(kept)))
+        _write(work, path)
+    print("rows added %d, merged %d, refused %d, same-id duplicates %d, kept at a stronger status %d" % (
+        len(added), len(merged), len(refused), len(same_id), len(kept)))
     print("ledger sha256 %s%s" % (ledger_sha256(path), "" if before != after else " (unchanged)"))
     return 0
 
 
 # ---------------------------------------------------------------------------------------------------------- merge-probe
-SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+# fullmatch, not match with $: '$' also matches before a trailing newline, which let a 65-character value through
+SHA_RE = re.compile(r"[0-9a-f]{64}")
 
 
 def probe_entry_faults(res):
     """Why a successful probe entry may not be written into the ledger (empty list when it may)."""
     faults = []
-    if not isinstance(res.get("sha256"), str) or not SHA_RE.match(res["sha256"]):
+    if not isinstance(res.get("sha256"), str) or SHA_RE.fullmatch(res["sha256"]) is None:
         faults.append("sha256 is not 64 lowercase hex characters")
     b = res.get("bytes")
     if not isinstance(b, int) or isinstance(b, bool) or b < 0:
@@ -441,10 +463,15 @@ def probe_entry_faults(res):
     return faults
 
 
+PROBE_PENDING = "checker-admitted; file not yet fetched and hashed on a runner"
+
+
 def merge_probe(probe_path, path=None):
     """Move probed rows to admitted. A probe result is {"results": [{"id", "ok", "sha256", "bytes", "address"} ...]}
     (or a plain list). A held or refused row is never moved; a failed probe leaves the row as probe with its reason.
-    A successful entry with a malformed sha256, bytes or address is refused and printed, and changes nothing."""
+    The outcome is appended to status_reason, never written over it, so the doubts a ruling names (vhp-nlm-ct-male-female
+    ruling 2; the share-alike wording of bodyparts3d-2025-cc-by) stay. A successful entry with a malformed sha256, bytes
+    or address is refused and printed, and changes nothing."""
     doc = load(path)
     idx = _index(doc)
     for r in doc["rows"]:
@@ -479,12 +506,14 @@ def merge_probe(probe_path, path=None):
             r["bytes"] = res.get("bytes")
             if res.get("address"):
                 r["fetch"] = dict(r.get("fetch") or {}, address=res["address"])
-            r["status_reason"] = "probed on a runner: sha256 and bytes written by merge-probe"
+            # the pending clause is now false; every other clause (the doubts) is kept
+            old = (r.get("status_reason") or "").replace(PROBE_PENDING, "").strip("; ")
+            r["status_reason"] = _append_reason(old, "probed on a runner: sha256 and bytes written by merge-probe")
             merged += 1
             print("  admitted %s sha256 %s bytes %s" % (rid, res["sha256"][:16], res.get("bytes")))
         else:
             why = res.get("reason") or "no sha256 returned"
-            r["status_reason"] = "probe failed: " + why
+            r["status_reason"] = _append_reason(r.get("status_reason"), "probe failed: " + why)
             print("  probe failed %s: %s (stays probe)" % (rid, why))
     changed = json.dumps(doc, sort_keys=True) != json.dumps(load(path), sort_keys=True)
     if changed:

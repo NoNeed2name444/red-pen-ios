@@ -99,13 +99,17 @@ def _protected_roots():
 
 
 def _fresh_dest(work, id):
-    """<work>/raw/<id>, created now; refused if it is inside the repository or $SRC, or already exists."""
-    real_work = os.path.realpath(work)
-    dest = os.path.join(real_work, "raw", id)
+    """<work>/raw/<id>, created now; refused if it is inside the repository or $SRC, or already exists.
+
+    <work>/raw may already be a symlink (or hold one), so it is resolved with realpath before the
+    protected-root comparison, not after. Nothing is created until both paths have passed."""
+    raw = os.path.realpath(os.path.join(os.path.realpath(work), "raw"))
+    dest = os.path.join(raw, id)
     for root in _protected_roots():
-        if dest == root or dest.startswith(root + os.sep):
-            raise FetchRefused("destination is inside the repository or $SRC; refused")
-    os.makedirs(os.path.join(real_work, "raw"), exist_ok=True)
+        for p in (raw, dest):
+            if p == root or p.startswith(root + os.sep):
+                raise FetchRefused("destination is inside the repository or $SRC; refused")
+    os.makedirs(raw, exist_ok=True)
     try:
         os.mkdir(dest)
     except FileExistsError:
@@ -511,9 +515,9 @@ def _budget_check(file_size, out_bytes):
 
 # Text readers build Python objects per number, so their peak grows with the file. The factors are the
 # peak allocation over the file size, measured with tracemalloc on synthetic files of 19 MB to 157 MB
-# (ascii STL 5.5, OBJ 10.4 to 11.1, Inventor 13.2 to 13.9), with a margin. A text file whose estimated
+# (ascii STL 5.5, OBJ 10.4 to 11.1, Inventor 13.2 to 13.9, ascii PLY 16.5 at 14 MB), with a margin. A text file whose estimated
 # peak is above the budget is refused before it is read, so no text reader can pass the 1 GB limit.
-TEXT_PEAK_FACTOR = {"stl": 6.0, "obj": 12.0, "iv": 15.0}
+TEXT_PEAK_FACTOR = {"stl": 6.0, "obj": 12.0, "iv": 15.0, "ply": 20.0}
 
 
 def _text_check(file_size, kind):
@@ -636,13 +640,14 @@ _PLY_TYPES = {"char": "i1", "int8": "i1", "uchar": "u1", "uint8": "u1", "short":
 
 
 def _read_ply(path, size):
+    # The header is read first; the file itself is read only after its counts have passed the budget.
     with open(path, "rb") as f:
-        data = f.read()
-    end = data.find(b"end_header")
-    if end < 0 or end > 65536 or data.find(b"\n", end) < 0:
+        head = f.read(65536)
+    end = head.find(b"end_header")
+    if end < 0 or head.find(b"\n", end) < 0:
         raise ReadError("PLY header is missing or cut")
-    body_at = data.find(b"\n", end) + 1
-    lines = data[:end].decode("latin-1").splitlines()
+    body_at = head.find(b"\n", end) + 1
+    lines = head[:end].decode("latin-1").splitlines()
     if not lines or lines[0].strip() != "ply":
         raise ReadError("not a PLY file")
     fmt, elements = None, []
@@ -680,11 +685,18 @@ def _read_ply(path, size):
     if F is not None and (len(F["props"]) != 1 or F["props"][0][0] != "list"
                           or F["props"][0][3] not in ("vertex_indices", "vertex_index")):
         raise ReadError("PLY face layout is not a single vertex_indices list")
+    # Before the file is read: an ascii file is estimated from its size; a binary one from its counts,
+    # at the smallest face the header allows (three indices), and again once its face size is known.
+    if fmt == "ascii":
+        _text_check(size, "ply")
+    else:
+        _budget_check(size, 36 * nv + nf * (8 * 3 + 60))
+    with open(path, "rb") as f:
+        data = f.read()
     if fmt == "ascii":
         rest = data[body_at:].split(b"\n")
         if len(rest) < nv + nf:
             raise ReadError("PLY ascii is truncated: the header claims more lines than the file holds")
-        _budget_check(size, 12 * nv + 12 * nf * 4)
         ncol = len(V["props"])
         rows = [r.split() for r in rest[:nv]]
         if any(len(r) != ncol for r in rows):
@@ -721,12 +733,16 @@ def _read_ply(path, size):
             rec = np.dtype([("k", cdt), ("v", idt, (k,))])
             if nf * rec.itemsize > len(data) - off:
                 raise ReadError("PLY binary is truncated: the face element")
-            _budget_check(size, 12 * nv + 4 * k * nf)
+            # Peak of the uniform path: the file, the float64 vertex copy and float32 output, the int64 copy
+            # of the face indices, the fan parts (k-2 of them, int64) and their concatenation, the int32 output.
+            _budget_check(size, 36 * nv + nf * (8 * k + 60 * max(k - 2, 1)))
             fr = np.frombuffer(data, dtype=rec, count=nf, offset=off)
             if (fr["k"] == k).all():
                 tris = _fan(fr["v"].astype(np.int64))
                 polys = None
             else:
+                # Python lists and tuples per polygon, so each polygon is counted at a fixed cost.
+                _budget_check(size, 36 * nv + 200 * nf)
                 polys = []
                 for _ in range(nf):
                     kk = int(np.frombuffer(data, dtype=cdt, count=1, offset=off)[0])
@@ -862,6 +878,112 @@ def _mat_pairs(arrays):
     return items
 
 
+# MATLAB v5 element types and classes (the header of an array holds its class and its dimensions).
+_MAT5_MATRIX, _MAT5_COMPRESSED = 14, 15
+_MAT5_FLAGS, _MAT5_DIMS = 6, 5
+_MAT5_CLASS_BYTES = {1: 8, 2: 8, 3: 8, 4: 2, 5: 8, 6: 8, 7: 4, 8: 1, 9: 1, 10: 2, 11: 2,
+                     12: 4, 13: 4, 14: 8, 15: 8}      # cell, struct, object, char, sparse, double, single, ints
+_MAT5_CONTAINERS = (1, 2, 3)                           # cell, struct, object: their children are matrices too
+_MAT5_COMPLEX = 0x0800                                 # bit of the array flags word
+MAT5_INFLATE_CAP = 64 << 20   # a compressed element is inflated whole only up to this many bytes
+
+
+class _Bytes:
+    """A byte source with the same read(pos, n) as a file, for the inflated elements of a v5 file."""
+    def __init__(self, data):
+        self.data = data
+
+    def read(self, pos, n):
+        return self.data[pos:pos + n]
+
+
+class _File:
+    def __init__(self, f):
+        self.f = f
+
+    def read(self, pos, n):
+        self.f.seek(pos)
+        return self.f.read(n)
+
+
+def _mat5_tag(src, pos, en, end):
+    """(type, nbytes, data offset, next offset) of the element at pos. Refuses one that runs past end."""
+    h = src.read(pos, 8)
+    if len(h) < 8:
+        raise ReadError("MATLAB file is malformed or truncated")
+    w0, w1 = struct.unpack(en + "II", h)
+    if w0 >> 16:                                       # small element: up to four data bytes in the tag
+        t, n, d, nxt = w0 & 0xFFFF, w0 >> 16, pos + 4, pos + 8
+    else:
+        t, n, d = w0, w1, pos + 8
+        # Compressed elements are not padded to eight bytes; every other element is.
+        nxt = d + n + (0 if t == _MAT5_COMPRESSED else (-n) % 8)
+    if n > end - d:
+        raise ReadError("MATLAB file is malformed or truncated")
+    return t, n, d, nxt
+
+
+def _mat5_matrix(src, d, end, en, depth, total):
+    """Add to total[0] the bytes one matrix claims from its class and dimensions; walk the children of a cell or struct."""
+    if depth > 16:
+        raise ReadError("MATLAB file nests too deeply")
+    t, n, dd, nxt = _mat5_tag(src, d, en, end)
+    if t != _MAT5_FLAGS or n < 4:
+        raise ReadError("MATLAB matrix has no array flags")
+    fw = struct.unpack(en + "I", src.read(dd, 4))[0]
+    cls = fw & 0xFF
+    t, n, dd, nxt2 = _mat5_tag(src, nxt, en, end)
+    if t != _MAT5_DIMS or n % 4:
+        raise ReadError("MATLAB matrix has no dimensions")
+    dims = struct.unpack(en + "%di" % (n // 4), src.read(dd, n))
+    if any(x < 0 for x in dims):
+        raise ReadError("MATLAB matrix has a negative dimension")
+    numel = 1
+    for x in dims:
+        numel *= x
+    per = 8 if cls in _MAT5_CONTAINERS else _MAT5_CLASS_BYTES.get(cls, 8)
+    if fw & _MAT5_COMPLEX:
+        per *= 2
+    total[0] += numel * per
+    if total[0] > BUDGET:
+        raise ReadError("MATLAB arrays claim %d MB; the limit is 1024 MB" % (total[0] >> 20))
+    if cls in _MAT5_CONTAINERS:
+        _mat5_walk(src, nxt2, end, en, depth + 1, total)
+
+
+def _mat5_walk(src, pos, end, en, depth, total):
+    while pos < end:
+        t, n, d, nxt = _mat5_tag(src, pos, en, end)
+        if t == _MAT5_MATRIX:
+            # The subelements of a matrix start at its data offset.
+            _mat5_matrix(src, d, d + n, en, depth, total)
+        elif t == _MAT5_COMPRESSED:
+            if n > MAT5_INFLATE_CAP:
+                raise ReadError("MATLAB compressed element is over %d MB; refused" % (MAT5_INFLATE_CAP >> 20))
+            try:
+                inner = zlib.decompressobj().decompress(src.read(d, n), MAT5_INFLATE_CAP + 1)
+            except zlib.error:
+                raise ReadError("MATLAB compressed element is malformed")
+            if len(inner) > MAT5_INFLATE_CAP:
+                raise ReadError("MATLAB compressed element inflates past %d MB; refused" % (MAT5_INFLATE_CAP >> 20))
+            _mat5_walk(_Bytes(inner), 0, len(inner), en, depth + 1, total)
+        pos = nxt
+
+
+def _mat5_claimed(path, size):
+    """Bytes the arrays of a MATLAB v5 file claim, read from the element headers only (nothing is allocated)."""
+    with open(path, "rb") as f:
+        head = f.read(128)
+        if len(head) < 128 or not head.startswith(b"MATLAB"):
+            raise ReadError("MATLAB file is not v5 or v7.3")
+        en = {b"IM": "<", b"MI": ">"}.get(head[126:128])
+        if en is None:
+            raise ReadError("MATLAB file has no endian mark")
+        total = [0]
+        _mat5_walk(_File(f), 128, size, en, 0, total)
+    return total[0]
+
+
 def _read_mat(path, size):
     """MATLAB .mat: v7.3 files are HDF5 (found by their signature, after an optional 512-byte user block)
     and are read with h5py; older files are read with scipy."""
@@ -884,6 +1006,8 @@ def _read_mat(path, size):
                 for name, d in picked:
                     arrays.append((name, d[()]))
         else:
+            # The dimensions in the headers are checked before scipy allocates anything.
+            _budget_check(size, _mat5_claimed(path, size))
             import scipy.io
             m = scipy.io.loadmat(path, squeeze_me=True, chars_as_strings=True)
             for key, v in m.items():
@@ -891,6 +1015,8 @@ def _read_mat(path, size):
                     _mat_walk(v, key, arrays)
     except ReadError:
         raise
+    except MemoryError:
+        raise ReadError("MATLAB file needs more memory than the reader allows")
     except ImportError:
         raise ReadError("scipy or h5py is not installed")
     except (OSError, ValueError, TypeError, KeyError, EOFError, RuntimeError, NotImplementedError):

@@ -89,6 +89,38 @@ def parse_ref(text):
     return {"branch": "shots/scratch-" + name, "commit": sha}
 
 
+def template_fingerprint(ref):
+    """The fingerprint the template result carries (its template.json at the commit named), read here before
+    the job is written and pinned in the spec, so the job can judge its own template before any download
+    (A17). Only the branch's head is fetched into a scratch repository, never into this worktree's refs."""
+    url = subprocess.run(["git", "-C", REPO, "remote", "get-url", "origin"], stdout=subprocess.PIPE,
+                         stderr=subprocess.PIPE, text=True, timeout=120).stdout.strip()
+    if not url:
+        raise SystemExit("refused: no origin remote, so the template's fingerprint cannot be read")
+    tmp = tempfile.mkdtemp(prefix="tplfp-", dir=scratch_dir())
+    try:
+        git = ["git", "-C", tmp]
+        subprocess.run(["git", "init", "-q", "--bare", tmp], check=True)
+        r = subprocess.run(git + ["fetch", "-q", "--depth=1", url, "refs/heads/" + ref["branch"]],
+                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=600)
+        if r.returncode or subprocess.run(git + ["rev-parse", "FETCH_HEAD"], stdout=subprocess.PIPE,
+                                          text=True).stdout.strip() != ref["commit"]:
+            raise SystemExit("refused: template %s is not at %s" % (ref["branch"], ref["commit"][:12]))
+        r = subprocess.run(git + ["show", ref["commit"] + ":template.json"], stdout=subprocess.PIPE,
+                           stderr=subprocess.PIPE, text=True)
+        if r.returncode:
+            raise SystemExit("refused: template %s has no template.json" % ref["branch"])
+        try:
+            fp = json.loads(r.stdout).get("fingerprint")
+        except (ValueError, AttributeError):
+            fp = None
+        if not isinstance(fp, dict) or not fp:
+            raise SystemExit("refused: template.json of %s carries no fingerprint" % ref["branch"])
+        return fp
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def make_spec(name, role, group, build, round_no=None, prev=(), template_ref=None, ledger_sha=None, dummy=None):
     spec = {"role": role, "group": group, "build": build, "name": name, "code_commit": BASE}
     if round_no is not None:
@@ -205,6 +237,8 @@ def job(a):
             raise SystemExit("refused: --ledger-sha is needed for role %s (avg_ledger is not importable)" % a.role)
     prev = [parse_ref(x) for x in a.prev]
     tref = parse_ref(a.template_ref) if a.template_ref else None
+    if tref:
+        tref["fingerprint"] = template_fingerprint(tref)
     dummy = json.loads(a.dummy) if a.dummy else None
     spec = make_spec(a.name, a.role, a.group, a.build, a.round, prev, tref, ledger, dummy)
     jobdir = os.path.join(scratch, "jobs", a.name)

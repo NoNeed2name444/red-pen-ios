@@ -14,7 +14,7 @@ refused, 3 job refused before it started.
 
 Owns check_A2, check_A16 and check_A17. Standard library only.
 """
-import argparse, collections, contextlib, importlib, importlib.util, io, json, os, re, shutil
+import argparse, collections, contextlib, importlib, importlib.util, io, json, math, os, re, shutil
 import subprocess, sys, tarfile, tempfile, threading, time, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,8 +49,12 @@ LOG_WORDS = word_re(A2_TERMS + ("affine", "dim_info", "intent_", "cal_max", "cal
 # A 'description' word followed by text is a free-text field, not a number or an id.
 DESCRIPTION = re.compile(r"(?<![A-Za-z_])description(?![A-Za-z0-9_])\s*[:=]?\s*\S", re.I)
 KV = re.compile(r"\b[A-Za-z_]\w*=\S*")
-NUM = re.compile(r"(?<![A-Za-z0-9_.])[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?(?![A-Za-z0-9_.])")
-FLOAT = re.compile(r"(?<![A-Za-z0-9_.])-?\d+\.\d+(?:[eE][-+]?\d+)?(?![A-Za-z0-9_.])")
+# A number may carry a unit suffix ('12.3mm', '2.5s', '40MB', '7%'): it is a number for A2 and the logger too.
+NUM = re.compile(r"(?<![A-Za-z0-9_.])[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?(?:[A-Za-z]{1,4}|%)?(?![A-Za-z0-9_.])")
+# The same, with the value and the unit in their own groups, so that rounding keeps the unit.
+FLOAT = re.compile(r"(?<![A-Za-z0-9_.])(-?\d+\.\d+(?:[eE][-+]?\d+)?)([A-Za-z]{1,4}|%)?(?![A-Za-z0-9_.])")
+# A coordinate label (x, y or z) before a number: 'x: 1.2', 'y 3.4'. Three of them make a coordinate line.
+COORD = re.compile(r"(?<![A-Za-z0-9_])[xyzXYZ][ \t]*[:=]?[ \t]*[-+]?(?:\d|\.\d)")
 KEY_OK = re.compile(r"^(v|id|ids|\w+_id|name|role|group|build|round|step|stage|level|levels|class|stratum|bone|kind"
                     r"|n|n_\w+|\w+_n|count|\w+_count|verdict|\w+_verdict|gate|g\d|pass|fail|ok|status|reason|check"
                     r"|seconds|total_s|\w+_seconds|t_\w+|peak_mb|rise_mb|base_mb|\w+_mb|\w+_kb|bytes|exit_code|rc"
@@ -90,6 +94,12 @@ def judge(line):
         return "description", None
     if len(NUM.findall(line)) > LOG_MAX_NUMBERS:
         return "numeric", None
+    # Three or more coordinates (labelled x, y, z) or three numbers with units are a data row, withheld
+    # whatever their words: 'pt 12.3mm 45.6mm 78.9mm' and 'x 1.2 y 3.4 z 5.6' are not text.
+    if len(COORD.findall(line)) >= 3:
+        return "coordinate", None
+    if len([m for m in NUM.findall(line) if m[-1] == "%" or m[-1].isalpha()]) >= 3:
+        return "numeric", None
     if "{" in line and any(not KEY_OK.match(k) for k in re.findall(r"['\"]?([A-Za-z_][\w]*)['\"]?\s*:", line)):
         return "mapping", None
     if any(not KEY_OK.match(k) for k in re.findall(r"(?<![\w.])([A-Za-z_]\w*)=", line)):
@@ -97,7 +107,7 @@ def judge(line):
     if bare_numeric(line):
         return "numeric", None
     # Numbers rounded to four significant figures: enough for a timing or a count, not a coordinate.
-    return None, FLOAT.sub(lambda m: "%.4g" % float(m.group(0)), line)[:400]
+    return None, FLOAT.sub(lambda m: "%.4g" % float(m.group(1)) + (m.group(2) or ""), line)[:400]
 
 
 class Logger:
@@ -270,10 +280,12 @@ def small_files(work, ref, kind, names=()):
         if meta.get("exit_code") != 0:
             raise Refuse("%s %s meta.json exit_code=%s" % (kind, ref["branch"], meta.get("exit_code")))
     except Exception:
-        for n in FETCHED:
+        for n in FETCHED:                        # every download is logged, refused or not (A17 counts them)
             log("fetched", kind=kind, file=n)
         shutil.rmtree(gd, ignore_errors=True)
         raise
+    for n in FETCHED:
+        log("fetched", kind=kind, file=n)
     return gd, got
 
 
@@ -317,6 +329,12 @@ def validate(spec):
     for ref in refs:
         if not (isinstance(ref, dict) and BRANCH_RE.match(str(ref.get("branch"))) and SHA_RE.match(str(ref.get("commit")))):
             raise Refuse("a prev or template_ref entry is not {branch: shots/scratch-<name>, commit: <40 hex>}")
+    if spec.get("template_ref"):
+        fp = spec["template_ref"].get("fingerprint")
+        if not (isinstance(fp, dict) and 0 < len(fp) <= 64 and all(
+                isinstance(k, str) and isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
+                for k, v in fp.items())):
+            raise Refuse("template_ref has no fingerprint (a mapping of numbers, in mm, from the template result)")
     if spec["role"] != "dummy" and importlib.util.find_spec("avg_role_" + spec["role"]) is None:
         raise Refuse("role module avg_role_%s is absent" % spec["role"])
 
@@ -349,9 +367,18 @@ def stale_checks(spec, work, out):
         check_head(ref)                          # heads are listed, nothing is downloaded
     if role in NEEDS_TEMPLATE and not spec.get("template_ref"):
         raise Refuse("role %s needs template_ref" % role)
-    # The template comes first: its fingerprint is judged before any prev result is downloaded or unpacked.
+    # The template comes first, and its fingerprint is judged before any download: the spec carries the
+    # fingerprint the template result was pinned with, so a template that moved is refused with nothing fetched.
     if spec.get("template_ref"):
         ref = spec["template_ref"]
+        frame = lazy("avg_frame")
+        if frame is None:
+            raise Refuse("avg_frame is absent")
+        with step("template"):
+            fields = frame.template(spec["group"], log=log)
+        gate = float(frame.fingerprint_diff(ref["fingerprint"], fields))
+        if not gate <= TPL_TOL_MM:
+            raise Refuse("template fingerprint differs from template_ref's by %.4f mm (limit %.2f)" % (gate, TPL_TOL_MM))
         gd, got = small_files(work, ref, "template", ["template.json"])
         try:
             tpl = json.loads(got["template.json"] or "")
@@ -359,15 +386,10 @@ def stale_checks(spec, work, out):
             raise Refuse("template_ref has no readable template.json")
         if not isinstance(tpl, dict):
             raise Refuse("template_ref has no readable template.json")
-        frame = lazy("avg_frame")
-        if frame is None:
-            raise Refuse("avg_frame is absent")
-        with step("template"):
-            fields = frame.template(spec["group"], log=log)
         diff = float(frame.fingerprint_diff(tpl.get("fingerprint", tpl), fields))
         if not diff <= TPL_TOL_MM:
             shutil.rmtree(gd, ignore_errors=True)     # a refused template keeps no partial clone either
-            raise Refuse("template fingerprint differs from template_ref's by %.4f mm (limit %.2f)" % (diff, TPL_TOL_MM))
+            raise Refuse("template.json fingerprint differs from its own result's by %.4f mm (limit %.2f)" % (diff, TPL_TOL_MM))
         unpack(gd, ref, os.path.join(work, "template"))
         TEMPLATE.update(fields=fields, diff_mm=diff)
         log("template", ok=1, diff_mm=round(diff, 4))
@@ -380,11 +402,13 @@ def stale_checks(spec, work, out):
 # ----------------------------------------------------------------- result scan (A2)
 
 def signature(path, size):
+    # The whole file is read (results are under 2 MB): a text signature may sit after the first 4 KB.
     with open(path, "rb") as f:
-        head = f.read(4096)
+        body = f.read(4 * 1024 * 1024)
+    head = body[:4096]
     if head[:2] == b"\x1f\x8b":
         return "gzip"
-    if head[:4] == b"glTF" or (b'"asset"' in head and (b'"accessors"' in head or b'"bufferViews"' in head)):
+    if head[:4] == b"glTF" or (b'"asset"' in body and (b'"accessors"' in body or b'"bufferViews"' in body)):
         return "gltf"
     if head[128:132] == b"DICM":
         return "dicom"
@@ -393,15 +417,16 @@ def signature(path, size):
     if len(head) >= 4 and (int.from_bytes(head[:4], "little") in (348, 540) or int.from_bytes(head[:4], "big") in (348, 540)) \
             or head[344:348] in (b"n+1\0", b"ni1\0") or head[4:8] in (b"n+2\0", b"ni2\0"):
         return "nifti"
-    if re.match(rb"\s*solid\b", head) and b"facet" in head:
+    # An ASCII STL starts with 'solid' in any case and has 'facet' somewhere in the file.
+    if re.match(rb"\s*solid\b", body, re.I) and re.search(rb"facet", body, re.I):
         return "stl-ascii"
     if size >= 134 and size == 84 + 50 * int.from_bytes(head[80:84], "little"):
         return "stl-binary"
     if head[:3] == b"ply" and head[3:4] in (b"\n", b"\r"):
         return "ply"
-    with open(path, "rb") as f:
-        body = f.read(4 * 1024 * 1024)
-    if len(re.findall(rb"(?m)^v[ \t]+[-+.\deE]+[ \t]+[-+.\deE]+[ \t]+[-+.\deE]+", body)) >= 3:
+    # OBJ vertex lines, with or without unit suffixes ('v 1.0mm 2.0mm 3.0mm').
+    num = rb"[-+.\deE]+[A-Za-z]{0,4}"
+    if len(re.findall(rb"(?m)^v[ \t]+" + num + rb"[ \t]+" + num + rb"[ \t]+" + num, body)) >= 3:
         return "obj-vertices"
     return None
 
@@ -475,6 +500,10 @@ PLANTS = {
     "ext": ("arrays.npy", b"x"),
     "big": ("big.txt", b"x" * MAX_FILE),
     "subdir": ("sub/a.txt", b"ok\n"),
+    "stl_late": ("late.txt", b"solid part\n" + b" " * 5000 + b"facet normal 0 0 1\n  outer loop\n   vertex 0 0 0\n"),
+    "stl_upper": ("upper.txt", b"SOLID X\n FACET NORMAL 0 0 1\n"),
+    "gltf_late": ("late.json", b'{"asset": {"version": "2.0"},' + b" " * 5000 + b'"accessors": []}'),
+    "obj_units": ("units.txt", b"v 1.0mm 2.0mm 3.0mm\nv 1.5mm 2.5mm 3.5mm\nv 0.1mm 0.2mm 0.3mm\n"),
     "logword": ("role.log", b"reading volume\npixdim 1 0.8 0.8 1.5\n"),
     "srow": ("srow.txt", b"srow_x 0.8 0 0 -120.5\n"),
     "quatern": ("quat.txt", b"QUATERN_B 0.5\n"),
@@ -653,7 +682,8 @@ def sandbox(tmp):
     lsha = hashlib.sha256(open(os.path.join(src, "ledger.json"), "rb").read()).hexdigest()
     spec = {"role": "dummy", "group": "tar", "build": "b9", "round": 1, "name": "avg-t-b9-dummy",
             "code_commit": head, "ledger_sha256": lsha,
-            "template_ref": {"branch": "shots/scratch-t-tpl", "commit": heads["tpl"]},
+            "template_ref": {"branch": "shots/scratch-t-tpl", "commit": heads["tpl"],
+                             "fingerprint": {"talus": 0.0}},     # the pinned value, as the stand-in template says
             "prev": [{"branch": "shots/scratch-t-ok", "commit": heads["ok"]}]}
     return os.path.join(code, "avg_job.py"), env, spec, heads
 
@@ -671,21 +701,24 @@ def run_job(tmp, jobpy, env, spec, tag):
 
 def selftest_a17(tmp):
     jobpy, env, spec, heads = sandbox(tmp)
+    # Each case: label, spec change, env change, exit code, a phrase of the refusal, and the files that
+    # must be downloaded for the template and for the prev results (what the job logged as fetched).
+    TPL_ALL, NONE = ["meta.json", "template.json"], []
     cases = [
-        ("clean case runs the role", {}, {}, 0, None),
-        ("code_commit is not SRC's HEAD", {"code_commit": "0" * 40}, {}, 3, "is not SRC's HEAD"),
-        ("ledger_sha256 differs", {"ledger_sha256": "f" * 64}, {}, 3, "ledger sha256"),
-        ("template fingerprint off by 0.02 mm", {}, {"STANDIN_TPL_OFFSET": "0.02"}, 3, "fingerprint differs"),
-        ("template fingerprint off by 0.005 mm (within)", {}, {"STANDIN_TPL_OFFSET": "0.005"}, 0, None),
+        ("clean case runs the role", {}, {}, 0, None, TPL_ALL, ["meta.json"]),
+        ("code_commit is not SRC's HEAD", {"code_commit": "0" * 40}, {}, 3, "is not SRC's HEAD", NONE, NONE),
+        ("ledger_sha256 differs", {"ledger_sha256": "f" * 64}, {}, 3, "ledger sha256", NONE, NONE),
+        ("template fingerprint off by 0.02 mm", {}, {"STANDIN_TPL_OFFSET": "0.02"}, 3, "fingerprint differs", NONE, NONE),
+        ("template fingerprint off by 0.005 mm (within)", {}, {"STANDIN_TPL_OFFSET": "0.005"}, 0, None, TPL_ALL, ["meta.json"]),
         ("prev branch head is not the commit named", {"prev": [{"branch": "shots/scratch-t-ok", "commit": heads["bad"]}]},
-         {}, 3, "head is"),
+         {}, 3, "head is", NONE, NONE),
         ("prev meta.json exit_code 2", {"prev": [{"branch": "shots/scratch-t-bad", "commit": heads["bad"]}]},
-         {}, 3, "exit_code=2"),
-        ("name does not carry the build id", {"name": "avg-t-b8-dummy"}, {"NAME": "avg-t-b8-dummy"}, 3, "does not carry"),
-        ("ledger module absent", {}, {"_drop": "avg_ledger.py"}, 3, "avg_ledger is absent"),
+         {}, 3, "exit_code=2", TPL_ALL, ["meta.json"]),
+        ("name does not carry the build id", {"name": "avg-t-b8-dummy"}, {"NAME": "avg-t-b8-dummy"}, 3, "does not carry", NONE, NONE),
+        ("ledger module absent", {}, {"_drop": "avg_ledger.py"}, 3, "avg_ledger is absent", NONE, NONE),
     ]
     bad = 0
-    for i, (label, sp_over, env_over, want_rc, want) in enumerate(cases):
+    for i, (label, sp_over, env_over, want_rc, want, want_tpl, want_prev) in enumerate(cases):
         e = dict(env, **{k: v for k, v in env_over.items() if k != "_drop"})
         if "_drop" in env_over:
             os.rename(os.path.join(os.path.dirname(jobpy), env_over["_drop"]), os.path.join(tmp, "dropped.py"))
@@ -695,20 +728,19 @@ def selftest_a17(tmp):
         reason = ([l for l in r.stdout.splitlines() if l.startswith("refused:")] or ["(ran)"])[0]
         prev_dir = os.path.join(work, "prev"); prev_git = os.path.join(work, "prev.git")
         tpl_dir = os.path.join(work, "template"); tpl_git = os.path.join(work, "template.git")
-        # The names a prev's partial fetch downloaded, as the job logged them (fetched kind=prev file=<name>).
-        fetched_names = re.findall(r"^fetched kind=prev file=(\S+)$", r.stdout, re.M)
+        # The downloads the job logged (fetched kind=<prev|template> file=<name>), counted per kind.
+        got = re.findall(r"^fetched kind=(prev|template) file=(\S+)$", r.stdout, re.M)
+        tpl_names = [f for k, f in got if k == "template"]
+        prev_names = [f for k, f in got if k == "prev"]
+        counts_ok = tpl_names == want_tpl and prev_names == want_prev
+        fetched = "template: %s; prev: %s" % (",".join(tpl_names) or "nothing", ",".join(prev_names) or "nothing")
         if want_rc == 0:
-            fetched = "prev unpacked, template unpacked"
-            ok = r.returncode == 0 and os.path.isdir(prev_dir) and os.path.isdir(tpl_dir)
+            ok = r.returncode == 0 and os.path.isdir(prev_dir) and os.path.isdir(tpl_dir) and counts_ok
         else:
-            # A refused job unpacks nothing and keeps no partial clone; a refused prev fetched only meta.json.
-            want_files = ["meta.json"] if want and "exit_code" in want else []
-            fetched = "fetched %s" % (",".join(fetched_names) or "nothing")
-            # A template that passed keeps its clone (the prev checks came after it); one that failed keeps none.
-            tpl_refused = want is not None and "fingerprint" in want
+            # A refused job unpacks nothing; a refused prev keeps no partial clone; a template clone is kept
+            # exactly when the template was downloaded (the gate refuses before any template download).
             ok = r.returncode == want_rc and not os.path.exists(prev_dir) and not os.path.exists(prev_git) \
-                and not (tpl_refused and os.path.exists(tpl_git)) and fetched_names == want_files
-        ok = ok and (want is None or want in reason)
+                and os.path.exists(tpl_git) == bool(want_tpl) and counts_ok and (want is None or want in reason)
         bad += not ok
         print("%s  %-48s exit=%d %s  %s" % ("PASS" if ok else "FAIL", label, r.returncode, fetched, reason[:110]))
     return len(cases), bad
@@ -806,9 +838,24 @@ def selftest_log(tmp):
         and "scanner text" not in r.stdout and "srow_x" not in r.stdout.lower() and "QUATERN" not in r.stdout.upper() \
         and "error type=ValueError" in r.stdout and "seconds=12.35" in r.stdout and ("logger withheld=10 " in r.stdout) \
         and "after 3.142 s" in r.stdout and "3.14159" not in r.stdout and "A2 fault: header word" in r.stdout
+    # Lines a role may print that the logger must withhold: coordinates with labels or units, and a long
+    # unit-suffixed line. Each one must come back withheld from the same filter the logger uses.
+    data_lines = ["pt 12.345678mm 45.678912mm 78.912345mm", "[1.2345mm, 2.3456mm, 3.4567mm]",
+                  "point at x 1.23 y 2.34 z 3.45 mm", "x: 12.345 y: 45.678 z: 78.912",
+                  " ".join("%.3fmm" % (i * 0.37) for i in range(40))]
+    unit_ok = True
+    for line in data_lines:
+        why, _ = judge(line)
+        print("%s  %s -> %s" % ("PASS" if why else "FAIL", line[:60], "withheld: " + why if why else "PRINTED"))
+        unit_ok = unit_ok and why is not None
+    # A single value with a unit is printed, rounded like the others (four significant figures).
+    why, text = judge("pt 12.345678mm")
+    rounded = why is None and text == "pt 12.35mm"
+    print("%s  pt 12.345678mm -> %s" % ("PASS" if rounded else "FAIL", text))
+    ok = ok and unit_ok and rounded
     print("%s  withheld %d lines (%s), no header word, affine, coordinate or description text in the output" % (
         "PASS" if ok else "FAIL", len(w), ",".join(sorted(reasons))))
-    return 1, 0 if ok else 1
+    return 1 + len(data_lines) + 1, 0 if ok else 1
 
 
 def selftest(which):
@@ -836,9 +883,12 @@ def _verdict(res, printed, what):
 
 
 def check_A2(ctx):
-    """On ctx['out'] (a result directory) when given; else the planted-fault self-test."""
+    """On ctx['out'] (a result directory) when given; else the planted-fault self-test. A given directory
+    that is missing is a FAIL: it is never replaced by the self-test, which would pass with nothing scanned."""
     out = (ctx or {}).get("out")
-    if out and os.path.isdir(out):
+    if out is not None:
+        if not os.path.isdir(out):
+            return "FAIL", "result directory %s is missing or not a directory: nothing scanned" % out
         faults = scan(out)
         return ("FAIL", "%d faults: %s" % (len(faults), "; ".join(faults)[:300])) if faults else \
             ("PASS", "0 faults in %d files" % len(os.listdir(out)))

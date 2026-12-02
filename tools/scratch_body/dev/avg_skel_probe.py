@@ -614,6 +614,148 @@ def read_ply_bytes(data):
     return vs[np.array(tris, dtype=np.int64)]
 
 
+class _VtkCursor:
+    """Reads the sections of a legacy VTK file in order: BINARY (big-endian) or ASCII (whitespace tokens)."""
+
+    def __init__(self, data, mode):
+        self.data, self.mode, self.pos = data, mode, 0
+
+    def header(self, pattern):
+        m = re.compile(pattern).search(self.data, self.pos)
+        if not m:
+            raise ProbeError('VTK section missing: %s' % pattern.decode('ascii', 'replace')[:40])
+        self.pos = m.end()
+        return m
+
+    def numbers(self, count, word):
+        """count numbers of the given VTK type word (float, double or int); returns a float64 or int64 array."""
+        if self.mode == b'BINARY':
+            while self.pos < len(self.data) and self.data[self.pos:self.pos + 1] in b' \t\r\n':
+                self.pos += 1
+            if word == b'float':
+                dt, item = '>f4', 4
+            elif word == b'double':
+                dt, item = '>f8', 8
+            elif word == b'int':
+                dt, item = '>i4', 4
+            else:
+                raise ProbeError('VTK number type %s is not read' % word.decode('ascii', 'replace'))
+            if self.pos + count * item > len(self.data):
+                raise ProbeError('VTK section truncated')
+            arr = np.frombuffer(self.data, dtype=dt, count=count, offset=self.pos)
+            self.pos += count * item
+            return arr.astype(np.int64 if word == b'int' else np.float64)
+        parts = self.data[self.pos:].split(None, count)
+        if len(parts) < count:
+            raise ProbeError('VTK section truncated')
+        toks = parts[:count]
+        rest = parts[count] if len(parts) > count else b''
+        self.pos = len(self.data) - len(rest)
+        if word == b'int':
+            return np.array([int(x) for x in toks], dtype=np.int64)
+        if word not in (b'float', b'double'):
+            raise ProbeError('VTK number type %s is not read' % word.decode('ascii', 'replace'))
+        return np.array([float(x) for x in toks], dtype=np.float64)
+
+
+_VTK_VOLUME = {11, 12, 13, 14}      # voxel, hexahedron, wedge, pyramid: not read
+
+
+def read_vtk(data):
+    """Legacy VTK, ASCII or BINARY. POLYDATA: POINTS and POLYGONS (fanned into triangles). UNSTRUCTURED_GRID:
+    POINTS, CELLS and CELL_TYPES; triangle and quad cells are the surface, and if the file holds tetrahedra the
+    surface is the faces that belong to one tetrahedron only (the boundary of the solid). Returns (tris, info),
+    info holding the dataset kind and the count of each cell type. XML forms and other cell kinds are refused."""
+    if not data.startswith(b'# vtk DataFile'):
+        raise ProbeError('VTK header missing: malformed')
+    head = data[:600].split(b'\n')
+    mode = head[2].strip().upper() if len(head) > 2 else b''
+    if mode not in (b'ASCII', b'BINARY'):
+        raise ProbeError('VTK encoding is not ASCII or BINARY: not read')
+    md = re.search(rb'DATASET\s+(\w+)', data[:4096])
+    kind = md.group(1).upper() if md else b''
+    if kind not in (b'POLYDATA', b'UNSTRUCTURED_GRID'):
+        raise ProbeError('VTK dataset %s is not read (POLYDATA or UNSTRUCTURED_GRID only)' % kind.decode('ascii', 'replace'))
+    cur = _VtkCursor(data, mode)
+    mp = cur.header(rb'POINTS\s+(\d+)\s+(\w+)')
+    n, dt = int(mp.group(1)), mp.group(2).lower()
+    check_budget(n * 3 * 8, 'the VTK points')
+    pts = cur.numbers(3 * n, dt).reshape(n, 3)
+    info = {'dataset': kind.decode('ascii'), 'encoding': mode.decode('ascii').lower(), 'point_type': dt.decode('ascii')}
+    if kind == b'POLYDATA':
+        mpoly = cur.header(rb'POLYGONS\s+(\d+)\s+(\d+)')
+        size = int(mpoly.group(2))
+        check_budget(size * 8, 'the VTK cell list')
+        flat = cur.numbers(size, b'int')
+        info['cell_types'] = {'polygon': int(int(mpoly.group(1)))}
+        tri = []
+        i = 0
+        while i < len(flat):
+            k = int(flat[i])
+            if k < 0 or i + 1 + k > len(flat):
+                raise ProbeError('VTK cell list is malformed')
+            idx = flat[i + 1:i + 1 + k]
+            i += 1 + k
+            if k < 3:
+                continue
+            if idx.min() < 0 or idx.max() >= n:
+                raise ProbeError('VTK cell refers to a point that does not exist')
+            for j in range(1, k - 1):
+                tri.append((idx[0], idx[j], idx[j + 1]))
+        info['surface_from'] = 'POLYGONS'
+    else:
+        mcells = cur.header(rb'CELLS\s+(\d+)\s+(\d+)')
+        ncell, size = int(mcells.group(1)), int(mcells.group(2))
+        check_budget(size * 8, 'the VTK cell list')
+        flat = cur.numbers(size, b'int')
+        mt = cur.header(rb'CELL_TYPES\s+(\d+)')
+        types = cur.numbers(int(mt.group(1)), b'int')
+        if len(types) != ncell:
+            raise ProbeError('VTK cell types do not match the cell count')
+        counts = {}
+        for t in types.tolist():
+            counts[int(t)] = counts.get(int(t), 0) + 1
+        info['cell_types'] = {str(k): v for k, v in sorted(counts.items())}
+        if set(counts) & _VTK_VOLUME:
+            raise ProbeError('VTK volume cell types %s are not read' % sorted(set(counts) & _VTK_VOLUME))
+        tri, tets = [], []
+        i = 0
+        for t in types.tolist():
+            if i >= len(flat) or i + 1 + int(flat[i]) > len(flat):
+                raise ProbeError('VTK cell list is malformed')
+            k = int(flat[i])
+            idx = flat[i + 1:i + 1 + k]
+            i += 1 + k
+            if idx.size and (idx.min() < 0 or idx.max() >= n):
+                raise ProbeError('VTK cell refers to a point that does not exist')
+            if t == 5 and k == 3:
+                tri.append((idx[0], idx[1], idx[2]))
+            elif t == 9 and k == 4:
+                tri.append((idx[0], idx[1], idx[2]))
+                tri.append((idx[0], idx[2], idx[3]))
+            elif t == 10 and k == 4:
+                tets.append(idx)
+        if tets:
+            # the solid's surface: each tetrahedron face that no other tetrahedron shares
+            T = np.asarray(tets, dtype=np.int64)
+            faces = np.concatenate([T[:, [0, 1, 2]], T[:, [0, 1, 3]], T[:, [0, 2, 3]], T[:, [1, 2, 3]]])
+            keys = np.sort(faces, axis=1)
+            uniq, inv, cnt = np.unique(keys, axis=0, return_inverse=True, return_counts=True)
+            once = keys[cnt[inv.ravel()] == 1]
+            tri = [tuple(r) for r in once]
+            info['surface_from'] = 'boundary faces of the %d tetrahedra' % len(tets)
+        else:
+            info['surface_from'] = 'triangle and quad cells'
+    if not len(tri):
+        raise ProbeError('VTK file holds no surface cells: not read')
+    t = np.asarray(tri, dtype=np.int64)
+    return pts[t].astype(np.float32), info
+
+
+def read_vtk_bytes(data):
+    return read_vtk(data)[0]
+
+
 def read_mesh(fmt, data):
     if fmt == 'STL':
         return read_stl_bytes(data)[1]
@@ -621,6 +763,8 @@ def read_mesh(fmt, data):
         return read_obj_bytes(data)
     if fmt == 'PLY':
         return read_ply_bytes(data)
+    if fmt == 'VTK':
+        return read_vtk_bytes(data)
     raise ProbeError('format %s is not read' % fmt)
 
 
@@ -826,8 +970,9 @@ def x_halves(tris):
     left = (x < mid) & ~central
     right = (x > mid) & ~central
     ls, rs, cs = float(left.mean()), float(right.mean()), float(central.mean())
-    # two mirror-image bones: both halves hold a similar share of the points, and the middle is nearly empty
-    two = ls >= 0.2 and rs >= 0.2 and cs < 0.01 and abs(ls - rs) < 0.2
+    # two mirror-image bones: both halves hold a similar share of the points; the middle band may hold some
+    # (two maxillae meet along the palate), but not most of them
+    two = ls >= 0.2 and rs >= 0.2 and cs < 0.2 and abs(ls - rs) < 0.2
     return {'two_sided': bool(two), 'left_share': round(ls, 3), 'right_share': round(rs, 3),
             'central_share': round(cs, 3),
             'rule': 'x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2'}
@@ -836,12 +981,18 @@ def x_halves(tris):
 def measure(fmt, name, data):
     """Parse one surface file, measure it, and return the numbers and the format used."""
     t0 = time.time()
+    vinfo = None
     if fmt == 'STL':
         kind, tris = read_stl_bytes(data)
+    elif fmt == 'VTK':
+        kind = 'vtk'
+        tris, vinfo = read_vtk(data)
     else:
         kind, tris = fmt.lower(), read_mesh(fmt, data)
     st = surface_stats(tris)
     st['x_halves'] = x_halves(tris)
+    if vinfo is not None:
+        st['vtk'] = vinfo
     st.update({'format': kind, 'seconds': round(time.time() - t0, 1), 'bytes': len(data)})
     return st
 
