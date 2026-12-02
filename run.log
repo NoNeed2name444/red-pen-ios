@@ -1,0 +1,8 @@
+prev ok=1 name=avg-t0r-dummy-1
+start role=dummy build=t0r group=tar
+fetched n=1
+child_mb=600
+role exit_code=0
+A2 PASS 3 files, 0 faults, 5 log lines scanned
+A16 PASS total_s=7 peak_mb=1601 rise_mb=567 largest_kb=0 budget_s=2700 budget_mb=12288 max_kb=2048
+logger withheld=0 
