@@ -1,0 +1,1444 @@
+{
+ "bonedat": {
+  "record": "15189761",
+  "parts": [
+   {
+    "id": "15189761",
+    "status": 200,
+    "title": "BoneDat, a database of standardized bone morphology for in-sillico analyses",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "additional_data.zip",
+      "bytes": 3735101444
+     }
+    ],
+    "total_bytes": 3735101444,
+    "zip_members_surface": {
+     "additional_data.zip": {
+      "members": 18,
+      "surface_members": 2,
+      "surface_kinds": [
+       ".vtk"
+      ]
+     }
+    },
+    "not_opened": [],
+    "holds_surfaces": true
+   },
+   {
+    "id": "15188359",
+    "status": 200,
+    "title": "BoneDat-part1",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part1.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part1.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189451",
+    "status": 200,
+    "title": "BoneDat-part2",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part2.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part2.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189455",
+    "status": 200,
+    "title": "BoneDat-part3",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part3.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part3.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189459",
+    "status": 200,
+    "title": "BoneDat-part4",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part4.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part4.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189469",
+    "status": 200,
+    "title": "BoneDat-part5",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part5.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part5.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189474",
+    "status": 200,
+    "title": "BoneDat-part6",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part6.rar",
+      "bytes": 48318382080
+     }
+    ],
+    "total_bytes": 48318382080,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part6.rar",
+      "bytes": 48318382080,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   },
+   {
+    "id": "15189605",
+    "status": 200,
+    "title": "BoneDat-part7",
+    "license": "cc-by-4.0",
+    "units_words": [],
+    "files": [
+     {
+      "key": "BoneDat.part7.rar",
+      "bytes": 27061100352
+     }
+    ],
+    "total_bytes": 27061100352,
+    "zip_members_surface": {},
+    "not_opened": [
+     {
+      "key": "BoneDat.part7.rar",
+      "bytes": 27061100352,
+      "reason": "archive of a kind this job does not open (no reader here); listed, not read"
+     }
+    ],
+    "holds_surfaces": "not opened"
+   }
+  ]
+ },
+ "smallest_part_with_surfaces": {
+  "record": "15189761",
+  "title": "BoneDat, a database of standardized bone morphology for in-sillico analyses",
+  "units_words": [],
+  "units": "not stated",
+  "surfaces": [
+   {
+    "file": "additional_data/registration_errors.vtk",
+    "error": "VTK cell types do not match the cell count"
+   },
+   {
+    "file": "additional_data/mesh_quality.vtk",
+    "error": "VTK cell types do not match the cell count"
+   }
+  ]
+ },
+ "figshare_ka25": {
+  "article": 11879133,
+  "status": 200,
+  "files": [
+   {
+    "name": "C3.obj",
+    "bytes": 31718965
+   },
+   {
+    "name": "C3_0.png",
+    "bytes": 7471211
+   },
+   {
+    "name": "C4.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C4.obj",
+    "bytes": 32922214
+   },
+   {
+    "name": "C4_0.png",
+    "bytes": 8857370
+   },
+   {
+    "name": "C5.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C5.obj",
+    "bytes": 36926016
+   },
+   {
+    "name": "C5_0.png",
+    "bytes": 8954875
+   },
+   {
+    "name": "C6.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C6.obj",
+    "bytes": 36704139
+   },
+   {
+    "name": "C6_0.png",
+    "bytes": 9452783
+   },
+   {
+    "name": "C7.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C7.obj",
+    "bytes": 42936837
+   },
+   {
+    "name": "C7_0.png",
+    "bytes": 9102904
+   },
+   {
+    "name": "C1.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C1.obj",
+    "bytes": 39552055
+   },
+   {
+    "name": "C1_0.png",
+    "bytes": 8881299
+   },
+   {
+    "name": "C2.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "C2.obj",
+    "bytes": 43399965
+   },
+   {
+    "name": "C2_0.png",
+    "bytes": 9810534
+   },
+   {
+    "name": "C3.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T4_0.png",
+    "bytes": 9450185
+   },
+   {
+    "name": "T5.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T5.obj",
+    "bytes": 53656882
+   },
+   {
+    "name": "T5_0.png",
+    "bytes": 9841493
+   },
+   {
+    "name": "T6.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T6.obj",
+    "bytes": 57210024
+   },
+   {
+    "name": "T6_0.png",
+    "bytes": 10491699
+   },
+   {
+    "name": "T7.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T7.obj",
+    "bytes": 59842967
+   },
+   {
+    "name": "T7_0.png",
+    "bytes": 10246940
+   },
+   {
+    "name": "T8.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T8.obj",
+    "bytes": 58947291
+   },
+   {
+    "name": "T8_0.png",
+    "bytes": 8594039
+   },
+   {
+    "name": "T9.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T9.obj",
+    "bytes": 66907023
+   },
+   {
+    "name": "T9_0.png",
+    "bytes": 10868362
+   },
+   {
+    "name": "T10.mtl",
+    "bytes": 217
+   },
+   {
+    "name": "T10.obj",
+    "bytes": 68384284
+   },
+   {
+    "name": "T10_0.png",
+    "bytes": 10637663
+   },
+   {
+    "name": "T11.mtl",
+    "bytes": 217
+   },
+   {
+    "name": "T11.obj",
+    "bytes": 67708270
+   },
+   {
+    "name": "T11_0.png",
+    "bytes": 9746334
+   },
+   {
+    "name": "T12.mtl",
+    "bytes": 217
+   },
+   {
+    "name": "T12.obj",
+    "bytes": 64776763
+   },
+   {
+    "name": "T12_0.png",
+    "bytes": 9912013
+   },
+   {
+    "name": "T13.mtl",
+    "bytes": 217
+   },
+   {
+    "name": "T13.obj",
+    "bytes": 70634322
+   },
+   {
+    "name": "T13_0.png",
+    "bytes": 10979764
+   },
+   {
+    "name": "T1.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T1.obj",
+    "bytes": 51242070
+   },
+   {
+    "name": "T1_0.png",
+    "bytes": 9468874
+   },
+   {
+    "name": "T2.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T2.obj",
+    "bytes": 50303500
+   },
+   {
+    "name": "T2_0.png",
+    "bytes": 8945771
+   },
+   {
+    "name": "T3.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T3.obj",
+    "bytes": 48529622
+   },
+   {
+    "name": "T3_0.png",
+    "bytes": 8899749
+   },
+   {
+    "name": "T4.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "T4.obj",
+    "bytes": 49829133
+   },
+   {
+    "name": "L2.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "L2.obj",
+    "bytes": 92332265
+   },
+   {
+    "name": "L2_0.png",
+    "bytes": 11627827
+   },
+   {
+    "name": "L3.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "L3.obj",
+    "bytes": 95575923
+   },
+   {
+    "name": "L3_0.png",
+    "bytes": 10525169
+   },
+   {
+    "name": "L4.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "L4.obj",
+    "bytes": 91698418
+   },
+   {
+    "name": "L4_0.png",
+    "bytes": 11057535
+   },
+   {
+    "name": "L5.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "L5.obj",
+    "bytes": 97072979
+   },
+   {
+    "name": "L5_0.png",
+    "bytes": 11963707
+   },
+   {
+    "name": "Sacrum.mtl",
+    "bytes": 220
+   },
+   {
+    "name": "Sacrum.obj",
+    "bytes": 312513934
+   },
+   {
+    "name": "Sacrum_0.png",
+    "bytes": 15530775
+   },
+   {
+    "name": "L1.mtl",
+    "bytes": 216
+   },
+   {
+    "name": "L1.obj",
+    "bytes": 79981132
+   },
+   {
+    "name": "L1_0.png",
+    "bytes": 10520755
+   },
+   {
+    "name": "Coccyx2-4.mtl",
+    "bytes": 223
+   },
+   {
+    "name": "Coccyx2-4.obj",
+    "bytes": 5861701
+   },
+   {
+    "name": "Coccyx2-4_0.png",
+    "bytes": 3092491
+   },
+   {
+    "name": "Coccyx1.mtl",
+    "bytes": 221
+   },
+   {
+    "name": "Coccyx1.obj",
+    "bytes": 8455595
+   },
+   {
+    "name": "Coccyx1_0.png",
+    "bytes": 3118020
+   }
+  ],
+  "total_bytes": 2083680498,
+  "by_extension": {
+   ".obj": 28,
+   ".png": 28,
+   ".mtl": 28
+  },
+  "units_words": [],
+  "license": "CC BY 4.0",
+  "surfaces": [
+   {
+    "file": "C3.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c3"
+    ],
+    "note": null,
+    "points": 221115,
+    "faces": 442238,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     35.6,
+     43.0,
+     37.8
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.537,
+     "right_share": 0.325,
+     "central_share": 0.138,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 31718965
+   },
+   {
+    "file": "C4.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c4"
+    ],
+    "note": null,
+    "points": 228627,
+    "faces": 457266,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     36.2,
+     45.8,
+     37.7
+    ],
+    "median_edge_mm": 0.158,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.547,
+     "right_share": 0.321,
+     "central_share": 0.132,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 32922214
+   },
+   {
+    "file": "C5.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c5"
+    ],
+    "note": null,
+    "points": 255600,
+    "faces": 511212,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     37.8,
+     47.8,
+     41.1
+    ],
+    "median_edge_mm": 0.158,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.535,
+     "right_share": 0.329,
+     "central_share": 0.135,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 36926016
+   },
+   {
+    "file": "C6.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c6"
+    ],
+    "note": null,
+    "points": 253930,
+    "faces": 507884,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     38.8,
+     49.5,
+     43.0
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.558,
+     "right_share": 0.308,
+     "central_share": 0.134,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 36704139
+   },
+   {
+    "file": "C7.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c7"
+    ],
+    "note": null,
+    "points": 295434,
+    "faces": 590912,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     41.9,
+     51.0,
+     49.9
+    ],
+    "median_edge_mm": 0.158,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.65,
+     "right_share": 0.237,
+     "central_share": 0.113,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 42936837
+   },
+   {
+    "file": "C1.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c1"
+    ],
+    "note": null,
+    "points": 275942,
+    "faces": 551890,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     42.8,
+     61.1,
+     40.0
+    ],
+    "median_edge_mm": 0.157,
+    "closed": false,
+    "boundary_edges": 6,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.399,
+     "right_share": 0.5,
+     "central_share": 0.102,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 39552055
+   },
+   {
+    "file": "C2.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "c2"
+    ],
+    "note": null,
+    "points": 299013,
+    "faces": 598038,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     42.6,
+     47.4,
+     41.5
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.491,
+     "right_share": 0.378,
+     "central_share": 0.131,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 43399965
+   },
+   {
+    "file": "T5.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t5"
+    ],
+    "note": null,
+    "points": 368255,
+    "faces": 736486,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     48.8,
+     51.7,
+     58.5
+    ],
+    "median_edge_mm": 0.158,
+    "closed": false,
+    "boundary_edges": 28,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.282,
+     "right_share": 0.556,
+     "central_share": 0.162,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 53656882
+   },
+   {
+    "file": "T6.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t6"
+    ],
+    "note": null,
+    "points": 389244,
+    "faces": 778768,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     52.4,
+     53.9,
+     58.8
+    ],
+    "median_edge_mm": 0.156,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.216,
+     "right_share": 0.642,
+     "central_share": 0.142,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 57210024
+   },
+   {
+    "file": "T7.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t7"
+    ],
+    "note": null,
+    "points": 409798,
+    "faces": 819620,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     56.7,
+     54.9,
+     60.0
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.179,
+     "right_share": 0.687,
+     "central_share": 0.134,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 59842967
+   },
+   {
+    "file": "T8.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t8"
+    ],
+    "note": null,
+    "points": 405254,
+    "faces": 810508,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     56.0,
+     56.7,
+     60.1
+    ],
+    "median_edge_mm": 0.156,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.183,
+     "right_share": 0.689,
+     "central_share": 0.128,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 58947291
+   },
+   {
+    "file": "T9.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t9"
+    ],
+    "note": null,
+    "points": 457950,
+    "faces": 915984,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     52.4,
+     56.9,
+     61.8
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.207,
+     "right_share": 0.667,
+     "central_share": 0.125,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 66907023
+   },
+   {
+    "file": "T10.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t10"
+    ],
+    "note": null,
+    "points": 478422,
+    "faces": 956856,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     53.7,
+     59.1,
+     58.2
+    ],
+    "median_edge_mm": 0.157,
+    "closed": false,
+    "boundary_edges": 6,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.226,
+     "right_share": 0.651,
+     "central_share": 0.123,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 68384284
+   },
+   {
+    "file": "T11.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t11"
+    ],
+    "note": null,
+    "points": 474009,
+    "faces": 948017,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     49.3,
+     58.9,
+     57.7
+    ],
+    "median_edge_mm": 0.156,
+    "closed": false,
+    "boundary_edges": 7,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.335,
+     "right_share": 0.529,
+     "central_share": 0.136,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 67708270
+   },
+   {
+    "file": "T12.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t12"
+    ],
+    "note": null,
+    "points": 454258,
+    "faces": 908514,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     45.5,
+     56.3,
+     53.8
+    ],
+    "median_edge_mm": 0.157,
+    "closed": false,
+    "boundary_edges": 10,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.38,
+     "right_share": 0.485,
+     "central_share": 0.135,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 64776763
+   },
+   {
+    "file": "T13.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t13"
+    ],
+    "note": null,
+    "points": 487665,
+    "faces": 975346,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     51.1,
+     54.0,
+     59.4
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.321,
+     "right_share": 0.528,
+     "central_share": 0.151,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 70634322
+   },
+   {
+    "file": "T1.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t1"
+    ],
+    "note": null,
+    "points": 351848,
+    "faces": 703696,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     42.2,
+     59.2,
+     54.9
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.66,
+     "right_share": 0.216,
+     "central_share": 0.124,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 51242070
+   },
+   {
+    "file": "T2.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t2"
+    ],
+    "note": null,
+    "points": 345633,
+    "faces": 691270,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     41.9,
+     55.9,
+     52.2
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.677,
+     "right_share": 0.201,
+     "central_share": 0.122,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 50303500
+   },
+   {
+    "file": "T3.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t3"
+    ],
+    "note": null,
+    "points": 333917,
+    "faces": 667834,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     38.4,
+     47.3,
+     55.1
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.522,
+     "right_share": 0.342,
+     "central_share": 0.136,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 48529622
+   },
+   {
+    "file": "T4.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "t4"
+    ],
+    "note": null,
+    "points": 342297,
+    "faces": 684598,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     45.2,
+     48.6,
+     56.5
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.365,
+     "right_share": 0.478,
+     "central_share": 0.157,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 49829133
+   },
+   {
+    "file": "L2.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "l2"
+    ],
+    "note": null,
+    "points": 633026,
+    "faces": 1266328,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     52.8,
+     63.8,
+     68.8
+    ],
+    "median_edge_mm": 0.157,
+    "closed": false,
+    "boundary_edges": 6,
+    "nonmanifold_edges": 0,
+    "pieces": 3,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.324,
+     "right_share": 0.537,
+     "central_share": 0.139,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 92332265
+   },
+   {
+    "file": "L3.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "l3"
+    ],
+    "note": null,
+    "points": 662184,
+    "faces": 1324376,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     58.7,
+     64.8,
+     71.7
+    ],
+    "median_edge_mm": 0.158,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.419,
+     "right_share": 0.411,
+     "central_share": 0.17,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 95575923
+   },
+   {
+    "file": "L4.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "l4"
+    ],
+    "note": null,
+    "points": 636462,
+    "faces": 1272936,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     53.7,
+     61.9,
+     67.7
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.389,
+     "right_share": 0.455,
+     "central_share": 0.156,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 91698418
+   },
+   {
+    "file": "L5.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "l5"
+    ],
+    "note": null,
+    "points": 674621,
+    "faces": 1349270,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     57.2,
+     74.9,
+     63.3
+    ],
+    "median_edge_mm": 0.158,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.413,
+     "right_share": 0.418,
+     "central_share": 0.169,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 97072979
+   },
+   {
+    "file": "Sacrum.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "sacrum"
+    ],
+    "note": null,
+    "points": 2059281,
+    "faces": 4118842,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     124.0,
+     109.9,
+     78.8
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 2,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.461,
+     "right_share": 0.385,
+     "central_share": 0.154,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 312513934
+   },
+   {
+    "file": "L1.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "l1"
+    ],
+    "note": null,
+    "points": 550944,
+    "faces": 1101928,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     54.2,
+     62.4,
+     61.9
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 2,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.342,
+     "right_share": 0.512,
+     "central_share": 0.145,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 79981132
+   },
+   {
+    "file": "Coccyx2-4.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "coccyx"
+    ],
+    "note": null,
+    "points": 44069,
+    "faces": 88134,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     12.4,
+     20.0,
+     20.3
+    ],
+    "median_edge_mm": 0.156,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": true,
+     "left_share": 0.485,
+     "right_share": 0.385,
+     "central_share": 0.131,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 5861701
+   },
+   {
+    "file": "Coccyx1.obj",
+    "kind": "bone",
+    "bone_ids": [
+     "coccyx"
+    ],
+    "note": null,
+    "points": 63254,
+    "faces": 126504,
+    "degenerate_faces": 0,
+    "extent_mm": [
+     18.2,
+     21.4,
+     22.1
+    ],
+    "median_edge_mm": 0.157,
+    "closed": true,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "pieces": 1,
+    "x_halves": {
+     "two_sided": false,
+     "left_share": 0.566,
+     "right_share": 0.338,
+     "central_share": 0.097,
+     "rule": "x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2"
+    },
+    "format": "obj",
+    "bytes": 8455595
+   }
+  ]
+ },
+ "http": {
+  "requests": 45,
+  "bytes": 1844874248,
+  "retries": 0
+ },
+ "steps": {
+  "bonedat main record": 0.5,
+  "part 15188359": 0.4,
+  "part 15189451": 0.5,
+  "part 15189455": 0.4,
+  "part 15189459": 0.5,
+  "part 15189469": 0.5,
+  "part 15189474": 0.4,
+  "part 15189605": 0.4,
+  "figshare C3.obj": 2.8,
+  "figshare C4.obj": 2.8,
+  "figshare C5.obj": 3.2,
+  "figshare C6.obj": 3.2,
+  "figshare C7.obj": 3.5,
+  "figshare C1.obj": 3.3,
+  "figshare C2.obj": 3.4,
+  "figshare T5.obj": 4.5,
+  "figshare T6.obj": 4.5,
+  "figshare T7.obj": 4.8,
+  "figshare T8.obj": 4.8,
+  "figshare T9.obj": 5.6,
+  "figshare T10.obj": 5.3,
+  "figshare T11.obj": 5.7,
+  "figshare T12.obj": 5.6,
+  "figshare T13.obj": 5.5,
+  "figshare T1.obj": 4.1,
+  "figshare T2.obj": 4.1,
+  "figshare T3.obj": 4.2,
+  "figshare T4.obj": 3.9,
+  "figshare L2.obj": 8.1,
+  "figshare L3.obj": 8.6,
+  "figshare L4.obj": 7.8,
+  "figshare L5.obj": 8.3,
+  "figshare Sacrum.obj": 27.4,
+  "figshare L1.obj": 7.2,
+  "figshare Coccyx2-4.obj": 0.9,
+  "figshare Coccyx1.obj": 1.1
+ }
+}
