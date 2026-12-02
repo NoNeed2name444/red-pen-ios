@@ -1,0 +1,5 @@
+NIH: entries that exist 38 of 40; surface files listed 145; read 145; errors 0
+NIH: closed 145, open 0; units seen: ['mm']
+NIH: bone ids with a single-bone file 129; combined only 77; none 0 of 206
+NIH: combined surfaces 12; one bone in several pieces 3; side unknown 2; unmatched 0
+NIH: one-subject entry 16838 surfaces 1, pieces [183]
