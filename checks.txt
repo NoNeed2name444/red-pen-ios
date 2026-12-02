@@ -1,0 +1,2 @@
+A2 PASS 3 files, 0 faults, 1 log lines scanned
+A16 PASS total_s=0 peak_mb=1065 rise_mb=0 largest_kb=0 budget_s=2700 budget_mb=12288 max_kb=2048
