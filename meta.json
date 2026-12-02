@@ -1,0 +1,10 @@
+{
+ "name": "avg-t5a3-2",
+ "sha": "dca11e02019bf508200045f61798582c4085a637",
+ "run_id": "46989748109",
+ "exit_code": 0,
+ "seconds": 215,
+ "patch_applied": true,
+ "cores": 4,
+ "memory_mb": 15983
+}

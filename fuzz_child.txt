@@ -1,0 +1,8 @@
+STL degenerate NaN facet: ReadError stl file has a NaN or infinite coordinate (item stl)
+obj {'ReadError': 143, 'OK': 7}
+ply {'ReadError': 150}
+stl {'OK': 111, 'ReadError': 39}
+mat {'ReadError': 103, 'OK': 46, 'CRASH signal 11': 1}
+matc {'ReadError': 150}
+TOTAL {'ReadError': 585, 'OK': 164, 'CRASH signal 11': 1} cases 750
+FUZZ CHILD DONE
