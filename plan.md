@@ -4525,7 +4525,9 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     corrected toward Gray's plates by at most 2 mm, joints fitted to
     the neighbours; a small encoded shape goes in the repository,
     no scan data. Everywhere else CT stays a helper for measurements.
-    Under way as tarsus_ct.py.
+    Begun as tarsus_ct.py, never committed, and lost on 2 Dec when the
+    session's machine was replaced (see "All sources, averaged" below,
+    which takes this task over).
     Muscles, the owner's rule (27 Nov): "the temporalis doesn't cover
     the entire temporal fossa as it should. for muscles u should make
     them according to their features not just a traced shape from a
@@ -4553,6 +4555,40 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     only 0.27 mm. The insertion no longer matches Fig. 176 to 1.1 mm
     (2.7 to 2.8) because it follows the built jaw; that is intended.
     Next: a masseter task on the GitHub machines, then pterygoids.
+    All sources, averaged (the owner, 2 Dec): "combine all models and
+    all sources in one based on average. the output should be the
+    average of all thier sums.i mean all sources : grey - images -
+    radiology- ct - 3d models". This replaces "the mains are images"
+    and "gray is right" as the bar for shape: no source is the main
+    one any more. Read as: five classes (Gray 1918; other images;
+    radiology other than CT; CT; ready-made 3D models). Within a
+    class each independent donor, specimen or plate is one vote and
+    the class's shape is their average; a structure's final shape is
+    the equal-weight average of the classes that show it; a class
+    that says nothing about a patch of surface does not vote there.
+    Size is averaged too, men and women apart. Kept from before: every
+    detail the ledger lists survives (the built Gray model is the
+    Gray class's entry and the template that carries the details);
+    nothing jagged or artificial; groups built whole and split at the
+    end; nothing passes through anything; muscles from their features
+    on the bone. Licences unchanged and now stricter in effect, since
+    the average is made from every source in it: public domain, CC0,
+    CC BY, U.S. government, Apache, MIT, BSD only; share-alike
+    (BodyParts3D, Z-Anatomy), NC, ND and research-only sources stay
+    out of the average altogether; every source in it is credited.
+    Nothing raw is committed: code, a ledger of sources and small
+    encoded average shapes only.
+    2 Dec, the machine was replaced: everything not committed was
+    lost (the CT-guided talus and calcaneus, the masseter repair, the
+    downloaded scans and Gray's scan; nothing accepted). From now on
+    work in hand is committed, marked as not accepted, rather than
+    left on the machine.
+    Under way, 2 Dec: an inventory of every admissible source per
+    region (foot, head, whole-body sets), each licence re-read by a
+    second worker; and the method's specification (three designs,
+    judged, merged, attacked). Pilot after that: the talus and
+    calcaneus within the whole foot, on the GitHub machines; then the
+    skull and lower jaw.
     Task C, repair 1 (head and neck accepted; task closed): the ring is
     gone. Each section under the head is solved to silhouette targets
     from Fig. 176 and 177: the hind edge runs straight into the head,
