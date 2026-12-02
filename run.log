@@ -1,0 +1,92 @@
+job masks started; numpy 2.5.3
+rate-limit header from zenodo.org: x-ratelimit-limit = 133
+rate-limit header from zenodo.org: x-ratelimit-remaining = 132
+rate-limit header from zenodo.org: x-ratelimit-reset = 1796248034
+rate-limit header from zenodo.org: retry-after = 59
+range support: HTTP 206, total size 23581218285 bytes
+subject s0000 labels 63 grid [294, 192, 179] voxel mm [1.5, 1.5, 1.5] bytes 175807 seconds 35.2 mismatch 0
+subject s0081 labels 63 grid [135, 153, 153] voxel mm [1.5, 1.5, 1.5] bytes 180364 seconds 35.5 mismatch 0
+subject s0161 labels 63 grid [246, 181, 300] voxel mm [1.5, 1.5, 1.5] bytes 361393 seconds 37.4 mismatch 0
+subject s0241 labels 63 grid [257, 257, 171] voxel mm [1.5, 1.5, 1.5] bytes 259391 seconds 38.9 mismatch 0
+subject s0320 labels 63 grid [272, 272, 282] voxel mm [1.5, 1.5, 1.5] bytes 360461 seconds 38.8 mismatch 0
+subject s0391 labels 63 grid [193, 193, 112] voxel mm [1.5, 1.5, 1.5] bytes 195923 seconds 35.4 mismatch 0
+subject s0465 labels 63 grid [123, 123, 113] voxel mm [1.5, 1.5, 1.5] bytes 104327 seconds 34.0 mismatch 0
+subject s0537 labels 63 grid [198, 198, 166] voxel mm [1.5, 1.5, 1.5] bytes 223150 seconds 37.0 mismatch 0
+subject s0613 labels 63 grid [272, 272, 417] voxel mm [1.5, 1.5, 1.5] bytes 540448 seconds 42.2 mismatch 0
+subject s0681 labels 63 grid [203, 203, 167] voxel mm [1.5, 1.5, 1.5] bytes 356184 seconds 37.1 mismatch 0
+subject s0752 labels 63 grid [248, 248, 240] voxel mm [1.5, 1.5, 1.5] bytes 442107 seconds 39.0 mismatch 0
+subject s0825 labels 63 grid [153, 153, 134] voxel mm [1.5, 1.5, 1.5] bytes 193141 seconds 35.7 mismatch 0
+subject s0903 labels 63 grid [333, 333, 427] voxel mm [1.5, 1.5, 1.5] bytes 403959 seconds 48.7 mismatch 0
+subject s0981 labels 63 grid [221, 221, 174] voxel mm [1.5, 1.5, 1.5] bytes 254148 seconds 35.9 mismatch 0
+subject s1050 labels 63 grid [255, 122, 218] voxel mm [1.5, 1.5, 1.5] bytes 254460 seconds 36.0 mismatch 0
+subject s1131 labels 63 grid [365, 180, 299] voxel mm [1.5, 1.5, 1.5] bytes 365903 seconds 38.4 mismatch 0
+subject s1207 labels 63 grid [301, 301, 405] voxel mm [1.5, 1.5, 1.5] bytes 535627 seconds 45.1 mismatch 0
+subject s1285 labels 63 grid [233, 233, 263] voxel mm [1.5, 1.5, 1.5] bytes 399210 seconds 39.3 mismatch 0
+subject s1355 labels 63 grid [299, 299, 201] voxel mm [1.5, 1.5, 1.5] bytes 240609 seconds 36.7 mismatch 0
+subject s1429 labels 63 grid [296, 296, 168] voxel mm [1.5, 1.5, 1.5] bytes 205454 seconds 36.2 mismatch 0
+fetched member: clavicula_left.nii.gz
+fetched member: clavicula_right.nii.gz
+fetched member: costal_cartilages.nii.gz
+fetched member: femur_left.nii.gz
+fetched member: femur_right.nii.gz
+fetched member: hip_left.nii.gz
+fetched member: hip_right.nii.gz
+fetched member: humerus_left.nii.gz
+fetched member: humerus_right.nii.gz
+fetched member: rib_left_1.nii.gz
+fetched member: rib_left_10.nii.gz
+fetched member: rib_left_11.nii.gz
+fetched member: rib_left_12.nii.gz
+fetched member: rib_left_2.nii.gz
+fetched member: rib_left_3.nii.gz
+fetched member: rib_left_4.nii.gz
+fetched member: rib_left_5.nii.gz
+fetched member: rib_left_6.nii.gz
+fetched member: rib_left_7.nii.gz
+fetched member: rib_left_8.nii.gz
+fetched member: rib_left_9.nii.gz
+fetched member: rib_right_1.nii.gz
+fetched member: rib_right_10.nii.gz
+fetched member: rib_right_11.nii.gz
+fetched member: rib_right_12.nii.gz
+fetched member: rib_right_2.nii.gz
+fetched member: rib_right_3.nii.gz
+fetched member: rib_right_4.nii.gz
+fetched member: rib_right_5.nii.gz
+fetched member: rib_right_6.nii.gz
+fetched member: rib_right_7.nii.gz
+fetched member: rib_right_8.nii.gz
+fetched member: rib_right_9.nii.gz
+fetched member: sacrum.nii.gz
+fetched member: scapula_left.nii.gz
+fetched member: scapula_right.nii.gz
+fetched member: skull.nii.gz
+fetched member: sternum.nii.gz
+fetched member: vertebrae_C1.nii.gz
+fetched member: vertebrae_C2.nii.gz
+fetched member: vertebrae_C3.nii.gz
+fetched member: vertebrae_C4.nii.gz
+fetched member: vertebrae_C5.nii.gz
+fetched member: vertebrae_C6.nii.gz
+fetched member: vertebrae_C7.nii.gz
+fetched member: vertebrae_L1.nii.gz
+fetched member: vertebrae_L2.nii.gz
+fetched member: vertebrae_L3.nii.gz
+fetched member: vertebrae_L4.nii.gz
+fetched member: vertebrae_L5.nii.gz
+fetched member: vertebrae_S1.nii.gz
+fetched member: vertebrae_T1.nii.gz
+fetched member: vertebrae_T10.nii.gz
+fetched member: vertebrae_T11.nii.gz
+fetched member: vertebrae_T12.nii.gz
+fetched member: vertebrae_T2.nii.gz
+fetched member: vertebrae_T3.nii.gz
+fetched member: vertebrae_T4.nii.gz
+fetched member: vertebrae_T5.nii.gz
+fetched member: vertebrae_T6.nii.gz
+fetched member: vertebrae_T7.nii.gz
+fetched member: vertebrae_T8.nii.gz
+fetched member: vertebrae_T9.nii.gz
+MASKS CT check: 1260 member reads, 63 distinct names, 0 a CT file: PASS
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 90; violations: 0
+raw folder after the job: 0 entries []
