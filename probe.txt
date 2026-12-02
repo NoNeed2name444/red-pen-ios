@@ -1,0 +1,5 @@
+ARCHIVE: zip 23581218285 bytes; members 147361; subject folders 1228; ct members in directory 1228
+ARCHIVE: labels per subject least 117 median 117 largest 117
+ARCHIVE: label bytes per subject (stored) least 239099 median 6433880 largest 36349386; on the wire least 38649 median 761183 largest 2110107
+ARCHIVE: subject table columns 1, rows 1228 (counts only; see archive.json)
+ARCHIVE: no CT file was fetched; members fetched: ['meta.csv']
