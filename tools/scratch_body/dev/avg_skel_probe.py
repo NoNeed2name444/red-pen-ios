@@ -20,7 +20,9 @@ Jobs:  python3 dev/avg_skel_probe.py <job> --work <scratch> --out <results>
   selftest  the guards, on made-up files (no network)
 """
 import argparse
+import array
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -422,53 +424,90 @@ def nifti_header(hdr):
     return {'dims': dims, 'pixdim': pixdim, 'dtype': dt, 'vox_offset': vox_off, 'nbytes': need}
 
 
+LABEL_PIECE = 1 << 20      # the most decompressed bytes handled at one time: a label is never held whole
+
+
+class _Gunzip:
+    """A gzip stream read in pieces. take(n) gives up to n decompressed bytes: fewer only when the data ends."""
+
+    def __init__(self, gz):
+        self.d = zlib.decompressobj(16 + zlib.MAX_WBITS)
+        self.feed = gz
+
+    def take(self, n):
+        out, got, stall = [], 0, 0
+        while got < n and not self.d.eof:
+            try:
+                part = self.d.decompress(self.feed, min(n - got, LABEL_PIECE))
+            except zlib.error:
+                raise ProbeError('label file is malformed (gzip)')
+            self.feed = self.d.unconsumed_tail
+            if part:
+                out.append(part)
+                got += len(part)
+                stall = 0
+            else:
+                stall += 1
+                if stall > 100 or not self.feed:       # no more input and no more output: the data ends here
+                    break
+        return b''.join(out)
+
+
+def _count_piece(arr, start, dims, strides, touch):
+    """Voxels above zero in one piece of the volume, and the axes it reaches the edge of. The first axis runs
+    fastest (Fortran order), so the piece's first voxel has the index start."""
+    m = arr > 0
+    c = int(np.count_nonzero(m))
+    if c and len(touch) < len(dims):
+        idx = np.arange(start, start + len(arr), dtype=np.int64)
+        for ax, (dm, st) in enumerate(zip(dims, strides)):
+            if ax in touch:
+                continue
+            co = (idx // st) % dm
+            if bool(np.any(m & ((co == 0) | (co == dm - 1)))):
+                touch.add(ax)
+    return c
+
+
 def label_stats(gz):
-    """Voxel count and edge contact of one gzipped NIfTI-1 label file (values > 0 are the mask)."""
-    d = zlib.decompressobj(16 + zlib.MAX_WBITS)
-    head = d.decompress(gz, 348)
-    h = nifti_header(head)
-    need = h['vox_offset'] + h['nbytes']
-    data = bytearray(head)
-    feed = d.unconsumed_tail
-    for _ in range(100000):
-        if len(data) >= need or d.eof:
+    """Voxel count and edge contact of one gzipped NIfTI-1 label file (values > 0 are the mask).
+    Memory does not grow with the claimed size of the volume: the gzip stream is read in 1 MB pieces and each
+    piece is counted as it arrives. A stream that ends before its volume is complete, or that is cut inside its
+    trailer, is refused."""
+    g = _Gunzip(gz)
+    h = nifti_header(g.take(348))
+    skip = h['vox_offset'] - 348
+    while skip > 0:
+        got = g.take(min(skip, LABEL_PIECE))
+        if not got:
+            raise ProbeError('label file truncated before its voxel data')
+        skip -= len(got)
+    item = h['dtype'].itemsize
+    total = h['nbytes'] // item
+    dims = h['dims']
+    strides = [1]
+    for dm in dims[:-1]:
+        strides.append(strides[-1] * dm)
+    touch, count, done = set(), 0, 0
+    while done < total:
+        got = g.take(min((total - done) * item, LABEL_PIECE))
+        k = (len(got) // item) * item
+        if k == 0:
             break
-        try:
-            part = d.decompress(feed, need - len(data))
-        except zlib.error:
-            raise ProbeError('label file is malformed (gzip)')
-        data += part
-        feed = d.unconsumed_tail
-        if not part and not feed:
+        arr = np.frombuffer(got[:k], dtype=h['dtype'])
+        count += _count_piece(arr, done, dims, strides, touch)
+        done += len(arr)
+    if done < total:
+        raise ProbeError('label file truncated: %d of %d voxels' % (done, total))
+    # The volume can be complete before the gzip stream is: read on to the end of the stream (its eight-byte
+    # trailer included). Output past the volume is dropped in pieces and never kept.
+    while not g.d.eof:
+        if not g.take(LABEL_PIECE):
             break
-    if len(data) < need:
-        raise ProbeError('label file truncated: %d of %d bytes' % (len(data), need))
-    # The volume can be complete before the gzip stream is: read on to the end of the stream (its
-    # eight-byte trailer included), so a file cut inside the trailer is refused, not read as whole.
-    # Output past the volume is dropped in small pieces and never kept.
-    for _ in range(100000):
-        if d.eof or not feed:
-            break
-        try:
-            part = d.decompress(feed, 1 << 16)
-        except zlib.error:
-            raise ProbeError('label file is malformed (gzip)')
-        feed = d.unconsumed_tail
-        if not part and not feed:
-            break
-    if not d.eof:
+    if not g.d.eof:
         raise ProbeError('label gzip stream does not reach its end: the file is cut short (inside its trailer or before)')
-    vol = np.frombuffer(bytes(data[h['vox_offset']:need]), dtype=h['dtype']).reshape(h['dims'], order='F')
-    mask = vol > 0
-    count = int(np.count_nonzero(mask))
-    touch = []
-    if count:
-        for ax in range(mask.ndim):
-            if np.take(mask, 0, axis=ax).any() or np.take(mask, -1, axis=ax).any():
-                touch.append(ax)
-    del vol, mask, data
-    return {'dims': h['dims'], 'voxel_mm': [round(x, 3) for x in h['pixdim']], 'voxels': count,
-            'touches_edge': bool(touch), 'axes_touching': touch}
+    return {'dims': dims, 'voxel_mm': [round(x, 3) for x in h['pixdim']], 'voxels': count,
+            'touches_edge': bool(touch), 'axes_touching': sorted(touch)}
 
 
 # ---------------------------------------------------------------- mesh readers (return tris (n,3,3) float32)
@@ -482,7 +521,9 @@ def read_stl_bytes(data):
         raise ProbeError('STL truncated: %d bytes, less than the 84-byte binary header' % size)
     n = struct.unpack_from('<I', data, 80)[0]
     if size == 84 + 50 * n:
-        check_budget(n * 36, 'the STL triangles')
+        if n == 0:
+            raise ProbeError('binary STL holds no triangles')
+        check_budget(len(data) + n * 400, 'the STL triangles')
         arr = np.frombuffer(data, dtype=STL_DT, count=n, offset=84)
         return 'binary', arr['v'].astype(np.float32)
     if data[:5] == b'solid':
@@ -493,7 +534,7 @@ def read_stl_bytes(data):
             if 84 + 50 * n > size:
                 raise
     if 84 + 50 * n <= size:
-        check_budget(n * 36, 'the STL triangles')
+        check_budget(len(data) + n * 400, 'the STL triangles')
         arr = np.frombuffer(data, dtype=STL_DT, count=n, offset=84)
         return 'binary-padded', arr['v'].astype(np.float32)
     raise ProbeError('binary STL header claims %d triangles (%d bytes) but the file holds %d bytes: '
@@ -511,7 +552,10 @@ def _ascii_stl(data):
             end = len(data) if nl < 0 else nl
         found = pat.findall(data[pos:end].decode('ascii', 'replace'))
         if found:
-            parts.append(np.array(found, dtype=np.float64).astype(np.float32))
+            try:
+                parts.append(np.array(found, dtype=np.float64).astype(np.float32))
+            except ValueError:
+                raise ProbeError('ASCII STL vertex value is not a number')
         pos = end
     facets = data.count(b'endfacet')
     if not parts:
@@ -523,9 +567,13 @@ def _ascii_stl(data):
 
 
 def read_obj_bytes(data):
-    check_budget(len(data), 'the OBJ text')
+    # the text and its vertex and face lists are all held in memory: refused before parsing if they would not fit
+    check_budget(2 * len(data) + 300 * (data.count(b'\nv ') + data.count(b'\nf ')), 'the OBJ text and its lists')
     text = data.decode('ascii', 'replace')
-    vs = np.array(re.findall(r'^v\s+(\S+)\s+(\S+)\s+(\S+)', text, re.M), dtype=np.float64).astype(np.float32)
+    try:
+        vs = np.array(re.findall(r'^v\s+(\S+)\s+(\S+)\s+(\S+)', text, re.M), dtype=np.float64).astype(np.float32)
+    except ValueError:
+        raise ProbeError('OBJ vertex value is not a number')
     check_budget(vs.nbytes, 'the OBJ vertices')
     nv = len(vs)
     if nv == 0:
@@ -535,7 +583,10 @@ def read_obj_bytes(data):
     for line in re.findall(r'^f\s+(.+)$', text, re.M):
         idx = []
         for tok in line.split():
-            k = int(tok.split('/')[0])
+            try:
+                k = int(tok.split('/')[0])
+            except ValueError:
+                raise ProbeError('OBJ face index is not an integer')
             idx.append(k - 1 if k > 0 else nv + k)
         if len(idx) < 3 or min(idx) < 0 or max(idx) >= nv:
             raise ProbeError('OBJ face refers to a vertex that is not in the file: malformed')
@@ -560,112 +611,192 @@ def read_ply_bytes(data):
     body0 = data.find(b'\n', end) + 1
     lines = data[:end].decode('ascii', 'replace').splitlines()
     fmt, elems, cur = None, [], None
-    for ln in lines:
-        p = ln.split()
-        if not p:
-            continue
-        if p[0] == 'format':
-            fmt = p[1]
-        elif p[0] == 'element':
-            cur = {'name': p[1], 'count': int(p[2]), 'props': []}
-            elems.append(cur)
-        elif p[0] == 'property' and cur is not None:
-            cur['props'].append(p[1:])
+    try:
+        for ln in lines:
+            p = ln.split()
+            if not p:
+                continue
+            if p[0] == 'format':
+                fmt = p[1]
+            elif p[0] == 'element':
+                cur = {'name': p[1], 'count': int(p[2]), 'props': []}
+                elems.append(cur)
+            elif p[0] == 'property' and cur is not None:
+                cur['props'].append(p[1:])
+    except (ValueError, IndexError):
+        raise ProbeError('PLY header is malformed')
     ve = [e for e in elems if e['name'] == 'vertex']
     fe = [e for e in elems if e['name'] == 'face']
     if not ve or not fe:
         raise ProbeError('PLY holds no vertex or face element')
     nv, nf = ve[0]['count'], fe[0]['count']
-    check_budget(nv * 12 + nf * 12, 'the PLY arrays')
+    if nv < 0 or nf < 0:
+        raise ProbeError('PLY element count is negative')
+    check_budget(len(data) + nv * 60 + nf * 120, 'the PLY arrays')
     if fmt == 'ascii':
         rows = data[body0:].decode('ascii', 'replace').split('\n')
-        vs = np.array([r.split()[:3] for r in rows[:nv]], dtype=np.float64).astype(np.float32)
-        fs = []
-        for r in rows[nv:nv + nf]:
-            p = [int(x) for x in r.split()]
-            if p[0] != 3:
+        try:
+            vs = np.array([r.split()[:3] for r in rows[:nv]], dtype=np.float64).astype(np.float32)
+            fs = [[int(x) for x in r.split()] for r in rows[nv:nv + nf]]
+        except (ValueError, IndexError):
+            raise ProbeError('PLY ascii value is not a number')
+        if len(fs) != nf or len(vs) != nv:
+            raise ProbeError('PLY is truncated: %d vertices and %d faces of the %d and %d declared' % (len(vs), len(fs), nv, nf))
+        tri = []
+        for p in fs:
+            if not p or p[0] != 3 or len(p) < 4:
                 raise ProbeError('PLY face is not a triangle: not read')
-            fs.append(p[1:4])
-        if len(fs) != nf:
-            raise ProbeError('PLY is truncated: %d faces of %d' % (len(fs), nf))
-        return vs[np.array(fs, dtype=np.int64)]
+            tri.append(p[1:4])
+        F = np.array(tri, dtype=np.int64).reshape(-1, 3)
+        if F.size and (F.min() < 0 or F.max() >= nv):
+            raise ProbeError('PLY face refers to a vertex that does not exist')
+        return vs[F]
     if fmt != 'binary_little_endian':
         raise ProbeError('PLY format not supported')
     dt = []
     for p in ve[0]['props']:
-        if p[0] == 'list' or p[1] not in PLY_T:
+        # each stored property is [type, name]: the type is p[0]
+        if p[0] == 'list' or p[0] not in PLY_T:
             raise ProbeError('PLY vertex property not supported')
         dt.append((p[-1], PLY_T[p[0]]))
     vdt = np.dtype(dt)
     if len(data) < body0 + vdt.itemsize * nv:
         raise ProbeError('PLY is truncated in the vertex block')
-    vrec = np.frombuffer(data, dtype=vdt, count=nv, offset=body0)
-    vs = np.stack([vrec['x'], vrec['y'], vrec['z']], axis=1).astype(np.float32)
+    try:
+        vrec = np.frombuffer(data, dtype=vdt, count=nv, offset=body0)
+        vs = np.stack([vrec['x'], vrec['y'], vrec['z']], axis=1).astype(np.float32)
+    except (KeyError, ValueError, TypeError):
+        raise ProbeError('PLY vertex block does not hold x, y and z')
     pos = body0 + vdt.itemsize * nv
     tris = []
     for _ in range(nf):
-        if pos >= len(data):
+        if pos + 13 > len(data):
             raise ProbeError('PLY is truncated in the face block')
         k = data[pos]
         if k != 3:
             raise ProbeError('PLY face is not a triangle: not read')
         tris.append(struct.unpack_from('<iii', data, pos + 1))
         pos += 13
-    return vs[np.array(tris, dtype=np.int64)]
+    F = np.array(tris, dtype=np.int64).reshape(-1, 3)
+    if F.size and (F.min() < 0 or F.max() >= nv):
+        raise ProbeError('PLY face refers to a vertex that does not exist')
+    return vs[F]
+
+
+_VTK_NUM = {
+    b'float': ('>f4', 4, True), b'double': ('>f8', 8, True),
+    b'int': ('>i4', 4, False), b'vtktypeint32': ('>i4', 4, False),
+    b'vtktypeint64': ('>i8', 8, False), b'long': ('>i8', 8, False),
+    b'uchar': ('>u1', 1, False), b'unsigned_char': ('>u1', 1, False),
+}
 
 
 class _VtkCursor:
-    """Reads the sections of a legacy VTK file in order: BINARY (big-endian) or ASCII (whitespace tokens)."""
+    """Reads one section of a legacy VTK file from a position: BINARY (big-endian) or ASCII (whitespace tokens)."""
 
-    def __init__(self, data, mode):
-        self.data, self.mode, self.pos = data, mode, 0
-
-    def header(self, pattern):
-        m = re.compile(pattern).search(self.data, self.pos)
-        if not m:
-            raise ProbeError('VTK section missing: %s' % pattern.decode('ascii', 'replace')[:40])
-        self.pos = m.end()
-        return m
+    def __init__(self, data, mode, pos):
+        self.data, self.mode, self.pos = data, mode, pos
 
     def numbers(self, count, word):
-        """count numbers of the given VTK type word (float, double or int); returns a float64 or int64 array."""
+        """count numbers of a VTK type word; float64 for float types, int64 for the rest."""
+        spec = _VTK_NUM.get(word.lower())
+        if spec is None:
+            raise ProbeError('VTK number type %s is not read' % word.decode('ascii', 'replace'))
+        dt, item, is_float = spec
+        out = np.float64 if is_float else np.int64
         if self.mode == b'BINARY':
-            while self.pos < len(self.data) and self.data[self.pos:self.pos + 1] in b' \t\r\n':
+            # skip only the newline that ends the header line: the data itself may hold byte values of 10 or 32
+            if self.data[self.pos:self.pos + 1] == b'\n':
                 self.pos += 1
-            if word == b'float':
-                dt, item = '>f4', 4
-            elif word == b'double':
-                dt, item = '>f8', 8
-            elif word == b'int':
-                dt, item = '>i4', 4
-            else:
-                raise ProbeError('VTK number type %s is not read' % word.decode('ascii', 'replace'))
             if self.pos + count * item > len(self.data):
                 raise ProbeError('VTK section truncated')
             arr = np.frombuffer(self.data, dtype=dt, count=count, offset=self.pos)
             self.pos += count * item
-            return arr.astype(np.int64 if word == b'int' else np.float64)
-        parts = self.data[self.pos:].split(None, count)
-        if len(parts) < count:
-            raise ProbeError('VTK section truncated')
-        toks = parts[:count]
-        rest = parts[count] if len(parts) > count else b''
-        self.pos = len(self.data) - len(rest)
-        if word == b'int':
-            return np.array([int(x) for x in toks], dtype=np.int64)
-        if word not in (b'float', b'double'):
-            raise ProbeError('VTK number type %s is not read' % word.decode('ascii', 'replace'))
-        return np.array([float(x) for x in toks], dtype=np.float64)
+            return arr.astype(out)
+        # ASCII: the declared count is checked against the text before anything is parsed (a number takes at
+        # least two bytes, a digit and a separator), then the text is read in pieces of about 1 MB, so no list of
+        # all the tokens is ever held. The cursor is not used again after an ASCII section.
+        if 2 * count > len(self.data) - self.pos:
+            raise ProbeError('VTK section truncated: it declares %d numbers, more than its text can hold' % count)
+        res = np.empty(count, dtype=out)
+        got, i, n = 0, self.pos, len(self.data)
+        while got < count:
+            j = min(n, i + (1 << 20))
+            while j < n and not self.data[j:j + 1].isspace():     # cut each piece at a whitespace byte
+                j += 1
+            toks = self.data[i:j].split()
+            i = j
+            if toks:
+                take = min(len(toks), count - got)
+                try:
+                    res[got:got + take] = np.array(toks[:take]).astype(out)
+                except ValueError:
+                    raise ProbeError('VTK section holds a value that is not a number of its type')
+                got += take
+            if j >= n and got < count:
+                raise ProbeError('VTK section truncated')
+        self.pos = i
+        return res
 
 
 _VTK_VOLUME = {11, 12, 13, 14}      # voxel, hexahedron, wedge, pyramid: not read
 
 
+def _cells_from_flat(flat, ncell):
+    """Split a CELLS list (count, then indices, per cell) into one index array per cell."""
+    cells, i = [], 0
+    while i < len(flat):
+        k = int(flat[i])
+        if k < 0 or i + 1 + k > len(flat):
+            raise ProbeError('VTK cell list is malformed')
+        cells.append(flat[i + 1:i + 1 + k])
+        i += 1 + k
+    if ncell is not None and len(cells) != ncell:
+        raise ProbeError('VTK cell list holds %d cells, the cell count says %d' % (len(cells), ncell))
+    return cells
+
+
+def _fan_triangles(flat, n, declared):
+    """Triangles of a VTK POLYGONS list: per cell, its point count and then its point indices. A polygon of more
+    than three points is fanned from its first point. The cells are found in one pass over the list, then made
+    in arrays grouped by cell size, so no Python object is kept per cell. Returns (triangles (m,3), cells counted)."""
+    starts, sizes = array.array('q'), array.array('q')
+    i, total = 0, len(flat)
+    while i < total:
+        k = int(flat[i])
+        if k < 0 or i + 1 + k > total:
+            raise ProbeError('VTK cell list is malformed')
+        starts.append(i + 1)
+        sizes.append(k)
+        i += 1 + k
+    ncell = len(starts)
+    if declared != ncell:
+        raise ProbeError('VTK POLYGONS holds %d cells, its header says %d' % (ncell, declared))
+    if ncell == 0:
+        return np.zeros((0, 3), dtype=np.int64), 0
+    st = np.frombuffer(starts, dtype=np.int64)
+    sz = np.frombuffer(sizes, dtype=np.int64)
+    out = []
+    for k in np.unique(sz).tolist():
+        if k < 3:
+            continue
+        idx = flat[st[sz == k][:, None] + np.arange(k)]
+        a = np.repeat(idx[:, :1], k - 2, axis=1)
+        out.append(np.stack([a, idx[:, 1:-1], idx[:, 2:]], axis=2).reshape(-1, 3))
+    if not out:
+        return np.zeros((0, 3), dtype=np.int64), ncell
+    t = np.concatenate(out)
+    if t.min() < 0 or t.max() >= n:
+        raise ProbeError('VTK cell refers to a point that does not exist')
+    return t, ncell
+
+
 def read_vtk(data):
     """Legacy VTK, ASCII or BINARY. POLYDATA: POINTS and POLYGONS (fanned into triangles). UNSTRUCTURED_GRID:
-    POINTS, CELLS and CELL_TYPES; triangle and quad cells are the surface, and if the file holds tetrahedra the
-    surface is the faces that belong to one tetrahedron only (the boundary of the solid). Returns (tris, info),
-    info holding the dataset kind and the count of each cell type. XML forms and other cell kinds are refused."""
+    POINTS, the cells (OFFSETS and CONNECTIVITY, or CELLS) and CELL_TYPES; triangle and quad cells are the
+    surface, and if the file holds tetrahedra the surface is the faces that belong to one tetrahedron only
+    (the boundary of the solid). Each section is found by its own header line. Returns (tris, info); info holds
+    the dataset kind, the encoding and the count of each cell type. XML forms and volume cells are refused."""
     if not data.startswith(b'# vtk DataFile'):
         raise ProbeError('VTK header missing: malformed')
     head = data[:600].split(b'\n')
@@ -676,57 +807,78 @@ def read_vtk(data):
     kind = md.group(1).upper() if md else b''
     if kind not in (b'POLYDATA', b'UNSTRUCTURED_GRID'):
         raise ProbeError('VTK dataset %s is not read (POLYDATA or UNSTRUCTURED_GRID only)' % kind.decode('ascii', 'replace'))
-    cur = _VtkCursor(data, mode)
-    mp = cur.header(rb'POINTS\s+(\d+)\s+(\w+)')
+
+    def section(pattern):
+        # a VTK section keyword starts its own line: match at line starts only
+        m = re.compile(pattern, re.M).search(data)
+        return (m, _VtkCursor(data, mode, m.end())) if m else (None, None)
+
+    mp, cp = section(rb'^POINTS\s+(\d+)\s+(\w+)')
+    if not mp:
+        raise ProbeError('VTK POINTS block missing: malformed')
     n, dt = int(mp.group(1)), mp.group(2).lower()
+    if dt not in (b'float', b'double'):
+        raise ProbeError('VTK point type %s is not read' % dt.decode('ascii', 'replace'))
     check_budget(n * 3 * 8, 'the VTK points')
-    pts = cur.numbers(3 * n, dt).reshape(n, 3)
+    pts = cp.numbers(3 * n, dt).reshape(n, 3)
     info = {'dataset': kind.decode('ascii'), 'encoding': mode.decode('ascii').lower(), 'point_type': dt.decode('ascii')}
     if kind == b'POLYDATA':
-        mpoly = cur.header(rb'POLYGONS\s+(\d+)\s+(\d+)')
-        size = int(mpoly.group(2))
+        mpoly, cpoly = section(rb'^POLYGONS\s+(\d+)\s+(\d+)')
+        if not mpoly:
+            raise ProbeError('VTK POLYGONS block missing: no surface cells')
+        declared, size = int(mpoly.group(1)), int(mpoly.group(2))
         check_budget(size * 8, 'the VTK cell list')
-        flat = cur.numbers(size, b'int')
-        info['cell_types'] = {'polygon': int(int(mpoly.group(1)))}
-        tri = []
-        i = 0
-        while i < len(flat):
-            k = int(flat[i])
-            if k < 0 or i + 1 + k > len(flat):
-                raise ProbeError('VTK cell list is malformed')
-            idx = flat[i + 1:i + 1 + k]
-            i += 1 + k
-            if k < 3:
-                continue
-            if idx.min() < 0 or idx.max() >= n:
-                raise ProbeError('VTK cell refers to a point that does not exist')
-            for j in range(1, k - 1):
-                tri.append((idx[0], idx[j], idx[j + 1]))
+        tri, ncell = _fan_triangles(cpoly.numbers(size, b'int'), n, declared)
+        info['cell_types'] = {'polygon': ncell}
         info['surface_from'] = 'POLYGONS'
     else:
-        mcells = cur.header(rb'CELLS\s+(\d+)\s+(\d+)')
-        ncell, size = int(mcells.group(1)), int(mcells.group(2))
-        check_budget(size * 8, 'the VTK cell list')
-        flat = cur.numbers(size, b'int')
-        mt = cur.header(rb'CELL_TYPES\s+(\d+)')
-        types = cur.numbers(int(mt.group(1)), b'int')
-        if len(types) != ncell:
-            raise ProbeError('VTK cell types do not match the cell count')
+        mt, ct = section(rb'^CELL_TYPES\s+(\d+)')
+        if not mt:
+            raise ProbeError('VTK CELL_TYPES block missing: not read')
+        ncell = int(mt.group(1))
+        check_budget(ncell * 160, 'the VTK cells')
+        types = None
+        if mode == b'BINARY':
+            # legacy binary cell types are bytes; a value outside the VTK cell codes means four-byte ints
+            tb = _VtkCursor(data, mode, ct.pos).numbers(ncell, b'uchar')
+            if ncell and tb.min() >= 1 and tb.max() <= 80:
+                types = tb
+        if types is None:
+            types = ct.numbers(ncell, b'int')
         counts = {}
         for t in types.tolist():
             counts[int(t)] = counts.get(int(t), 0) + 1
         info['cell_types'] = {str(k): v for k, v in sorted(counts.items())}
         if set(counts) & _VTK_VOLUME:
             raise ProbeError('VTK volume cell types %s are not read' % sorted(set(counts) & _VTK_VOLUME))
+        mo, co = section(rb'^OFFSETS\s+(\w+)')
+        if mo:
+            # the VTK 5.1 layout: offsets (one more than the cells), then the connectivity they index
+            offs = co.numbers(ncell + 1, mo.group(1).lower())
+            mconn, cconn = section(rb'^CONNECTIVITY\s+(\w+)')
+            if not mconn:
+                raise ProbeError('VTK CONNECTIVITY block missing: not read')
+            base, end = int(offs[0]), int(offs[-1])
+            if end < base or end - base > 20000000:
+                raise ProbeError('VTK connectivity size is not read')
+            check_budget((end - base) * 8, 'the VTK connectivity')
+            conn = cconn.numbers(end - base, mconn.group(1).lower())
+            cells = [conn[int(offs[i]) - base:int(offs[i + 1]) - base] for i in range(ncell)]
+            info['cell_layout'] = 'OFFSETS and CONNECTIVITY'
+        else:
+            mc, cc = section(rb'^CELLS\s+(\d+)\s+(\d+)')
+            if not mc:
+                raise ProbeError('VTK cell list missing: not read')
+            n_c, size = int(mc.group(1)), int(mc.group(2))
+            if n_c != ncell:
+                raise ProbeError('VTK CELLS holds %d cells, CELL_TYPES %d' % (n_c, ncell))
+            check_budget(size * 8, 'the VTK cell list')
+            cells = _cells_from_flat(cc.numbers(size, b'int'), ncell)
+            info['cell_layout'] = 'CELLS'
         tri, tets = [], []
-        i = 0
-        for t in types.tolist():
-            if i >= len(flat) or i + 1 + int(flat[i]) > len(flat):
-                raise ProbeError('VTK cell list is malformed')
-            k = int(flat[i])
-            idx = flat[i + 1:i + 1 + k]
-            i += 1 + k
-            if idx.size and (idx.min() < 0 or idx.max() >= n):
+        for t, idx in zip(types.tolist(), cells):
+            k = len(idx)
+            if k and (idx.min() < 0 or idx.max() >= n):
                 raise ProbeError('VTK cell refers to a point that does not exist')
             if t == 5 and k == 3:
                 tri.append((idx[0], idx[1], idx[2]))
@@ -741,14 +893,14 @@ def read_vtk(data):
             faces = np.concatenate([T[:, [0, 1, 2]], T[:, [0, 1, 3]], T[:, [0, 2, 3]], T[:, [1, 2, 3]]])
             keys = np.sort(faces, axis=1)
             uniq, inv, cnt = np.unique(keys, axis=0, return_inverse=True, return_counts=True)
-            once = keys[cnt[inv.ravel()] == 1]
-            tri = [tuple(r) for r in once]
+            tri = [tuple(r) for r in keys[cnt[inv.ravel()] == 1]]
             info['surface_from'] = 'boundary faces of the %d tetrahedra' % len(tets)
         else:
             info['surface_from'] = 'triangle and quad cells'
     if not len(tri):
         raise ProbeError('VTK file holds no surface cells: not read')
     t = np.asarray(tri, dtype=np.int64)
+    check_budget(len(t) * 96, 'the VTK triangles')
     return pts[t].astype(np.float32), info
 
 
@@ -811,8 +963,9 @@ RULE_TEXT = (
     'THORACIC VERT-n, LUMBAR VERT-n, C1..L5) give c, t and l; RIB n gives rib n. A name of several bones '
     '(EXTREMITY, WRIST BONES, FOOTS, SPINE, RIBCAGE, RIBS, PELVIC, SKULL, SKELETON) is "combined": the '
     'bones it implies by region and side are counted as given only through that combined surface. '
-    'A paired bone with no side in its name is "side unknown" and gives neither id, unless its one surface '
-    'holds both sides (points on both halves of its x-range, measured by x_halves): then it gives both ids.')
+    'A paired bone with no side in its name is "side unknown" and gives neither id, unless its surface is two '
+    'or more connected pieces, at least one wholly on each side of the middle of its x-range and none across it '
+    '(piece_sides): then it gives both ids. One surface holding both sides as one piece stays side unknown.')
 
 
 def unq(name):
@@ -919,7 +1072,7 @@ def classify(raw, hint=None, both_sides=False):
         ids, note = ids_for(shape, side)
         if both_sides and note == 'side unknown' and SHAPE_PAIRED.get(shape):
             ids = ['%s_l' % shape, '%s_r' % shape]
-            note = 'no side in the name; both sides in one surface by position (x_halves)'
+            note = 'no side in the name; two pieces, one wholly on each side (piece_sides)'
         return 'bone', ids, note
     m = re.search(r'METACARPALS?\s*(\d)', n)
     if m:
@@ -978,19 +1131,72 @@ def x_halves(tris):
             'rule': 'x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2'}
 
 
+def piece_sides(tris):
+    """The connected pieces of one surface, each placed against the middle of the file's own x-range. A paired bone
+    that the file holds on both sides is two or more pieces, at least one wholly on each side and none across the
+    middle. A single unsided bone is one piece, and it crosses the middle. A piece within 5 percent of the width
+    either side of the middle counts as across. Numbers only."""
+    flat = tris.reshape(-1, 3)
+    verts, inv = np.unique(flat, axis=0, return_inverse=True)
+    F = inv.reshape(-1, 3).astype(np.int64)
+    x = verts[:, 0].astype(np.float64)
+    lo, hi = float(x.min()), float(x.max())
+    w = hi - lo
+    used = np.unique(F)
+    rule = 'pieces: connected faces; left or right: every point beyond the middle by more than 5 percent of the width'
+    if w <= 0 or len(used) == 0:
+        return {'pieces': 0, 'left': 0, 'right': 0, 'across': 0, 'two_sided': False, 'rule': rule}
+    mid, band = (lo + hi) / 2.0, 0.05 * w
+    e = np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]])
+    nv = len(verts)
+    g = csr_matrix((np.ones(len(e), dtype=np.int32), (e[:, 0], e[:, 1])), shape=(nv, nv))
+    _, lab = connected_components(g, directed=False)
+    labs = np.unique(lab[used])
+    nlab = int(lab.max()) + 1
+    lmin = np.full(nlab, np.inf)
+    lmax = np.full(nlab, -np.inf)
+    np.minimum.at(lmin, lab[used], x[used])
+    np.maximum.at(lmax, lab[used], x[used])
+    left = int(np.sum(lmax[labs] < mid - band))
+    right = int(np.sum(lmin[labs] > mid + band))
+    across = int(len(labs)) - left - right
+    return {'pieces': int(len(labs)), 'left': left, 'right': right, 'across': across,
+            'two_sided': bool(left >= 1 and right >= 1 and across == 0), 'rule': rule}
+
+
+def name_and_pieces(name, hint, sides):
+    """classify, with an unsided paired bone given both of its ids only when piece_sides holds (two or more pieces,
+    one wholly on each side of the middle, none across it). Anything else stays side unknown."""
+    kind, ids, note = classify(name, hint)
+    if kind == 'bone' and note == 'side unknown' and sides and sides.get('two_sided'):
+        kind, ids, note = classify(name, hint, both_sides=True)
+    return kind, ids, note
+
+
 def measure(fmt, name, data):
-    """Parse one surface file, measure it, and return the numbers and the format used."""
+    """Parse one surface file, measure it, and return the numbers and the format used. Malformed input is refused
+    as a ProbeError with its reason; no other error escapes."""
     t0 = time.time()
     vinfo = None
-    if fmt == 'STL':
-        kind, tris = read_stl_bytes(data)
-    elif fmt == 'VTK':
-        kind = 'vtk'
-        tris, vinfo = read_vtk(data)
-    else:
-        kind, tris = fmt.lower(), read_mesh(fmt, data)
+    try:
+        if fmt == 'STL':
+            kind, tris = read_stl_bytes(data)
+        elif fmt == 'VTK':
+            kind = 'vtk'
+            tris, vinfo = read_vtk(data)
+        else:
+            kind, tris = fmt.lower(), read_mesh(fmt, data)
+    except ProbeError:
+        raise
+    except (ValueError, IndexError, KeyError, TypeError, OverflowError, struct.error) as e:
+        raise ProbeError('%s file is malformed: %s' % (fmt, str(e)[:80]))
+    if len(tris) == 0:
+        raise ProbeError('%s file holds no triangles' % fmt)
+    # the statistics hold several arrays per triangle: refused before they are made if they would not fit
+    check_budget(len(data) + len(tris) * 400, 'the surface statistics')
     st = surface_stats(tris)
     st['x_halves'] = x_halves(tris)
+    st['piece_sides'] = piece_sides(tris)
     if vinfo is not None:
         st['vtk'] = vinfo
     st.update({'format': kind, 'seconds': round(time.time() - t0, 1), 'bytes': len(data)})
@@ -1132,12 +1338,9 @@ def job_nih(work, out):
         if m.get('bytes') != f['listed_bytes']:
             say('size differs from the listing:', f['name'], m.get('bytes'), f['listed_bytes'])
         hint = entry_hint(f['entry'])
-        kind, ids, note = classify(f['name'], hint)
-        # an unsided paired bone whose one surface holds both sides (measured, see x_halves) gives both ids
-        if kind == 'bone' and note == 'side unknown' and (m.get('x_halves') or {}).get('two_sided'):
-            kind, ids, note = classify(f['name'], hint, both_sides=True)
+        kind, ids, note = name_and_pieces(f['name'], hint, m['piece_sides'])
         rec = {'entry': f['entry'], 'file': f['name'], 'file_type': f['file_type'], 'format': m['format'],
-               'bytes': m['bytes'], 'sha256': m['sha256'], 'x_halves': m['x_halves'], 'points': m['points'], 'faces': m['faces'],
+               'bytes': m['bytes'], 'sha256': m['sha256'], 'x_halves': m['x_halves'], 'piece_sides': m['piece_sides'], 'points': m['points'], 'faces': m['faces'],
                'degenerate_faces': m['degenerate_faces'], 'extent_mm': m['extent_mm'],
                'median_edge_mm': m['median_edge_mm'], 'closed': m['closed'],
                'boundary_edges': m['boundary_edges'], 'nonmanifold_edges': m['nonmanifold_edges'],
@@ -1159,8 +1362,13 @@ def job_nih(work, out):
                      for r in read_ok if r['kind'] == 'combined']
     # one bone in several pieces: every bone-kind file with more than one piece, found per file (a bone
     # that no other file shares is still listed); the ids shared by two or more files come separately
+    # one bone in several pieces: a file that gives one id only (one side, or a midline bone) with more than one piece
     pieces_list = [{'file': r['file'], 'entry': r['entry'], 'pieces': r['pieces'], 'bone_ids': r['bone_ids']}
-                   for r in read_ok if r['kind'] == 'bone' and (r['pieces'] or 0) > 1]
+                   for r in read_ok if r['kind'] == 'bone' and len(r['bone_ids']) == 1 and (r['pieces'] or 0) > 1]
+    # two paired bones in one file, each side as its own pieces: listed apart, never as one bone
+    two_list = [{'file': r['file'], 'entry': r['entry'], 'pieces': r['pieces'], 'bone_ids': r['bone_ids'],
+                 'piece_sides': r['piece_sides']}
+                for r in read_ok if r['kind'] == 'bone' and len(r['bone_ids']) == 2]
     cnt = {}
     for r in read_ok:
         if r['kind'] == 'bone':
@@ -1171,14 +1379,21 @@ def job_nih(work, out):
                     if 'side unknown' in (r['note'] or '')]
     unmatched = [{'file': r['file'], 'entry': r['entry']} for r in read_ok if r['kind'] == 'unmatched']
     ent_one = [r for r in read_ok if r['entry'] == 16838]
+    sep_ids = set(i for r in ent_one if r['kind'] == 'bone' for i in r['bone_ids'])
     one_subject = {'entry': 16838, 'files': [r['file'] for r in ent_one],
                    'pieces': [r['pieces'] for r in ent_one],
-                   'bones_given_as_separate_surface_by_name': sum(1 for r in ent_one if r['kind'] == 'bone'),
-                   'bones_not_given_separately': len(ALL_IDS) - sum(1 for r in ent_one if r['kind'] == 'bone')}
+                   'ids_given_as_separate_bone': len(sep_ids),
+                   'not_given_separately': len(ALL_IDS) - len(sep_ids)}
+    # the table and the lists must agree: every id a list gives is in that file's single-bone list of the table
+    single_map = {t['id']: t['single_files'] for t in table}
+    agree = all(any(s.startswith(r['file'] + ' (entry ') for s in single_map.get(i, []))
+                for r in pieces_list + two_list for i in r['bone_ids'])
+    agree = agree and not any(len(r['bone_ids']) != 1 for r in pieces_list)
     units_seen = sorted(set(str(r['print_units']) for r in read_ok))
     res = {'source': 'NIH 3D 3DPX-016799..016838 (CC BY 4.0, per entry)', 'rule': RULE_TEXT,
            'entries': entries, 'files': per_file, 'not_read': not_read, 'table': table,
            'ids_with_no_file': none_ids, 'combined_surfaces': combined_list, 'one_bone_in_several_pieces': pieces_list,
+           'two_bones_by_pieces': two_list, 'table_and_pieces_agree': agree,
            'ids_in_two_or_more_files': shared_ids,
            'side_unknown': side_unknown, 'unmatched': unmatched, 'one_subject_entry_16838': one_subject,
            'units_seen': units_seen, 'http': http_summary(), 'steps': T.steps}
@@ -1192,8 +1407,17 @@ def job_nih(work, out):
                     len(none_ids)))
     lines.append('NIH: combined surfaces %d; one bone in several pieces %d; side unknown %d; unmatched %d'
                  % (len(combined_list), len(pieces_list), len(side_unknown), len(unmatched)))
-    lines.append('NIH: one-subject entry 16838 surfaces %s, pieces %s'
-                 % (len(one_subject['files']), one_subject['pieces']))
+    sk = [r for r in ent_one if 'SKELETON' in norm_name(r['file'])]
+    lines.append('NIH one-subject answer (entry 16838): %d of %d not given separately by %s, which has %s pieces; '
+                 'its surfaces: %s'
+                 % (one_subject['not_given_separately'], len(ALL_IDS), sk[0]['file'] if sk else 'no SKELETON surface',
+                    sk[0]['pieces'] if sk else 'none', ', '.join(one_subject['files'])))
+    lines.append('NIH: none %d of %d; a zero here rests on the SKELETON name rule (one combined surface credits every id), '
+                 'not on a surface of each bone' % (len(none_ids), len(ALL_IDS)))
+    lines.append('NIH: two paired bones in one file (each side as its own pieces): %d; table and one-bone-in-several-pieces '
+                 'agree: %s' % (len(two_list), 'PASS' if agree else 'FAIL'))
+    lines.append('NIH: an unsided paired bone gets both ids only with two or more pieces, one wholly on each side of the '
+                 'middle and none across it (piece_sides); one ellipsoid stays side unknown (selftest)')
     return lines
 
 
@@ -1318,6 +1542,12 @@ def job_archive(work, out):
 
 # ---------------------------------------------------------------- job: masks
 
+def is_ct_name(name):
+    """True for a CT image member: its name holds the word ct as its own token (ct.nii.gz, ct_1.nii.gz)."""
+    base = name.rsplit('/', 1)[-1].lower()
+    return re.search(r'(^|[^a-z])ct($|[^a-z])', base) is not None
+
+
 def job_masks(work, out):
     T = Timer()
     lines = []
@@ -1373,6 +1603,14 @@ def job_masks(work, out):
                  % (len(chosen), n_all, len(fetched), len(ct_seen)))
     lines.append('MASKS: per subject seconds (mean %.1f), bytes (mean %d); pass over all subjects: %.2f h serial, %.2f h at 4 in flight'
                  % (mean_s, mean_b, est['pass_hours_serial'], est['pass_hours_at_4_in_flight']))
+    names = sorted(set(fetched))
+    for nm in names:
+        say('fetched member:', nm)
+    ct_hits = [x for x in fetched if is_ct_name(x)]
+    say('MASKS CT check: %d member reads, %d distinct names, %d a CT file: %s'
+        % (len(fetched), len(names), len(ct_hits), 'PASS' if not ct_hits else 'FAIL'))
+    lines.append('MASKS: fetched member names (%d distinct) are listed in run.log; CT check %s'
+                 % (len(names), 'PASS' if not ct_hits else 'FAIL'))
     return lines
 
 
@@ -1396,6 +1634,7 @@ def zenodo_record(rid):
 def job_others(work, out):
     T = Timer()
     lines = []
+    fetched = []
     bd = T.run('bonedat main record', zenodo_record, BONEDAT_RECORD)
     parts = [T.run('part ' + r, zenodo_record, r) for r in BONEDAT_PARTS]
     part_out = []
@@ -1445,6 +1684,7 @@ def job_others(work, out):
                         continue
                     try:
                         data = zip_read(src, m)
+                        fetched.append(m['name'])
                         fmt = os.path.splitext(m['name'])[1].lower()
                         ms = measure(fmt[1:].upper(), m['name'], data)
                         kind, ids, note = classify(m['name'].rsplit('/', 1)[-1])
@@ -1461,6 +1701,7 @@ def job_others(work, out):
                         data = fh.read()
                     return measure(os.path.splitext(f['key'])[1][1:].upper(), f['key'], data)
                 try:
+                    fetched.append(f['key'])
                     ms = with_download(f['url'], work, READ_CAP, use)
                     kind, ids, note = classify(f['key'])
                     chosen['surfaces'].append(dict(file=f['key'], kind=kind, bone_ids=ids, note=note,
@@ -1496,6 +1737,7 @@ def job_others(work, out):
                     data = fh.read()
                 return measure('OBJ', f['name'], data)
             try:
+                fetched.append(f['name'])
                 ms = T.run('figshare ' + f['name'][:20], with_download, f['download_url'], work, READ_CAP, use)
                 kind, ids, note = classify(f['name'], 'foot')
                 fs['surfaces'].append(dict(file=f['name'], kind=kind, bone_ids=ids, note=note,
@@ -1505,6 +1747,14 @@ def job_others(work, out):
     res['figshare_ka25'] = fs
     say('FIGSHARE KA25: files %s; OBJ read %d; total bytes %s' % (len(fs.get('files', [])), len(fs.get('surfaces', [])),
                                                                 fs.get('total_bytes')))
+    names = sorted(set(fetched))
+    for nm in names:
+        say('fetched member:', nm)
+    ct_hits = [x for x in fetched if is_ct_name(x)]
+    say('OTHERS CT check: %d member reads, %d distinct names, %d a CT file: %s'
+        % (len(fetched), len(names), len(ct_hits), 'PASS' if not ct_hits else 'FAIL'))
+    lines.append('OTHERS: fetched member names (%d distinct) are listed in run.log; CT check %s'
+                 % (len(names), 'PASS' if not ct_hits else 'FAIL'))
     res['http'] = http_summary()
     res['steps'] = T.steps
     write_json(out, 'others.json', res)
@@ -1518,6 +1768,37 @@ def job_others(work, out):
 
 
 # ---------------------------------------------------------------- job: selftest (made-up files, no network)
+
+def _write_label_gz(path, dims):
+    """A gzipped NIfTI-1 label of zeros with these dimensions, written in pieces (the test never holds it whole)."""
+    hdr = bytearray(348)
+    struct.pack_into('<i', hdr, 0, 348)
+    struct.pack_into('<h', hdr, 40, 3)
+    struct.pack_into('<7h', hdr, 42, dims[0], dims[1], dims[2], 1, 1, 1, 1)
+    struct.pack_into('<h', hdr, 70, 2)
+    struct.pack_into('<f', hdr, 108, 352.0)
+    zero = bytes(16 << 20)
+    left = dims[0] * dims[1] * dims[2]
+    with gzip.open(path, 'wb', compresslevel=1) as f:
+        f.write(bytes(hdr) + b'\x00' * 4)
+        while left > 0:
+            n = min(len(zero), left)
+            f.write(zero[:n])
+            left -= n
+
+
+def _ellipsoid_tris(cx, a=10.0, b=8.0, c=8.0, n=24, m=48):
+    """A closed ellipsoid as triangles, for the planted checks only."""
+    th = np.linspace(0, np.pi, n)
+    ph = np.linspace(0, 2 * np.pi, m, endpoint=False)
+    T, Pp = np.meshgrid(th, ph, indexing='ij')
+    V = np.stack([cx + a * np.cos(T), b * np.sin(T) * np.cos(Pp), c * np.sin(T) * np.sin(Pp)], axis=-1)
+    V1 = np.roll(V, -1, axis=1)
+    p00, p01, p10, p11 = V[:-1], V1[:-1], V[1:], V1[1:]
+    t1 = np.stack([p00, p10, p11], axis=2)
+    t2 = np.stack([p00, p11, p01], axis=2)
+    return np.concatenate([t1.reshape(-1, 3, 3), t2.reshape(-1, 3, 3)]).astype(np.float32)
+
 
 def selftest(work, out):
     results = []
@@ -1629,6 +1910,60 @@ def selftest(work, out):
     shutil.rmtree(os.path.join(work, 'raw'), ignore_errors=True)
     # 12. a non-https address is refused before any request
     case('non-https address refused', lambda: _need_https('http://example.invalid/x'), 'error')
+    # 13. (a) a label claiming 900 MB, cut inside its gzip trailer: refused, and the volume is never held whole
+    lab900 = os.path.join(work, 'selftest_label_900.nii.gz')
+    _write_label_gz(lab900, (1000, 900, 1000))
+    with open(lab900, 'rb') as f:
+        cut900 = f.read()[:-5]
+    os.remove(lab900)
+    case('label claiming 900 MB, cut inside its trailer', lambda: label_stats(cut900), 'error')
+    # 14. (b) a whole label claiming 384 MB of zeros: read in pieces, peak under 1 GB, no error
+    lab384 = os.path.join(work, 'selftest_label_384.nii.gz')
+    _write_label_gz(lab384, (800, 800, 600))
+    with open(lab384, 'rb') as f:
+        whole384 = f.read()
+    os.remove(lab384)
+
+    def label384():
+        st = label_stats(whole384)
+        if st['voxels'] != 0:
+            raise ProbeError('zero label read as %d voxels' % st['voxels'])
+    case('label claiming 384 MB of zeros, whole', label384, 'pass')
+    # 15. (c) ASCII VTK with 10,000,000 POLYGONS tokens (20 MB of text): read in pieces, peak under 1 GB
+    ncell = 2500000
+    vtk_ok = (b'# vtk DataFile Version 3.0\nt\nASCII\nDATASET POLYDATA\nPOINTS 3 float\n0 0 0 1 0 0 0 1 0\n'
+              + b'POLYGONS %d %d\n' % (ncell, 4 * ncell) + b'3 0 1 2 ' * ncell + b'\n')
+    case('ascii vtk, 10,000,000 polygon tokens', lambda: read_vtk(vtk_ok), 'pass')
+    vtk_count = vtk_ok.replace(b'POLYGONS %d' % ncell, b'POLYGONS 1', 1)
+    case('ascii vtk, header cell count wrong', lambda: read_vtk(vtk_count), 'error')
+    vtk_cut = vtk_ok[:len(vtk_ok) // 2]
+    case('ascii vtk, cut in half', lambda: read_vtk(vtk_cut), 'error')
+    # 16. (d) text where a number is read: a ProbeError with its reason, never a ValueError
+    bad_stl = (b'solid t\n facet normal 0 0 1\n outer loop\n vertex a b c\n vertex 1 0 0\n'
+               b' vertex 0 1 0\n endloop\n endfacet\nendsolid t\n')
+    case('ascii stl, vertex that is not a number', lambda: read_stl_bytes(bad_stl), 'error')
+    case('obj, vertex that is not a number', lambda: read_obj_bytes(b'v a b c\nv 1 0 0\nv 0 1 0\nf 1 2 3\n'), 'error')
+    case('obj, face index that is not a number', lambda: read_obj_bytes(b'v 0 0 0\nv 1 0 0\nv 0 1 0\nf 1 x 3\n'), 'error')
+    bad_ply = (b'ply\nformat ascii 1.0\nelement vertex 3\nproperty float x\nproperty float y\nproperty float z\n'
+               b'element face 1\nproperty list uchar int vertex_indices\nend_header\na b c\n1 0 0\n0 1 0\n3 0 1 2\n')
+    case('ply ascii, vertex that is not a number', lambda: read_ply_bytes(bad_ply), 'error')
+    # 17. (e) a binary STL with no triangles, measured end to end: a ProbeError, not a crash in x_halves
+    zero_stl = b'\x00' * 80 + struct.pack('<I', 0)
+    case('binary stl with zero triangles, measured', lambda: measure('STL', 'zero.stl', zero_stl), 'error')
+
+    # 18. planted: one unsided ellipsoid gives side unknown; two pieces, one on each side, give both ids
+    def planted_one():
+        kind, ids, note = name_and_pieces('HUMERUS.stl', None, piece_sides(_ellipsoid_tris(0.0, a=40.0)))
+        if ids or note != 'side unknown':
+            raise ProbeError('planted single ellipsoid gave %s (%s)' % (ids, note))
+    case('planted: one unsided ellipsoid is side unknown', planted_one, 'pass')
+
+    def planted_two():
+        tr = np.concatenate([_ellipsoid_tris(-30.0), _ellipsoid_tris(30.0)])
+        kind, ids, note = name_and_pieces('MAXILLA.stl', None, piece_sides(tr))
+        if sorted(ids) != ['maxilla_l', 'maxilla_r']:
+            raise ProbeError('two pieces, one each side, gave %s (%s)' % (ids, note))
+    case('planted: two pieces, one each side, give both ids', planted_two, 'pass')
     write_json(out, 'selftest.json', results)
     return ['SAFE: %d cases, %d PASS' % (len(results), sum(1 for r in results if r['verdict'] == 'PASS'))]
 

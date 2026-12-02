@@ -4833,8 +4833,17 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         are.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
-    [ ] P: T9 a GitHub machine reads the whole-skeleton sources and
-        reports what each holds, in numbers only.
+    [x] P: T9 a GitHub machine reads the whole-skeleton sources and
+        reports what each holds, in numbers only. Accepted 3 Dec, 00:14
+        (self-test rerun here, 27 of 27). Found: TotalSegmentator v2 is
+        one 23.6 GB zip, 1,228 subjects, 117 labels each, read by range
+        (20 subjects' labels: 38 s each; all subjects 3.25 h at four in
+        flight; no CT file fetched). The NIH one-subject skeleton (38 of
+        40 entries) gives 127 bone ids as a file of their own and 79 only
+        inside a combined surface; it stays held. BoneDat's bone surfaces
+        sit in seven .rar parts of about 48 GB and are unread. The
+        probe's log is free text, scanned by its own no-raw check; the
+        whitelist rule of CONSENSUS.md 13.4 binds avg_job's jobs.
     [ ] D: the method stretched to the whole skeleton (starts, frames,
         grid steps, CT masks, matching rib and vertebra levels,
         assembly), attacked, then added to CONSENSUS-SKELETON.md.
