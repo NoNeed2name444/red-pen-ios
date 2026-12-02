@@ -1,0 +1,7 @@
+start role=dummy build=t0b group=tar
+[withheld: long value]
+counts n_points=11800 verdict=PASS
+role exit_code=0
+logger withheld=1 long_value_withheld=1
+A2 PASS 1 files, 0 faults, 3 log lines scanned
+A16 PASS total_s=0 peak_mb=1121 rise_mb=0 largest_kb=0 budget_s=2700 budget_mb=12288 max_kb=2048

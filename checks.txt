@@ -1,0 +1,27 @@
+PASS  clean case runs the role                         exit=0 template: meta.json,template.json; prev: meta.json  (ran)
+PASS  code_commit is not SRC's HEAD                    exit=3 template: nothing; prev: nothing  refused: code_commit 000000000000 is not SRC's HEAD d9c895ca48ba
+PASS  ledger_sha256 differs                            exit=3 template: nothing; prev: nothing  refused: ledger sha256 31851727f99a is not the spec's ffffffffffff
+PASS  template fingerprint off by 0.02 mm              exit=3 template: nothing; prev: nothing  refused: template fingerprint differs from template_ref's by 0.02 mm (limit 0.01)
+PASS  template fingerprint off by 0.005 mm (within)    exit=0 template: meta.json,template.json; prev: meta.json  (ran)
+PASS  prev branch head is not the commit named         exit=3 template: nothing; prev: nothing  refused: prev shots/scratch-t-ok head is 176c88fd5c09, not 7dee56567586
+PASS  prev meta.json exit_code 2                       exit=3 template: meta.json,template.json; prev: meta.json  refused: prev shots/scratch-t-bad meta.json exit_code=2
+PASS  name does not carry the build id                 exit=3 template: nothing; prev: nothing  refused: job name avg-t-b8-dummy does not carry build id b9
+PASS  ledger module absent                             exit=3 template: nothing; prev: nothing  refused: avg_ledger is absent
+PASS  pt 12.345678mm 45.678912mm 78.912345mm -> withheld: numeric
+PASS  [1.2345mm, 2.3456mm, 3.4567mm] -> withheld: array
+PASS  point at x 1.23 y 2.34 z 3.45 mm -> withheld: coordinate
+PASS  x: 12.345 y: 45.678 z: 78.912 -> withheld: coordinate
+PASS  0.000mm 0.370mm 0.740mm 1.110mm 1.480mm 1.850mm 2.220mm 2.59 -> withheld: numeric
+PASS  note: the scan had 7 slices -> withheld: free text
+PASS  centre 12.345678 45.678912 mm -> withheld: free text
+PASS  t_description=SCANNER_TEXT_OF_S1767 -> withheld: description
+PASS  n_description=scanner -> withheld: description
+PASS  id=ACVKb5S53gMoTXKXvOEGK1B1mr/kCS5TeJ3C5wwxVnugxeoPNFl+o8jtE -> withheld: long value
+PASS  name=SMITH^JOHN -> withheld: value characters
+PASS  counts n_points=11800 verdict=PASS seconds=12.3456789 -> counts n_points=11800 verdict=PASS seconds=12.35
+PASS  gate g3=pass bone=talus t_register=1.98765 -> gate g3=pass bone=talus t_register=1.988
+PASS  seconds=12.345678mm -> seconds=12.35mm
+PASS  counts n_points=11800 verdict=PASS -> counts n_points=11800 verdict=PASS
+PASS  withheld 11 lines (array,description,free text,header,key,numeric), no header word, affine, coordinate, description or free text in the output
+A17 PASS avg_job: 26 of 26 stale-check and logger cases as expected; dev/avg_dispatch: 6 of 6 name cases as expected
+A2 PASS 21 of 21 result-scan cases as expected
