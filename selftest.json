@@ -1,0 +1,162 @@
+[
+ {
+  "case": "stl header claims 2^31 faces",
+  "verdict": "PASS",
+  "message": "binary STL header claims 2147483648 triangles (107374182484 bytes) but the file holds 84 bytes: truncated or malformed",
+  "peak_bytes": 1175
+ },
+ {
+  "case": "stl truncated (10 claimed, 3 present)",
+  "verdict": "PASS",
+  "message": "binary STL header claims 10 triangles (584 bytes) but the file holds 234 bytes: truncated or malformed",
+  "peak_bytes": 1127
+ },
+ {
+  "case": "ascii stl with no endfacet",
+  "verdict": "PASS",
+  "message": "ASCII STL is truncated or malformed: 3 vertex lines for 0 facets",
+  "peak_bytes": 4128
+ },
+ {
+  "case": "label with absurd dimensions",
+  "verdict": "PASS",
+  "message": "label header: a dimension is outside 1..4096 (absurd label size): refused",
+  "peak_bytes": 1613
+ },
+ {
+  "case": "label volume over 1 GB",
+  "verdict": "PASS",
+  "message": "the label volume would need 68719476736 bytes, over the 1 GB limit: refused before allocating",
+  "peak_bytes": 2435
+ },
+ {
+  "case": "label that is not NIfTI-1",
+  "verdict": "PASS",
+  "message": "label file is not a NIfTI-1 file",
+  "peak_bytes": 1437
+ },
+ {
+  "case": "deflate bomb past its limit",
+  "verdict": "PASS",
+  "message": "compressed data expands past its declared size: refused",
+  "peak_bytes": 2202663
+ },
+ {
+  "case": "zip with no end-of-central-directory",
+  "verdict": "PASS",
+  "message": "no end-of-central-directory record: not a zip, or truncated",
+  "peak_bytes": 9261
+ },
+ {
+  "case": "zip directory and one member by range",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 41917
+ },
+ {
+  "case": "zip member claims 1.2 GB compressed",
+  "verdict": "PASS",
+  "message": "member s0002/segmentations/claimed.nii.gz (compressed block) would need 1258291200 bytes, over the 1 GB limit: refused before allocating",
+  "peak_bytes": 1926
+ },
+ {
+  "case": "label gzip cut inside its trailer",
+  "verdict": "PASS",
+  "message": "label gzip stream does not reach its end: the file is cut short (inside its trailer or before)",
+  "peak_bytes": 74052
+ },
+ {
+  "case": "label gzip whole (control)",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 44009
+ },
+ {
+  "case": "redirect to http refused",
+  "verdict": "PASS",
+  "message": "redirect (status 302) to a non-https address refused",
+  "peak_bytes": 1813
+ },
+ {
+  "case": "download folders new, empty, under raw",
+  "verdict": "PASS"
+ },
+ {
+  "case": "non-https address refused",
+  "verdict": "PASS",
+  "message": "only https addresses are fetched",
+  "peak_bytes": 1216
+ },
+ {
+  "case": "label claiming 900 MB, cut inside its trailer",
+  "verdict": "PASS",
+  "message": "label gzip stream does not reach its end: the file is cut short (inside its trailer or before)",
+  "peak_bytes": 11028206
+ },
+ {
+  "case": "label claiming 384 MB of zeros, whole",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 6524914
+ },
+ {
+  "case": "ascii vtk, 10,000,000 polygon tokens",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 330009358
+ },
+ {
+  "case": "ascii vtk, header cell count wrong",
+  "verdict": "PASS",
+  "message": "VTK POLYGONS holds 2500000 cells, its header says 1",
+  "peak_bytes": 120648462
+ },
+ {
+  "case": "ascii vtk, cut in half",
+  "verdict": "PASS",
+  "message": "VTK section truncated: it declares 10000000 numbers, more than its text can hold",
+  "peak_bytes": 5752260
+ },
+ {
+  "case": "ascii stl, vertex that is not a number",
+  "verdict": "PASS",
+  "message": "ASCII STL vertex value is not a number",
+  "peak_bytes": 1615
+ },
+ {
+  "case": "obj, vertex that is not a number",
+  "verdict": "PASS",
+  "message": "OBJ vertex value is not a number",
+  "peak_bytes": 3753
+ },
+ {
+  "case": "obj, face index that is not a number",
+  "verdict": "PASS",
+  "message": "OBJ face index is not an integer",
+  "peak_bytes": 2637
+ },
+ {
+  "case": "ply ascii, vertex that is not a number",
+  "verdict": "PASS",
+  "message": "PLY ascii value is not a number",
+  "peak_bytes": 3083
+ },
+ {
+  "case": "binary stl with zero triangles, measured",
+  "verdict": "PASS",
+  "message": "binary STL holds no triangles",
+  "peak_bytes": 1344
+ },
+ {
+  "case": "planted: one unsided ellipsoid is side unknown",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 479393
+ },
+ {
+  "case": "planted: two pieces, one each side, give both ids",
+  "verdict": "PASS",
+  "message": "no error raised",
+  "peak_bytes": 923960
+ }
+]

@@ -1,0 +1,30 @@
+job selftest started; numpy 2.5.3
+SAFE PASS stl header claims 2^31 faces peak 1175 bytes: binary STL header claims 2147483648 triangles (107374182484 bytes) but the file holds 84 bytes: truncated or malformed
+SAFE PASS stl truncated (10 claimed, 3 present) peak 1127 bytes: binary STL header claims 10 triangles (584 bytes) but the file holds 234 bytes: truncated or malformed
+SAFE PASS ascii stl with no endfacet peak 4128 bytes: ASCII STL is truncated or malformed: 3 vertex lines for 0 facets
+SAFE PASS label with absurd dimensions peak 1613 bytes: label header: a dimension is outside 1..4096 (absurd label size): refused
+SAFE PASS label volume over 1 GB peak 2435 bytes: the label volume would need 68719476736 bytes, over the 1 GB limit: refused before allocating
+SAFE PASS label that is not NIfTI-1 peak 1437 bytes: label file is not a NIfTI-1 file
+SAFE PASS deflate bomb past its limit peak 2202663 bytes: compressed data expands past its declared size: refused
+SAFE PASS zip with no end-of-central-directory peak 9261 bytes: no end-of-central-directory record: not a zip, or truncated
+SAFE PASS zip directory and one member by range peak 41917 bytes: no error raised
+SAFE PASS zip member claims 1.2 GB compressed peak 1926 bytes: member s0002/segmentations/claimed.nii.gz (compressed block) would need 1258291200 bytes, over the 1 GB limit: refused before allocating
+SAFE PASS label gzip cut inside its trailer peak 74052 bytes: label gzip stream does not reach its end: the file is cut short (inside its trailer or before)
+SAFE PASS label gzip whole (control) peak 44009 bytes: no error raised
+SAFE PASS redirect to http refused peak 1813 bytes: redirect (status 302) to a non-https address refused
+SAFE PASS download folders new, empty, under raw
+SAFE PASS non-https address refused peak 1216 bytes: only https addresses are fetched
+SAFE PASS label claiming 900 MB, cut inside its trailer peak 11028206 bytes: label gzip stream does not reach its end: the file is cut short (inside its trailer or before)
+SAFE PASS label claiming 384 MB of zeros, whole peak 6524914 bytes: no error raised
+SAFE PASS ascii vtk, 10,000,000 polygon tokens peak 330009358 bytes: no error raised
+SAFE PASS ascii vtk, header cell count wrong peak 120648462 bytes: VTK POLYGONS holds 2500000 cells, its header says 1
+SAFE PASS ascii vtk, cut in half peak 5752260 bytes: VTK section truncated: it declares 10000000 numbers, more than its text can hold
+SAFE PASS ascii stl, vertex that is not a number peak 1615 bytes: ASCII STL vertex value is not a number
+SAFE PASS obj, vertex that is not a number peak 3753 bytes: OBJ vertex value is not a number
+SAFE PASS obj, face index that is not a number peak 2637 bytes: OBJ face index is not an integer
+SAFE PASS ply ascii, vertex that is not a number peak 3083 bytes: PLY ascii value is not a number
+SAFE PASS binary stl with zero triangles, measured peak 1344 bytes: binary STL holds no triangles
+SAFE PASS planted: one unsided ellipsoid is side unknown peak 479393 bytes: no error raised
+SAFE PASS planted: two pieces, one each side, give both ids peak 923960 bytes: no error raised
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 28; violations: 0
+raw folder after the job: 0 entries []
