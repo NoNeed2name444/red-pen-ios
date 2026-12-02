@@ -1,0 +1,13 @@
+{
+ "steps_s": {
+  "checks": 0.58,
+  "hold": 6.31,
+  "role": 6.31
+ },
+ "total_s": 6.9,
+ "peak_mb": 1539,
+ "base_mb": 960,
+ "rise_mb": 579,
+ "samples": 5,
+ "period_s": 2.0
+}
