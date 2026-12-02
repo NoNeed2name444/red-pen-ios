@@ -1,0 +1,7 @@
+selftest LOG exit_code=0 17 cases, 0 failed
+selftest A2 exit_code=0 21 cases, 0 failed
+selftest A17 exit_code=0 9 cases, 0 failed
+selftest A16 exit_code=0 1 cases, 0 failed
+check A2 exit_code=0 A2 PASS 21 of 21 result-scan cases as expected
+check A16 exit_code=0 A16 PASS 1 of 1 memory-sampler cases as expected
+check A17 exit_code=0 A17 PASS avg_job: 26 of 26 stale-check and logger cases as expected; dev/avg_dispatch: 6 of 6 name cases as expected

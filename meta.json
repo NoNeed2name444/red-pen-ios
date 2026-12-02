@@ -1,0 +1,10 @@
+{
+ "name": "avg-t0c-4",
+ "sha": "dca11e02019bf508200045f61798582c4085a637",
+ "run_id": "46989784694",
+ "exit_code": 0,
+ "seconds": 85,
+ "patch_applied": true,
+ "cores": 4,
+ "memory_mb": 15982
+}

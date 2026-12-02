@@ -1,0 +1,16 @@
+whitespace               STL_ASCII=0.008s A2_WORDS=0.153s LOG_WORDS=0.446s DESCRIPTION=0.012s NUM=0.073s COORD=0.034s BASE64_RUN=0.015s signature=0.018s(None)
+facet_normal_one_line    STL_ASCII=0.016s A2_WORDS=0.052s LOG_WORDS=0.095s DESCRIPTION=0.012s NUM=0.031s COORD=0.026s BASE64_RUN=0.021s signature=0.027s(None)
+facet_normal_lines       STL_ASCII=0.017s A2_WORDS=0.052s LOG_WORDS=0.095s DESCRIPTION=0.012s NUM=0.031s COORD=0.027s BASE64_RUN=0.021s signature=0.027s(None)
+facet_normal_2MB_spaces  STL_ASCII=0.031s A2_WORDS=0.153s LOG_WORDS=0.445s DESCRIPTION=0.012s NUM=0.073s COORD=0.034s BASE64_RUN=0.015s signature=0.041s(None)
+solid_repeated           STL_ASCII=0.008s A2_WORDS=0.052s LOG_WORDS=0.105s DESCRIPTION=0.013s NUM=0.030s COORD=0.024s BASE64_RUN=0.021s signature=0.018s(None)
+worst single pattern or signature on 2 MB: 0.446 s (limit 1 s)
+planted stl        signature=True
+planted stl_late   signature=True
+planted stl_upper  signature=True
+planted stl_crlf   signature=True
+prose sentence signature=False
+packet example form, one line, 24999 bytes: 0.019 s
+packet example form, one line, 49998 bytes: 0.076 s
+packet example form, one line, 99996 bytes: 0.305 s
+planted nan-normal signature=True
+worst-case one line of facet normal, 2097147 bytes: 0.017 s

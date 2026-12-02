@@ -1,0 +1,7 @@
+start role=dummy build=t0c group=tar
+fetched n=1
+role exit_code=0
+logger withheld=0
+A2 PASS 3 files, 0 faults, 1 log lines scanned
+A16 PASS total_s=0 peak_mb=1073 rise_mb=0 largest_kb=0 budget_s=2700 budget_mb=12288 max_kb=2048
+e2e dummy job exit_code=0
