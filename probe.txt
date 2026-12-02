@@ -1,0 +1,2 @@
+MASKS: 20 subjects sampled of 1228; label files fetched 1240; CT files fetched 0
+MASKS: per subject seconds (mean 35.8), bytes (mean 298707); pass over all subjects: 12.22 h serial, 3.05 h at 4 in flight

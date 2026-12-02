@@ -1,0 +1,28 @@
+job masks started; numpy 2.5.3
+rate-limit header from zenodo.org: x-ratelimit-limit = 133
+rate-limit header from zenodo.org: x-ratelimit-remaining = 132
+rate-limit header from zenodo.org: x-ratelimit-reset = 1796226763
+rate-limit header from zenodo.org: retry-after = 60
+range support: HTTP 206, total size 23581218285 bytes
+subject s0000 labels 62 grid [294, 192, 179] voxel mm [1.5, 1.5, 1.5] bytes 174353 seconds 32.0 mismatch 0
+subject s0081 labels 62 grid [135, 153, 153] voxel mm [1.5, 1.5, 1.5] bytes 179008 seconds 29.8 mismatch 0
+subject s0161 labels 62 grid [246, 181, 300] voxel mm [1.5, 1.5, 1.5] bytes 354127 seconds 34.9 mismatch 0
+subject s0241 labels 62 grid [257, 257, 171] voxel mm [1.5, 1.5, 1.5] bytes 257965 seconds 35.4 mismatch 0
+subject s0320 labels 62 grid [272, 272, 282] voxel mm [1.5, 1.5, 1.5] bytes 352516 seconds 35.3 mismatch 0
+subject s0391 labels 62 grid [193, 193, 112] voxel mm [1.5, 1.5, 1.5] bytes 194624 seconds 29.7 mismatch 0
+subject s0465 labels 62 grid [123, 123, 113] voxel mm [1.5, 1.5, 1.5] bytes 103064 seconds 29.3 mismatch 0
+subject s0537 labels 62 grid [198, 198, 166] voxel mm [1.5, 1.5, 1.5] bytes 221808 seconds 30.8 mismatch 0
+subject s0613 labels 62 grid [272, 272, 417] voxel mm [1.5, 1.5, 1.5] bytes 533928 seconds 41.1 mismatch 0
+subject s0681 labels 62 grid [203, 203, 167] voxel mm [1.5, 1.5, 1.5] bytes 354821 seconds 30.9 mismatch 0
+subject s0752 labels 62 grid [248, 248, 240] voxel mm [1.5, 1.5, 1.5] bytes 440632 seconds 35.1 mismatch 0
+subject s0825 labels 62 grid [153, 153, 134] voxel mm [1.5, 1.5, 1.5] bytes 191847 seconds 29.1 mismatch 0
+subject s0903 labels 62 grid [333, 333, 427] voxel mm [1.5, 1.5, 1.5] bytes 400223 seconds 62.2 mismatch 0
+subject s0981 labels 62 grid [221, 221, 174] voxel mm [1.5, 1.5, 1.5] bytes 247326 seconds 31.7 mismatch 0
+subject s1050 labels 62 grid [255, 122, 218] voxel mm [1.5, 1.5, 1.5] bytes 248143 seconds 32.6 mismatch 0
+subject s1131 labels 62 grid [365, 180, 299] voxel mm [1.5, 1.5, 1.5] bytes 357945 seconds 37.7 mismatch 0
+subject s1207 labels 62 grid [301, 301, 405] voxel mm [1.5, 1.5, 1.5] bytes 528052 seconds 53.7 mismatch 0
+subject s1285 labels 62 grid [233, 233, 263] voxel mm [1.5, 1.5, 1.5] bytes 397624 seconds 37.7 mismatch 0
+subject s1355 labels 62 grid [299, 299, 201] voxel mm [1.5, 1.5, 1.5] bytes 236903 seconds 34.5 mismatch 0
+subject s1429 labels 62 grid [296, 296, 168] voxel mm [1.5, 1.5, 1.5] bytes 199239 seconds 33.0 mismatch 0
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 26; violations: 0
+raw folder after the job: 0 entries []
