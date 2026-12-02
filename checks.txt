@@ -1,0 +1,2 @@
+A2 PASS 3 files, 0 faults, 6 log lines scanned
+A16 PASS total_s=6 peak_mb=1579 rise_mb=537 largest_kb=0 (limits 2700 s, 12288 MB, 2048 KB)
