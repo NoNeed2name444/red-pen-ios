@@ -1,0 +1,136 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-fig264-267-calcaneus",
+   "admitted": true,
+   "licence_read": "Public domain: wikitext '{{PD-scan|PD-old-100-1923}}'; rendered page: 'This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.' Gray 1918, Lea & Febiger, Philadelphia; author Henry Gray d.1861, artist Henry Vandyke Carter (Creator template; Carter d.1897 from memory, not read)",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray264.png&action=raw",
+   "evidence_quote": "=={{int:license-header}}== {{PD-scan|PD-old-100-1923}} ... This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.",
+   "download_answers": true,
+   "size": "28294 bytes, 271x450 px",
+   "credit": "Henry Gray, Anatomy of the Human Body (1918), Fig. 264; drawing by H. V. Carter; via Wikimedia Commons (Bartleby scan)",
+   "problems": "File is only Fig. 264 (left calcaneus, superior surface), not Figs 264-267 as claimed; other views are separate files not checked. Low-resolution scan, no scale.",
+   "useful_for_shape": "Calcaneus outline in one 2D view (superior), no physical scale."
+  },
+  {
+   "id": "gray1918-fig270-273-talus",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}' (same template and rendering as Gray264); 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray270.png&action=raw",
+   "evidence_quote": "=={{int:license-header}}== {{PD-scan|PD-old-100-1923}}",
+   "download_answers": false,
+   "size": "not stated (upload.wikimedia.org returned HTTP 429)",
+   "credit": "Henry Gray, Anatomy of the Human Body (1918), Fig. 270; H. V. Carter; Wikimedia Commons",
+   "problems": "Download host answered 429 Too Many Requests (rate limit) on HEAD and ranged GET; redirect chain from Special:FilePath resolved. Only Fig. 270 (talus from above), not Figs 270-273.",
+   "useful_for_shape": "Talus outline in one 2D view (superior), no scale."
+  },
+  {
+   "id": "gray1918-fig274-275-cuboid",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray274.png&action=raw",
+   "evidence_quote": "description = FIG. 274– The left cuboid. Antero-medial view. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": false,
+   "size": "not stated (HTTP 429)",
+   "credit": "Gray 1918 Fig. 274; H. V. Carter; Wikimedia Commons",
+   "problems": "Download host rate-limited (429). Only Fig. 274; oblique antero-medial view, hard to use as an orthographic silhouette.",
+   "useful_for_shape": "Cuboid in one oblique 2D view (antero-medial), no scale."
+  },
+  {
+   "id": "gray1918-fig276-277-navicular",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray276.png&action=raw",
+   "evidence_quote": "description = FIG. 276– The left navicular. Antero-lateral view. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": true,
+   "size": "14221 bytes",
+   "credit": "Gray 1918 Fig. 276; H. V. Carter; Wikimedia Commons",
+   "problems": "Only Fig. 276; oblique view; low resolution.",
+   "useful_for_shape": "Navicular in one oblique 2D view (antero-lateral), no scale."
+  },
+  {
+   "id": "gray1918-fig278-283-cuneiforms",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray278.png&action=raw",
+   "evidence_quote": "description = FIG. 278– The left first cuneiform. Antero-medial view. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": false,
+   "size": "not stated (HTTP 429)",
+   "credit": "Gray 1918 Fig. 278; H. V. Carter; Wikimedia Commons",
+   "problems": "Claim wrong on content: this file shows only the first (medial) cuneiform, not cuneiforms 1-3; intermediate and lateral must not be attributed to it. Download host rate-limited (429).",
+   "useful_for_shape": "Medial cuneiform only, one oblique 2D view, no scale."
+  },
+  {
+   "id": "gray1918-fig284-288-metatarsals",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray284.png&action=raw",
+   "evidence_quote": "description = The first metatarsal. (Left.) ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": true,
+   "size": "32833 bytes",
+   "credit": "Gray 1918 Fig. 284; H. V. Carter; Wikimedia Commons",
+   "problems": "Claim wrong on content: this file is the first metatarsal only, not metatarsals I-V.",
+   "useful_for_shape": "First metatarsal only, 2D drawing, no scale."
+  },
+  {
+   "id": "gray1918-fig268-269-foot-articulated",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray268.png&action=raw",
+   "evidence_quote": "description = Bones of the right foot, dorsal surface. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": true,
+   "size": "98978 bytes (Content-Range of ranged GET)",
+   "credit": "Gray 1918 Fig. 268; H. V. Carter; Wikimedia Commons",
+   "problems": "Only Fig. 268 (dorsal); plantar Fig. 269 is a separate file. Drawing carries muscle-attachment markings over the bones.",
+   "useful_for_shape": "All foot bones articulated, dorsal 2D view (proportions and arrangement), no physical scale."
+  },
+  {
+   "id": "gray1918-fig290-291-foot-skeleton",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray290.png&action=raw",
+   "evidence_quote": "description = FIG. 290– Skeleton of foot. Medial aspect. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": true,
+   "size": "17638 bytes",
+   "credit": "Gray 1918 Fig. 290; H. V. Carter; Wikimedia Commons",
+   "problems": "Only Fig. 290 (medial); lateral Fig. 291 is a separate file. Small image.",
+   "useful_for_shape": "Articulated foot skeleton, medial 2D view (arch profile), no scale."
+  },
+  {
+   "id": "gray1918-fig258-259-leg-bones",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray258.png&action=raw",
+   "evidence_quote": "description = Bones of the right leg. Anterior surface. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": true,
+   "size": "46958 bytes",
+   "credit": "Gray 1918 Fig. 258; H. V. Carter; Wikimedia Commons",
+   "problems": "Only Fig. 258 (anterior); posterior Fig. 259 separate. Whole tibia and fibula at small scale, so the ankle ends are few pixels; muscle-attachment markings.",
+   "useful_for_shape": "Tibia and fibula including distal ends, anterior 2D view, no scale; ankle detail coarse."
+  },
+  {
+   "id": "gray1918-fig262-fibula-lower",
+   "admitted": true,
+   "licence_read": "Public domain: '{{PD-scan|PD-old-100-1923}}'; 1918 US publication",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray262.png&action=raw",
+   "evidence_quote": "description = Lower extremity of right fibula. Medial aspect. ... {{PD-scan|PD-old-100-1923}}",
+   "download_answers": false,
+   "size": "not stated (HTTP 429)",
+   "credit": "Gray 1918 Fig. 262; H. V. Carter; Wikimedia Commons",
+   "problems": "Download host rate-limited (429).",
+   "useful_for_shape": "Distal fibula (lateral malleolus), medial 2D view, no scale."
+  },
+  {
+   "id": "gray1918-text-measures",
+   "admitted": false,
+   "licence_read": "could not read: the archive.org item metadata has no licence field (licenseurl: None, rights: None, possible-copyright-status: None)",
+   "evidence_url": "https://archive.org/metadata/anatomyofhumanbo1918gray",
+   "evidence_quote": "creator: ['Gray, Henry, 1825-1861', 'Lewis, Warren Harmon, 1870-']; date: 1918; publisher: Philadelphia : Lea & Febiger; licenseurl: None; rights: None",
+   "download_answers": true,
+   "size": "4743022 bytes (djvu.txt)",
+   "credit": "",
+   "problems": "No licence statement on the item; PD only inferred from 1918 US publication. Editor W. H. Lewis has no death year in the metadata, so the dead-70-years test cannot be confirmed from the item. Kind 'drawing' is wrong: it is OCR text. Gray's foot-bone text is mostly description with few measurements, and the OCR text is unchecked.",
+   "useful_for_shape": "Little: verbal description of the foot and ankle bones, with few if any numeric measures; no geometry."
+  }
+ ]
+}

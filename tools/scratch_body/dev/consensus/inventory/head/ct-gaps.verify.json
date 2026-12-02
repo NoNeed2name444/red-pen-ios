@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "id": "mug500plus-healthy-skulls",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (figshare item-level licence field: {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}, version DOI 10.6084/m9.figshare.9616319.v20)",
+   "evidence_url": "https://api.figshare.com/v2/articles/9616319",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}; description: \"If you use any part of the dataset, please use the following references for citation in your work\". The Data in Brief paper (PMC8591340, Europe PMC full-text XML) is also \"an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/)\".",
+   "download_answers": true,
+   "size": "A0001-A0020.zip: 3,921,502,882 bytes (ranged GET returned 206, Content-Range: bytes 0-1023/3921502882); A0001.png preview 788,132 bytes; 98 files in the item",
+   "credit": "Li J., Krall M., Trummer F., Memon A.R., Pepe A., Gsaxner C., Jin Y., Chen X., Deutschmann H., Zefferer U., Schäfer U., von Campe G., Egger J. MUG500+ Repository. Figshare, DOI 10.6084/m9.figshare.9616319; and MUG500+, Data in Brief 39:107524 (2021), DOI 10.1016/j.dib.2021.107524. CC BY 4.0.",
+   "useful_for_shape": "3D adult skull geometry from 500 clinical head CTs: one binary bone mask per case (512x512xZ NRRD; whether the header keeps voxel spacing still needs checking on one case) plus STL meshes (_clear.stl has noise and the cervical spine removed). The preview shows the cranium and mandible together. Gives whole-skull outer shape only, with no labels for individual bones, teeth, hyoid, TMJ or muscles.",
+   "problems": "Refutation attempts: (1) The licence is a single item-level field. I found no per-file licence and no data-use agreement, registration or 'research only' wording on the figshare item, the GitHub README (no LICENSE file; it only asks for citation) or the paper. The paper and the data are both CC BY. (2) Upstream: the scans are clinical CTs from the Medical University of Graz, approved by IRB EK-32-177 ex 19/20 and pseudonymised by the authors, and released by the same institution's authors. No stricter upstream licence was found. (3) The claim overstates the structures. The data does not separate frontal, parietal, occipital, temporal, sphenoid, ethmoid, maxilla, zygomatic, nasal, lacrimal, palatine, vomer or the mandible: it is one thresholded whole-skull mask, so per-bone shapes would need extra segmentation. Thin bones (lacrimal, ethmoid, vomer, palatine, orbital walls) are noisy or missing after thresholding. Teeth are merged into the mask and may carry metal artefacts. The A0001 preview shows the mandible in an open-mouth pose, so mandible position varies across cases. No hyoid, TMJ soft tissue or muscles of mastication. (4) The 29 B-series craniotomy skulls are pathological (bone defects plus implants) and should be left out of an average. (5) The direct storage redirect (R2) answered 403 to HEAD but 206 to a ranged GET, so the download works. (6) The paper's data link is a figshare private-share URL (figshare.com/s/...); the public item above is the authoritative one. Nothing over 1 KB of a zip was fetched, and no NRRD header was read."
+  }
+ ]
+}

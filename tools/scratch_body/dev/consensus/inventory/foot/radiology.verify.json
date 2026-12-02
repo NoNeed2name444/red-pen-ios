@@ -1,0 +1,64 @@
+{
+ "verdicts": [
+  {
+   "id": "mri-foot-ssm-grant-zenodo-3464747",
+   "admitted": true,
+   "licence_read": "CC BY 4.0",
+   "evidence_url": "https://zenodo.org/api/records/3464747",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}, access_right open; record page https://zenodo.org/records/3464747 shows \"Creative Commons Attribution 4.0 International\". Description: \"manually segmented three-dimensional point clouds (.STL) of magnetic resonance images of the primary functional segments of the foot - first metatarsal, midfoot (second-to-fifth metatarsals, cuneiforms, cuboid, and navicular), calcaneus, and talus.\"",
+   "download_answers": true,
+   "size": "A01_L_Talus.stl 4,108,198 bytes (HEAD 200, content-length); record has 125 files",
+   "credit": "Grant T, Diamond L, Pizzolato C, Killen B, Devaprakash D, Kelly L, Maharaj J, Saxby D (2019), Zenodo, doi:10.5281/zenodo.3464747, CC BY 4.0",
+   "useful_for_shape": "3D STL surfaces from MRI of adult feet (about 34 talus, plus calcaneus, first metatarsal and a single merged 'Midfoot' mesh of navicular, cuboid, cuneiforms and metatarsals 2-5), many subjects, both sides; no phalanges, no tibia/fibula; individual midfoot bones are not separate.",
+   "problems": "No upstream restriction found; no related-identifier to a restricted source. Claim's structure list overstates separation: navicular, cuboid, cuneiforms and metatarsals 2-5 are only in one merged Midfoot mesh. Mesh units not checked here."
+  },
+  {
+   "id": "mri-tibia-fibula-imperial-zenodo-167808",
+   "admitted": true,
+   "licence_read": "CC BY 4.0",
+   "evidence_url": "https://zenodo.org/api/records/167808",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; description and Readme.txt: \"bone geometries of the left and right thigh (femur) and shank (tibia and fibula) segmented from magnetic resonance (MR) scans of 35 healthy volunteers\"; \"If you are using this dataset, please cite: Nolte, D., ... 2016 ... J. Biomech. 49, 3576-3581\".",
+   "download_answers": true,
+   "size": "tibia_3D_surface_meshes.zip 101,069,933 bytes (HEAD 200); 70 entries C01LTF.stl..C35RTF.stl",
+   "credit": "Tsang CK, Zhang KY, Nolte D, Kedgley AE, Bull AMJ (2016), Imperial College London femur and tibia surface mesh set, Zenodo doi:10.5281/zenodo.167808, CC BY 4.0; cite Nolte et al. 2016 J Biomech 49:3576",
+   "useful_for_shape": "3D STL of whole tibia and fibula together (one file per leg, 35 healthy adults, both sides); ranged fetch of C01LTF.stl gave a 416 mm long-axis extent, so the lower ends at the ankle are included; mm scale.",
+   "problems": "Tibia and fibula are in one STL per leg (needs splitting by connected component). Only the distal ends are relevant to the foot region. Checked one mesh only."
+  },
+  {
+   "id": "xray-foot-haggstrom-commons-cc0",
+   "admitted": true,
+   "licence_read": "CC0 1.0 (self-published by the author)",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:X-ray_of_normal_right_foot_by_lateral_projection.jpg&action=raw",
+   "evidence_quote": "Wikitext: \"{{self|cc-zero}}\", \"|source={{own}} (self-exam)\", \"|author={{Mikael Häggström|...}}\"; extmetadata: LicenseShortName \"CC0\", UsageTerms \"Creative Commons Zero, Public Domain Dedication\".",
+   "download_answers": true,
+   "size": "678,121 bytes, 2638 x 1322 px (HEAD 200)",
+   "credit": "Mikael Häggström, CC0, Wikimedia Commons",
+   "useful_for_shape": "One 2D lateral weight-bearing radiograph of a normal adult right foot (31-year-old male): outlines of all tarsals, metatarsals, phalanges and distal tibia/fibula in one projected view; no physical scale marker, overlapping bones.",
+   "problems": "Claim names dorsoplantar and oblique views too, but the cited file is only the lateral one; the other views are separate files not checked here. The page's date field reads '14.09.2026' though the file dates from 2017 (metadata oddity, not a licence issue). 2D projection only."
+  },
+  {
+   "id": "mri-ankle-wolfram-zenodo-4939556",
+   "admitted": true,
+   "licence_read": "CC0 1.0",
+   "evidence_url": "https://zenodo.org/api/records/4939556",
+   "evidence_quote": "\"license\": {\"id\": \"cc-zero\"}, access_right open; README_for_DICOM.txt: \"These data files have been deposited in DRYAD ...\"; \"Each sub-folder contains a series of 15 DICOM images showing sagittal plane MR images of the human rearfoot from the medial aspect to the lateral aspect.\"; \"All files are anonymised\".",
+   "download_answers": true,
+   "size": "DICOM.zip 122,411,785 bytes (HEAD 200)",
+   "credit": "Wolfram S, Morse CI, Winwood KL, Hodson-Tole E, McEwan IM (2017), Data from: Achilles tendon moment arm in humans is not affected by inversion/eversion of the foot, Zenodo doi:10.5281/zenodo.4939556 (Dryad origin), CC0",
+   "useful_for_shape": "Raw sagittal MRI, 15 slices per series medial to lateral, left rearfoot of 11 adults in 9 positions: talus, calcaneus, distal tibia (and likely navicular) in-plane with DICOM pixel spacing (physical scale); coarse 3D only after segmentation, no meshes.",
+   "problems": "Body not downloaded (122 MB) so slice thickness, field of view and header anonymisation not checked. Dryad origin is consistent with CC0. Needs segmentation; thick slices limit 3D accuracy. Foot is posed in different positions."
+  },
+  {
+   "id": "xray-orthofrac-xr-figshare-32021085",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 on the figshare record; hospital data-use agreements bundled in the archive, not read",
+   "evidence_url": "https://api.figshare.com/v2/articles/32021085",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}; zip central directory lists \"Supporting Documents/DUA/ASSTAR Hospiatl -DUA.pdf\", \"Health and Hope - DUA.pdf\", \"IBN SINA HOSPITAL  - DUA.pdf\", \"MUHC -DUA.pdf\", \"Consent Form.pdf\".",
+   "download_answers": true,
+   "size": "OrthoFrac-XR.zip 521,237,571 bytes (figshare metadata); HEAD on the signed redirect got 403, ranged GET of the first 1 KB got 206",
+   "credit": "Tabib MA, Liza SS, Bijoy MHI, Hasan MZ, Khan MRI (2026), figshare doi:10.6084/m9.figshare.32021085.v2",
+   "useful_for_shape": "None confirmed: a clinical fracture set of mixed bones (non_fracture class 576 images); which images, if any, show a normal adult foot is unknown; 2D, no scale.",
+   "problems": "Upstream hospital data-use agreements (four DUA PDFs) are in the archive and their terms were not read, so the record's CC BY badge may not reflect the source hospitals' restrictions. Bone type per image is only in bone_metadata.csv (not read; it also holds patient age/gender). No foot images confirmed. Refused under 'when in doubt, refuse'."
+  }
+ ]
+}

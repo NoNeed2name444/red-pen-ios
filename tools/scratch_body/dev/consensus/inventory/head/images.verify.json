@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "id": "commons-charles-univ-cc0-cranium-photos",
+   "admitted": false,
+   "licence_read": "Mixed, item by item: File:Cranium_-_lateral_view.jpg and File:Cranium_-_mandibula_(lateral_view).jpg read '{{self|cc-zero}}'; File:Cranium_-_inferior_view.jpg and File:Cranium_-_lateral_view_2.jpg read '{{self|cc-by-sa-4.0}}' (same uploader MAKY.OREL)",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Cranium_-_inferior_view.jpg&action=raw",
+   "evidence_quote": "=={{int:license-header}}== {{self|cc-by-sa-4.0}}  (vs. File:Cranium_-_lateral_view.jpg: {{self|cc-zero}})",
+   "download_answers": false,
+   "size": "category page 253,947 bytes, 186 files listed",
+   "credit": "MAKY.OREL / Department of Biology and Environmental Studies, Faculty of Education, Charles University",
+   "useful_for_shape": "Real adult dry-bone photographs (lateral cranium, mandible lateral etc.) in single views without scale; but the category also holds infant crania ('Cranium - baby ...') and dental-work mandibles.",
+   "problems": "Claimed as a 'CC0 subset' but the download address is the whole category, which mixes CC0 and CC BY-SA 4.0 files from the same uploader and also contains infant skulls. No item list defines the subset, so the source as claimed would pull in share-alike files. Commons API returned 'You are making too many requests' and upload.wikimedia.org returned HTTP 429 for the file itself. Re-list individual CC0 files (e.g. Cranium_-_lateral_view.jpg, Cranium_-_mandibula_(lateral_view).jpg, both verified cc-zero) as separate claims."
+  },
+  {
+   "id": "commons-blausen-0393-facial-bones",
+   "admitted": true,
+   "licence_read": "CC BY 3.0 ('{{self|cc-by-3.0}}', author {{BruceBlaus, gallery of 2014}}, permission ticket 2013061010006654)",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Blausen_0393_FacialBones_01.png&action=raw",
+   "evidence_quote": "|permission={{PermissionTicket|id=2013061010006654|user=Stepro}} ... =={{int:license-header}}== {{self|cc-by-3.0}}",
+   "download_answers": false,
+   "size": "not stated (Special:FilePath redirects to upload.wikimedia.org/wikipedia/commons/5/54/Blausen_0393_FacialBones_01.png, which returned HTTP 429)",
+   "credit": "Blausen.com staff (2014). Medical gallery of Blausen Medical 2014. CC BY 3.0",
+   "useful_for_shape": "Rendered medical illustration of the facial skeleton, essentially one anterior view, no physical scale; stylised, so only coarse outline/proportion of facial bones.",
+   "problems": "Download host rate-limited (429) through the proxy; retry later. Illustration, not a specimen: weight it low. Claimed palatine/vomer/inferior concha visibility not verified (image not viewed)."
+  },
+  {
+   "id": "wellcome-microct-medieval-mandible-maxilla",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (item location license id 'cc-by')",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/baafufh2?include=items",
+   "evidence_quote": "\"license\":{\"id\":\"cc-by\",\"type\":\"License\",\"label\":\"Attribution 4.0 International (CC BY 4.0)\",\"url\":\"http://creativecommons.org/licenses/by/4.0/\"}",
+   "download_answers": true,
+   "size": "not stated (IIIF thumbnail HEAD 200 image/jpeg)",
+   "credit": "Kevin MacKenzie, University of Aberdeen / Wellcome Collection, CC BY 4.0",
+   "useful_for_shape": "Single superior (bird's-eye) render of a micro-CT model of an adult medieval mandible: arch outline, rami, molars; no scale bar; anterior teeth missing (empty sockets).",
+   "problems": "Item is the mandible only ('Medieval human mandible (lower jaw bone).'), not 'mandible and maxilla fragment' as claimed. Archaeological specimen with lost incisors/canines: use for arch shape only, not dentition. Kind is a CT render, not a photograph."
+  },
+  {
+   "id": "wellcome-whishaw-skull-drawings-1852-54",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (item location license id 'pdm')",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/jfay96hf?include=items",
+   "evidence_quote": "\"license\":{\"id\":\"pdm\",\"type\":\"License\",\"label\":\"Public Domain Mark\"} ; contributor \"Whishaw, J. C., 1833-1895.\" ; production 1852/08/19",
+   "download_answers": true,
+   "size": "not stated (IIIF image HEAD 200 image/jpeg)",
+   "credit": "J.C. Whishaw, 1852, Wellcome Collection (Public Domain Mark)",
+   "useful_for_shape": "One drawing of the sphenoid bone, posterior view, 'drawn from nature', no scale; marked 'unfinished (?)'.",
+   "problems": "This work is a single sheet: the sphenoid only. The claimed temporal, zygomatic, occipital, mandible and skull base drawings are not in this item and are not covered by this verdict. Printed/drawn 1852, artist died 1895."
+  },
+  {
+   "id": "wellcome-bell-1798-sue-bidloo-engravings",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (item location license id 'pdm')",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/cj2375av?include=items",
+   "evidence_quote": "\"title\":\"The skull: anterior view (above) and lateral view (below). Line engraving by A. Bell after J.-J. Sue, 1798.\" ... \"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}",
+   "download_answers": true,
+   "size": "not stated (IIIF image HEAD 200 image/jpeg)",
+   "credit": "A. Bell after J.-J. Sue, 1798, Wellcome Collection (Public Domain Mark)",
+   "useful_for_shape": "Engraving of an adult skull in anterior and oblique-lateral views (cranium, maxilla, zygomatic, mandible, teeth), perspective drawing, no scale.",
+   "problems": "This work is one plate (Pl. 91) of the skull only; the claimed skull base, TMJ ligaments and jaw-muscle plates (Bidloo, Weitbrecht) are not in this item and are not covered. Lower view is oblique, not true lateral. Published 1798; Sue d.1792, Bell d.1809."
+  },
+  {
+   "id": "wellcome-albinus-wandelaar-1745-head-muscles",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (item location license id 'pdm') on work kg8rrx8g",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/kg8rrx8g?include=items",
+   "evidence_quote": "\"title\":\"Muscles of the head, face, neck, jaw and eye: forty-eight figures. Line engraving by J. Wandelaar, 1745.\" ... \"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}",
+   "download_answers": true,
+   "size": "not stated (IIIF info.json HEAD 200)",
+   "credit": "J. Wandelaar after B.S. Albinus, Musculorum tabula XI, 1745, Wellcome Collection (Public Domain Mark)",
+   "useful_for_shape": "48 small figures of head/face/jaw muscles drawn from bodies, including pterygoid muscles on the skull base and isolated jaw muscles; separate views, no scale.",
+   "problems": "The claimed page https://wellcomecollection.org/works/e2w427p8 returns 404 and the API says 'Work not found for identifier e2w427p8'; the plate is at works/kg8rrx8g (the claimed licence URL). Fix the url. Most figures are facial-expression muscles; masseter/temporalis coverage on this one plate is partial. Published 1745; Albinus d.1770, Wandelaar d.1759."
+  },
+  {
+   "id": "wellcome-traite-complet-plate-28-mandibles",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (item location license id 'cc-by')",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/drxxubtg?include=items",
+   "evidence_quote": "\"license\":{\"id\":\"cc-by\",\"type\":\"License\",\"label\":\"Attribution 4.0 International (CC BY 4.0)\"} ; \"Plate 28, Tome 1. 'Traité complet de l'anatomie de l'homme ...' by J M Bourgery.\"",
+   "download_answers": true,
+   "size": "not stated (IIIF image HEAD 200 image/jpeg)",
+   "credit": "Wellcome Collection, CC BY 4.0 (Bourgery, Traité complet, Tome 1, Pl. 28)",
+   "useful_for_shape": "Lithograph of hemimandibles in lateral/medial views and sections, plus the full permanent tooth series in several views; no scale bar but drawn near life size.",
+   "problems": "Photograph of a bound volume page (book edge and margin visible); crop needed. Underlying 1830s lithograph is public domain; the CC BY 4.0 on the reproduction needs attribution."
+  },
+  {
+   "id": "ia-sobotta-atlas-1906-1914",
+   "admitted": true,
+   "licence_read": "Internet Archive item metadata: 'possible-copyright-status: NOT_IN_COPYRIGHT', 'copyright-region: US', 'visible notice of copyright; stated date is 1906'. No licence file; public domain in the US by publication before 1929.",
+   "evidence_url": "https://archive.org/metadata/atlastextbookofh01sobouoft",
+   "evidence_quote": "\"possible-copyright-status\":\"NOT_IN_COPYRIGHT\",\"copyright-region\":\"US\",\"copyright-evidence\":\"... visible notice of copyright; stated date is 1906.\"",
+   "download_answers": true,
+   "size": "26,305,668 bytes (PDF)",
+   "credit": "Sobotta J., McMurrich J.P. (ed.), Atlas and Text-book of Human Anatomy vol. 1, Saunders, Philadelphia 1906/1914; Internet Archive (University of Toronto)",
+   "useful_for_shape": "Vol. 1 'Bones, ligaments, joints, and muscles': drawings traced from same-size photographs with long lenses (preface: 'photograph was made exactly the same size as the intended illustration'), all cranial bones, mandible, teeth, hyoid, TMJ and masticatory muscles in multiple views; near-life-size scale implied, not marked.",
+   "problems": "PD only on the US route (published in US before 1929). Author Sobotta d.1945 and editor McMurrich d.1939 (both >70 years); illustrators K. Hajek, A. Schmitson and W. Freytag: death years unknown. PDF is 26 MB, above the 20 MB fetch limit here; only HEAD done."
+  },
+  {
+   "id": "ia-toldt-atlas-1919",
+   "admitted": true,
+   "licence_read": "Internet Archive item metadata: 'possible-copyright-status: NOT_IN_COPYRIGHT', 'copyright-region: US', 'visible notice of copyright; stated date is 1919'. Title page OCR: 'Copyright, 1919, by Rebman Company'. Public domain in the US by publication before 1929.",
+   "evidence_url": "https://archive.org/metadata/atlasofhumananat00toldrich",
+   "evidence_quote": "\"possible-copyright-status\":\"NOT_IN_COPYRIGHT\",\"copyright-region\":\"US\",\"copyright-evidence\":\"... visible notice of copyright; stated date is 1919.\"",
+   "download_answers": true,
+   "size": "23,447,964 bytes (PDF)",
+   "credit": "Toldt C., Dalla Rosa A., trans. Eden Paul, An Atlas of Human Anatomy, Rebman, New York c1919; Internet Archive (University of California Libraries)",
+   "useful_for_shape": "First Section only (regions and osteology, figs 1-377): cranial bones, mandible, teeth, hyoid in several views, no scale bar.",
+   "problems": "This item is the 'FIRST SECTION: A. The regions of the human body, B. Osteology (figures 1 to 377)'. The claimed TMJ, temporalis, masseter and pterygoid muscles are in later sections, not in this item. Toldt d.1920, Paul d.1944; Dalla Rosa (b.1848) death year unknown; illustrators not identified. PD on the US route only. PDF 23 MB, above the 20 MB fetch limit; only HEAD done."
+  }
+ ]
+}

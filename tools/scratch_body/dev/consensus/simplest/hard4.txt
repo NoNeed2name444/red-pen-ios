@@ -1,0 +1,3 @@
+eval check 3.3306690738754696e-16
+donor 0: true scale 1.046 fitted 1.055; after field fit |S| median 0.35 p95 0.89
+rc 124

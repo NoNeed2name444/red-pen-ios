@@ -1,0 +1,148 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-skull-whole",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray188.png",
+   "evidence_quote": "Gray188 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Side view of the skull.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "63581 bytes (500x463 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray188.png",
+   "problems": "Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One lateral 2D line drawing of the whole adult skull (cranial bones, maxilla, zygomatic, nasal, lacrimal, mandible and teeth in situ); single view, no scale bar."
+  },
+  {
+   "id": "gray1918-occipital-parietal-frontal",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray129.png",
+   "evidence_quote": "Gray129 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Occipital bone. Outer surface.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "55945 bytes (550x529 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray129.png",
+   "problems": "The file is only the occipital bone; parietal and frontal are claimed via other figures not checked. The claim's licence_url points at File:Gray188 instead of this file. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D drawing of the isolated adult occipital bone, outer surface only; no scale."
+  },
+  {
+   "id": "gray1918-temporal",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray137.png",
+   "evidence_quote": "Gray137 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Left temporal bone. Outer surface.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "41538 bytes (500x449 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray137.png",
+   "problems": "The claim's licence_url points at File:Gray188 instead of this file. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D drawing of the isolated left temporal bone, outer (lateral) surface; no scale."
+  },
+  {
+   "id": "gray1918-sphenoid-ethmoid",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray145.png",
+   "evidence_quote": "Gray145 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Sphenoid bone. Upper surface.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "52648 bytes (724x446 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray145.png",
+   "problems": "The file is only the sphenoid (upper surface); ethmoid figures not checked. licence_url points at File:Gray188. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D drawing of the isolated sphenoid, superior view; no scale. No ethmoid in this file."
+  },
+  {
+   "id": "gray1918-maxilla-palate",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray157.png",
+   "evidence_quote": "Gray157 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Left superior maxillary bone, outer surface.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "38958 bytes (600x434 PNG); HEAD answered 200 on second try after 429 rate limits",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray157.png",
+   "problems": "Claim lists nasal and lacrimal but this file shows only the maxilla. licence_url points at File:Gray188. Commons rate-limited (429) several requests. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D drawing of the isolated left maxilla, lateral surface; no scale."
+  },
+  {
+   "id": "gray1918-nasal-lacrimal-zygomatic-palatine",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray155.png",
+   "evidence_quote": "Gray155 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Right nasal bone. Outer surface.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "9037 bytes (226x249 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray155.png",
+   "problems": "This file is only the nasal bone; lacrimal, zygomatic and palatine figures not checked. licence_url points at File:Gray188. Small, low-resolution image. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One small 2D drawing of the isolated right nasal bone, outer surface; no scale."
+  },
+  {
+   "id": "gray1918-concha-vomer",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray170.png",
+   "evidence_quote": "Gray170 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Lateral wall of right nasal cavity showing inferior concha in situ.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "48477 bytes (600x484 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray170.png",
+   "problems": "Vomer not in this file. licence_url points at File:Gray188. Whether this figure was in Carter's original set was not verified. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D medial-view drawing of the lateral nasal wall with the inferior concha in situ; no scale."
+  },
+  {
+   "id": "gray1918-mandible-hyoid",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray176.png",
+   "evidence_quote": "Gray176 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Mandible. Outer surface. Side view.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "23149 bytes (600x402 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray176.png",
+   "problems": "Hyoid not in this file. licence_url points at File:Gray188. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D lateral drawing of the adult mandible (with teeth in situ); no scale."
+  },
+  {
+   "id": "gray1918-tmj",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray309.png",
+   "evidence_quote": "Gray309 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description 'Articulation of the mandible. Lateral aspect.'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "39698 bytes (450x435 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray309.png",
+   "problems": "licence_url points at File:Gray188. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D lateral drawing of the TMJ capsule/ligaments between temporal bone and mandibular condyle; no scale."
+  },
+  {
+   "id": "gray1918-muscles-mastication",
+   "admitted": true,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray382.png",
+   "evidence_quote": "Gray382 wikitext: '== {{int:license-header}} == {{PD-scan|PD-old-100-1923}}'; extmetadata LicenseShortName 'Public domain', UsageTerms 'Public domain', Copyrighted 'False'; description '(no description on the file page)'; author '{{Creator:Henry Vandyke Carter}}'; source 'cite book |year=1918 |author=Henry Gray |title=Anatomy of the Human Body'",
+   "download_answers": true,
+   "size": "48440 bytes (500x405 PNG)",
+   "credit": "Henry Gray (1825-1861), Anatomy of the Human Body, 20th ed. 1918, Lea & Febiger; drawing credited on Commons to Henry Vandyke Carter (1831-1897); via Wikimedia Commons File:Gray382.png",
+   "problems": "Claim mislabels the file: the image itself (viewed) is the TEMPORALIS on a lateral skull (labels Temporalis, Frontal, Parietal, Temporal, Zygomatic, Coronoid proc., Mandible), not the masseter. The Commons page has an empty description. Pterygoids not covered. licence_url points at File:Gray383. Only this one file was checked; the other figures named in the title's range were not opened and are not covered by this verdict. Commons dates every Gray plate 'before 1858' and credits Henry Vandyke Carter by blanket template; that attribution was not checked against the 1858 edition. Published 1918 (US, before 1929); Henry Gray 1825-1861 (IA metadata), Carter 1831-1897 (Commons creator tooltip); 1918 editor Warren H. Lewis's death year is not given in the IA metadata ('1870-'), but he is not credited for this figure.",
+   "useful_for_shape": "One 2D lateral drawing of the temporalis fan from temporal fossa to coronoid process on the skull; no scale; no masseter or pterygoids."
+  },
+  {
+   "id": "gray1918-teeth",
+   "admitted": false,
+   "licence_read": "Public domain: Commons per-file licence template {{PD-scan|PD-old-100-1923}}, extmetadata LicenseShortName 'Public domain' (read myself via the Commons API for this file)",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=revisions|imageinfo&rvprop=content&rvslots=main&iiprop=extmetadata|size|url&titles=File:Gray1002.png",
+   "evidence_quote": "Gray1002 wikitext: description 'Permanent teeth. Right side. (Burchard.)'; author '{{Creator:Henry Vandyke Carter}}'; '{{PD-scan|PD-old-100-1923}}'; LicenseShortName 'Public domain'",
+   "download_answers": false,
+   "size": "20788 bytes (400x268 PNG) per Commons imageinfo; not confirmed by HEAD",
+   "credit": "Henry Gray, Anatomy of the Human Body, 1918; figure credited in caption to Burchard",
+   "problems": "Caption credits the figure to Burchard, so Commons' Carter attribution and its PD-old-100 basis are wrong for this file; Burchard's identity and death year were not established, so the owner's 'dead more than 70 years' test cannot be confirmed (US public domain by 1918 publication is likely but in doubt -> refuse). The download address returned HTTP 429 (rate limited) on every HEAD try (7 tries), so it was not shown to answer. Other figures in the range not checked.",
+   "useful_for_shape": "One 2D lateral drawing of the permanent upper and lower teeth of the right side; no scale (the text gives tooth measures, not checked here)."
+  },
+  {
+   "id": "gray1918-ia-fulltext",
+   "admitted": false,
+   "licence_read": "could not read: the item metadata has no licence (licenseurl None, rights None, possible-copyright-status None); the archive.org terms page is JavaScript-only and returned no readable text",
+   "evidence_url": "https://archive.org/metadata/anatomyofhumanbo1918gray",
+   "evidence_quote": "metadata: title 'Anatomy of the human body'; creator ['Gray, Henry, 1825-1861', 'Lewis, Warren Harmon, 1870-']; date '1918'; publisher 'Philadelphia : Lea & Febiger'; contributor 'Harold B. Lee Library'; licenseurl/rights/possible-copyright-status absent",
+   "download_answers": true,
+   "size": "4743022 bytes (djvu.txt, Content-Length via HEAD)",
+   "credit": "Henry Gray and Warren H. Lewis (ed.), Anatomy of the Human Body, 1918, Lea & Febiger; scan by Harold B. Lee Library / BYU on Internet Archive",
+   "problems": "No licence or rights statement on the item; Internet Archive site-wide terms could not be read (JS-only page), so a site-wide use restriction could not be ruled out. Co-author/editor Warren H. Lewis's death year is not given by the source ('1870-'), so the owner's 'dead more than 70 years' test is unknown for the text. US publication 1918 makes it likely public domain in the US, but in doubt -> refuse. OCR text may contain errors in stated measures.",
+   "useful_for_shape": "No geometry itself: OCR prose with some stated measures (e.g. dimensions of bones and teeth) usable only as scalar checks, no 3D or views."
+  }
+ ]
+}

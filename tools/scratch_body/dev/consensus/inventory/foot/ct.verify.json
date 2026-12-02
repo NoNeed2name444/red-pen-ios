@@ -1,0 +1,61 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-totalseg-v3",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 on the Zenodo record (API metadata license id 'cc-by-4.0'; record page rights: 'Creative Commons Attribution 4.0 International ... allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.'). The licence itself is admissible; the refusal is for shape.",
+   "evidence_url": "https://zenodo.org/records/22688904",
+   "evidence_quote": "Record title: 'Dataset with segmentations of 117 important anatomical structures in 1939 CT images'. The TotalSegmentator README (raw.githubusercontent.com/wasserth/TotalSegmentator/master/README.md) says: 'total: default task containing 117 main classes'. The 'total' class map in totalsegmentator/map_to_binary.py goes no lower than femur_left/right and hip_left/right. Tibia, fibula, tarsal, metatarsal and phalanges_feet appear only under 'appendicular_bones', which is listed under 'Available with a license (free licenses available for non-commercial usage ... For a commercial license contact ...)'.",
+   "download_answers": true,
+   "size": "37,415,622,057 bytes (content-length from HEAD; 37.4 GB)",
+   "useful_for_shape": "No foot labels at all. The 117 released classes include no talus, calcaneus, navicular, cuboid, cuneiform, metatarsal, toe phalanx, tibia or fibula. A few raw clinical CTs may happen to reach the feet, but they are unlabelled, unconfirmed, and mixed with pathology and 291 paediatric scans.",
+   "problems": "The claimed structure list is false for this dataset: the foot and ankle bones are classes of the separate 'appendicular_bones' model, whose training labels are not in this record and which TotalSegmentator offers commercially only under a paid licence. Using that model to label these CTs would bring in its licence terms. The claimed scan s1767 was not checked, because the 37 GB archive is too large to open. v3 added 291 paediatric CTs and covers 'a wide range of different pathologies'. The record also asks users to cite the paper.",
+   "credit": "Wasserthal J., University Hospital Basel; TotalSegmentator dataset v3.0.0, doi:10.5281/zenodo.22688904, CC BY 4.0"
+  },
+  {
+   "id": "ct-vhp-male",
+   "admitted": false,
+   "licence_read": "NLM Terms and Conditions (custom terms, not a standard licence). The Male README binds use to them: 'Image data usage is approved in accordance with the conditions as stated in the NLM Terms and Conditions at https://www.nlm.nih.gov/databases/download/terms_and_conditions.html'. The terms say: 'Downloading data from the National Library of Medicine FTP servers indicates your acceptance of the following Terms and Conditions ... Users of the data agree to: acknowledge NLM as the source of the data by including the phrase \"Courtesy of the U.S. National Library of Medicine\" ... not indicate or imply that NLM has endorsed its products ... Users who republish or redistribute the data ... agree to: maintain the most current version of all distributed data, or make known in a clear and conspicuous manner that the products ... do not reflect the most current/accurate data available from NLM.'",
+   "evidence_url": "https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Male-Images/radiological/normalCT/README (also https://www.nlm.nih.gov/databases/download/terms_and_conditions.html)",
+   "evidence_quote": "The NLM data-discovery metadata (datadiscovery.nlm.nih.gov/api/views/ux2j-9i9a.json) calls the collection 'a public-domain library of cross-sectional cryosection, CT, and MRI images', but has no licence field (license: null). The VHP page says: 'The VHP data sets were created under contract to NLM by the University of Colorado Health Sciences Center (primary) and the National Center for Atmospheric Research.' It also says: 'As of 2019, a license is no longer required to access the VHP datasets.'",
+   "download_answers": true,
+   "size": "index.html answered (HTTP 206 to a ranged GET). normalCT/ lists 522 GE-format slices of about 200 KB each (c_vm1012 to c_vm2893).",
+   "useful_for_shape": "Potentially strong: a whole-body normal CT of one adult male cadaver, 512x512 slices with pixel size in the GE headers (physical scale). The foot bones would have to be segmented by us, and whether the scan reaches the feet was not checked.",
+   "problems": "The data come with a set of custom conditions (download implies acceptance; a fixed credit phrase; a currency or disclaimer duty on redistribution) rather than a standard admitted licence. The work was made by contractors (University of Colorado, NCAR), so it is not plainly a U.S. government work. The 'public domain' wording sits only in descriptive text, not in a licence field. Under the rule ('custom or unclear terms' are refused; when in doubt, refuse), this is refused. The owner could admit it on an explicit decision that the NLM terms amount to attribution only."
+  },
+  {
+   "id": "ct-vhp-female",
+   "admitted": false,
+   "licence_read": "Unclear or agreement-bound. The Female normalCT README says: 'Image data usage is approved in accordance with the conditions as stated in the written license agreement.' The top-level Female README instead points to the NLM Terms and Conditions (same custom terms as the male set).",
+   "evidence_url": "https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Female-Images/radiological/normalCT/README",
+   "evidence_quote": "'Image data usage is approved in accordance with the conditions as stated in the written license agreement.' (Female normalCT README). The VHP page says: 'About 4,000 licensees from 66 countries were authorized to access the datasets. As of 2019, a license is no longer required to access the VHP datasets.'",
+   "download_answers": true,
+   "size": "index.html answered (HTTP 206 to a ranged GET). normalCT/ lists 1734 GE-format slices (c_vf1001 to c_vf2734) of about 170 to 240 KB each.",
+   "useful_for_shape": "Potentially useful: a whole-body normal CT of one adult female cadaver, 512x512 slices with pixel size in the headers. The foot bones would need our own segmentation, and coverage of the feet was not checked.",
+   "problems": "The CT folder's own README still refers to a 'written license agreement' whose terms are not published there. Elsewhere the custom NLM Terms and Conditions apply. The work was contractor-made, not plainly a U.S. government work. Refused as custom or unclear terms. The README's 'normal CT male images' and 'c_vm' file names inside the female folder are copy errors, which add to the doubt."
+  },
+  {
+   "id": "ct-franciosa-cad-foot",
+   "admitted": true,
+   "licence_read": "CC BY 4.0. The Zenodo record's API metadata has license id 'cc-by-4.0', and the record page rights read 'Creative Commons Attribution 4.0 International' with the legal code at https://creativecommons.org/licenses/by/4.0/legalcode. The zip's central directory (read by a ranged GET of its last 64 KB) holds only CAD files and no separate licence file that could override this.",
+   "evidence_url": "https://zenodo.org/records/5192130",
+   "evidence_quote": "'The parametric 3D CAD model of human foot was developed from CT data. A CT (Toshiba Aquilion 4 equipment) scan was performed on a 29 years old male (65 Kg). 345 slices were captured with a slice distance of 1.0 mm ... Bone structure was composed of 19 bones: tibia, fibula, talus, calcaneus, cuboid, navicular, 3 cuneiforms ..., 5 metatarsals ... and 5 components of the phalanges ... Phalange bones ... were fused together'",
+   "download_answers": true,
+   "size": "166,672,066 bytes (content-length; 16 zip entries: Parasolid .x_t, SAT, STEP (76.8 MB) and SolidWorks parts such as gruppo_tarso_01/02, gruppo_metatarso, gruppo_falangi, ossatura_cartilagine, skin+). A companion 'Human foot model.tif' is 2,691,662 bytes.",
+   "useful_for_shape": "3D solid models of one healthy adult male foot: tibia and fibula (distal parts), talus, calcaneus, navicular, cuboid, 3 cuneiforms, 5 metatarsals, phalanges fused into one solid per toe, plus cartilage and skin. CAD units are presumably mm (STEP/Parasolid), not checked without downloading.",
+   "problems": "One subject only. The surfaces were rebuilt in ScanIP and SolidWorks, so they are smoothed or idealised CAD rather than a raw segmentation. Toe phalanges are fused per toe, so they give no per-phalanx shape. The models bundle footwear and ground in the assembly and STEP files. The SolidWorks files need a CAD converter (use STEP or SAT). The 166 MB zip was not opened, so units and the extent of tibia and fibula are unverified. The CT came from the author's own scan of a volunteer, and no upstream dataset terms are named. The related papers (COMSOL 2010; Med Eng Phys 2013) carry their own copyright, but only the Zenodo data are used.",
+   "credit": "Franciosa P., 'Parametric 3D CAD model of human foot', Zenodo, doi:10.5281/zenodo.5192130, CC BY 4.0"
+  },
+  {
+   "id": "ct-jain-foot-skeleton-paper",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 on the Zenodo record (license id 'cc-by-4.0'; page rights 'Creative Commons Attribution 4.0 International'). Resource type: 'Journal article'. Journal metadata: none.",
+   "evidence_url": "https://zenodo.org/records/1309247",
+   "evidence_quote": "'the CT scanning of a normal male adult volunteer foot done ... segmentation carried out slice-by-slice on 88 CT image slices in Materialise's Interactive Medical Image Control System (MIMICS) software. This finally gives a three dimensional (3D) representation of a human foot skeletal.'",
+   "download_answers": true,
+   "size": "457,064 bytes (content-length; the only file is 4.pdf)",
+   "useful_for_shape": "None usable: a 457 KB PDF article with only 2D pictures of a rendered foot skeleton, with no mesh, volume, labels or measurable physical scale. Only 88 slices.",
+   "problems": "Only a paper; the segmentation data are not released. The record has a single author name ('Jain') and no journal or original-publication metadata, so whether the uploader holds the right to CC-license the published figures is unverifiable. Refused for giving no usable shape, and the rights are doubtful too."
+  }
+ ]
+}

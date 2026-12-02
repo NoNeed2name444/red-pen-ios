@@ -1,0 +1,9 @@
+s 216.6773979663849 rss MB 3064.83984375
+calcaneus float32 (177, 250, 350)
+talus float32 (177, 250, 350)
+navicular float32 (177, 250, 350)
+cuboid float32 (177, 250, 350)
+first float32 (177, 250, 350)
+second float32 (177, 250, 350)
+third float32 (177, 250, 350)
+rc 0

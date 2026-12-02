@@ -1,0 +1,43 @@
+eval check 3.3306690738754696e-16
+donor 0: true scale 1.046 fitted 1.055; after field fit |S| median 0.37 p95 0.99
+donor 1: true scale 0.901 fitted 0.909; after field fit |S| median 0.37 p95 1.05
+donor 2: true scale 0.996 fitted 0.980; after field fit |S| median 0.41 p95 1.07
+donor 3: true scale 0.990 fitted 0.989; after field fit |S| median 0.37 p95 1.03
+donor 4: true scale 0.937 fitted 0.936; after field fit |S| median 0.38 p95 1.05
+
+surface distance to the true mean shape (mean, p95, max mm):
+  template (no averaging)          (0.414, 1.0, 1.653)
+  (a) mean of aligned SDFs         (0.483, 1.074, 2.141)
+  (b) mean B-spline displacement   (0.316, 0.74, 1.434)
+  (c) (b) + fine normal layer      (0.424, 1.0, 1.653)
+
+feature prominence (smoothed field at the feature, mm; crest > 0, groove/pit < 0):
+                                      crest    groove       pit
+  (true feature moved by)              0.29      0.47      0.28
+  true mean                           1.652    -2.445    -0.853
+  template (at its own point)         1.286    -3.506     0.291
+  (a) mean of aligned SDFs            1.406     0.195    -0.809
+  (b) mean B-spline displacement      1.343     0.661    -1.265
+  (c) (b) + fine normal layer         1.340     0.513    -1.087
+  best within 2.5 mm of the true place:
+  true mean                           1.684    -0.994    -1.034
+  template (at its own point)           nan       nan       nan
+  (a) mean of aligned SDFs              nan       nan       nan
+  (b) mean B-spline displacement      1.094    -1.211    -0.823
+  (c) (b) + fine normal layer           nan       nan       nan
+  at (b)'s carried point true mean                   1.526    -1.351     0.572
+  at (b)'s carried point (a) mean of aligned SDFs    1.412     0.289    -0.551
+  at (b)'s carried point (b) mean B-spline displacement    1.344    -2.888    -0.841
+  at (b)'s carried point (c) (b) + fine normal layer    1.348    -0.321     0.642
+  where (b) puts each feature vs the truth (mm):     0.22      0.29      0.44
+  hollow depth along z (mm), at the true place for the truth and (a), at the carried place for (b), (c):
+  true mean                        groove   8.64  pit   1.27
+  template                         groove   8.56  pit   1.20
+  (a) mean of aligned SDFs         groove   8.20  pit   1.10
+  (b) mean B-spline displacement   groove   8.48  pit   1.27
+  (c) (b) + fine normal layer      groove   8.57  pit   1.29
+fine layer offset: mean -0.005, |max| 1.200 O range -0.7456472992636972 0.9024660491866968
+
+max |u_mean - mean_k u_k| at the template points: 3.33e-16 mm
+Jacobian determinant of the mean warp: min 0.879 max 1.142
+seconds 246

@@ -1,0 +1,26 @@
+eval check 3.3306690738754696e-16
+donor 0: true scale 0.949 fitted 0.953; after field fit |S| median 0.39 p95 1.01
+donor 1: true scale 0.977 fitted 0.981; after field fit |S| median 0.39 p95 1.00
+donor 2: true scale 1.033 fitted 1.022; after field fit |S| median 0.38 p95 1.02
+donor 3: true scale 1.062 fitted 1.061; after field fit |S| median 0.39 p95 0.97
+donor 4: true scale 0.844 fitted 0.843; after field fit |S| median 0.39 p95 1.08
+
+surface distance to the true mean shape (mean, p95, max mm):
+  template (no averaging)          (0.235, 0.549, 1.276)
+  (a) mean of aligned SDFs         (0.307, 1.0, 1.959)
+  (b) mean B-spline displacement   (0.189, 0.459, 1.068)
+  (c) (b) + fine normal layer      (0.237, 0.558, 1.333)
+
+feature prominence (smoothed field at the feature, mm; crest > 0, groove/pit < 0):
+                                      crest    groove       pit
+  (true feature moved by)              0.17      0.28      0.17
+  true mean                           1.301    -3.252    -0.586
+  template (at its own point)         1.286    -3.207    -0.741
+  (a) mean of aligned SDFs            1.315    -0.658    -0.411
+  (b) mean B-spline displacement      1.310     0.772    -0.109
+  (c) (b) + fine normal layer         1.295     0.458    -0.564
+fine layer offset: mean -0.005, |max| 1.383 O range -0.7598910519413102 1.1990011117365837
+
+max |u_mean - mean_k u_k| at the template points: 3.33e-16 mm
+Jacobian determinant of the mean warp: min 0.892 max 1.180
+seconds 238

@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "simtk-ankle-foot-opensim-iitd",
+   "admitted": true,
+   "licence_read": "MIT (SimTK per-release licence popover titled \"MIT Use Agreement\", same text on the current 'Ankle-foot-model' release of Jan 20, 2023 and both Jan 19, 2023 releases)",
+   "evidence_url": "https://simtk.org/frs/?group_id=2506",
+   "evidence_quote": "Copyright (c) 2022, Dinesh kalyanasundaram, Arnab Sikidar and Indian Institute of Technology, Delhi. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies ... title=\"MIT Use Agreement\"",
+   "credit": "Copyright (c) 2022, Dinesh Kalyanasundaram, Arnab Sikidar and Indian Institute of Technology, Delhi (MIT; keep copyright and permission notice). SimTK project 2506.",
+   "download_answers": false,
+   "size": "19 MB (stated on the downloads page for Model.zip)",
+   "useful_for_shape": "Probably 3D bone geometry of one adult ankle-foot complex segmented by the authors from CT in Mimics (project text: 'CT data ... was segmented ... to obtain models of the cartilages and bones of the ankle joint-foot complex'), in an OpenSim model with physical scale; which bones and whether tibia/fibula ends and phalanges are included is unverified because the zip could not be opened.",
+   "problems": "Download address does not serve the file without an account: download_confirm.php returns only a script redirect to /account/login.php?triggered=1 (HEAD 200 text/html, no zip). SimTK site terms (/pledge.php) add no use restriction beyond the item licence. Package contents (presence of .vtp/.stl bone meshes, list of bones) not seen; the admission is conditional on the downloader confirming bone geometry files are present and carry no separate notice. Single subject; the project says position/resting lengths of ligaments came from 'MRI data and literature', which does not affect bone geometry. Licence is worded for 'Software' but is attached by the authors to this data package ('Data/images/video')."
+  },
+  {
+   "id": "simtk-forefootfea-petre",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 in the licence text of the only release (version 1.0, Jan 24, 2019), though SimTK labels the popover \"Custom Use Agreement\"",
+   "evidence_url": "https://simtk.org/frs/?group_id=1645",
+   "evidence_quote": "This work by Marc Thomas Petre et al. is licensed under a Creative Commons Attribution 4.0 International License, see http://creativecommons.org/licenses/by/4.0/ Please cite: Petre, M., Erdemir, A., Panoskaltsis, V. P., Spirka, T. A. and Cavanagh, P. R. (2013) ... title=\"Custom Use Agreement\"",
+   "credit": "Marc Thomas Petre et al., CC BY 4.0; cite Petre et al. (2013) J Biomech Eng 135:061001, doi:10.1115/1.4023695, and the SimTK project page.",
+   "download_answers": false,
+   "size": "15 MB (stated on the downloads page for ForefootFea.zip)",
+   "useful_for_shape": "No confirmed bone shape: the pages describe only a single-subject, truncated forefoot finite-element model whose 'multiple soft tissue layers (skin, fat pad, and muscle)' are named; no bones are named anywhere, and the file is listed as 'Source code' (FE input). Unseen, so the claimed metatarsals/phalanges/cuneiforms are unsupported.",
+   "problems": "Refused for shape, not licence: no page names any bone, and the zip could not be inspected (download_confirm.php redirects to /account/login.php, HEAD 200 text/html only). Even if bones are present it is a partial forefoot of one subject from an MRI loading experiment (possibly loaded/deformed state), a poor fit for an averaged normal foot. SimTK's 'Custom Use Agreement' label is a mismatch to note, though the text it carries is plain CC BY 4.0. Release notes say only 'version 1.0: initial package'."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "verdicts": [
+  {
+   "id": "dryad-arch-recoil-866t1g1vt",
+   "admitted": true,
+   "licence_read": "CC0 1.0",
+   "evidence_url": "https://api.datacite.org/dois/10.5061/dryad.866t1g1vt (also the JSON-LD on https://datadryad.org/dataset/doi:10.5061/dryad.866t1g1vt)",
+   "evidence_quote": "DataCite rightsList: 'Creative Commons Zero v1.0 Universal', rightsIdentifier 'cc0-1.0'; Dryad page JSON-LD: \"license\": {\"name\": \"Creative Commons Zero v1.0 Universal\", \"license\": \"https://spdx.org/licenses/CC0-1.0.html\"}",
+   "download_answers": false,
+   "size": "7,897,832 bytes (arch_recoil_data.mat, per the Dryad page)",
+   "credit": "Welte L, Holowka N, Kelly L, Arndt A, Rainbow M. Dryad, doi:10.5061/dryad.866t1g1vt",
+   "useful_for_shape": "3D CT-derived bone meshes (points + 1-based connections, in CT space) of tibia, talus, calcaneus, navicular, medial cuneiform, first metatarsal and hallux proximal phalanx for 7 adults; physical scale (CT space). No cuboid, lateral/intermediate cuneiforms, lesser metatarsals or fibula.",
+   "problems": "Both the claimed download (api/v2/files/2235063/download) and /downloads/file_stream/2235063 answered HTTP 403 'Forbidden' from datadryad.org (HEAD first gave 401); the Dryad dataset API also returned 403. Server-side block, not a proxy refusal; the file must be fetched another way. The only upstream (IsDerivedFrom 10.5281/zenodo.7819645) is the MATLAB code, Zenodo licence 'mit-license' - no stricter terms. Data are in MATLAB .mat format (README: 'MATLAB is required to use these files'), readable with open tools. Same lab (Rainbow/Welte, Queen's) as the Borealis Autoscoper foot sample - check that the subjects are not the same person before averaging."
+  },
+  {
+   "id": "zenodo-tmt-microct-7555974",
+   "admitted": false,
+   "licence_read": "CC BY 4.0",
+   "evidence_url": "https://zenodo.org/api/records/7555974",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; description: '3-dimensional surface models of the medial and intermediate cuneiforms and 1st and 2nd metatarsals from micro-CT images of the left and right midfoot from 12 cadaveric specimens.'",
+   "download_answers": true,
+   "size": "42 .mxp files, about 3.8-11.3 MB each (e.g. 2L_C1C2.mxp 5,489,821 bytes); the claimed download_url is the record metadata, not a file",
+   "credit": "Requist M, Lenz A. Zenodo, record 7555974",
+   "useful_for_shape": "None usable as delivered: every file is a Materialise 3-matic project (.mxp, proprietary container with magic 'MT\\x03\\x04', holding preview_256x256 and log_data entries); the medial/intermediate cuneiform and MT1/MT2 surfaces are locked inside it and need paid Materialise software to export.",
+   "problems": "Licence passes, but no file is in an open mesh format (no STL/PLY/OBJ). Refused on 'no usable shape' until the meshes are available in an open format (would need re-checking then). download_url points to the JSON record, not a data file."
+  },
+  {
+   "id": "ssm-tarsal-spharm-pmc5282805",
+   "admitted": true,
+   "licence_read": "Article CC BY 4.0; CC0 1.0 waiver applies to the data made available in the article (no 'otherwise stated' exception found)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5282805/fullTextXML",
+   "evidence_quote": "'This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/) ... The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.' Data availability: 'This is the full data set for coefficients for calcaneus, cuboid, navicular and talus. We attach text file containing Spherical Harmonics coefficients.' (Additional file 1, 13047_2016_178_MOESM1_ESM.xls)",
+   "download_answers": true,
+   "size": "130,048 bytes (Springer static-content; matches '<?size 130048?>' in the XML)",
+   "credit": "Melinska AU, Romaszkiewicz P, Wagel J, et al. J Foot Ankle Res 2016 (PMC5282805), Additional file 1",
+   "useful_for_shape": "3D SPHARM coefficients (reconstructable surfaces) of calcaneus, cuboid, navicular and talus from CT of 30 adult men without foot pathology (15 left, 15 right); paper says size was kept ('the size of bones was of concern'), but units and alignment of the coefficients are not verified.",
+   "problems": "Claimed download_url was empty. Working address: https://static-content.springer.com/esm/art%3A10.1186%2Fs13047-016-0178-x/MediaObjects/13047_2016_178_MOESM1_ESM.xls (PMC's /bin/ path returned an HTML page, Europe PMC supplementaryFiles returned 500). Format is legacy .xls, not text as the paper says. Kind is coefficients, not a segmentation; needs a SPHARM reconstruction step. Male-only sample. Upstream CT is retrospective hospital data (Wroclaw Medical University), not redistributed; only the coefficients are released under CC0."
+  },
+  {
+   "id": "borealis-autoscoper-js7703",
+   "admitted": true,
+   "licence_read": "CC BY 4.0",
+   "evidence_url": "https://borealisdata.ca/api/datasets/:persistentId/?persistentId=doi:10.5683/SP3/JS7703 and README.txt (https://borealisdata.ca/api/access/datafile/972138)",
+   "evidence_quote": "Dataset metadata: \"license\": {\"name\": \"CC-BY 4.0\", \"uri\": \"http://creativecommons.org/licenses/by/4.0\"}, termsOfUse/termsOfAccess none, no file marked restricted. README: '1. Licenses/restrictions placed on the data: Creative Commons Attribution 4.0 International License (CC-BY 4.0)'",
+   "download_answers": true,
+   "size": "698,869,762 bytes (AutoscoperTrainingPackages - Data.zip, all three joints; ranged GET 206 gave content-range 0-1023/698869762)",
+   "credit": "Rainbow MJ, Welte L, Lee E, Brandes N, Mihic A. Autoscoper Tutorial for Foot, Knee, and Shoulder Tracking. Borealis, doi:10.5683/SP3/JS7703 (2025)",
+   "useful_for_shape": "One adult foot (SOL001A): CT-segmented surface meshes (.iv) of calcaneus, talus and tibia plus CT partial volumes (.tif), in physical units; one subject only, no other foot bones.",
+   "problems": "Claimed structures list was empty; folder_structure.txt shows Foot/Data/SOL001A/Models/IV = cal, tal, tib only. The zip is 699 MB and mostly knee/shoulder and X-ray frames; only the foot .iv files are needed. HEAD on the 303-redirected signed S3 URL gives 403 (signature is for GET); ranged GET works. Methods cite Welte et al. JoVE 2022 as the origin of the data; I could not find a separate upstream data deposit to check, but the depositors are the same lab. Possible same subject as the Dryad arch-recoil set (same lab, 'SOL' subjects) - de-duplicate before averaging. One subject gives little weight to an average."
+  },
+  {
+   "id": "zenodo-talocrural-ssm-4274217",
+   "admitted": true,
+   "licence_read": "CC0 1.0 (LICENSE file at the archived GitHub tag v1.0); Zenodo record field says 'other-open'",
+   "evidence_url": "https://raw.githubusercontent.com/Lenz-Lab/TalocruralShapeModeling/v1.0/LICENSE and https://zenodo.org/api/records/4274217",
+   "evidence_quote": "LICENSE at tag v1.0: 'Creative Commons Legal Code / CC0 1.0 Universal'. Zenodo: \"license\": {\"id\": \"other-open\"}, related identifier 'https://github.com/Lenz-Lab/TalocruralShapeModeling/tree/v1.0' (isSupplementTo). README: 'Final segmented three-dimensional surface meshes (.ply) of weightbearing computed tomography (CT) images are included for the tibia, fibula and talus.'",
+   "download_answers": true,
+   "size": "311,557,474 bytes (Lenz-Lab/TalocruralShapeModeling-v1.0.zip)",
+   "credit": "Lenz AL, Krahenbuhl N, Peterson AC, Lisonbee RJ, Hintermann B, Saltzman CL, Barg A, Anderson AE. Zenodo record 4274217 / GitHub Lenz-Lab/TalocruralShapeModeling v1.0",
+   "useful_for_shape": "3D .ply surface meshes of talus, tibia and fibula (talocrural region) from weight-bearing CT of a cohort of adults, physical scale; no other foot bones.",
+   "problems": "'other-open' on Zenodo is the GitHub-integration placeholder, not a stricter licence; the archived tag's LICENSE is CC0, so the conflict resolves to CC0. I did not open the zip to confirm LICENSE is inside it or count subjects (27 asymptomatic not verified). The zip also holds a sample weight-bearing CT DICOM: do not read or store its patient header fields. Fibula/tibia meshes may be cropped near the ankle."
+  }
+ ]
+}

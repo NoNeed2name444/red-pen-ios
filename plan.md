@@ -4583,12 +4583,44 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     downloaded scans and Gray's scan; nothing accepted). From now on
     work in hand is committed, marked as not accepted, rather than
     left on the machine.
-    Under way, 2 Dec: an inventory of every admissible source per
-    region (foot, head, whole-body sets), each licence re-read by a
-    second worker; and the method's specification (three designs,
-    judged, merged, attacked). Pilot after that: the talus and
-    calcaneus within the whole foot, on the GitHub machines; then the
-    skull and lower jaw.
+    2 Dec, later (not accepted work, the base for it): the method is
+    written, tools/scratch_body/CONSENSUS.md (three designs, three
+    judges, merged, attacked by two critics, revised), with the
+    supervisor's rulings and the pilot's task list in
+    CONSENSUS-PILOT.md (it wins where the two differ). In short: the
+    built Gray model is the template that carries every named detail;
+    each source says how far the template's surface should move; a
+    class is the mean of its donors; the classes that speak at a
+    point weigh equally; a drawing votes only gently and smoothly
+    round its outline (a full-weight vote there draws a belt along
+    every silhouette); named details are measured and set back to
+    their averaged sizes after the move; the foot moves as one piece
+    and is cut at the end to the averaged joint widths. Its
+    experiments are in tools/scratch_body/dev/consensus.
+    The foot's sources are searched and each licence re-read by a
+    second worker (dev/consensus/inventory/foot). For the talus and
+    calcaneus every class has something: CT (30 men as published
+    shape coefficients, a standing-CT group, 7 and 1 more), radiology
+    (about 34 feet from MRI, two CC0 radiograph sets), 3D models (a
+    CAD foot, one segmented skeleton, one scanned talus), Gray (29
+    plates), other images (a CC0 dry foot and about 30 public-domain
+    atlas plates). Found on the way: the large CT archive has no foot
+    labels, so it is not a foot source; all the foot's 3D sources come
+    as surfaces already cut out, so the pilot fetches no scan volumes.
+    Held: the dry-bone scans on Sketchfab (free to use, but a download
+    needs an account, so a public machine cannot rebuild from them).
+    Put to the owner: the Visible Human scans stay in on this
+    repository's standing decision, though the checker would refuse
+    their custom terms.
+    [ ] Head and whole-body source searches (running).
+    [ ] T0 harness, T1 source ledger, T2 frame and named details,
+        T3 the B-spline, T5 fetch and a probe of every source from a
+        GitHub machine (together).
+    [ ] T4 combine, warp and split on phantoms (after T2, T3).
+    [ ] T6 registration (after T2, T3, T5).
+    [ ] T7 first real rounds, talus and calcaneus (progress picture).
+    [ ] T8 Gray's plates and the other pictures vote; pilot judged.
+    [ ] Then the skull and lower jaw by the same method.
     Task C, repair 1 (head and neck accepted; task closed): the ring is
     gone. Each section under the head is solved to silhouette targets
     from Fig. 176 and 177: the hind edge runs straight into the head,

@@ -1,0 +1,76 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-20325949-mandible",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo record metadata license id 'cc-by-4.0'; record page: 'Creative Commons Attribution 4.0 International')",
+   "evidence_url": "https://zenodo.org/api/records/20325949",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; page https://zenodo.org/records/20325949: \"Creative Commons Attribution 4.0 International\"",
+   "download_answers": true,
+   "size": "18756584 bytes (HEAD content-length, Mandible.stl, application/octet-stream)",
+   "credit": "Kizilay O.C., Kopuz C., Corumlu U., Akcer S., Eldiven O. (2026) 3D Mandible Model, Zenodo record 20325949, CC BY 4.0; related article Anatomy doi:10.2399/ana.25.1814171",
+   "problems": "Single specimen; the description says only 'generated from real bone scanning data', so scanner, units and specimen age/sex are not stated in the record (check STL units on use). Authors ask that both the record and the article be cited. No upstream data or restriction is named.",
+   "useful_for_shape": "3D surface mesh (STL) of one whole adult-looking real human mandible from a bone scan; physical scale likely (scan-derived) but units not stated."
+  },
+  {
+   "id": "sf-edler-zygomatic-microct",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license slug 'by', url creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://api.sketchfab.com/v3/models/729cd2d4e6304da4833dc3f81db4df9f",
+   "evidence_quote": "\"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "size": "not stated; 7,019,556 faces (simplified 10x from 70,195,566)",
+   "credit": "Edgars Edelmers (Sketchfab 'edler'), Riga Stradins University, Institute of Anatomy and Anthropology; Edelmers et al., Applied System Innovation 2022;5(4):85",
+   "problems": "The item licence itself passes. Refused only on doubt: no download address was given, and the download API (api.sketchfab.com/v3/models/<uid>/download) answers 401 without a logged-in Sketchfab account, so the data sits behind registration; Sketchfab's site terms (sketchfab.com/terms) returned an empty 202 challenge and could not be read, so a site-wide term applying to downloads could not be ruled out. Would flip to admitted if the terms are read and impose nothing beyond the item's CC BY.",
+   "useful_for_shape": "High-resolution 3D surface mesh of one real human zygomatic bone from micro-CT of a natural specimen; scale probably preserved but not stated."
+  },
+  {
+   "id": "sf-eaziza-temporal-1",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license slug 'by')",
+   "evidence_url": "https://api.sketchfab.com/v3/models/58589c3bfb8e48debe30578da8267e88",
+   "evidence_quote": "\"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\"; description: \"Temporal Bone made from patient CT.\"",
+   "download_answers": false,
+   "size": "not stated; 542,808 faces",
+   "credit": "eaziza (Sketchfab)",
+   "problems": "Derived from a 'patient CT' with no source, institution, consent or data terms named: the upstream data's terms are unknown, so the uploader's CC BY may not cover it. Anonymous uploader, no description of segmentation. Download behind Sketchfab login (API 401); site terms unreadable (empty 202).",
+   "useful_for_shape": "3D surface mesh of one temporal bone segmented from a clinical CT; scale unknown, provenance unknown."
+  },
+  {
+   "id": "sf-eaziza-temporal-2",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license slug 'by')",
+   "evidence_url": "https://api.sketchfab.com/v3/models/f7f78845430b4fb1bef01b0eabd02123",
+   "evidence_quote": "\"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\"; description: \"Temporal bone made from patient CT\"",
+   "download_answers": false,
+   "size": "not stated; 668,332 faces",
+   "credit": "eaziza (Sketchfab)",
+   "problems": "Same as temporal-1: made from an unnamed patient CT with no stated source, consent or upstream terms; possibly the same patient as dataset 1 (not independent). Download behind Sketchfab login (API 401); site terms unreadable.",
+   "useful_for_shape": "3D surface mesh of one temporal bone from a clinical CT; scale and provenance unknown."
+  },
+  {
+   "id": "sf-natton-jaw-cbct",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license slug 'by')",
+   "evidence_url": "https://api.sketchfab.com/v3/models/3c417fe771a2445eb70fbe6415773ace",
+   "evidence_quote": "\"label\": \"CC Attribution\"; description: \"An .stl export of a PreXion3D Excelsior CBCT scan by an oral surgeon prior to wisdom tooth extraction. Permission to upload and distribute the model has been granted by the owner of the skull haha. I cleaned it up just a tiny bit, but it's still pretty rough.\"",
+   "download_answers": false,
+   "size": "not stated; 1,556,208 faces",
+   "credit": "natton / Nat (Sketchfab)",
+   "problems": "Clinical CBCT of one living person; the rights rest on an informal joke-worded permission statement, and the clinic's scan data terms are unknown. Uploader calls the mesh 'still pretty rough' (CBCT threshold noise, teeth with metal/scatter likely). Pre-extraction patient (wisdom teeth present, likely young adult). Download behind Sketchfab login (API 401); site terms unreadable.",
+   "useful_for_shape": "Rough 3D threshold surface of one person's jaws from CBCT: mandible, maxilla, teeth and partial cranium, fused into one noisy mesh; scale unknown."
+  },
+  {
+   "id": "sf-sbcvl-ucsf-sphenoid",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license slug 'by')",
+   "evidence_url": "https://api.sketchfab.com/v3/models/9d99fb27345e4fd9ad636f1908f1a97e",
+   "evidence_quote": "\"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\"; description: \"3D Scanning: Roberto Rodriguez Rubio MD Mesh Postprocessing/Sculpting: Roberto Rodriguez Rubio MD 3D Texturing: Roberto Rodriguez Rubio MD\"",
+   "download_answers": false,
+   "size": "not stated; 57,915 faces",
+   "credit": "Roberto Rodriguez Rubio MD, SBCVL UCSF (Sketchfab SBCVL_UCSF)",
+   "problems": "Licence passes, but the mesh was 'sculpted' after scanning (tags zbrush, blender), so its geometry is partly hand-made and not a pure measurement; low face count (57,915); surface scan (Artec) of a specimen, so internal/foramen detail may be filled. Download behind Sketchfab login (API 401); site terms unreadable (empty 202).",
+   "useful_for_shape": "3D surface mesh of one real sphenoid from a structured-light scan, post-sculpted and textured; scale not stated."
+  }
+ ]
+}

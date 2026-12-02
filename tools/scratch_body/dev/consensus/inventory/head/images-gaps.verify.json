@@ -1,0 +1,100 @@
+{
+ "verdicts": [
+  {
+   "id": "toldt-1903-sec2-arthrology",
+   "admitted": true,
+   "licence_read": "Public domain by date. IA metadata: possible-copyright-status \"NOT_IN_COPYRIGHT\"; copyright-evidence \"no visible notice of copyright; stated date is 1903\"; copyright-region \"US\". Title page (OCR): \"SECOND SECTION C. ARTHROLOGY (figures 378 TO 489 AND INDEX) LONDON REBMAN, LIMITED ... 1903\". Creators per metadata: Toldt 1840-1920; Dalla Rosa (death year not stated); translator Eden Paul (d.1944 per the 12told item metadata). Illustrator not named in the pages read: unknown.",
+   "evidence_url": "https://archive.org/metadata/atlasofhumananat02tolduoft",
+   "evidence_quote": "\"possible-copyright-status\": \"NOT_IN_COPYRIGHT\"; \"copyright-evidence\": \"Evidence reported by Internet Archive biblio tool ... no visible notice of copyright; stated date is 1903.\"",
+   "download_answers": true,
+   "size": "8369321 bytes (Content-Length, application/pdf)",
+   "credit": "Carl Toldt, assisted by Alois Dalla Rosa, tr. Eden Paul, An Atlas of Human Anatomy, sec. 2, London: Rebman 1903; scan Internet Archive / University of Toronto Gerstein (MSN funding)",
+   "problems": "Printed 1903 (pre-1929, PD in US). Toldt d.1920 and Eden Paul d.1944 are dead >70 years; Dalla Rosa (b.1848) death year and the illustrators are unknown. A 'Handle with extreme care' library slip and 'All rights reserved' 1903 imprint appear, but the term has long expired.",
+   "useful_for_shape": "2D drawings of sutures, TMJ (capsule, disc, ligaments) and skull/mandible ligaments in lateral and sectional views; no physical scale bar, adult specimens"
+  },
+  {
+   "id": "toldt-1903-sec3-myology",
+   "admitted": true,
+   "licence_read": "Public domain by date. IA metadata: possible-copyright-status \"NOT_IN_COPYRIGHT\"; copyright-evidence \"no visible notice of copyright; stated date is 1904\"; copyright-region \"US\". Title page (OCR): \"THIRD SECTION D. MYOLOGY (figures 490 TO 640 AND INDEX) LONDON REBMAN ... 1904\" (claim says 1903; the printed date is 1904, still pre-1929). Illustrator unknown; Dalla Rosa death year unknown.",
+   "evidence_url": "https://archive.org/metadata/atlasofhumananat03tolduoft",
+   "evidence_quote": "\"possible-copyright-status\": \"NOT_IN_COPYRIGHT\"; \"copyright-evidence\": \"... no visible notice of copyright; stated date is 1904.\"",
+   "download_answers": true,
+   "size": "10081529 bytes (Content-Length, application/pdf)",
+   "credit": "Carl Toldt, assisted by Alois Dalla Rosa, tr. Eden Paul, An Atlas of Human Anatomy, sec. 3 Myology, London: Rebman 1904; scan Internet Archive / University of Toronto Gerstein",
+   "problems": "Claimed date 1903 is wrong: title page and IA evidence say 1904 (no effect on status). Illustrators and Dalla Rosa death year unknown.",
+   "useful_for_shape": "2D drawings of temporalis, masseter, pterygoids and suprahyoid muscles with their attachments on skull/mandible, lateral and deep views; no physical scale"
+  },
+  {
+   "id": "toldt-1903-sec4-splanchnology-teeth",
+   "admitted": true,
+   "licence_read": "Public domain by date. IA metadata: possible-copyright-status \"NOT_IN_COPYRIGHT\"; copyright-evidence \"no visible notice of copyright; stated date is 1904\"; copyright-region \"US\". Title page (OCR): \"FOURTH SECTION E. SPLANCHNOLOGY (FIGURES 641 TO 932 AND INDEX) LONDON REBMAN\", year printed 1904 per IA evidence. Illustrator unknown; Dalla Rosa death year unknown.",
+   "evidence_url": "https://archive.org/metadata/atlasofhumananat04tolduoft",
+   "evidence_quote": "\"possible-copyright-status\": \"NOT_IN_COPYRIGHT\"; \"copyright-evidence\": \"... no visible notice of copyright; stated date is 1904.\"",
+   "download_answers": true,
+   "size": "16175835 bytes (Content-Length, application/pdf)",
+   "credit": "Carl Toldt, assisted by Alois Dalla Rosa, tr. Eden Paul, An Atlas of Human Anatomy, sec. 4 Splanchnology, London: Rebman 1904; scan Internet Archive / University of Toronto Gerstein",
+   "problems": "Claimed 1903; stated date 1904. Most of the section is viscera; only the oral cavity/teeth plates bear on the head region. Illustrators and Dalla Rosa death year unknown.",
+   "useful_for_shape": "2D drawings of individual teeth (several faces) and dental arches in maxilla/mandible, plus hyoid relations; no physical scale stated in what was read"
+  },
+  {
+   "id": "toldt-1919-v12-osteology-arthrology",
+   "admitted": true,
+   "licence_read": "Public domain by date. IA metadata has no possible-copyright-status or licenseurl (confirmed); date \"1919\", publisher \"New York, Rebman Company\"; creators \"Toldt, Carl, 1840-1920\", \"Dalla Rosa, Alois, b. 1848\", \"Paul, Eden, 1865-1944, tr\". Title page (OCR): \"FIRST SECTION A. THE REGIONS OF THE HUMAN BODY B. OSTEOLOGY (FIGURES I TO 377 AND INDEX) REVISED EDITION NEW YORK REBMAN COMPANY ... Copyright, 1919, by REBMAN COMPANY\". US work published 1919 with notice: term expired (pre-1929).",
+   "evidence_url": "https://archive.org/metadata/atlasofhumananat12told",
+   "evidence_quote": "\"date\": \"1919\", \"publisher\": \"New York, Rebman Company\"; OCR title page: \"Copyright, 1919, by REBMAN COMPANY\" (OCR renders it 1010)",
+   "download_answers": true,
+   "size": "23658355 bytes (Content-Length, application/pdf; just over the 20 MB fetch ceiling, so only HEAD was done)",
+   "credit": "Carl Toldt, assisted by Alois Dalla Rosa, tr. Eden Paul, An Atlas of Human Anatomy, revised ed., vols 1-2, New York: Rebman 1919; scan Internet Archive / Columbia University Libraries",
+   "problems": "No item-level rights field on IA; status rests on the 1919 US copyright notice (expired). Dalla Rosa death year and illustrators unknown. PDF is 23.7 MB, above the 20 MB local-fetch limit for probing.",
+   "useful_for_shape": "2D drawings of every cranial bone isolated and articulated (norma lateralis, frontalis, basalis, sagittal sections), mandible, hyoid and TMJ; best skull coverage of the set but no physical scale bar"
+  },
+  {
+   "id": "sobotta-v1-bones-joints-muscles",
+   "admitted": false,
+   "licence_read": "IA metadata: possible-copyright-status \"NOT_IN_COPYRIGHT\", copyright-region \"US\", sponsor \"Google\", description \"Book digitized by Google and uploaded to the Internet Archive by user tpb.\" The file itself opens with Google's usage guidelines: \"We also ask that you: + Make non-commercial use of the files ... we request that you use these files for personal, non-commercial purposes.\" Title page (OCR): \"VOLUME I BONES, LIGAMENTS, JOINTS, AND MUSCLES ... W. B. SAUNDERS COMPANY 1909 Copyright, 1906 ... Reprinted January, 1909\". IA title field wrongly says \"v. 3, 1907\".",
+   "evidence_url": "https://archive.org/download/atlasandtextboo03sobogoog/atlasandtextboo03sobogoog_djvu.txt",
+   "evidence_quote": "\"+ Make non-commercial use of the files We designed Google Book Search for use by individuals, and we request that you use these files for personal, non-commercial purposes.\"",
+   "download_answers": true,
+   "size": "17812599 bytes (Content-Length, application/pdf)",
+   "credit": "Johannes Sobotta, ed. J. Playfair McMurrich, Atlas and Text-book of Human Anatomy vol. I, Saunders 1906 (1909 reprint); Google scan via Internet Archive",
+   "problems": "The underlying 1906 work is PD in the US (Sobotta d.1945; illustrator K. Hajek death year unknown), but this exact file carries Google's custom usage terms asking for non-commercial use only. Under the owner's rule (custom/unclear terms, NC, when in doubt refuse) this scan is refused; a clean non-Google scan of the same edition could be re-proposed. Item title metadata mislabels it 'v. 3, 1907'; actual imprint is a 1909 reprint.",
+   "useful_for_shape": "Would give colour 2D plates of skull bones, mandible, hyoid, TMJ and masticatory muscles in standard views, no physical scale; refused on licence, not on shape"
+  },
+  {
+   "id": "sobotta-v2-viscera-teeth",
+   "admitted": false,
+   "licence_read": "IA metadata: possible-copyright-status \"NOT_IN_COPYRIGHT\", sponsor \"Google\", \"Book digitized by Google\". The file opens with the same Google usage guidelines: \"Make non-commercial use of the files ... we request that you use these files for personal, non-commercial purposes.\" Title page (OCR): \"VOLUME II THE VISCERA, INCLUDING THE HEART ... SAUNDERS COMPANY 1909 Copyright, 1906 ... Reprinted January, 1909\". Preface: illustrations by \"the artist, K. Hajek\" except Figs 365-367 by \"A. Schmitson\".",
+   "evidence_url": "https://archive.org/download/atlasandtextboo04sobogoog/atlasandtextboo04sobogoog_djvu.txt",
+   "evidence_quote": "\"+ Make non-commercial use of the files ... we request that you use these files for personal, non-commercial purposes.\"",
+   "download_answers": true,
+   "size": "13555517 bytes (Content-Length, application/pdf)",
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy vol. II, Saunders 1906 (1909 reprint); Google scan via Internet Archive",
+   "problems": "Same Google non-commercial usage request embedded in the file: refused under the custom-terms / NC rule. Illustrators K. Hajek and A. Schmitson: death years unknown. IA title metadata mislabels it 'v. 3, 1907'.",
+   "useful_for_shape": "Would give 2D plates of teeth and oral cavity only (rest is viscera/heart), no physical scale; refused on licence"
+  },
+  {
+   "id": "spalteholz-v1-bones-joints",
+   "admitted": true,
+   "licence_read": "IA metadata: licenseurl \"http://creativecommons.org/publicdomain/mark/1.0/\" (Public Domain Mark, set by a community uploader; collection opensource/community); creator \"Spalteholz, Werner, 1861-1940\"; date field \"1923\". Title page (OCR): \"FOURTH EDITION IN ENGLISH VOL. I BONES, JOINTS, LIGAMENTS PHILADELPHIA AND LONDON J. B. LIPPINCOTT COMPANY 1928 ... ALL RIGHTS RESERVED PRINTED IN GERMANY\". Published 1928 (pre-1929): PD in the US. Spalteholz d.1940, translator L. F. Barker (d.1943), preface F. P. Mall (d.1917): all dead >70 years; the illustrators are not named in the pages read: unknown. No Google usage-guideline text found in the first 40 KB of OCR.",
+   "evidence_url": "https://archive.org/metadata/handatlashumananatomy1923v1",
+   "evidence_quote": "\"licenseurl\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; title page: \"J. B. LIPPINCOTT COMPANY 1928\"",
+   "download_answers": true,
+   "size": "20458397 bytes (Content-Length, application/pdf)",
+   "credit": "Werner Spalteholz, tr. Lewellys F. Barker, Hand-Atlas of Human Anatomy, 4th English ed., vol. I, Lippincott 1928 (printed in Germany); Internet Archive community upload, Public Domain Mark",
+   "problems": "IA date (1923) disagrees with the printed 1928 title page; status holds either way since both are pre-1929. The PDM is an uploader's assertion, not an institution's; the pages carry 'Digitized by Google' marks, but no Google usage terms were found in the text read. Illustrators unknown. Barker and Mall death years are from general knowledge, not read on the item page.",
+   "useful_for_shape": "Detailed 2D drawings of each skull bone isolated in several views, articulated skull (all normae, sections), mandible, hyoid, TMJ; no physical scale bar"
+  },
+  {
+   "id": "spalteholz-v2-regions-muscles",
+   "admitted": true,
+   "licence_read": "IA metadata: licenseurl \"http://creativecommons.org/publicdomain/mark/1.0/\"; creator \"Spalteholz, Werner, 1861-1940\"; date \"1923\". Title page (OCR): \"FOURTH EDITION IN ENGLISH VOL. II REGIONS, MUSCLES, FASCIAE, HEART, BLOOD-VESSELS PHILADELPHIA AND LONDON J. B. LIPPINCOTT COMPANY 1923 ... PRINTED IN GERMANY\". Published 1923: PD in the US; Spalteholz d.1940. Illustrators unknown. No Google usage-guideline text found in the first 40 KB of OCR.",
+   "evidence_url": "https://archive.org/metadata/handatlashumananatomy1923v2",
+   "evidence_quote": "\"licenseurl\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; title page: \"J. B. LIPPINCOTT COMPANY 1923\"",
+   "download_answers": true,
+   "size": "40470640 bytes (Content-Length, application/pdf; over the 20 MB fetch ceiling, so only HEAD was done)",
+   "credit": "Werner Spalteholz, tr. Lewellys F. Barker, Hand-Atlas of Human Anatomy, 4th English ed., vol. II, Lippincott 1923 (printed in Germany); Internet Archive community upload, Public Domain Mark",
+   "problems": "PDM is the uploader's assertion; status rests on the 1923 date. Google-digitized pages. Illustrators unknown. PDF is 40 MB, beyond the 20 MB local-fetch limit.",
+   "useful_for_shape": "2D drawings of temporalis, masseter, pterygoids and supra/infrahyoid muscles in layered lateral and deep views, plus head regions; no physical scale"
+  }
+ ]
+}

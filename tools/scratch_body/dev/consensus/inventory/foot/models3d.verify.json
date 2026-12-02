@@ -1,0 +1,124 @@
+{
+ "verdicts": [
+  {
+   "id": "nih3d-3dpx-016821-foot-bones",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (API per-item field \"license\":\"CC-BY\" on all three submission versions; entry page 'Licensing:' badge alt=\"CC-BY\" linking to https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-016821",
+   "evidence_quote": "\"license\":\"CC-BY\" ... page: Licensing: <a href=\"https://creativecommons.org/licenses/by/4.0/\"><img alt=\"CC-BY\">. Site terms (https://3d.nih.gov/terms) 4.3: \"Users are responsible for selecting and applying the appropriate license to their content... Visitors and other Users must review and comply with the licensing terms associated with each file before use.\"",
+   "download_answers": true,
+   "size": "per-bone STLs 0.10-2.8 MB each (e.g. MySegmenter_CALCANEUS B-L.stl 2,666,684 B); combined Foots.stl 159,351,356 B",
+   "credit": "MySegmenter.com, NIH 3D entry 3DPX-016821 'Foot Bones_Human Skeleton', CC BY 4.0",
+   "useful_for_shape": "CT-segmented 3D meshes in mm of left and right calcaneus, navicular, cuboid, 3 cuneiforms, metatarsals 1-5, proximal phalanges 1-4 and distal phalanges 1-5 (checked calcaneus extent 49x70x45 mm); no separate talus file and no middle phalanges or proximal phalanx 5.",
+   "problems": "The claimed structure 'talus' is NOT in the per-bone files of any version (0 file names contain 'talus'); it may only be inside the 159 MB combined Foots.stl, which I did not fetch. Claimed download_url /entries/download/16821/2 answers HTTP 200 but with an HTML download page for archived version 2; the published version is 3 and actual files come from https://3d.nih.gov/api/submissions/44101/files/input/<fileId> (answers 200). Licence field says 'CC-BY' without version; the version 4.0 comes from the page's badge link. Source CT scan provenance is not stated (only 'Modality: Computed Tomography (CT)', affiliation MySegmenter.com). Site terms 5.2 'Medical Disclaimer: 3D models are not intended for medical diagnosis or treatment. They are for illustrative and educational purposes only.' is a liability disclaimer, not a licence term, but the owner should be aware. Segmentation surfaces look lumpy in the uploader's render. One individual."
+  },
+  {
+   "id": "nih3d-3dpx-016824-016827-tibia-fibula",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (API per-item \"license\":\"CC-BY\" on 3DPX-016824, -016825, -016826, -016827, all versions; entry page badge links to https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-016824 (also /3DPX-016825, /3DPX-016826, /3DPX-016827; page https://3d.nih.gov/entries/3DPX-016824)",
+   "evidence_quote": "\"title\":\"Tibia Right_Human Skeleton\" ... \"license\":\"CC-BY\"; page: Licensing: href=\"https://creativecommons.org/licenses/by/4.0/\" alt=\"CC-BY\"",
+   "download_answers": true,
+   "size": "MySegmenter_TIBIA-R.stl 10,506,484 B; TIBIA-L 10,420,484 B; FIBULA-R 4,222,684 B; FIBULA-L 4,254,084 B",
+   "credit": "MySegmenter.com, NIH 3D entries 3DPX-016824/016825/016826/016827, CC BY 4.0",
+   "useful_for_shape": "CT-segmented whole right and left tibia and fibula meshes in mm (printUnits mm), giving the distal ends at the ankle in 3D; same subject series as 3DPX-016821.",
+   "problems": "Claimed download_url /entries/download/16824/2 answers 200 with an HTML page for archived version 2 (current is version 3, submission 44104); file endpoint https://3d.nih.gov/api/submissions/44104/files/input/2142207 answers 200. Each entry also carries a 109 MB 'Lower Extremity_N.zip' MedicalImaging file (CT); do not use it and do not read its headers. CT provenance not stated. Same NIH 3D medical disclaimer as above. Only the distal portion is relevant."
+  },
+  {
+   "id": "zenodo-5192130-cad-foot",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo record metadata \"license\": {\"id\": \"cc-by-4.0\"}, access_right open)",
+   "evidence_url": "https://zenodo.org/api/records/5192130",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; description: \"The parametric 3D CAD model of human foot was developed from CT data. A CT (Toshiba Aquilion 4 equipment) scan was performed on a 29 years old male (65 Kg)... Phalange bones ... were fused together\"",
+   "download_answers": true,
+   "size": "Human foot model.zip 166,672,066 B (server content-range confirms)",
+   "credit": "Pasquale Franciosa (and Stanislao Gerbino), 'Parametric 3D CAD model of human foot', Zenodo, doi:10.5281/zenodo.5192130, CC BY 4.0",
+   "useful_for_shape": "One adult male foot from CT: tibia and fibula ends, talus, calcaneus, cuboid, navicular, 3 cuneiforms, 5 metatarsals and 5 fused phalanx blocks, but as CAD solids (STEP/SAT/Parasolid/SolidWorks), not meshes; real scale likely (CAD from CT) but unverified.",
+   "problems": "Not a mesh: from the zip's central directory (last 256 KB, ranged GET) the archive holds only 16 entries: PARASOLID/foot+footwear+ground.x_t, SAT/foot+footwear+ground.SAT, STEP/foot+footwear+ground.STEP (76.8 MB), SolidWorks *.SLDPRT/SLDASM (incl. calzatura = shoe, skin, muscle). Bones must be tessellated from STEP and separated from footwear/ground/skin. Phalanges fused per toe, so no individual phalanges. CAD surfaces are smoothed/parametrised, so fine detail is lost. Download exceeds 20 MB, so contents beyond file names were not checked. The papers about it (COMSOL 2010, Med Eng Phys) have their own terms; the dataset licence is the record's CC BY 4.0."
+  },
+  {
+   "id": "zenodo-3464747-foot-ssm-mri",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo record metadata \"license\": {\"id\": \"cc-by-4.0\"}, access_right open)",
+   "evidence_url": "https://zenodo.org/api/records/3464747",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; \"This dataset comprises manually segmented three-dimensional point clouds (.STL) of magnetic resonance images of the primary functional segments of the foot - first metatarsal, midfoot (second-to-fifth metatarsals, cuneiforms, cuboid, and navicular), calcaneus, and talus.\"",
+   "download_answers": false,
+   "size": "about 125 STL files, 0.1-13 MB each (e.g. A17_R_Talus.stl 572,684 B; A14_R_Midfoot.stl 13,031,393 B); whole-record archive size not stated",
+   "credit": "Grant T, Diamond L, Pizzolato C, Killen B, Devaprakash D, Kelly L, Maharaj J, Saxby D; Zenodo doi:10.5281/zenodo.3464747, CC BY 4.0",
+   "useful_for_shape": "MRI-segmented 3D STLs in mm from many subjects (talus extents checked: 56x45x43 and 67x49x47 mm): talus, calcaneus, first metatarsal, and a fused midfoot block (MT2-5, cuneiforms, cuboid, navicular as one piece, so no separate small bones).",
+   "problems": "The claimed download_url https://zenodo.org/api/records/3464747/files-archive answers HTTP 403 Forbidden through the proxy; individual file links (https://zenodo.org/api/records/3464747/files/<name>/content) answer 200. Midfoot is one fused piece, unusable for individual navicular/cuboid/cuneiform/MT2-5 shape. Subject groups 'A' and 'M' are not explained in the record (ages unconfirmed). MRI segmentation is coarser than CT."
+  },
+  {
+   "id": "nih3d-3dpx-008616-calcaneus",
+   "admitted": false,
+   "licence_read": "Public Domain, uploader-declared (API \"license\":\"Public Domain\" on all versions; page badge alt=\"Public Domain\" linking to https://creativecommons.org/publicdomain/zero/1.0/)",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-008616",
+   "evidence_quote": "\"title\":\"Calcaneus\" ... \"license\":\"Public Domain\"; description: \"The calcaneus, also called the heel bone, is a large bone that forms the foundation of the rear part of the foot...\"",
+   "download_answers": true,
+   "size": "Calcaneus (right).stl 54,884 B (1,096 triangles)",
+   "credit": "NIH 3D entry 3DPX-008616 (uploader-declared public domain)",
+   "useful_for_shape": "A single right calcaneus mesh of only 1,096 triangles with no units (extent 1.55 x 2.59 x 1.63) and no stated origin (no scan, CT or specimen mentioned), so it may be a hand-made or decimated model; too coarse and unprovenanced to average.",
+   "problems": "Licence is acceptable (CC0 badge) but the item gives no reliable shape: no provenance, no physical scale, very low resolution. Refused on usable-shape grounds (when in doubt, refuse). Claimed download_url /entries/download/8616/2 answers 200 with an HTML page for archived version 2 (current version 3, submission 33523); file endpoint https://3d.nih.gov/api/submissions/33523/files/input/1029899 answers 200."
+  },
+  {
+   "id": "nih3d-3dpx-009391-talus",
+   "admitted": true,
+   "licence_read": "Public Domain, uploader-declared (API \"license\":\"Public Domain\" on all versions; page badge alt=\"Public Domain\" linking to https://creativecommons.org/publicdomain/zero/1.0/)",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-009391",
+   "evidence_quote": "\"license\":\"Public Domain\"; description: \"The talus is the bone that makes up the lower part of the ankle joint ... This 3d Model was created by Dr.Sharad Gore & Dr.Santosh Swai.\"",
+   "download_answers": true,
+   "size": "talus.stl 192,484 B (3,848 triangles); texture talus.jpg 365,889 B",
+   "credit": "Dr. Sharad Gore and Dr. Santosh Swai, NIH 3D entry 3DPX-009391 (public domain / CC0)",
+   "useful_for_shape": "One talus mesh (3,848 triangles) whose texture atlas shows a photogrammetry scan of a real bone specimen; 3D shape only, no stated units (extent 45.5 x 64.9 x 59.9, too tall for mm, so the scale is unreliable).",
+   "problems": "Low resolution; scale must be normalised, not trusted. Ontology tag 'Anatomical Use: Teaching or Training purposes' is a use category, not a licence term. Claimed download_url /entries/download/9391/2 answers 200 with an HTML page for archived version 2 (current version 3, submission 33536); file endpoint https://3d.nih.gov/api/submissions/33536/files/input/1030446 answers 200. Same NIH 3D medical disclaimer as above."
+  },
+  {
+   "id": "sketchfab-uncgimaginglab-foot",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 on each item (Sketchfab API per-model license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/) for Left Talus bcedaf58..., Right Talus 36d4b4c7..., Left Calcaneus 1346de9a..., Left Cuboid 066ad416...; Zenodo mirror 10217206 metadata \"license\": {\"id\": \"cc-by-4.0\"}",
+   "evidence_url": "https://api.sketchfab.com/v3/models/bcedaf58cb6d414198e6866d305dd705 (also .../36d4b4c768ec40ba9192c4d75bbbcfc6, .../1346de9a1882470d954b42678b50a693, .../066ad4168fe64d41a46b9c0f9b82cfab); https://zenodo.org/api/records/10217206",
+   "evidence_quote": "license: {label: \"CC Attribution\", url: \"http://creativecommons.org/licenses/by/4.0/\"}; \"Human left talus from the anthropology department's collections at University of North Carolina at Greensboro, modeled with the permission of Dr. Robert Anemone... Hardware: NextEngine Desktop 3D Scanner\"",
+   "download_answers": true,
+   "size": "Zenodo mirror GLB of Left Calcaneus 12,292,788 B; Sketchfab sizes not stated (faces: L talus 103,686; R talus 102,070; L calcaneus 288,923; L cuboid 94,818)",
+   "credit": "UNCG Imaging Lab (University of North Carolina at Greensboro); creators Cory Henderson (talus), Emma Burn (calcaneus), Diamond Grey and Alexandria Salisbury (cuboid); CC BY 4.0",
+   "useful_for_shape": "Surface scans of real dry human bones: left and right talus, left calcaneus, left cuboid, 3D, high-resolution; NextEngine laser scans likely in mm, but the Right Talus is photogrammetry (Nikon D90, PhotoScan) so its scale is unverified.",
+   "problems": "Only the calcaneus answers without login (Zenodo mirror 10217206, a third-party Objaverse mirror: 'Source: Objaverse 1.0 / Sketchfab'). Sketchfab download API answers HTTP 401 'Authentication credentials were not provided.' and the profile page answers 202 with an empty body, so the talus and cuboid need a Sketchfab account. Sketchfab terms say downloaded content stays subject to its Creative Commons licence; none of these models carries a NoAI tag. Same lab also hosts a 'Pronghorn Left Calcaneus' (animal) that must not be mixed in. Re-check each item's licence at download."
+  },
+  {
+   "id": "sketchfab-usf-idex-access3d-foot",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/) on Right Talus (19) 12d9327a... and on every foot-bone item I could list (58 unique foot items, all 'CC Attribution')",
+   "evidence_url": "https://api.sketchfab.com/v3/models/12d9327af9fe4d53ab5a547e9f590bce ; listing https://api.sketchfab.com/v3/models?user=usf-idex-access3d",
+   "evidence_quote": "license: {label: \"CC Attribution\", url: \"http://creativecommons.org/licenses/by/4.0/\"}; \"Unassociated human talus bone (right side) from the medieval cemetery located in Valeni (Patakfalva), Romania. Scanned with permission of the Haáz Rezső Múzeum Scanned using the FaroArm\"",
+   "download_answers": false,
+   "size": "not stated (faces e.g. Right Talus (19) 503,790; Right Metatarsal 5 (58) 281,214)",
+   "credit": "USF IDEx Access 3D Lab (University of South Florida), scans of Haáz Rezső Múzeum material, CC BY 4.0",
+   "useful_for_shape": "FaroArm surface scans of many real archaeological adult-size foot bones: talus, calcaneus, navicular, cuboid, cuneiforms 1-3, metatarsals (mostly MT1, some MT2/4/5), 3D, scale probably mm but unverified; no tibia/fibula ends or phalanges.",
+   "problems": "Download needs a Sketchfab login (download API answers 401; profile page 202 empty). The paginated listing was unstable (duplicates; 390 unique of the account's models), so I confirmed 58 foot items (14 metatarsal, 10 cuboid, 10 cuneiform, 10 calcaneus, 8 talus, 6 navicular), not the claimed 83; licences must be read per item, and one non-foot item on the account (Left Os Coxae (R), b0722f5d...) has no licence. Archaeological bones may be eroded or damaged; check each before averaging. The 'Tibia Practice Scan' is not a claimed item. No NoAI tag found on the checked items."
+  },
+  {
+   "id": "sketchfab-andreas-kontny-varna",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license label \"CC Attribution\") on Talus fde243c2..., Calcaneus bfa1780c..., Calcaneus 2 c0698333..., Os Naviculare a3b39b40..., Os Cuboideum cafc02ac..., Os Cuneiforme I 5dce1cb4..., Tibia f8c5e275..., Fibula 953e1ef6...; listing also shows Os Cuneiforme II 2d9ec5b2... and III 34fc4e57... as 'CC Attribution'",
+   "evidence_url": "https://api.sketchfab.com/v3/models/fde243c2c6cf430f9b3cff8521f63d1b (and the other uids listed)",
+   "evidence_quote": "license: {label: \"CC Attribution\", url: \"http://creativecommons.org/licenses/by/4.0/\"}; \"This 3D Model is part of the 3D-Scan collection of human bones at the Department of Anatomy and Cell Biology, Medical University Varna, Bulgaria.\"",
+   "download_answers": false,
+   "size": "not stated (faces: talus 200,000; calcaneus 415,248; navicular 100,936; cuboid 166,186; tibia 223,566; fibula 199,998)",
+   "credit": "Andreas Kontny, Department of Anatomy and Cell Biology, Medical University of Varna, CC BY 4.0",
+   "useful_for_shape": "3D scans (Creality Ferret Pro / 3DMakerPro Toucan) of real teaching-collection bones: talus, calcaneus (same bone scanned twice, count it once), navicular, cuboid, cuneiforms I-III, whole tibia and fibula; scale not stated.",
+   "problems": "Download needs a Sketchfab login (401 from the download API; profile page 202 empty). 'Calcaneus' and 'Calcaneus 2' are the same bone, so they must not both enter the average. Cuneiforme II and III licences were read from the listing only, not their own model records. Specimens may be from different individuals."
+  },
+  {
+   "id": "sketchfab-ebauer4-elon",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 per item (Sketchfab API license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/) on Human Calcaneus 37837866..., Human Tibia 7c1979d6..., Human Fibula 5f239617...",
+   "evidence_url": "https://api.sketchfab.com/v3/models/37837866eb284845896c797715862dfb (also .../7c1979d6127749bc80a9d9276d24edcd, .../5f239617db8d4d2eaaf13b8616acf70e)",
+   "evidence_quote": "license: {label: \"CC Attribution\", url: \"http://creativecommons.org/licenses/by/4.0/\"}; \"Real human calcaneus. Scanned by students in Dr. Eric Bauer's human anatomy lab at Elon University, North Carolina, USA.\"",
+   "download_answers": false,
+   "size": "not stated (faces: calcaneus 4,105,652; tibia 2,966,912; fibula 978,070)",
+   "credit": "Eric Bauer and students, Human Anatomy Lab, Elon University, CC BY 4.0",
+   "useful_for_shape": "EinScan surface scans of a real human calcaneus and whole tibia and fibula (distal ends usable), 3D, very dense meshes; scale not stated.",
+   "problems": "Download needs a Sketchfab login (401 from the download API; profile page 202 empty). The tibia and fibula are 'scanned and annotated', so annotation geometry may need removing. The same account has a 'Deer Tibia' (animal) that must not be mixed in."
+  }
+ ]
+}

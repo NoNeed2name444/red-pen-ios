@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "commons-haggstrom-ankle-24m",
+   "admitted": true,
+   "licence_read": "CC0 1.0: file page wikitext reads \"{{self|cc-zero}}\" with \"|source={{own}}\" and \"|author=[[User:Mikael Häggström|Mikael Häggström]]\"; API extmetadata for all four views (frontal, 15 degrees internal rotation, lateral, lateral oblique) reads LicenseShortName \"CC0\", UsageTerms \"Creative Commons Zero, Public Domain Dedication\"",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:X-ray_of_normal_ankle_-_frontal.jpg&action=raw",
+   "evidence_quote": "=={{int:license-header}}== {{self|cc-zero}}",
+   "download_answers": false,
+   "size": "frontal 324767 bytes 728x1631; 15deg IR 300559 bytes 775x1515; lateral 394422 bytes 932x1678; lateral oblique 140409 bytes 593x929 (from Commons API imageinfo)",
+   "credit": "Mikael Häggström, Wikimedia Commons, CC0",
+   "useful_for_shape": "2D projection radiographs of one adult ankle in four views (frontal, 15 deg internal rotation/mortise, lateral, lateral oblique): outlines of distal tibia, distal fibula, talus and part of calcaneus; no physical scale marker, no 3D",
+   "problems": "Claim gave no download_url. Upload addresses (upload.wikimedia.org/wikipedia/commons/c/c7/X-ray_of_normal_ankle_-_frontal.jpg etc.) returned HTTP 429 Too Many Requests through the proxy on HEAD and ranged GET, so download not confirmed (Commons API itself answered). Image taken for pain 3 weeks after a sprain; description says 'No injuries are seen'. Only the frontal page's wikitext was read; the other three views' licence was read from API extmetadata. Midfoot/forefoot structures largely absent. Single subject, projection magnification unknown."
+  },
+  {
+   "id": "commons-haggstrom-foot-31m",
+   "admitted": true,
+   "licence_read": "CC0 1.0: file page wikitext reads \"{{self|cc-zero}}\", \"|source={{own}} (self-exam)\", author Mikael Häggström; API extmetadata for dorsoplantar, oblique and lateral files reads LicenseShortName \"CC0\", UsageTerms \"Creative Commons Zero, Public Domain Dedication\"",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg&action=raw",
+   "evidence_quote": "|source={{own}} (self-exam) ... =={{int:license-header}}== {{self|cc-zero}}",
+   "download_answers": false,
+   "size": "dorsoplantar 836201 bytes 1061x2431; oblique 571297 bytes 1077x2029; lateral (weight-bearing) 678121 bytes 2638x1322 (from Commons API imageinfo)",
+   "credit": "Mikael Häggström, Wikimedia Commons, CC0",
+   "useful_for_shape": "2D projection radiographs of one normal adult right foot in dorsoplantar, oblique and weight-bearing lateral views: outlines of talus, calcaneus, navicular, cuboid, cuneiforms, metatarsals 1-5 and toe phalanges; no physical scale marker, no 3D",
+   "problems": "Claim gave no download_url. Upload addresses (e.g. upload.wikimedia.org/wikipedia/commons/6/6f/X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg) returned HTTP 429 Too Many Requests through the proxy, so download not confirmed. Self-exam of the uploader (consent implicit). Single subject; overlapping tarsal bones in projection; magnification unknown. Distal tibia/fibula only partly in field."
+  }
+ ]
+}

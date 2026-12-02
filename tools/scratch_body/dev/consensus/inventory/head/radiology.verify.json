@@ -1,0 +1,100 @@
+{
+ "verdicts": [
+  {
+   "id": "fig-aariz-ceph",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (figshare item licence field; data descriptor Usage Notes agree)",
+   "evidence_url": "https://api.figshare.com/v2/articles/27986417",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}; Sci Data 12:1336 Usage Notes (https://www.nature.com/articles/s41597-025-05542-3): \"The dataset has been fully anonymized and is publicly available under the Creative Commons Attribution (CC-BY) license via Figshare.\"",
+   "download_answers": true,
+   "size": "Aariz.zip 2,098,209,792 bytes (API file size); article-zip URL returned 202 (being packaged), per-file URL ndownloader.figshare.com/files/51041642 answered 206 to a 1 KB ranged GET",
+   "credit": "Khalid M.A., Zulfiqar K., Bashir U., Shaheen A., Iqbal R., Rizwan Z., Rizwan G., Fraz M.M. Aariz Cephalometric Dataset, figshare, doi:10.6084/m9.figshare.27986417.v1, CC BY 4.0",
+   "problems": "The paper itself is CC BY-NC-ND 4.0 (page metadata \"license\":\"http://creativecommons.org/licenses/by-nc-nd/4.0/\"): use only the figshare data, never the paper's figures. Code repo manwaarkhd/aariz is MIT. Cohort includes growing patients (CVM stages 1-6), so ages must be filtered; per-image mm/pixel was not verified by me. The claimed hyoid structure is not among the 29 landmarks as far as I could check.",
+   "useful_for_shape": "2D true-lateral cephalograms of 1000 people with 29 expert landmarks (sella, nasion, orbitale, porion, ANS/PNS, A/B points, menton, gonion, incisor tips etc.): profile outlines of cranial base, maxilla, mandible and incisors; one view only, scale per device (not confirmed), mixed ages."
+  },
+  {
+   "id": "fig-tmj-subluxation-ceph",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 (figshare item licence field, v1 and v2)",
+   "evidence_url": "https://api.figshare.com/v2/articles/28665539",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\"}; description: \"All images are anonymized and resized to a uniform resolution. The processed dataset is labeled and organized to support binary classification (subluxation vs. normal).\"",
+   "download_answers": true,
+   "size": "DataSet.rar 1,146,837,439 bytes; per-file URL answered 206 to ranged GET; article-zip URL returned 202",
+   "credit": "yasin sancar, figshare 10.6084/m9.figshare.28665539, CC BY 4.0",
+   "problems": "Claimed title is wrong: the item's actual title (v1 and v2) is \"Cephalometric Radiograph Dataset for Subluxation Detection Using Deep Learning\". Licence is fine, but the shape value fails: images were resized to a uniform resolution (physical scale discarded), the only labels are subluxation vs normal (about half are pathological), the projection is not documented, and there is no contour or landmark annotation.",
+   "useful_for_shape": "None usable: unscaled, resized 2D TMJ/cephalometric views with only binary pathology labels, a large part subluxated joints."
+  },
+  {
+   "id": "fig-children-adult-opg",
+   "admitted": false,
+   "licence_read": "CC0 badge on the figshare item, but the adult part is derived from the restricted UFBA-UESC dataset",
+   "evidence_url": "https://api.figshare.com/v2/articles/21621705",
+   "evidence_quote": "Item: \"license\": {\"value\": 2, \"name\": \"CC0\"}. Paper (https://www.nature.com/articles/s41597-023-02237-5): \"three international publicly available adult dental datasets, namely Dataset and code 14 ... The images in the Dataset and code were acquired in part at the Diagnostic Imaging Center of the Southwest State University of Bahia (UESB)\". Upstream terms (https://raw.githubusercontent.com/IvisionLab/dental-image/master/README.md): \"Without the expressed permission of IvisionLab, any of the following will be considered illegal: redistribution, modification, and commercial usage of this dataset in any way or form\".",
+   "download_answers": true,
+   "size": "Dental dataset.zip 1,648,927,506 bytes; per-file URL (springernature S3) answered 206 to ranged GET",
+   "credit": "Zhang Y., Ye F., Chen L., Xu F., Chen X. (figshare 21621705)",
+   "problems": "Upstream inheritance: about 1978 of the adult images come from the UFBA-UESC set, whose terms forbid redistribution, modification and commercial use, so the CC0 badge cannot clear them. The children's part is paediatric (ages 2 to 13) and pathology-focused (caries), which gives no adult shape.",
+   "useful_for_shape": "None admissible: paediatric caries OPGs plus adult OPGs with tooth masks whose upstream is restricted; panoramic projection with no physical scale."
+  },
+  {
+   "id": "fig-dental-imaging-10class",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 (figshare item licence field)",
+   "evidence_url": "https://api.figshare.com/v2/articles/33204999",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\"}; description: \"This dataset is intended for academic and research purposes\"; classes \"BDC-BDR, Caries, Filled Teeth or Restorations, Fractured Teeth, Healthy Teeth, Impacted Teeth, Infected Teeth, Overlapping Teeth, Residual Alveolar Ridge, Succedaneous Teeth\"",
+   "download_answers": true,
+   "size": "3 X.rar 478,849,245; 2 X.rar 343,175,883; ORIGINAL.rar 202,775,513 bytes; per-file URL answered 206",
+   "credit": "Saad Ud Din, Irshad Ahmad, Muhammad Sheraz khan (figshare 33204999, published 2026-11-18)",
+   "problems": "Provenance of the 5000 images is not stated (no source clinic, ethics or consent statement); the class scheme (BDC-BDR etc.) matches other public sets such as Mendeley c4hhrkxytw (phone photos of OPGs), so it may be an aggregation whose upstream terms I could not check. Published two weeks ago. Its 'academic and research purposes' wording is in tension with the badge.",
+   "useful_for_shape": "None: pathology-class bounding boxes on mixed, augmented dental X-rays with no scale and no contours."
+  },
+  {
+   "id": "fig-ufba425-opg",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 badge on figshare, but the images are a subset of the restricted UFBA-UESC dataset",
+   "evidence_url": "https://raw.githubusercontent.com/IvisionLab/dental-image/master/README.md",
+   "evidence_quote": "Item 29827475: \"license\": {\"name\": \"CC BY 4.0\"}. Authors' repo (https://raw.githubusercontent.com/devichand579/Instance_seg_teeth/main/README.md): \"the 425 images are a subset of UFBA-UESC Dental Dataset\". Upstream terms: \"Without the expressed permission of IvisionLab, any of the following will be considered illegal: redistribution, modification, and commercial usage of this dataset in any way or form, either partially or in its entirety\"; \"This dataset will only be used for research purposes.\"",
+   "download_answers": false,
+   "size": "files: numbering_xrays.zip 25,047,175; segmentation_xrays.zip 31,131,088; polygon_masks.zip 36,814,285; boundinng_boxes.zip 448,599; metadata.csv 397,491; README.md 4,539 bytes; article-zip URL returned 202 (not a direct answer), per-file not range-tested",
+   "credit": "UFBA-425 (figshare 29827475)",
+   "problems": "Derived from a restricted upstream set: research-only, no redistribution, no modification, no commercial use. The CC BY badge cannot override that.",
+   "useful_for_shape": "2D panoramic per-tooth FDI masks (no physical scale), but inadmissible because of the upstream terms."
+  },
+  {
+   "id": "fig-opg-3000",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 on both versions, but v2 (the claimed download) holds only a 'Deleted' stub",
+   "evidence_url": "https://api.figshare.com/v2/articles/32812913/versions",
+   "evidence_quote": "v2 files: File.txt (7 bytes, content \"Deleted\") and File.zip (203 bytes); v1 files: \"Panoramic Radiography Dataset.zip\" 1,414,382,718 bytes, \"license\": {\"name\": \"CC BY 4.0\"}",
+   "download_answers": true,
+   "size": "v2: 203-byte zip plus 7-byte txt (no data); v1 zip 1,414,382,718 bytes answered 206 to ranged GET",
+   "credit": "Syeed M.M.M., Sahid S.H., Khan R.H., Parisa S.I., Alam M.K., Uddin M.F., Islam S. (figshare 32812913)",
+   "problems": "The authors withdrew the data in v2 and replaced it with \"Deleted\" within weeks of the 2026-10-06 publication. That is a red flag for rights or consent problems. The source of the 3000 radiographs is not stated in the metadata. The claimed download_url (versions/2) contains no data.",
+   "useful_for_shape": "Would be 2D panoramic multiclass masks (no scale), but it was withdrawn and its provenance is unclear."
+  },
+  {
+   "id": "fig-opg-india-1488",
+   "admitted": false,
+   "licence_read": "MIT (figshare item licence field)",
+   "evidence_url": "https://api.figshare.com/v2/articles/22580263",
+   "evidence_quote": "\"license\": {\"value\": 3, \"name\": \"MIT\", \"url\": \"https://opensource.org/licenses/MIT\"}; description: \"1488 orthopantomogram (OPG) images collected from a dental clinic in India ... the data does not have any labels or annotations.\"",
+   "download_answers": true,
+   "size": "dental-panoramic.zip 1,551,347,619 bytes; per-file URL answered 206 to ranged GET",
+   "credit": "Satishwar Iyer (figshare 22580263)",
+   "problems": "A single uploader licenses images 'collected from a dental clinic' with no named clinic, no ethics approval and no consent or rights-holder statement, so the rights chain is unverified (refused on doubt). It is a software licence applied to patient images. There are no annotations, and the images include pathology (cavities, impacted teeth, fractures).",
+   "useful_for_shape": "Weak: unlabelled 2D panoramic X-rays with non-uniform magnification and no scale; outlines would need segmenting from scratch."
+  },
+  {
+   "id": "osf-tongue-mri",
+   "admitted": false,
+   "licence_read": "CC0 1.0 Universal (OSF node licence)",
+   "evidence_url": "https://api.osf.io/v2/nodes/wt9fc/?embed=license",
+   "evidence_quote": "license embed name: \"CC0 1.0 Universal\" (https://creativecommons.org/publicdomain/zero/1.0/legalcode); node_license {\"copyright_holders\": [\"\"], \"year\": \"2025\"}; title \"An annotated MRI dataset for the study of the human tongue musculature\"",
+   "download_answers": true,
+   "size": "project page https://osf.io/wt9fc/ answered 200 (page 4207 bytes); atlas files 0.3-1.6 MB each; image sizes not listed",
+   "credit": "OSF project wt9fc",
+   "problems": "README.md could not be read (OSF download returned HTTP 500), so cohort provenance is unverified. The subfolders BeLong, BMC and EATT4MND are separate cohorts; EATT4MND appears to be a motor-neurone-disease cohort (pathological), and their upstream data-use terms were not checked. The labels are tongue muscles only: none of the claimed head structures (mandible, hyoid, teeth) is segmented, and they are only partly in the field of view.",
+   "useful_for_shape": "None for this region's structures: 3D MRI with scale, but the labels are tongue muscles; the mandible and hyoid are unlabelled and partly cropped, and teeth have no MRI contrast."
+  }
+ ]
+}
