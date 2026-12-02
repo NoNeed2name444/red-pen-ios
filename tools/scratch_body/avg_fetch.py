@@ -624,7 +624,9 @@ def _read_obj(path, size):
     # Checked before the faces pick their vertices: a NaN or infinite 'v' line is refused even when no
     # face uses it, because the picking below would otherwise drop it without a word.
     if not np.isfinite(V).all():
-        raise ReadError("NaN or infinite coordinate in a vertex record")
+        bad = int(np.flatnonzero(~np.isfinite(V).all(axis=1))[0]) + 1
+        raise ReadError("NaN or infinite coordinate in vertex record %d (counted among the v lines; "
+                        "refused even when no face uses it)" % bad)
     groups = [(g, f) for g, f in groups if f]
     if not groups:
         return [("obj", V, None)]
@@ -793,9 +795,10 @@ def _read_iv(path, size):
     text = re.sub(r"#[^\n]*", "", text)
     if re.search(r"\b(Matrix)?Transform\b", text):
         raise ReadError("transform nodes are not applied; the file is refused")
-    items, coords, k = [], None, 0
+    items, coords, k, nc = [], None, 0, 0
     for m in _IV_NODE.finditer(text):
         if m.group(1) is not None:
+            nc += 1
             body = m.group(1)
             pm = re.search(r"\bpoint\b(.*)", body, re.S)
             nums = _IV_NUM.findall(pm.group(1) if pm else "")
@@ -805,7 +808,7 @@ def _read_iv(path, size):
             # from the shared check, which sees only the finished arrays.
             new = np.array(nums, dtype=np.float64).reshape(-1, 3)
             if not np.isfinite(new).all():
-                raise ReadError("Coordinate3 has a NaN or infinite coordinate")
+                raise ReadError("Coordinate3 node %d (counted in file order) has a NaN or infinite coordinate" % nc)
             coords = new
         else:
             if coords is None:
@@ -862,19 +865,16 @@ def _mat_pairs(arrays):
     pts, ints = [], []
     for name, a in arrays:
         a = np.asarray(a)
-        # Before any shape filter, so that a NaN in a short or non-2-D float array is refused, not dropped.
-        # Every float array in the file is covered: a point array can be any shape the filters below skip.
-        # The cost is that a file with a NaN in an unrelated float variable is refused too.
-        if a.dtype.kind == "f" and not np.all(np.isfinite(a)):
-            raise ReadError("MATLAB array %s holds a NaN or infinite value" % name)
         if a.ndim != 2:
             continue
         if a.shape[1] != 3 and a.shape[0] == 3:
             a = a.T
         if a.shape[1] != 3 or a.shape[0] < 3:
             continue
-        # A float array of whole numbers is taken for face indices; an array of real coordinates is points.
-        if a.dtype.kind == "f" and not np.all(a == np.round(a)):
+        # A float array is face indices only when every value is a finite whole number. inf is whole
+        # (inf == round(inf)), so without the isfinite test a points array holding inf would be taken for
+        # faces; with it, inf goes to points and the shared finite check refuses it.
+        if a.dtype.kind == "f" and not (np.isfinite(a).all() and np.all(a == np.round(a))):
             pts.append((name, a))
         elif a.dtype.kind in "fiu":
             ints.append((name, a))
@@ -1093,6 +1093,8 @@ def _read_sh(path, size):
         import xlrd
     except ImportError:
         raise ReadError("xlrd is not installed (requirements-fetch.txt)")
+    # Known residual: xlrd parses the whole workbook here, before the count checks below look at its size, so
+    # a large workbook is parsed before it is judged; only the 1 GB file limit in read_surface bounds that step.
     try:
         sheet = xlrd.open_workbook(path).sheet_by_index(0)
     except Exception:
