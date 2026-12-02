@@ -169,6 +169,13 @@ On 2 Dec every worker was stopped at once when the account's five-hour usage lim
 The owner, 2 Dec: every worker runs on the smallest model tier, none on a larger one: builders, checkers, searchers,
 transcribers, designers. The supervisor writes no bone code and is the only one who accepts, commits and pushes.
 
+The owner asked again that evening to make sure of it. So every worker call names that tier itself; none is left to
+inherit the supervisor's model, which can be a larger one. Before a run starts, a check reads its script and refuses
+it if a single call does not name the small tier (shown first on three planted faults: a call with no model, a larger
+model written in, and a larger model hidden in the task packet). Afterwards the workers' own records are read for the
+model that actually served them: on 2 Dec every one of more than 8,800 recorded calls since the owner's first word was
+the small tier.
+
 A smaller model holds less at once, so:
 
 - **Tasks are cut smaller, one file each.** T2 is four tasks: T2a `avg_frame.py` (frames, the `register_group` hook,

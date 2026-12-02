@@ -483,14 +483,6 @@
    ],
    "parts": [
     {
-     "name": "sternum",
-     "kind": "region",
-     "on": "anterior wall of the thorax",
-     "page": 119,
-     "words": "The sternum (Figs. 115 to 117) is an elongated, flattened bone, forming the middle portion of the anterior wall of the thorax.",
-     "latin": "sternum"
-    },
-    {
      "name": "manubrium",
      "kind": "region",
      "on": "sternum",
@@ -1025,14 +1017,6 @@
    ],
    "parts": [
     {
-     "name": "ribs",
-     "kind": "region",
-     "on": "thoracic skeleton",
-     "page": 123,
-     "words": "The ribs are elastic arches of bone, which form a large part of the thoracic skeleton.",
-     "latin": "costae"
-    },
-    {
      "name": "posterior or vertebral extremity",
      "kind": "region",
      "on": "rib",
@@ -1470,16 +1454,9 @@
    ],
    "parts": [
     {
-     "name": "first rib",
-     "kind": "region",
-     "on": "ribs",
-     "page": 125,
-     "words": "The first rib (Fig. 124) is the most curved and usually the shortest of all the ribs"
-    },
-    {
      "name": "head",
      "kind": "region",
-     "on": "first rib",
+     "on": "rib1",
      "page": 125,
      "words": "The head is small, rounded, and possesses only a single articular facet"
     },
@@ -1493,14 +1470,14 @@
     {
      "name": "neck",
      "kind": "region",
-     "on": "first rib",
+     "on": "rib1",
      "page": 125,
      "words": "The neck is narrow and rounded."
     },
     {
      "name": "tubercle",
      "kind": "point",
-     "on": "first rib",
+     "on": "rib1",
      "page": 125,
      "words": "The tubercle, thick and prominent, is placed on the outer border."
     },
@@ -1563,7 +1540,7 @@
     {
      "name": "anterior extremity",
      "kind": "region",
-     "on": "first rib",
+     "on": "rib1",
      "page": 125,
      "words": "The anterior extremity is larger and thicker than that of any of the other ribs."
     },
@@ -1644,14 +1621,7 @@
     }
    ],
    "sex": [],
-   "other": [
-    {
-     "name": "lowest trunk of the brachial plexus (carried by the posterior groove)",
-     "why": "relation",
-     "page": 125,
-     "words": "the posterior the subclavian artery and the lowest trunk of the brachial plexus."
-    }
-   ]
+   "other": []
   },
   {
    "id": "rib2",
@@ -1673,11 +1643,11 @@
    ],
    "parts": [
     {
-     "name": "second rib",
-     "kind": "region",
-     "on": "ribs",
+     "name": "tubercle",
+     "kind": "point",
+     "on": "rib2",
      "page": 125,
-     "words": "The second rib (Fig. 125) is much longer than the first, but has a very similar curvature."
+     "words": "The non-articular portion of the tubercle is occasionally"
     },
     {
      "name": "non-articular portion of the tubercle",
@@ -1689,16 +1659,9 @@
     {
      "name": "angle",
      "kind": "point",
-     "on": "second rib",
+     "on": "rib2",
      "page": 126,
      "words": "The angle is slight, and situated close to the tubercle."
-    },
-    {
-     "name": "bend with convexity upward",
-     "kind": "curve",
-     "on": "body",
-     "page": 126,
-     "words": "but there is a bend, with its convexity upward, similar to, though smaller than that found in the first rib."
     },
     {
      "name": "external surface",
@@ -1772,6 +1735,12 @@
      "value": "very similar to that of the first rib",
      "page": 125,
      "words": "The second rib (Fig. 125) is much longer than the first, but has a very similar curvature."
+    },
+    {
+     "what": "bend of the body",
+     "value": "convexity upward, smaller than in the first rib",
+     "page": 126,
+     "words": "there is a bend, with its convexity upward, similar to, though smaller than that found in the first rib."
     }
    ],
    "sex": []
@@ -2206,12 +2175,6 @@
      "why": "soft tissue",
      "page": 127,
      "words": "The medial end of the first is continuous with the sternum; the medial ends of the six succeeding ones are rounded"
-    },
-    {
-     "name": "shallow concavities on the lateral margins of the sternum",
-     "why": "soft tissue",
-     "page": 127,
-     "words": "are received into shallow concavities on the lateral margins of the sternum."
     },
     {
      "name": "pointed medial ends of the eighth, ninth and tenth",

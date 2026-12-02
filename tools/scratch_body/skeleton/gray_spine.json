@@ -1297,13 +1297,6 @@
    "figures": [],
    "parts": [
     {
-     "name": "facets on the sides of the bodies",
-     "kind": "region",
-     "on": "body",
-     "page": 102,
-     "words": "presence of facets on the sides of the bodies for articulation with the heads of the ribs"
-    },
-    {
      "name": "costal demi-facets",
      "kind": "region",
      "on": "body",
@@ -1337,13 +1330,6 @@
    ],
    "figures": [],
    "parts": [
-    {
-     "name": "facets on the transverse processes",
-     "kind": "region",
-     "on": "transverse process",
-     "page": 102,
-     "words": "facets on the transverse processes of all, except the eleventh and twelfth, for articulation with the tubercles of the ribs"
-    },
     {
      "name": "facet for the tubercle of a rib",
      "kind": "region",
@@ -2622,6 +2608,13 @@
      "on": "coccygeal cornua",
      "page": 111,
      "words": "on either side complete the foramen for the transmission of the posterior division of the fifth sacral nerve"
+    },
+    {
+     "name": "foramen for the anterior division of the fifth sacral nerve",
+     "kind": "ring",
+     "on": "transverse process of the first segment",
+     "page": 111,
+     "words": "part of the thin lateral edge of the sacrum, thus completing the foramen for the transmission of the anterior division of the fifth sacral nerve"
     },
     {
      "name": "first segment (often a separate piece)",

@@ -4643,7 +4643,8 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     avg_checks.py, avg_frame.py, avg_job.py, avg_fetch.py,
     requirements-fetch.txt, avg_ledger.py, avg_ledger.json,
     AVG_CREDITS.md, dev/avg_synth.py, dev/avg_dispatch.py,
-    dev/avg_skel_probe.py, and the ten skeleton/gray_*.json tables.
+    dev/avg_skel_probe.py, and the ten skeleton/gray_*.json tables
+    (each ticked below once accepted).
     [x] T2b accepted (avg_encode.py): the compact file a result is
         committed as. Coefficients stored to 0.01 mm come back within
         0.005 mm; three lattice levels fit in 79 to 250 KB (limit
@@ -4695,6 +4696,67 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         supervisor (group names out of parts, merges explained, the os
         centrale and the thumb's sesamoids in other, two triquetral
         areas restored by ruling).
+    [x] gray_arm.json accepted (299 exact, 14 allowing, 0 failed): the
+        earlier pass's removals read one by one; "head of the scapula"
+        is Gray's other name for the lateral angle and sits in its
+        words, the coracoid's root is its base.
+    [x] gray_skull_whole.json accepted (477 exact, 31 allowing, 0
+        failed): the views, fossae and cavities of the whole skull,
+        with sutures and named points as their own entry.
+    [x] gray_cranial_a.json accepted (frontal, parietal, occipital,
+        temporal; 386 exact, 30 allowing, 0 failed): 47 removals read,
+        each a rename, a move to other, a duplicate or a fetal stage;
+        the checker's two last items (the sagittal-sinus groove, the
+        inion) are already there under Gray's main names (sagittal
+        sulcus, external occipital protuberance; the inion is also in
+        the whole-skull table).
+    Last passes (2 Dec, 23:00 Cairo), one per table, on the supervisor's
+    rulings only: cranial_b (ear soft tissue out, joints to
+    articulations, lamina papyracea back, the ethmoidal canals split,
+    two occasional canals to other), thorax (no entry for a nerve in a
+    groove, the second rib's tubercle back, a bone named as itself is
+    not its own part), face (the mandible's old-age measures beside the
+    maxilla's, the orbital process's air cell), foot (the great toe's
+    distal phalanx is an ungual phalanx, as in the hand), leg (the
+    pelvic brim once), spine (the coccyx's foramen for the fifth sacral
+    nerve, two summary entries out). Ruled with no edit: Meckel's
+    cartilage and the inner alveolar border are development, left out;
+    each bone keeps its own share of a fossa it helps form; a joint
+    goes under articulations, never parts.
+    [x] gray_foot.json accepted (343 exact, 25 allowing, 0 failed):
+        group names (tarsus, metatarsus) out of parts, the arches to
+        measures, the sesamoids and os trigonum to other, the
+        epiphysis (ossification) out, two articulations on a garbled
+        line of p275 dropped; the great toe's distal phalanx joins the
+        ungual entry.
+    [x] gray_leg.json accepted (375 exact, 40 allowing, 0 failed):
+        the femur's trabecular systems (inner structure) out, muscle
+        and fascia lines from parts to attachments, the pelvis's
+        spaces, axes and diameters to measures (its bony rims stay as
+        parts), joints to articulations, the brim once.
+    [x] gray_spine.json accepted (305 exact, 32 allowing, 0 failed):
+        the coccyx's foramen added (its quote cut to the 25-word
+        limit), two summary entries out.
+    [x] gray_cranial_b.json accepted (sphenoid, ethmoid, ossicles; 241
+        exact, 19 allowing, 0 failed): the 17 removals read (ear soft
+        tissue, joints, merged duplicates; the pterygoid canal stays
+        as its two openings).
+    [x] gray_thorax.json accepted (219 exact, 34 allowing, 0 failed):
+        the costal cartilages to other (cartilage, not bone), the
+        clinical chest forms and the cervical rib to other, a nerve in
+        a groove named only in the groove's words. Known gap, by the
+        section 5 rule: the ribs' common description applies to the
+        third to ninth, so the first, second, tenth, eleventh and
+        twelfth carry only what Gray says of each; what they share
+        with the others is for the rib features to take when those
+        are built.
+    [x] gray_face.json accepted (411 exact, 39 allowing, 0 failed):
+        old-age measures for the jaw as for the maxilla, the orbital
+        process's air cell, a duplicate angle measure removed, no bone
+        named as its own part (the same fix for the parietal).
+    All ten tables now pass together, and every one of the 120 shapes
+    of skeleton/bones.json (the 206 bones, left and right sharing a
+    shape) has an entry.
     The probe of the whole-skeleton sources (T9), three of four jobs
     back, numbers only: the one-subject skeleton has 145 closed
     surfaces in mm, a file of its own for 127 of the 206 bones and
@@ -4727,7 +4789,7 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         check of the whole-body search still to rerun).
     [ ] S: six more source searches (hand; arm and forearm; spine;
         thorax; pelvis and leg; ossicles), each licence read twice.
-    [ ] G: Gray's name, pages, figures and every named part for all
+    [x] G: Gray's name, pages, figures and every named part for all
         206 bones, checked against the scan (skeleton/gray_*.json).
     [ ] C, running: T0 harness, T1 source ledger (every region; the
         last open item was the Visible Human ruling, now written), T5a

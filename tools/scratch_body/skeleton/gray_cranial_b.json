@@ -735,14 +735,6 @@
      "words": "comprising the sella turcica and dorsum sellae, the postsphenoid, with which are associated the great wings, and pterygoid processes"
     },
     {
-     "name": "canalis pharyngeus",
-     "latin": "canalis pharyngeus",
-     "kind": "ring",
-     "on": "body, between the presphenoid and postsphenoid",
-     "page": 153,
-     "words": "occasionally seen the remains of a canal, the canalis pharyngeus, through which"
-    },
-    {
      "name": "foramen lacerum",
      "kind": "ring",
      "on": "margin of the great wing",
@@ -1069,7 +1061,15 @@
     }
    ],
    "sex": [],
-   "other": []
+   "other": [
+    {
+     "name": "canalis pharyngeus",
+     "latin": "canalis pharyngeus",
+     "why": "variant",
+     "page": 153,
+     "words": "occasionally seen the remains of a canal, the canalis pharyngeus, through which"
+    }
+   ]
   },
   {
    "id": "ethmoid",
@@ -1278,11 +1278,18 @@
      "words": "The upper surface of the labyrinth (Fig. 149) presents a number of"
     },
     {
-     "name": "anterior and posterior ethmoidal canals",
+     "name": "anterior ethmoidal canal",
      "kind": "ring",
      "on": "upper surface of the labyrinth",
      "page": 154,
-     "words": "Crossing this surface are two grooves, converted into canals by articulation with the frontal"
+     "words": "two grooves, converted into canals by articulation with the frontal; they are the anterior and posterior ethmoidal canals"
+    },
+    {
+     "name": "posterior ethmoidal canal",
+     "kind": "ring",
+     "on": "upper surface of the labyrinth",
+     "page": 154,
+     "words": "two grooves, converted into canals by articulation with the frontal; they are the anterior and posterior ethmoidal canals"
     },
     {
      "name": "posterior surface of the labyrinth",
@@ -1295,9 +1302,9 @@
      "name": "lamina papyracea",
      "latin": "os planum",
      "kind": "sheet",
-     "on": "lateral surface of the labyrinth",
+     "on": "labyrinth",
      "page": 155,
-     "words": "a thin, smooth, oblong plate, the lamina papyracea (os planum), which covers in the middle and posterior ethmoidal cells"
+     "words": "The lateral surface (Fig. 152) is formed of a thin, smooth, oblong plate, the lamina papyracea"
     },
     {
      "name": "uncinate process",
@@ -1349,13 +1356,6 @@
      "on": "labyrinth",
      "page": 156,
      "words": "a sinuous passage, termed the infundibulum, extends upward and forward through the labyrinth"
-    },
-    {
-     "name": "frontonasal duct",
-     "kind": "ring",
-     "on": "infundibulum",
-     "page": 156,
-     "words": "in about 50 per cent, of skulls is continued upward as the frontonasal duct into the frontal sinus"
     },
     {
      "name": "lateral plate and medial plate of the labyrinth",
@@ -1520,7 +1520,14 @@
     }
    ],
    "sex": [],
-   "other": []
+   "other": [
+    {
+     "name": "frontonasal duct",
+     "why": "variant",
+     "page": 156,
+     "words": "in about 50 per cent, of skulls is continued upward as the frontonasal duct into the frontal sinus"
+    }
+   ]
   },
   {
    "id": "auditory_ossicles",
@@ -1558,6 +1565,16 @@
      "with": "fenestra vestibuli",
      "page": 1044,
      "words": "the last to the circumference of the fenestra vestibuli, the incus being placed between and connected to both by delicate articulations"
+    },
+    {
+     "with": "malleus and incus",
+     "page": 1045,
+     "words": "The incudomalleolar joint is a saddle-shaped diarthrosis; it is surrounded by an articular capsule"
+    },
+    {
+     "with": "incus and stapes",
+     "page": 1045,
+     "words": "The incudostapedial joint is an enarthrosis, surrounded by an articular capsule"
     }
    ],
    "attachments": [],
@@ -1578,46 +1595,10 @@
    "sex": [],
    "other": [
     {
-     "name": "chain of auditory ossicles",
-     "why": "relation",
-     "page": 1044,
-     "words": "The tympanic cavity contains a chain of three movable ossicles, the malleus, incus, and stapes."
-    },
-    {
-     "name": "incudomalleolar joint",
-     "why": "soft tissue",
-     "page": 1045,
-     "words": "The incudomalleolar joint is a saddle-shaped diarthrosis; it is surrounded by an articular capsule"
-    },
-    {
-     "name": "incudostapedial joint",
-     "why": "soft tissue",
-     "page": 1045,
-     "words": "The incudostapedial joint is an enarthrosis, surrounded by an articular capsule"
-    },
-    {
      "name": "articular disk or meniscus of the incudomalleolar joint",
      "why": "soft tissue",
      "page": 1045,
      "words": "the joint cavity is incompletely divided into two by a wedgeshaped articular disk or meniscus"
-    },
-    {
-     "name": "pouch of Prussak",
-     "why": "soft tissue",
-     "page": 1046,
-     "words": "One of these pouches, the pouch of Prussak"
-    },
-    {
-     "name": "membrana flaccida",
-     "why": "soft tissue",
-     "page": 1046,
-     "words": "lies between the neck of the malleus and the membrana"
-    },
-    {
-     "name": "anterior and posterior recesses of Troltsch",
-     "why": "soft tissue",
-     "page": 1046,
-     "words": "they are named the anterior and posterior recesses of Troltsch"
     }
    ]
   },

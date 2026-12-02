@@ -1203,13 +1203,6 @@
    ],
    "parts": [
     {
-     "name": "bone",
-     "kind": "region",
-     "on": "face",
-     "page": 163,
-     "words": "The lacrimal bone, the smallest and most fragile bone of the face, is situated at the front part of the medial wall of the orbit"
-    },
-    {
      "name": "lateral or orbital surface",
      "kind": "region",
      "on": "lacrimal bone",
@@ -1470,13 +1463,6 @@
     }
    ],
    "parts": [
-    {
-     "name": "bone",
-     "kind": "region",
-     "on": "face",
-     "page": 164,
-     "words": "it forms the prominence of the cheek, part of the lateral wall and floor of the orbit, and parts of the temporal and infratemporal fossae"
-    },
     {
      "name": "malar surface",
      "kind": "region",
@@ -2098,11 +2084,11 @@
      "words": "The orbital process is placed on a higher level than the sphenoidal, and is directed upward and lateralward"
     },
     {
-     "name": "five surfaces and air cell of the orbital process",
+     "name": "air cell of the orbital process",
      "kind": "region",
      "on": "orbital process",
      "page": 168,
-     "words": "It presents five surfaces, which enclose an air cell. Of these surfaces, three are articular and two non-articular"
+     "words": "It presents five surfaces, which enclose an air cell"
     },
     {
      "name": "superior or orbital surface of the orbital process",
@@ -3410,6 +3396,12 @@
      "value": "about 140 degrees",
      "page": 177,
      "words": "The ramus is oblique in direction, the angle measures about 140°"
+    },
+    {
+     "what": "neck of the condyle in old age",
+     "value": "more or less bent backward",
+     "page": 177,
+     "words": "The ramus is oblique in direction, the angle measures about 140°, and the neck of the condyle is more or less bent backward."
     },
     {
      "what": "axis of the condyle",

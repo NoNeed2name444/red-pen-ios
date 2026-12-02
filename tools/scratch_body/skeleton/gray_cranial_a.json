@@ -270,6 +270,14 @@
      "words": "The angle of union of the superior sagittal and transverse sinuses is named the confluence of the sinuses"
     },
     {
+     "name": "lateral parts",
+     "latin": "pars lateralis",
+     "kind": "region",
+     "on": "occipital bone",
+     "page": 131,
+     "words": "The lateral parts are situated at the sides of the foramen magnum; on their under surfaces are the condyles for articulation"
+    },
+    {
      "name": "condyles",
      "kind": "region",
      "on": "lateral part",
@@ -851,17 +859,9 @@
    ],
    "parts": [
     {
-     "name": "parietal bone",
-     "latin": "os parietale",
-     "kind": "sheet",
-     "on": "cranium",
-     "page": 133,
-     "words": "The parietal bones form, by their union, the sides and roof of the cranium."
-    },
-    {
      "name": "external surface",
      "kind": "region",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 133,
      "words": "The external surface (Fig. 132) is convex, smooth, and marked near the center by an eminence,"
     },
@@ -912,7 +912,7 @@
     {
      "name": "internal surface",
      "kind": "region",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 134,
      "words": "The internal surface (Fig. 133) is concave; it presents depressions corresponding to the cerebral convolutions,"
     },
@@ -948,14 +948,14 @@
     {
      "name": "sagittal border",
      "kind": "curve",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 134,
      "words": "The sagittal border, the longest and thickest, is dentated and articulates with its fellow of the opposite side, forming the sagittal suture."
     },
     {
      "name": "squamous border",
      "kind": "curve",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 134,
      "words": "The squamous border is divided into three parts: of these, the anterior is thin and pointed, bevelled"
     },
@@ -983,21 +983,21 @@
     {
      "name": "frontal border",
      "kind": "curve",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "frontal border is deeply serrated, and bevelled at the expense of the outer surface above and of the inner below;"
     },
     {
      "name": "occipital border",
      "kind": "curve",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "The occipital border, deeply denticulated, articulates with the occipital, forming one-half of the lambdoidal suture."
     },
     {
      "name": "frontal angle",
      "kind": "point",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "The frontal angle is practically a right angle, and corresponds with the point of meeting of the sagittal and coronal sutures;"
     },
@@ -1011,7 +1011,7 @@
     {
      "name": "sphenoidal angle",
      "kind": "point",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "The sphenoidal angle, thin and acute, is received into the interval between the frontal bone and the great wing of the sphenoid."
     },
@@ -1025,7 +1025,7 @@
     {
      "name": "occipital angle",
      "kind": "point",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "The occipital angle is rounded and corresponds with the point of meeting of the sagittal and lambdoidal sutures"
     },
@@ -1039,7 +1039,7 @@
     {
      "name": "mastoid angle",
      "kind": "point",
-     "on": "parietal bone",
+     "on": "parietal",
      "page": 135,
      "words": "The mastoid angle is truncated; it articulates with the occipital bone and with the mastoid portion of the temporal,"
     },
@@ -1680,18 +1680,18 @@
      "words": "the coronal sutures, nearly transverse in direction, between the frontal and parietals;"
     },
     {
-     "name": "stephanion",
-     "kind": "point",
-     "on": "temporal line",
-     "page": 183,
-     "words": "The point where the upper temporal line cuts the coronal suture is named the stephanion."
-    },
-    {
      "name": "frontonasal suture",
      "kind": "curve",
      "on": "nasal part",
      "page": 186,
      "words": "beneath it is the frontonasal suture, the mid-point of which is termed the nasion."
+    },
+    {
+     "name": "supraorbital arch",
+     "kind": "curve",
+     "on": "supraorbital margin",
+     "page": 189,
+     "words": "formed above by the supraorbital arch of the frontal bone, in which is the supraorbital notch or foramen"
     },
     {
      "name": "dacryon",
@@ -2197,6 +2197,13 @@
      "on": "zygomatic process",
      "page": 140,
      "words": "is a projection for the attachment of the temporomandibular ligament; and behind the anterior root is an oval depression,"
+    },
+    {
+     "name": "oval depression behind the anterior root",
+     "kind": "region",
+     "on": "squama",
+     "page": 140,
+     "words": "behind the anterior root is an oval depression, forming part of the mandibular fossa, for the reception of the condyle of the mandible."
     },
     {
      "name": "mandibular fossa",

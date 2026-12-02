@@ -2835,6 +2835,7 @@
   {
    "id": "foot_ungual",
    "applies_to": [
+    "foot_dp1",
     "foot_dp2",
     "foot_dp3",
     "foot_dp4",
