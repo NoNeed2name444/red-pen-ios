@@ -4791,13 +4791,23 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         thorax; pelvis and leg; ossicles), each licence read twice.
     [x] G: Gray's name, pages, figures and every named part for all
         206 bones, checked against the scan (skeleton/gray_*.json).
-    [ ] C, running: T0 harness, T1 source ledger (every region; the
-        last open item was the Visible Human ruling, now written), T5a
-        fetch.
-    [ ] C, next: T2c named details (talus, calcaneus), written once the
-        foot's Gray table is accepted (its names and pages come from
-        there); cut in two (the table, tags and masks; then the
-        detectors and A6's baseline).
+    [ ] C, running (2 Dec, 23:23 Cairo): T0, T1 and T5a each used
+        their two repairs and passed most lines; what is left of each
+        became a smaller task. T1c: the merge path's licence gate, two
+        vertebra levels over-claimed, one count's label, one row's
+        condition (the NIH 3D version question was ruled; see
+        CONSENSUS-SKELETON.md section 3). T5a2: an empty or non-OBJ file
+        and NaN or infinite coordinates must be clear read errors. T0b:
+        the logger kept on every way out of a role, its counts read
+        after the pipe drains, free text withheld, harness refusals
+        printed, A16 failing when a result has no timing.json, the STL
+        signature needing its structure (ruled in CONSENSUS.md 13.4).
+    [ ] C, running: T2c named details (talus, calcaneus), first half
+        (table, tags, masks). Table and tags built (25 of 28 features;
+        3 missing with reasons); masks stopped on two questions, now
+        ruled in CONSENSUS.md (a spacing is the sampling's radius; tags
+        of different parts are disjoint, masks may share a border).
+        Second half next: detectors and A6's baseline.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
     [ ] P: T9 a GitHub machine reads the whole-skeleton sources and

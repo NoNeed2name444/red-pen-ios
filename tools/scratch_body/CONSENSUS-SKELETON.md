@@ -98,6 +98,12 @@ decides them alone.
   version stays refused. The older page's share-alike wording is written in `status_reason`, and the owner is told.
 - **A licence named without its version** ("CC-BY" alone) is `held` with reason "licence version unread", not
   refused: not knowing is not a failure. A later reading of the source's own page can admit it.
+  That later reading may be another checker's verdict on the same entry (the same entry number on the same host),
+  read from the entry's own page with the version printed there; the row then names that verdict in
+  `licence_evidence`. A verdict on a different entry, even a sibling of the same set, never supplies the version.
+  (Ruled 2 Dec, 23:12 Cairo, for three NIH 3D rows; they stay held for their other reasons.)
+- **The Gray class's members are its plates.** Each plate or figure is one view with its own donor key, so two
+  views of one bone do not collide; the class still counts as one book (CONSENSUS-PILOT.md section 1).
 
 ---
 

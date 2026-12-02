@@ -64,13 +64,13 @@ FEATURES = [
          gray=("talus", "second smaller tubercle"), rule="talus_medial_tubercle", param="prominence"),
     dict(bone="talus", name="groove for the flexor hallucis longus", kind="curve",
          gray=("talus", "groove for the Flexor hallucis longus"), rule="talus_fhl_groove", param="groove depth"),
-    dict(bone="talus", name="sulcus tali", kind="curve", gray=("talus", "sulcus tali"), rule="talus_sulcus_tali",
-         param="groove depth"),
     dict(bone="talus", name="posterior calcaneal facet", kind="region",
          gray=("talus", "posterior calcaneal articular surface"), rule="talus_facet_posterior",
          param="area (checked only)"),
     dict(bone="talus", name="middle calcaneal facet", kind="region",
          gray=("talus", "middle calcaneal articular surface"), rule="talus_facet_middle", param="area (checked only)"),
+    dict(bone="talus", name="sulcus tali", kind="curve", gray=("talus", "sulcus tali"), rule="talus_sulcus_tali",
+         param="groove depth"),
     dict(bone="talus", name="anterior calcaneal facet", kind="region",
          gray=("talus", "anterior calcaneal articular surface"), rule="talus_facet_anterior",
          param="area (checked only)"),
@@ -216,6 +216,27 @@ def _loop(idx, P):
     return idx[np.argsort(ang)]
 
 
+def _walk(idx, A, P):
+    """A closed boundary (vertex indices) in the order of its own edges: from one vertex to the nearest unvisited
+    boundary neighbour, until the walk returns. An outline with holes or pieces yields its longest run."""
+    idx = np.asarray(idx, int)
+    if len(idx) < 3:
+        return idx
+    on = set(idx.tolist())
+    seen = {int(idx[0])}
+    order = [int(idx[0])]
+    cur = int(idx[0])
+    while True:
+        nb = [j for j in A.indices[A.indptr[cur]:A.indptr[cur + 1]] if j in on and j not in seen]
+        if not nb:
+            break
+        nxt = min(nb, key=lambda j: np.linalg.norm(P[j] - P[cur]))
+        seen.add(nxt)
+        order.append(nxt)
+        cur = nxt
+    return np.asarray(order, int)
+
+
 def _along(idx, P, axis=None):
     """idx ordered by the position along the main direction of idx (or the axis given)."""
     if len(idx) < 3:
@@ -311,8 +332,11 @@ def _head_q(g, talus):
     return q, outward, AX
 
 
+TROCHLEA_NORMAL = 0.8      # the trochlea is the flat top: its normal within about 37 degrees of up (the walls turn away)
+
+
 def rule_talus_trochlea(g, done):
-    up = g.nb[:, 1] > CONVEX_NORMAL
+    up = g.nb[:, 1] > TROCHLEA_NORMAL
     talus = _talus_build()
     cand = up & (g.vb[:, 2] < talus.HEAD_C[2])                 # the body's upper surface, behind the head's centre
     return _tag_region(g, g.comp(cand))
@@ -322,7 +346,7 @@ def _trochlea_edge_arcs(g, done):
     """The trochlea's outline ordered round it, split at its front and back ends into its two long sides: the arc on
     the medial side (larger x) and the arc on the lateral side. Each arc is a curve from end to end."""
     tro = _need(done, "talus/trochlea")["vertices"]
-    loop = _loop(g.boundary(tro), g.vb)
+    loop = _walk(g.boundary(tro), g.A, g.vb)
     if len(loop) < 8:
         raise Missing("the trochlea's outline has %d vertices" % len(loop))
     z = g.vb[loop, 2]
@@ -463,8 +487,9 @@ def _proj(P):
 
 
 def _talus_contact(g, done, which):
-    """The talus vertices that touch the calcaneus facet number `which` (0 posterior, 1 middle, 2 anterior): each
-    talus vertex within the contact distance of the calcaneus's facet outlines is given to the facet it is nearest."""
+    """The talus vertices that touch the calcaneus facet number `which` (0 posterior, 1 middle, 2 anterior): each talus
+    vertex within the contact distance of the calcaneus's facet outlines is given to the facet of its nearest vertex;
+    the largest piece of those given to this facet is the talar facet."""
     cal = done["__bones__"]["calcaneus"]
     facets = done["__calc_facets__"]
     pts = []
@@ -478,7 +503,7 @@ def _talus_contact(g, done, which):
     d, j = tree.query(g.v, k=1)
     near = d < done["__contact_mm__"]
     mine = near & (own[j] == which)
-    return g.comp(mine & (np.arange(len(g.v)) >= 0)) if mine.any() else np.array([], int)
+    return g.comp(mine) if mine.any() else np.array([], int)
 
 
 def rule_talus_facet_posterior(g, done):
@@ -604,7 +629,6 @@ def rule_calc_anterior_tubercle(g, done):
 
 
 RULES = {name[len("rule_"):]: fn for name, fn in list(globals().items()) if name.startswith("rule_")}
-RULES = {k: v for k, v in RULES.items()}
 
 
 def _calc_polygon_facets(bones):
@@ -670,13 +694,6 @@ def tags(code, fields, meshes):
         out[key] = tag
         done[key] = tag
     return out
-
-
-def _tag_points_grp(tag):
-    """A tag's points in the group frame (for the nearest-neighbour windows and the masks)."""
-    if "missing" in tag:
-        return None
-    return tag["pos"]
 
 
 def feature_masks(code, fields, meshes):
@@ -773,7 +790,7 @@ def print_tags(code="tar", fields=None, meshes=None, outdir=None, log=print):
         key = feature_key(feat)
         tag = tg[key]
         if "missing" in tag:
-            log("MISSING %-40s %-9s" % (key, feat["kind"]))
+            log("MISSING %-40s %-9s reason: %s" % (key, feat["kind"], tag["missing"]))
             continue
         p = tag["pos_b"]
         if tag["kind"] == "curve":
@@ -789,6 +806,85 @@ def print_tags(code="tar", fields=None, meshes=None, outdir=None, log=print):
     for p in paths:
         log("picture %s" % p)
     return tg, paths
+
+
+def _on_chain(part_name, entry):
+    """The Gray parts a part lies on, by its 'on' field, followed up the table (a part lies on its own 'on' part)."""
+    parts = {p["name"]: p for p in gray_table()[entry]["parts"]}
+    out, cur = set(), part_name
+    while cur in parts and parts[cur].get("on") and parts[cur]["on"] not in out and len(out) < 10:
+        cur = parts[cur]["on"]
+        out.add(cur)
+    return out
+
+
+def _overlap_reason(fa, fb):
+    """Why two features' masks may share vertices: Gray's 'on' says one part lies on the other, or they are one part.
+    None when neither holds (the overlap is then printed as unexplained)."""
+    if fa["gray"] is None or fb["gray"] is None:
+        return None
+    ea, pa = fa["gray"]
+    eb, pb = fb["gray"]
+    if ea != eb:
+        return None
+    if pa == pb:
+        return "the same Gray part (%r)" % pa
+    if pb in _on_chain(pa, ea):
+        return "Gray: %r lies on %r" % (pa, pb)
+    if pa in _on_chain(pb, eb):
+        return "Gray: %r lies on %r" % (pb, pa)
+    return None
+
+
+def print_masks(code="tar", fields=None, meshes=None, log=print):
+    """--masks: the sample points with the feature masks (avg_frame.sample_points, called with no masks argument so
+    that it imports this module's feature_masks itself), the count inside and outside the masks per bone, the median
+    nearest-neighbour spacing inside and outside, and every overlap of two masks of one bone with its reason."""
+    from scipy.spatial import cKDTree as _KD
+    if fields is None:
+        fields = avg_frame.template(code, log=lambda *a: None)
+    if meshes is None:
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    pts = avg_frame.sample_points(code, fields, log=log)
+    masks = feature_masks(code, fields, meshes)
+    names = {k: i for i, k in enumerate(masks)}
+    bone_of = pts["bone"]
+    for k, b in enumerate(avg_frame.group(code)["bones"]):
+        sel = np.flatnonzero(bone_of == k)
+        P = pts["p"][sel]
+        inside_mask = np.zeros(len(sel), bool)
+        for key, idx in pts["tags"].items():
+            if key in masks and masks[key][0] == b:
+                pos = np.searchsorted(sel, idx)
+                ok = (pos < len(sel))
+                ok[ok] = sel[pos[ok]] == idx[ok]
+                inside_mask[pos[ok]] = True
+        n_in, n_out = int(inside_mask.sum()), int((~inside_mask).sum())
+        if len(P) > 1:
+            d, _ = _KD(P).query(P, k=2)
+            nn = d[:, 1]
+            med_in = float(np.median(nn[inside_mask])) if n_in else float("nan")
+            med_out = float(np.median(nn[~inside_mask])) if n_out else float("nan")
+        else:
+            med_in = med_out = float("nan")
+        log("mask sample %-22s inside %6d (median nearest spacing %.2f mm)  outside %6d (%.2f mm)"
+            % (b, n_in, med_in, n_out, med_out))
+    feats = {feature_key(f): f for f in FEATURES}
+    keys = list(masks)
+    n_over = 0
+    for i in range(len(keys)):
+        for j in range(i + 1, len(keys)):
+            a, b = keys[i], keys[j]
+            if masks[a][0] != masks[b][0]:
+                continue
+            both = int((masks[a][1] & masks[b][1]).sum())
+            if not both:
+                continue
+            n_over += 1
+            reason = _overlap_reason(feats[a], feats[b]) or "UNEXPLAINED: no Gray 'on' relation between the two parts"
+            log("overlap %s  x  %s : %d vertices  (%s)" % (a, b, both, reason))
+    log("masks: %d features with a mask; %d overlapping pairs" % (len(keys), n_over))
+    return pts, masks
 
 
 # the views: three sides of each bone that show its features (each is a view of the bone in its own frame)
@@ -853,13 +949,16 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="the named features of the group's bones (table, tags)")
     ap.add_argument("--table", action="store_true")
     ap.add_argument("--tags", action="store_true")
+    ap.add_argument("--masks", action="store_true")
     ap.add_argument("--code", default="tar")
     a = ap.parse_args()
-    if not (a.table or a.tags):
-        ap.error("give --table or --tags")
+    if not (a.table or a.tags or a.masks):
+        ap.error("give --table, --tags or --masks")
     fields = avg_frame.template(a.code)
     meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(a.code)["bones"]}
     if a.table:
         print_table(a.code, fields, meshes)
     if a.tags:
         print_tags(a.code, fields, meshes)
+    if a.masks:
+        print_masks(a.code, fields, meshes)

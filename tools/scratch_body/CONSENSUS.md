@@ -74,7 +74,9 @@ compares fingerprints.
 **Sample points p_v.** Farthest-point sampling (seed 0) of the template's fine mesh (`sdf.finish` fine output) at
 1.5 mm spacing, 0.75 mm inside feature masks (section 3.3). Each point keeps its bone label, its normal n_v (the
 field's gradient) and its feature tags. Estimated 11,000 to 14,000 points for the 7 tarsals; the skull uses 2 mm
-spacing. A discrete sampling is not stable under last-bit differences either, so the points are **computed once**, by
+spacing. A spacing here is the sampling's radius: no two points of one zone lie closer than it, and every vertex of the
+fine mesh lies within it of a point. The median distance to the nearest point comes out about 1.15 to 1.2 times the
+radius (0.88 mm inside the talus's masks at 0.75), and is not the test. A discrete sampling is not stable under last-bit differences either, so the points are **computed once**, by
 the build's template job, and published with it as `points.json` (int16 at 0.01 mm, normals as int8 x 3, labels and
 tags; about 120 KB for the tarsus; it is our own model's data, not a source's). Every later job of the build reads the
 points from that pinned result. The committed shape (B-spline coefficients) does not depend on them.
@@ -238,7 +240,15 @@ less than half the distance from the feature to its nearest neighbour of the sam
 of 6 mm (radius) and 10 mm (ball). They are not fixed numbers: on the skull base the built foramina lie 4 to 6 mm apart
 (from `foramina.py`'s page points: the tympanic canaliculus 4.6 mm from the jugular fossa's centre, 5.1 from the
 carotid, 5.3 from the cochlear aqueduct; the mastoid canaliculus 4.1 from the jugular fossa; the spinosum 4.2 from the
-rim of the oval foramen; computed by the critic, to be reprinted by `avg_features.py`).
+rim of the oval foramen; computed by the critic, to be reprinted by `avg_features.py`). The neighbour is taken on the
+surface the detector searches: the same bone, or one region of the fused skull. A talar facet 0.9 mm across the joint
+from its calcaneal partner lies on another bone and does not narrow the window.
+
+**Tags and masks.** A feature's tag is the set of template vertices it names; its mask is the vertices within
+`FEATURE_NEAR_STEPS` grid steps of the tag, on the same bone. Two different parts' tags share no vertex, unless they are
+the same Gray part (a facet and its own rim) or Gray says one lies on the other. Masks may overlap along a shared
+border: both uses of a mask (closer sampling, a missing feature's abstention) only grow a zone, so an overlap there
+costs nothing. Each overlap is printed with its vertex count.
 
 **Search.** After level 8, the candidates for each feature are found within its window, with a detector for its kind:
 - `point`: the extremum of a directional height;
@@ -1032,6 +1042,11 @@ name does not carry its build id.
 verdicts, timings, memory, errors' types and messages with numbers rounded) and never a header field, an affine, a
 description string or an array. Tracebacks are printed with local values removed. A2 scans `run.log` before exit; a job
 whose log fails A2 deletes its other results and exits 1.
+A role's line passes only if it is made of whitelisted `key=value` pairs; any other line, free text included, is
+withheld and counted by its reason. The harness's own lines (a refusal, a check's verdict, the logger's counts) come
+from a fixed set of its own messages, print their reasons in full, and still have their numbers rounded. The logger
+stays in place on every way out of a role (an exception, `SystemExit`, `KeyboardInterrupt`), and its counts and the A2
+scan are read only after its pipe has been drained to the end.
 
 **Downloads** go only to `$SCRATCH_OUT/raw`, never into `$SRC` or the working directory. Results are flat files in
 `$OUT` (one directory level at most), names matching `[A-Za-z0-9._-]+`, each < 2 MB.
