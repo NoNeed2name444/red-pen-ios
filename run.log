@@ -1,0 +1,11 @@
+job others started; numpy 2.5.3
+rate-limit header from zenodo.org: x-ratelimit-limit = 133
+rate-limit header from zenodo.org: x-ratelimit-remaining = 132
+rate-limit header from zenodo.org: x-ratelimit-reset = 1796244404
+rate-limit header from zenodo.org: retry-after = 60
+range support: HTTP 206, total size 3735101444 bytes
+range support: HTTP 206, total size 3735101444 bytes
+BONEDAT: parts listed 8; smallest part with surfaces: 15189761
+FIGSHARE KA25: files 84; OBJ read 28; total bytes 2083680498
+NORAW verdict: PASS; result files scanned: 4; log lines scanned: 9; violations: 0
+raw folder after the job: 0 entries []
