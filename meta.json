@@ -1,0 +1,10 @@
+{
+ "name": "avg-skel-prb-17",
+ "sha": "f6d67940a1d68bbcf94ed08a8011b86983b2460b",
+ "run_id": "46972447958",
+ "exit_code": 0,
+ "seconds": 235,
+ "patch_applied": true,
+ "cores": 4,
+ "memory_mb": 15983
+}
