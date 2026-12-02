@@ -263,7 +263,7 @@ sampling inside its mask, 2.25 mm on the foot): a point within it; a curve withi
 within it everywhere; a region with its centroid within it and its area within 25% of the tag's. Moved rigidly, the
 template gives the same hits moved, to within 0.1 mm. A feature the template does not show clearly enough for its
 detector (confidence under 0.5) is listed as missing with that reason, and another part from the group's Gray table
-takes its place if the group would fall under its count.
+takes its place if the group would fall under the count section 14 sets (25 for the talus and calcaneus).
 
 **Assignment, jointly per region.** All `point` and `ring` candidates of one region (a bone, or a region of the skull
 base) are assigned to the template's features at once by `scipy.optimize.linear_sum_assignment`, on a cost of position
