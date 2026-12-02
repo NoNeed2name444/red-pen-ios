@@ -1,0 +1,2 @@
+OTHERS: BoneDat parts listed 8; surface-holding parts 1; smallest with surfaces: none
+OTHERS: figshare KA25 files 84, total bytes 2083680498, surfaces read 28
