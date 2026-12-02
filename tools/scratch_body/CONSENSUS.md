@@ -258,6 +258,13 @@ costs nothing. Each overlap is printed with its vertex count.
 - `region`: a closing curvature edge;
 - `sheet`: the medial surface of the bone between two facing surfaces less than 4 mm apart.
 
+On the template each detector must find its own tag, to within the feature's least resolvable scale (three times the
+sampling inside its mask, 2.25 mm on the foot): a point within it; a curve within 1 mm on average along the tag and
+within it everywhere; a region with its centroid within it and its area within 25% of the tag's. Moved rigidly, the
+template gives the same hits moved, to within 0.1 mm. A feature the template does not show clearly enough for its
+detector (confidence under 0.5) is listed as missing with that reason, and another part from the group's Gray table
+takes its place if the group would fall under its count.
+
 **Assignment, jointly per region.** All `point` and `ring` candidates of one region (a bone, or a region of the skull
 base) are assigned to the template's features at once by `scipy.optimize.linear_sum_assignment`, on a cost of position
 (mm), radius (relative) and axis direction (degrees, rings only), each divided by its expected spread. A feature's
@@ -1047,6 +1054,11 @@ withheld and counted by its reason. The harness's own lines (a refusal, a check'
 from a fixed set of its own messages, print their reasons in full, and still have their numbers rounded. The logger
 stays in place on every way out of a role (an exception, `SystemExit`, `KeyboardInterrupt`), and its counts and the A2
 scan are read only after its pipe has been drained to the end.
+So the role runs as a child process whose stdout and stderr are pipes to the harness, and it holds no descriptor of
+the job's own output. The harness judges every line, drains the pipes, writes `timing.json` and `checks.txt`, runs
+the A2 scan and sets the job's exit code from the child's status: a child that ends by `os._exit`, a signal or any
+non-zero status makes the job fail, and no job exits 0 without those files and a finished scan. Every pattern of the A2
+scan runs in time linear in its input (a 2 MB result of whitespace or repeated prefixes is scanned in under a second).
 
 **Downloads** go only to `$SCRATCH_OUT/raw`, never into `$SRC` or the working directory. Results are flat files in
 `$OUT` (one directory level at most), names matching `[A-Za-z0-9._-]+`, each < 2 MB.

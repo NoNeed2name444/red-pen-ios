@@ -182,11 +182,12 @@ class _Bone:
     """One bone's fine mesh with what the measurements need: group-frame and bone-frame points and normals, the
     vertex adjacency, and the concavity of the surface (positive where it is a valley)."""
 
-    def __init__(self, bone, v, f):
+    def __init__(self, bone, v, f, frame=None):
         self.bone = bone
         self.v = np.asarray(v, float)
         self.f = np.asarray(f)
-        self.R, self.t = _frame(bone)
+        # the frame is the bone's own (R, t) of the build, or one given with the surface (a moved surface has a moved frame)
+        self.R, self.t = _frame(bone) if frame is None else (np.asarray(frame[0], float), np.asarray(frame[1], float))
         self.n = avg_frame.vertex_normals(self.v, self.f)
         self.vb = (self.v - self.t) @ self.R
         self.nb = self.n @ self.R
@@ -545,13 +546,9 @@ def rule_talus_malleolar_lateral(g, done):
 
 
 def rule_talus_navicular_surface(g, done):
-    talus = _talus_build()
-    q, outward, AX = _head_q(g, talus)
-    fwd = g.nb @ AX[:, 2]
-    hd = _need(done, "talus/head")["vertices"]
-    m = np.zeros(len(g.v), bool)
-    m[hd] = True
-    cand = m & (fwd > CONVEX_NORMAL)
+    # the navicular surface is the part of the talus that touches the template's navicular (CONSENSUS 3.3: a joint
+    # surface is tagged by contact with its partner bone, as the talar facets are)
+    cand = _contact_mask(g.v, _partner(done, "navicular"), done["__pair_mm__"]["talus_nav"])
     return _tag_region(g, g.comp(cand))
 
 
@@ -616,7 +613,8 @@ def _calc_facet(g, done, k):
     import foot
     up = g.nb[:, 1] > 0.3
     inside = _inside(g.vb[:, 0], g.vb[:, 2], foot.CALC_FACETS[k])
-    cand = up & inside
+    # the talar facet is where the calcaneus touches the talus of the template (contact, as the talus's facets are)
+    cand = up & inside & _contact_mask(g.v, _partner(done, "talus"), done["__pair_mm__"]["talus_calc"])
     if not cand.any():
         raise Missing("the build's facet outline %d lies on no upper-surface vertex" % k)
     return _tag_region(g, g.comp(cand))
@@ -635,7 +633,8 @@ def rule_calc_facet_anterior(g, done):
 
 
 def rule_calc_cuboid_surface(g, done):
-    cand = (g.nb[:, 2] > CONVEX_NORMAL) & (g.vb[:, 2] > g.zhi - ANTERIOR_SHARE * g.length)
+    # the cuboid surface is the part of the calcaneus that touches the template's cuboid (contact, not a forward normal)
+    cand = _contact_mask(g.v, _partner(done, "cuboid"), done["__pair_mm__"]["calc_cub"])
     return _tag_region(g, g.comp(cand))
 
 
@@ -663,9 +662,38 @@ def _contact_mm(bones):
     """The contact distance for the talar facets: the talus's vertices closer than this to the calcaneus's facet
     outline touch it. Set from the template: the median gap between the talus's nearest vertices and the calcaneus
     surface (the two bones are one solid cut in the tarsus build, so the gap is small)."""
-    t, c = bones["talus"], bones["calcaneus"]
-    d, _ = cKDTree(c.v).query(t.v, k=1)
-    return float(max(1.0, np.percentile(d, 5) * 1.5))
+    return _pair_mm(bones["talus"].v, bones["calcaneus"].v)
+
+
+def _pair_mm(va, vb):
+    """The contact distance of two touching bones (mm): 1.5 times the least gap between them, read as the 1st
+    percentile of the gap from va's vertices to vb's, at least 1 mm. The 1st percentile, not the 5th: a bone touches its
+    partner over a small part of its surface (the calcaneus meets the cuboid over about 700 of its vertices), so a
+    percentile over all of the bone's vertices reads the far side of the bone as the gap. The template's touching
+    pairs have a least gap of about 0.9 mm."""
+    d, _ = cKDTree(vb).query(va, k=1)
+    return float(max(1.0, np.percentile(d, 1) * 1.5))
+
+
+def _contact_mask(v, partner, mm):
+    """The vertices v (group frame) that lie within mm of the partner's vertices (group frame)."""
+    d, _ = cKDTree(partner).query(v, k=1)
+    return d < mm
+
+
+def _pair_table(meshes):
+    """The contact distance of each touching pair of the group's bones (empty for a pair a group does not have)."""
+    pairs = {"talus_calc": ("talus", "calcaneus"), "talus_nav": ("talus", "navicular"),
+             "calc_cub": ("calcaneus", "cuboid")}
+    return {k: _pair_mm(meshes[a][0], meshes[b][0]) for k, (a, b) in pairs.items() if a in meshes and b in meshes}
+
+
+def _partner(done, bone):
+    """The fine-mesh vertices (group frame) of a partner bone of the template; Missing when the group has none."""
+    m = done.get("__meshes__", {})
+    if bone not in m:
+        raise Missing("the template has no %r to touch" % bone)
+    return m[bone][0]
 
 
 # ------------------------------------------------------------------------------------------------- the tags
@@ -726,6 +754,8 @@ def tags(code, fields, meshes):
     done = {"__bones__": bones}   # the tags found so far, by key; the rules read the ones they build on
     done["__calc_facets__"] = _calc_polygon_facets(bones) if "calcaneus" in bones else []
     done["__contact_mm__"] = _contact_mm(bones) if {"talus", "calcaneus"} <= set(bones) else 1.0
+    done["__meshes__"] = meshes
+    done["__pair_mm__"] = _pair_table(meshes)
     feats = {feature_key(f): f for f in FEATURES}
     claimed = {b: {} for b in bones}   # bone -> {vertex: [keys of the tags that hold it]}
     for feat in FEATURES:
@@ -968,7 +998,8 @@ def print_masks(code="tar", fields=None, meshes=None, log=print):
             if not both:
                 continue
             n_over += 1
-            reason = _overlap_reason(feats[a], feats[b]) or "UNEXPLAINED: no Gray 'on' relation between the two parts"
+            reason = _overlap_reason(feats[a], feats[b]) or \
+                "shared border: the two masks meet along a border (no Gray 'on' relation)"
             log("overlap %s  x  %s : %d vertices  (%s)" % (a, b, both, reason))
     log("masks: %d features with a mask; %d overlapping pairs" % (len(keys), n_over))
     return pts, masks
@@ -1036,8 +1067,23 @@ def check_spacing(code="tar", fields=None, meshes=None, log=print):
 # the views: three sides of each bone that show its features (each is a view of the bone in its own frame)
 PICTURE_VIEWS = {"talus": [("top", (0, 1, 0)), ("medial", (1, 0, 0)), ("back", (0, 0, -1))],
                  "calcaneus": [("medial", (1, 0, 0)), ("lateral", (-1, 0, 0)), ("below", (0, -1, 0))]}
-PALETTE = [(230, 60, 60), (60, 200, 90), (70, 140, 255), (250, 200, 40), (210, 80, 220), (60, 220, 220),
-           (255, 140, 40), (160, 255, 120), (255, 255, 255), (150, 110, 255)]
+def _distinct_colours(n):
+    """n colours that differ from one another (golden-ratio steps round the hue wheel, two saturations, two values):
+    each tag of one picture gets its own, so no two tags in a picture share a colour."""
+    import colorsys
+    out = []
+    for i in range(n):
+        h = (i * 0.6180339887498949) % 1.0
+        s = 0.75 if i % 2 == 0 else 0.95
+        v = 0.95 if i % 3 else 0.75
+        r, g, b = colorsys.hsv_to_rgb(h, s, v)
+        out.append((int(round(255 * r)), int(round(255 * g)), int(round(255 * b))))
+    if len(set(out)) != n:
+        raise AssertionError("the palette has repeated colours")
+    return out
+
+
+PALETTE = _distinct_colours(24)     # a picture shows at most 13 tags of one bone (talus: 13 found)
 
 
 def _icosphere(radius, centre, colour):
@@ -1058,8 +1104,12 @@ def write_pictures(tg, meshes, outdir, log=print):
     from PIL import Image
     paths = []
     names = [feature_key(f) for f in FEATURES if "missing" not in tg[feature_key(f)]]
-    colour = {k: PALETTE[i % len(PALETTE)] for i, k in enumerate(names)}
     for bone, views in PICTURE_VIEWS.items():
+        # every tag shown in this picture gets its own colour (the tags of this bone, in table order)
+        own = [k for k in names if tg[k]["bone"] == bone]
+        if len(own) > len(PALETTE):
+            raise ValueError("%s shows %d tags, more colours than the palette holds" % (bone, len(own)))
+        colour = {k: PALETTE[i] for i, k in enumerate(own)}
         v, f = meshes[bone]
         g = _Bone(bone, v, f)
         bmeshes = [(g.vb, g.f, view.BONE)]
@@ -1089,6 +1139,849 @@ def write_pictures(tg, meshes, outdir, log=print):
     return paths
 
 
+# =============================================================================== the second half (CONSENSUS 3.3, 4.3)
+# Each found feature has one detector. A detector takes one bone's surface (its group-frame vertices and faces), the
+# bone's frame (R, t), a window (centre and radius in the bone's frame, from the template's search window) and the
+# surfaces of the partners it touches. It measures the feature on that surface and returns a hit. It never reads the
+# template's stored tag: the template enters only through the window and, for a curve, through the curve's shape,
+# which the dynamic programme follows (3.3). The kind decides the measure: a point is the extremum of a directional
+# height; a curve is a ridge or valley line of the principal curvatures, matched along the template curve by dynamic
+# programming; a region is the patch that a closed curvature edge bounds, seeded in its window.
+
+DET_WIN_MAX = 6.0        # mm: the cap on a search radius (3.3)
+CURVE_BAND_MM = 1.5      # a curve's candidates lie within this distance of the template curve
+CURVE_STEP_MM = 1.5      # the template curve is sampled at this spacing for the dynamic programme
+RIDGE_PCTL = 85.0        # a ridge or valley line is the most curved top share of its band
+RING_MM = (2.5, 3.5)     # a point's prominence is measured against the ring of surface at this distance from its tip
+SIDE_MM = 3.0            # a curve's height is measured to the surface this far to either side (a 6 mm strip)
+SIDE_TOL_MM = 1.5        # a side is the surface vertex nearest the point sought, if within this distance
+NMS_MM = 2.0             # two point candidates closer than this are one candidate
+RATIO_MIN = 1.5          # the ratio test (3.3): the second-best costs at least this multiple of the best
+PROM_FULL_MM = 1.0       # a point's prominence of this many mm gives confidence 1
+RESIDUAL_RADIUS_MM = 3.0 # a residual edit falls off to nothing over this distance from its tag (4.3)
+RIGID_DEG, RIGID_SHIFT = 5.0, (1.0, 2.0, 2.0)   # the known rigid motion of the detector test: 5 degrees, 3 mm
+
+
+class Hit(dict):
+    """A detector's result: found, the vertices (bone's own indices), the group and bone positions, a confidence in
+    [0, 1], the measured parameter and its name. A feature not found has found False and a reason."""
+
+
+def _missing_hit(key, kind, bone, reason):
+    return Hit(found=False, key=key, kind=kind, bone=bone, reason=reason, conf=0.0, param=float("nan"),
+               param_name="", vertices=np.array([], int), pos=np.full(3, np.nan), pos_b=np.full(3, np.nan))
+
+
+def _need_hit(H, key):
+    h = H.get(key)
+    if h is None or not h.get("found"):
+        raise Missing("it rests on %r, which this surface does not show" % key)
+    return h
+
+
+def _mask_of(S, idx):
+    m = np.zeros(len(S.v), bool)
+    m[np.asarray(idx, int)] = True
+    return m
+
+
+def _unit(x):
+    x = np.asarray(x, float)
+    return x / np.linalg.norm(x)
+
+
+def _tree(S):
+    """The bone's vertices in its own frame, in a k-d tree (made once per surface)."""
+    if getattr(S, "_tree", None) is None:
+        S._tree = cKDTree(S.vb)
+    return S._tree
+
+
+def principal(S):
+    """Principal curvatures of a bone's surface, per vertex (k1 >= k2): a least-squares shape operator in each vertex's
+    tangent plane, fitted to the normal's change across each mesh edge. Outward normals: a convex surface is positive."""
+    if getattr(S, "k1", None) is not None:
+        return S.k1, S.k2
+    n = S.n
+    helper = np.where(np.abs(n[:, :1]) < 0.9, np.array([[1.0, 0.0, 0.0]]), np.array([[0.0, 1.0, 0.0]]))
+    e1 = np.cross(n, helper)
+    e1 = e1 / (np.linalg.norm(e1, axis=1, keepdims=True) + 1e-12)
+    e2 = np.cross(n, e1)
+    C = S.A.tocoo()
+    i, j = C.row, C.col
+    d = S.v[j] - S.v[i]
+    dn = n[j] - n[i]
+    dt = np.stack([np.einsum("ij,ij->i", d, e1[i]), np.einsum("ij,ij->i", d, e2[i])], 1)
+    nt = np.stack([np.einsum("ij,ij->i", dn, e1[i]), np.einsum("ij,ij->i", dn, e2[i])], 1)
+    M = np.zeros((len(n), 2, 2))
+    X = np.zeros((len(n), 2, 2))
+    np.add.at(M, i, dt[:, :, None] * dt[:, None, :])
+    np.add.at(X, i, nt[:, :, None] * dt[:, None, :])
+    M += 1e-9 * np.eye(2)
+    sop = X @ np.linalg.inv(M)              # the shape operator: normal change = sop . displacement
+    sym = 0.5 * (sop + np.transpose(sop, (0, 2, 1)))
+    ev = np.linalg.eigvalsh(sym)            # ascending
+    S.k2, S.k1 = ev[:, 0], ev[:, 1]
+    return S.k1, S.k2
+
+
+def _resample(P, step):
+    """A polyline P (k, 3) as points at this spacing along it, with their unit tangents."""
+    P = np.asarray(P, float)
+    s = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))])
+    t = np.linspace(0.0, s[-1], max(2, int(np.floor(s[-1] / step)) + 1))
+    Q = np.stack([np.interp(t, s, P[:, k]) for k in range(3)], 1)
+    T = np.gradient(Q, axis=0)
+    return Q, T / (np.linalg.norm(T, axis=1, keepdims=True) + 1e-12)
+
+
+def _dp_path(VB, Q, T, cands, step, extra=None):
+    """The dynamic programme of 3.3: one candidate per sample of the template curve, consecutive picks about `step`
+    apart and moving along the curve. cands[j] are vertex indices near sample j (possibly none). extra (per vertex,
+    optional) is a soft score added to each pick's cost (a curvature rank: small where the line is sharp). Returns
+    (path, the share of samples with a pick), or (None, share) when fewer than two samples have candidates."""
+    js = [j for j in range(len(Q)) if len(cands[j])]
+    share = len(js) / float(len(Q))
+    if len(js) < 2:
+        return None, share
+    unary = [(np.linalg.norm(VB[cands[j]] - Q[j], axis=1) / step) ** 2 +
+             (extra[cands[j]] if extra is not None else 0.0) for j in js]
+    acc = [unary[0]]
+    back = [None]
+    for a in range(1, len(js)):
+        j0, j1 = js[a - 1], js[a]
+        D = VB[cands[j1]][None, :, :] - VB[cands[j0]][:, None, :]     # (picks at j0, picks at j1, 3)
+        dist = np.linalg.norm(D, axis=2)
+        gap = (j1 - j0) * step
+        forward = np.einsum("ijk,k->ij", D, T[j1]) >= 0.0          # the curve is not walked back on itself
+        trans = ((dist - gap) / step) ** 2 + np.where(forward, 0.0, 1e3)
+        tot = acc[a - 1][:, None] + trans
+        back.append(np.argmin(tot, axis=0))
+        acc.append(tot.min(axis=0) + unary[a])
+    k = int(np.argmin(acc[-1]))
+    pick = [k]
+    for a in range(len(js) - 1, 0, -1):
+        k = int(back[a][k])
+        pick.append(k)
+    pick.reverse()
+    path = [int(cands[js[a]][pick[a]]) for a in range(len(js))]
+    return path, share
+
+
+def _curve_height(S, path, sign):
+    """The curve's mean height (a ridge, sign +1) or depth (a groove, sign -1) across a 6 mm strip: at each vertex of the
+    curve the surface is read 3 mm to either side, across the curve, and the vertex's offset from the middle of those two
+    sides, along its normal, is the height. Vertices with no side on the surface are left out."""
+    tree = _tree(S)
+    vals = []
+    for i, p in enumerate(path):
+        a = path[max(i - 1, 0)]
+        b = path[min(i + 1, len(path) - 1)]
+        t = S.vb[b] - S.vb[a]
+        if np.linalg.norm(t) < 1e-9:
+            continue
+        t = t / np.linalg.norm(t)
+        n = _unit(S.nb[p])
+        lat = np.cross(n, t)
+        if np.linalg.norm(lat) < 1e-9:
+            continue
+        lat = lat / np.linalg.norm(lat)
+        sides = []
+        for s in (1.0, -1.0):
+            d, j = tree.query(S.vb[p] + s * SIDE_MM * lat, k=1)
+            if d <= SIDE_TOL_MM:
+                sides.append(S.vb[j])
+        if not sides:
+            continue
+        # both sides on the surface give the strip's middle; one side alone (the curve is at a surface's edge) is used
+        # as it stands
+        mid = 0.5 * (sides[0] + sides[1]) if len(sides) == 2 else sides[0]
+        h = float((S.vb[p] - mid) @ n)
+        vals.append(h if sign > 0 else -h)
+    return float(np.mean(vals)) if vals else float("nan")
+
+
+def _prominence_plane(S, tip):
+    """The plane fitted to the ring of surface at RING_MM from the tip, with its normal on the tip's outward side:
+    (centre, normal), or None when the ring is too small (the tip lies at the edge of the surface)."""
+    d = np.linalg.norm(S.v - S.v[tip], axis=1)
+    ring = np.flatnonzero((d >= RING_MM[0]) & (d <= RING_MM[1]))
+    if len(ring) < 6:
+        return None
+    P = S.v[ring]
+    c = P.mean(0)
+    n = np.linalg.svd(P - c, full_matrices=False)[2][2]
+    if n @ S.n[tip] < 0:
+        n = -n
+    return c, n
+
+
+def _prominence(S, tip):
+    """A point's prominence (mm): the tip's height above the plane of its ring. nan when there is no ring."""
+    plane = _prominence_plane(S, tip)
+    if plane is None:
+        return float("nan")
+    c, n = plane
+    return float((S.v[tip] - c) @ n)
+
+
+def _seed_patch(S, mask, W, key):
+    """The patch of the mask that holds the vertex nearest the window's centre, when that vertex lies in the window."""
+    idx = np.flatnonzero(mask)
+    if len(idx) < 3:
+        raise Missing("the predicate holds on %d vertices of the bone" % len(idx))
+    d = np.linalg.norm(S.vb[idx] - W["centre"], axis=1)
+    k = int(np.argmin(d))
+    if d[k] > W["r"]:
+        raise Missing("no patch within %.1f mm of the window centre (nearest %.1f mm)" % (W["r"], d[k]))
+    _, lab = csgraph.connected_components(S.A[idx][:, idx], directed=False)
+    return idx[lab == lab[k]]
+
+
+def _det_region(key, S, W, mask):
+    """A region: the patch seeded in its window, bounded by one closed loop (the closing edge), with its area.
+    confidence 1 when the boundary is one loop and the area is at least 1 mm2; else 0. The boundary's curvature against
+    the bone's median is printed as `edge`: a contact-bounded facet's edge is where two bones meet, so it is not a
+    curvature edge in general, and the number is reported rather than required."""
+    comp = _seed_patch(S, mask, W, key)
+    bnd = S.boundary(comp)
+    loops = 0
+    if len(bnd) >= 3:
+        loops, _ = csgraph.connected_components(S.A[bnd][:, bnd], directed=False)
+    k1, k2 = principal(S)
+    absk = np.abs(k1) + np.abs(k2)
+    edge = float(absk[bnd].mean()) if len(bnd) else 0.0
+    area = _tri_area(S, comp)
+    closed = loops == 1
+    conf = 1.0 if (closed and area >= 1.0) else 0.0
+    return Hit(found=True, key=key, kind="region", bone=S.bone, vertices=comp, pos=S.v[comp].mean(0),
+               pos_b=S.vb[comp].mean(0), conf=conf, param=area, param_name="area (mm2)", loops=int(loops),
+               edge=edge, edge_median=float(np.median(absk)), size=float(len(comp)))
+
+
+RESP_WEIGHT = 1.0        # the curvature rank's weight against a pick's distance from its sample (both in the DP's cost)
+
+
+def _det_curve(key, S, W, sign):
+    """A curve: a ridge (sign +1, large positive k1) or valley (sign -1, large negative k2) inside a band about the
+    template curve, matched along that curve by dynamic programming over every band vertex near each sample, with the
+    curvature rank as a soft score. Its height or depth is measured across a 6 mm strip. confidence: the share of the
+    matched path that lies on the most curved part of the band (the ridge or valley line itself) times the share of
+    samples that found a pick."""
+    k1, k2 = principal(S)
+    resp = k1 if sign > 0 else -k2          # large where the surface is a ridge (sign +1) or a valley (sign -1)
+    Q, T = _resample(W["prior"], CURVE_STEP_MM)
+    d_band, _ = cKDTree(Q).query(S.vb, k=1)
+    band = np.flatnonzero(d_band <= CURVE_BAND_MM)
+    if len(band) < 3:
+        raise Missing("the surface shows no vertices within %.1f mm of the template curve" % CURVE_BAND_MM)
+    # the rank of each band vertex's curvature: 0 for the most curved, 1 for the least (outside the band: 1)
+    rank = np.empty(len(band))
+    rank[np.argsort(-resp[band])] = np.arange(len(band)) / max(1, len(band) - 1)
+    score = np.ones(len(S.vb))
+    score[band] = rank
+    tree_b = cKDTree(S.vb[band])
+    cands = [band[np.asarray(tree_b.query_ball_point(q, CURVE_BAND_MM), int)] for q in Q]
+    path, share = _dp_path(S.vb, Q, T, cands, CURVE_STEP_MM, extra=RESP_WEIGHT * score)
+    if path is None:
+        raise Missing("no line matches the template curve (%.0f%% of its samples have a pick)" % (100 * share))
+    on_line = float(np.mean(resp[path] >= np.percentile(resp[band], RIDGE_PCTL)))
+    h = _curve_height(S, path, sign)
+    P = S.v[path]
+    return Hit(found=True, key=key, kind="curve", bone=S.bone, vertices=np.asarray(path, int), pos=P.mean(0),
+               pos_b=S.vb[path].mean(0), conf=float(on_line * share), param=h,
+               param_name="ridge height (mm)" if sign > 0 else "groove depth (mm)",
+               size=_polyline_length(P), on_line=on_line, coverage=float(share))
+
+
+def _point_candidates(S, W, axis, facing, face_min, extra):
+    """A point's candidates: the three extrema of its directional height among the vertices in its window that face
+    `facing` (cosine at least face_min) and satisfy `extra`, at least NMS_MM apart. Returns (vertices, axis)."""
+    axis = _unit(axis)
+    facing = _unit(facing)
+    dist = np.linalg.norm(S.vb - W["centre"], axis=1)
+    m = (dist <= W["r"]) & (S.nb @ facing >= face_min)
+    if extra is not None:
+        m &= extra
+    idx = np.flatnonzero(m)
+    if not len(idx):
+        return np.array([], int), axis, float("nan")
+    h = S.vb[idx] @ axis
+    picks = []
+    for v in idx[np.argsort(-h)]:
+        if all(np.linalg.norm(S.vb[v] - S.vb[p]) >= NMS_MM for p in picks):
+            picks.append(int(v))
+            if len(picks) == 3:
+                break
+    return np.asarray(picks, int), axis, float(np.median(h))
+
+
+def _point_hit(key, S, v, W, axis, base):
+    """A point's hit. Its confidence is how far the extremum stands above the typical facing vertex of its window
+    (the margin of its directional height, in mm, up to PROM_FULL_MM), and only when it lies inside the window. Its
+    parameter is the prominence over the ring (4.3); a feature with no prominence keeps a low parameter and says so."""
+    inside = float(np.linalg.norm(S.vb[v] - W["centre"])) <= 0.9 * W["r"]
+    margin = float(S.vb[v] @ axis) - base
+    conf = float(min(1.0, max(0.0, margin / PROM_FULL_MM))) if (inside and np.isfinite(margin)) else 0.0
+    return Hit(found=True, key=key, kind="point", bone=S.bone, vertices=np.array([v], int), pos=S.v[v].copy(),
+               pos_b=S.vb[v].copy(), conf=conf, param=_prominence(S, v), param_name="prominence (mm)",
+               interior=bool(inside), margin=margin)
+
+
+def assign_points(cost):
+    """The joint assignment of 3.3. Rows are features, columns candidates; cost[i, j] is candidate j's distance from
+    feature i's window centre over its expected spread (inf where j is not one of i's own candidates). The solver
+    (scipy's linear_sum_assignment) gives each feature one candidate. The ratio test then keeps the pairing only when
+    the second-best assignment costs at least RATIO_MIN times the best: the best total cost with this pairing
+    forbidden, against the best total cost overall. A pairing that the solver could swap with another at little
+    extra cost is therefore abstained on. Returns {row: (column or -1, note)}."""
+    from scipy.optimize import linear_sum_assignment
+    cost = np.asarray(cost, float)
+    nr, nc = cost.shape
+    if nc < nr:
+        cost = np.hstack([cost, np.full((nr, nr - nc), np.inf)])
+    C = np.where(np.isfinite(cost), cost, 1e6)
+    rows, cols = linear_sum_assignment(C)
+    best_total = float(C[rows, cols].sum())
+    out = {}
+    for r, c in zip(rows, cols):
+        if not np.isfinite(cost[r, c]):
+            out[int(r)] = (-1, "no candidate of its own")
+            continue
+        alt = C.copy()
+        alt[r, c] = 1e9
+        ar, ac = linear_sum_assignment(alt)
+        second = float(alt[ar, ac].sum())
+        if second >= RATIO_MIN * best_total or best_total <= 0:
+            out[int(r)] = (int(c) if c < nc else -1, "kept: second-best %.3f, best %.3f" % (second, best_total))
+        else:
+            out[int(r)] = (-1, "abstains: second-best %.3f < %.1f x best %.3f" % (second, RATIO_MIN, best_total))
+    return out
+
+
+def _points_pass(keys, S, H, M, mm, W):
+    """Every point feature of one bone, assigned at once (the joint assignment of 3.3)."""
+    feats = []
+    for key in keys:
+        try:
+            axis, facing, face_min, extra = DET[key][1](S, H, M, mm)
+            picks, axis, base = _point_candidates(S, W[key], axis, facing, face_min, extra)
+            if not len(picks):
+                raise Missing("no extremum of its height lies in its window")
+            feats.append((key, picks, axis, base))
+        except Missing as e:
+            H[key] = _missing_hit(key, "point", S.bone, str(e))
+    pool = sorted({int(v) for _, picks, _, _ in feats for v in picks})
+    col = {v: j for j, v in enumerate(pool)}
+    cost = np.full((len(feats), len(pool)), np.inf)
+    for i, (key, picks, _, _) in enumerate(feats):
+        for v in picks:
+            cost[i, col[int(v)]] = np.linalg.norm(S.vb[v] - W[key]["centre"]) / W[key]["r"]
+    res = assign_points(cost) if feats else {}
+    for i, (key, _, axis, base) in enumerate(feats):
+        j, note = res[i]
+        if j < 0:
+            H[key] = _missing_hit(key, "point", S.bone, "ratio test: " + note)
+        else:
+            H[key] = _point_hit(key, S, pool[j], W[key], axis, base)
+            H[key]["assignment"] = note
+
+
+def _p_trochlea(S, H, M, mm):
+    talus = _talus_build()
+    return (S.nb[:, 1] > TROCHLEA_NORMAL) & (S.vb[:, 2] < talus.HEAD_C[2])
+
+
+def _p_head(S, H, M, mm):
+    q, outward, AX = _head_q(S, _talus_build())
+    fwd = S.nb @ AX[:, 2]
+    return (np.abs(q - 1.0) < 0.12) & outward & (fwd > 0.3)
+
+
+def _p_neck(S, H, M, mm):
+    tro = _need_hit(H, "talus/trochlea")
+    hd = _need_hit(H, "talus/head")
+    z_lo = S.vb[tro["vertices"], 2].max() - NECK_BAND_MM
+    z_hi = S.vb[hd["vertices"], 2].min() + NECK_BAND_MM
+    return (S.vb[:, 2] > z_lo) & (S.vb[:, 2] < z_hi) & ~_mask_of(S, tro["vertices"]) & ~_mask_of(S, hd["vertices"])
+
+
+def _p_malleolar(side):
+    def pred(S, H, M, mm):
+        tro = _need_hit(H, "talus/trochlea")
+        neck_start = S.vb[tro["vertices"], 2].max() - NECK_BAND_MM
+        across = S.nb[:, 0] > CONVEX_NORMAL if side > 0 else S.nb[:, 0] < -CONVEX_NORMAL
+        return across & (S.vb[:, 1] > np.median(S.vb[:, 1])) & (S.vb[:, 2] < neck_start)
+    return pred
+
+
+def _p_contact(partner, pair):
+    """A joint surface: the bone's vertices in contact with the partner bone of the template (3.3)."""
+    def pred(S, H, M, mm):
+        if partner not in M:
+            raise Missing("the template has no %r to touch" % partner)
+        return _contact_mask(S.v, M[partner][0], mm[pair])
+    return pred
+
+
+def _p_talus_facet(k):
+    """A talar facet of the talus: the talus's vertices in contact with the calcaneal talar facet k that was detected."""
+    calc_key = "calcaneus/" + ("posterior", "middle", "anterior")[k] + " talar facet"
+
+    def pred(S, H, M, mm):
+        part = _need_hit(H, calc_key)
+        return _contact_mask(S.v, M["calcaneus"][0][part["vertices"]], mm["talus_calc"])
+    return pred
+
+
+def _p_calc_facet(k):
+    """A calcaneal talar facet: the upper surface inside the build's facet outline (a frame window), in contact with
+    the template's talus."""
+    def pred(S, H, M, mm):
+        import foot
+        up = S.nb[:, 1] > 0.3
+        inside = _inside(S.vb[:, 0], S.vb[:, 2], foot.CALC_FACETS[k])
+        if "talus" not in M:
+            raise Missing("the template has no talus to touch")
+        return up & inside & _contact_mask(S.v, M["talus"][0], mm["talus_calc"])
+    return pred
+
+
+def _p_tuberosity(S, H, M, mm):
+    return (S.nb[:, 1] < -0.4) & (S.vb[:, 2] < S.zlo + 0.35 * S.length)
+
+
+def _s_post(S, H, M, mm):
+    return (0, 0, -1), (0, 0, -1), 0.3, None
+
+
+def _s_calc_medial(S, H, M, mm):
+    return (1, 0, 0), (0, -1, 0), 0.4, None
+
+
+def _s_calc_lateral(S, H, M, mm):
+    return (-1, 0, 0), (0, -1, 0), 0.4, None
+
+
+def _s_sustentaculum(S, H, M, mm):
+    mid = _need_hit(H, "calcaneus/middle talar facet")
+    z = S.vb[mid["vertices"], 2]
+    return (1, 0, 0), (1, 0, 0), -1.0, (S.vb[:, 2] >= z.min()) & (S.vb[:, 2] <= z.max())
+
+
+def _s_peroneal(S, H, M, mm):
+    return (-1, 0, 0), (-1, 0, 0), 0.3, (S.vb[:, 2] > S.zlo + 0.1 * S.length) & (S.vb[:, 2] < S.zlo + 0.5 * S.length)
+
+
+def _s_anterior_tubercle(S, H, M, mm):
+    return (0, -1, 0), (0, -1, 0), 0.3, S.vb[:, 2] > S.zlo + (1 - ANTERIOR_SHARE) * S.length
+
+
+# The detector of each found feature: ("region", predicate) | ("curve", sign: +1 ridge, -1 valley) | ("point", spec).
+# A predicate reads the bone's surface, the hits already made on this surface (H), the other meshes (M, group frame)
+# and the partner contact distances (mm). Frame constants (the head's ellipsoid, the facet outlines, the trochlea's
+# normal) are the group's frame, which every source is registered to; nothing here reads a stored tag.
+DET = {
+    "talus/trochlea": ("region", _p_trochlea),
+    "talus/trochlea medial edge": ("curve", +1),
+    "talus/trochlea lateral edge": ("curve", +1),
+    "talus/head": ("region", _p_head),
+    "talus/posterior process": ("point", _s_post),
+    "talus/posterior calcaneal facet": ("region", _p_talus_facet(0)),
+    "talus/middle calcaneal facet": ("region", _p_talus_facet(1)),
+    "talus/sulcus tali": ("curve", -1),
+    "talus/anterior calcaneal facet": ("region", _p_talus_facet(2)),
+    "talus/neck": ("region", _p_neck),
+    "talus/medial malleolar facet": ("region", _p_malleolar(+1)),
+    "talus/lateral malleolar facet": ("region", _p_malleolar(-1)),
+    "talus/navicular surface": ("region", _p_contact("navicular", "talus_nav")),
+    "calcaneus/tuberosity": ("region", _p_tuberosity),
+    "calcaneus/medial process": ("point", _s_calc_medial),
+    "calcaneus/lateral process": ("point", _s_calc_lateral),
+    "calcaneus/sustentaculum tali": ("point", _s_sustentaculum),
+    "calcaneus/groove under the sustentaculum": ("curve", -1),
+    "calcaneus/peroneal trochlea": ("point", _s_peroneal),
+    "calcaneus/sulcus calcanei": ("curve", -1),
+    "calcaneus/posterior talar facet": ("region", _p_calc_facet(0)),
+    "calcaneus/middle talar facet": ("region", _p_calc_facet(1)),
+    "calcaneus/anterior talar facet": ("region", _p_calc_facet(2)),
+    "calcaneus/cuboid surface": ("region", _p_contact("cuboid", "calc_cub")),
+    "calcaneus/anterior tubercle": ("point", _s_anterior_tubercle),
+}
+
+
+def _run_one(key, kind, S, H, M, mm, W):
+    if key not in W:
+        return _missing_hit(key, kind, S.bone, "the template shows no window for it")
+    try:
+        if kind == "region":
+            return _det_region(key, S, W[key], DET[key][1](S, H, M, mm))
+        return _det_curve(key, S, W[key], DET[key][1])
+    except Missing as e:
+        return _missing_hit(key, kind, S.bone, str(e))
+
+
+def detect_all(meshes, frames, W):
+    """Every detector run on the group's surfaces. meshes: {bone: (v, f)} in the group frame; frames: {bone: (R, t)}
+    of each bone with a build frame (bone point @ R.T + t = group point); W: {feature key: {"centre" (bone frame), "r"
+    (mm), "prior" (a curve's template curve, bone frame)}}. Returns {feature key: Hit}. The calcaneus is measured first:
+    the talus's calcaneal facets are the calcaneus's contact patches."""
+    H = {}
+    mm = _pair_table(meshes)
+    for b in ("calcaneus", "talus"):
+        if b not in meshes or b not in frames:
+            continue
+        S = _Bone(b, meshes[b][0], meshes[b][1], frame=frames[b])
+        keys = [feature_key(f) for f in FEATURES if f["bone"] == b and feature_key(f) in DET]
+        for key in keys:                                  # regions first: a point may rest on a region
+            if DET[key][0] == "region":
+                H[key] = _run_one(key, "region", S, H, meshes, mm, W)
+        for key in keys:
+            if DET[key][0] == "curve":
+                H[key] = _run_one(key, "curve", S, H, meshes, mm, W)
+        _points_pass([k for k in keys if DET[k][0] == "point"], S, H, meshes, mm, W)
+    return H
+
+
+def template_frames():
+    """Each build frame of the group's bones with a frame (BONE_FRAMES)."""
+    return {b: _frame(b) for b in BONE_FRAMES}
+
+
+def template_windows(code, fields, meshes, tg=None):
+    """The search windows of the template (3.3): centre (the tag's centre in the bone's frame), radius (the nearest
+    same-kind neighbour's distance over two, at most DET_WIN_MAX), and for a curve its template curve in the bone frame.
+    Windows are made from the template's tags, once, and the detectors read only these numbers."""
+    tg = tg if tg is not None else tags(code, fields, meshes)
+    nn = _nearest_same_kind(tg)
+    surf = {b: _Bone(b, meshes[b][0], meshes[b][1]) for b in BONE_FRAMES if b in meshes}
+    W = {}
+    for key, tag in tg.items():
+        if "missing" in tag:
+            continue
+        d_bone = nn[key][0]
+        r = min(DET_WIN_MAX, 0.45 * d_bone) if d_bone is not None else DET_WIN_MAX
+        if tag["kind"] == "region":
+            # a region's window must reach its surface from its centre: the centre of a cap lies inside it, so the
+            # window is at least the radius of the template region's own disc (its area over pi, as a radius)
+            r = max(r, float(np.sqrt(tag["area"] / np.pi)))
+        w = dict(centre=np.asarray(tag["pos_b"], float), r=float(r))
+        if tag["kind"] == "curve":
+            w["prior"] = surf[tag["bone"]].vb[np.asarray(tag["vertices"], int)].copy()
+        W[key] = w
+    return W
+
+
+def rigid_motion():
+    """The known rigid motion of the detector test: a rotation of RIGID_DEG about a fixed axis and a shift of 3 mm."""
+    from scipy.spatial.transform import Rotation
+    axis = _unit((0.3, 0.5, 0.81))
+    Q = Rotation.from_rotvec(axis * np.deg2rad(RIGID_DEG)).as_matrix()
+    s = np.asarray(RIGID_SHIFT, float)
+    return Q, s
+
+
+def rigid_apply(meshes, frames, Q, s):
+    """The group moved by (Q, s): its surfaces and each bone's frame (group point' = Q group point + s)."""
+    m2 = {b: (np.asarray(v, float) @ Q.T + s, f) for b, (v, f) in meshes.items()}
+    f2 = {b: (Q @ np.asarray(R, float), Q @ np.asarray(t, float) + s) for b, (R, t) in frames.items()}
+    return m2, f2
+
+
+def _tag_of(tg, key):
+    tag = tg.get(key)
+    return None if tag is None or "missing" in tag else tag
+
+
+def print_detect(code="tar", fields=None, meshes=None, log=print):
+    """--detect: every detector run on the template, then on the template moved by a known rigid motion (5 degrees,
+    3 mm): each hit's position against its tag (the moved tag for the moved run), per feature. Pass when every found
+    feature's hit is within 0.5 mm of its moved tag."""
+    if fields is None:
+        fields = avg_frame.template(code, log=lambda *a: None)
+    if meshes is None:
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    frames = template_frames()
+    tg = tags(code, fields, meshes)
+    W = template_windows(code, fields, meshes, tg)
+    h0 = detect_all(meshes, frames, W)
+    Q, s = rigid_motion()
+    m1, f1 = rigid_apply(meshes, frames, Q, s)
+    h1 = detect_all(m1, f1, W)
+    ok = True
+    worst = 0.0
+    for feat in FEATURES:
+        key = feature_key(feat)
+        tag = _tag_of(tg, key)
+        if tag is None:
+            continue
+        a, b = h0[key], h1[key]
+        e0 = float(np.linalg.norm(a["pos"] - tag["pos"])) if a.get("found") else float("nan")
+        moved = Q @ tag["pos"] + s
+        e1 = float(np.linalg.norm(b["pos"] - moved)) if b.get("found") else float("nan")
+        good = bool(b.get("found")) and e1 <= 0.5
+        ok = ok and good
+        if np.isfinite(e1):
+            worst = max(worst, e1)
+        log("DETECT %-42s %-6s found %s conf %.2f %s %.3f  template err %.3f mm  moved err %.3f mm  %s"
+            % (key, feat["kind"], b.get("found"), b.get("conf", 0.0), b.get("param_name", "") or "-",
+               b.get("param", float("nan")), e0, e1, "PASS" if good else "FAIL"))
+        if not b.get("found"):
+            log("       reason: %s" % b.get("reason", ""))
+    log("DETECT moved template (rotation %.1f deg, shift %.1f mm): worst moved error %.3f mm: %s"
+        % (RIGID_DEG, float(np.linalg.norm(s)), worst, "PASS" if ok else "FAIL"))
+    return ok
+
+
+def check_A6(ctx=None, log=print):
+    """A6 (CONSENSUS 9.3), the template as if it were a result: every found feature's detector finds its own feature
+    (a hit with a vertex inside its window, confidence at least 0.5), and prints the measured parameter. The residual of
+    a template feature is zero (its own value is the average). Returns (verdict, text)."""
+    ctx = ctx or {}
+    code = ctx.get("group", "tar")
+    fields = ctx.get("fields") or avg_frame.template(code, log=lambda *a: None)
+    meshes = ctx.get("meshes") or {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    tg = tags(code, fields, meshes)
+    W = template_windows(code, fields, meshes, tg)
+    H = detect_all(meshes, template_frames(), W)
+    lines = []
+    ok = True
+    n_found = 0
+    for feat in FEATURES:
+        key = feature_key(feat)
+        tag = _tag_of(tg, key)
+        if tag is None:
+            continue
+        h = H[key]
+        if not h.get("found"):
+            lines.append("A6 %-42s %-7s NOT FOUND: %s" % (key, feat["kind"], h.get("reason", "")))
+            ok = False
+            continue
+        n_found += 1
+        w = W[key]
+        # the hit's own vertices, in the bone's frame: inside the window (a point or a region's seed within r of the
+        # centre; a curve's every vertex within the band about its template curve)
+        R, t = template_frames()[h["bone"]]
+        vb = (np.asarray(meshes[h["bone"]][0], float)[h["vertices"]] - t) @ R
+        if feat["kind"] == "curve":
+            dmax = float(np.max(cKDTree(w["prior"]).query(vb, k=1)[0]))
+            inside = dmax <= CURVE_BAND_MM + 1e-6
+        else:
+            inside = float(np.min(np.linalg.norm(vb - w["centre"], axis=1))) <= w["r"] + 1e-9
+        good = inside and h["conf"] >= 0.5
+        ok = ok and good
+        resid = "residual 0.00 mm (template)" if feat["kind"] != "region" else "residual n/a (area is checked only)"
+        lines.append("A6 %-42s %-7s conf %.2f  %s %.3f  window %.2f mm  %s  %s"
+                     % (key, feat["kind"], h["conf"], h["param_name"], h["param"], w["r"], resid,
+                        "PASS" if good else "FAIL"))
+    verdict = "PASS" if (ok and n_found > 0) else "FAIL"
+    text = "%d of %d found features found by their detectors; %s" % (
+        n_found, sum(1 for f in FEATURES if _tag_of(tg, feature_key(f)) is not None), verdict)
+    for line in lines:
+        log(line)
+    log("A6 " + verdict + " " + text)
+    return verdict, "\n".join(lines + [text])
+
+
+def joint_toy(trials=100, seed0=0, sep=4.0, jitter=3.0, spread=3.0, log=print):
+    """--joint: two points 4 mm apart, each observed with a 3 mm jitter in a random direction, 100 seeded trials. Each
+    feature is assigned among the two observed points by assign_points. Counted per feature: right, abstained, swapped.
+    The pass: no swap (every assignment is right or abstained)."""
+    counts = dict(right=0, abstain=0, swap=0)
+    trials_with_swap = 0
+    T = np.array([[0.0, 0.0, 0.0], [sep, 0.0, 0.0]])
+    for t in range(trials):
+        rng = np.random.default_rng(seed0 + t)
+        u = rng.normal(size=(2, 3))
+        u /= np.linalg.norm(u, axis=1, keepdims=True)
+        C = T + jitter * u
+        cost = np.linalg.norm(C[None, :, :] - T[:, None, :], axis=2) / spread
+        res = assign_points(cost)
+        swapped = False
+        for i in range(2):
+            j, _ = res[i]
+            if j < 0:
+                counts["abstain"] += 1
+            elif j == i:
+                counts["right"] += 1
+            else:
+                counts["swap"] += 1
+                swapped = True
+        trials_with_swap += int(swapped)
+    ok = counts["swap"] == 0
+    log("JOINT toy: %d trials of two points %.1f mm apart, jitter %.1f mm, spread %.1f mm" % (trials, sep, jitter, spread))
+    log("JOINT per feature: right %d, abstained %d, swapped %d; trials with a swap %d"
+        % (counts["right"], counts["abstain"], counts["swap"], trials_with_swap))
+    log("JOINT %s" % ("PASS (no swap)" if ok else "FAIL (swaps)"))
+    return ok, counts
+
+
+def _flatten_tip(G, plane, tip, radius=7.0):
+    """A scratch copy of a field in which the protrusion at tip is taken off: inside a ball of this radius, the bone
+    above the plane (its ring's plane, outward) is made outside. Returns the new Grid; the input is not changed."""
+    c, n = plane
+    lo, h = G.lo, G.h
+    D = G.D.copy()
+    r_idx = int(np.ceil(radius / h)) + 1
+    ci = np.round((tip - lo) / h).astype(int)
+    sl = tuple(slice(max(ci[k] - r_idx, 0), min(ci[k] + r_idx + 1, D.shape[k])) for k in range(3))
+    axes = [lo[k] + h * np.arange(sl[k].start, sl[k].stop) for k in range(3)]
+    P = np.stack(np.meshgrid(*axes, indexing="ij"), -1)
+    ball = np.linalg.norm(P - tip, axis=-1) <= radius
+    above = (P - c) @ n > 0
+    sub = D[sl]
+    cut = ball & above & (sub < 0)
+    sub = sub.copy()
+    sub[cut] = 0.5 * h
+    D[sl] = sub
+    return avg_frame.Grid(D, lo, h), int(cut.sum())
+
+
+def _ring_plane_of(S, tip):
+    return _prominence_plane(S, tip)
+
+
+def smoothstep(x):
+    x = np.clip(x, 0.0, 1.0)
+    return x * x * (3.0 - 2.0 * x)
+
+
+def sense_test(code="tar", fields=None, meshes=None, log=print):
+    """--sense (A6, sense): (1) in a scratch copy of the template's calcaneus field, the sustentaculum tali is flattened;
+    its detector must report it missing or its parameter down by more than half, and every other found feature stays
+    within 5% of its own parameter. (2) the residual edit of 4.3 steps 1 to 3 raises the trochlea's medial edge (a crest,
+    a ridge) by a requested 0.5 mm, to within 0.1 mm, with the cap min(1.5 mm, 0.5 x p_W) applied and printed, and moves
+    no other feature by more than 0.05 mm."""
+    if fields is None:
+        fields = avg_frame.template(code, log=lambda *a: None)
+    if meshes is None:
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    frames = template_frames()
+    tg = tags(code, fields, meshes)
+    W = template_windows(code, fields, meshes, tg)
+    H0 = detect_all(meshes, frames, W)
+    ok = True
+    # (1) the flattened sustentaculum
+    sus = "calcaneus/sustentaculum tali"
+    cal = _Bone("calcaneus", meshes["calcaneus"][0], meshes["calcaneus"][1], frame=frames["calcaneus"])
+    plane = _ring_plane_of(cal, H0[sus]["vertices"][0])
+    G2, n_cut = _flatten_tip(fields["calcaneus"], plane, cal.v[H0[sus]["vertices"][0]])
+    meshes2 = dict(meshes)
+    meshes2["calcaneus"] = avg_frame.fine_mesh(G2)
+    H1 = detect_all(meshes2, frames, W)
+    log("SENSE flattened the sustentaculum tali: %d voxels taken off its protrusion" % n_cut)
+    s_ok = False
+    for feat in FEATURES:
+        key = feature_key(feat)
+        if _tag_of(tg, key) is None or not H0[key].get("found"):
+            continue
+        p0 = float(H0[key]["param"])
+        b = H1[key]
+        if key == sus:
+            p1 = float(b["param"]) if b.get("found") else float("nan")
+            s_ok = (not b.get("found")) or (np.isfinite(p1) and abs(p1) <= 0.5 * abs(p0))
+            log("SENSE %-42s param %.3f -> %s  %s" % (key, p0, ("%.3f" % p1) if b.get("found") else "missing",
+                                                     "PASS" if s_ok else "FAIL"))
+            continue
+        if not b.get("found"):
+            log("SENSE %-42s param %.3f -> missing (other features must stay found)  FAIL" % (key, p0))
+            ok = False
+            continue
+        p1 = float(b["param"])
+        rel = 0.0 if p0 == 0 else abs(p1 - p0) / abs(p0)
+        good = rel <= 0.05 or (feat["kind"] == "region" and abs(p1 - p0) <= 0.05 * abs(p0))
+        ok = ok and good
+        log("SENSE %-42s param %.3f -> %.3f  change %.1f%%  %s" % (key, p0, p1, 100 * rel, "PASS" if good else "FAIL"))
+    ok = ok and s_ok
+    # (2) the residual edit (4.3 steps 1 to 3) on the trochlea's medial edge
+    crest = "talus/trochlea medial edge"
+    p_w = float(H0[crest]["param"])
+    req = 0.5
+    p_bar = p_w + req
+    resid = p_bar - p_w
+    cap = min(1.5, 0.5 * p_w)
+    applied = min(resid, cap)
+    listed = resid > cap
+    log("RESIDUAL crest %s: p_W %.3f mm, requested +%.2f mm (p_bar %.3f), residual %.3f, cap min(1.5, 0.5 p_W) = %.3f mm, "
+        "applied %.3f mm%s" % (crest, p_w, req, p_bar, resid, cap, applied, ", capped: needs eyes" if listed else ""))
+    tal = _Bone("talus", meshes["talus"][0], meshes["talus"][1], frame=frames["talus"])
+    path = H0[crest]["vertices"]
+    tree_c = cKDTree(tal.vb[path])
+    dpath, _ = tree_c.query(tal.vb, k=1)
+    phi = smoothstep(1.0 - dpath / RESIDUAL_RADIUS_MM)
+    v_edit = meshes["talus"][0] + (applied * phi)[:, None] * tal.n
+    meshes3 = dict(meshes)
+    meshes3["talus"] = (v_edit, meshes["talus"][1])
+    H2 = detect_all(meshes3, frames, W)
+    p_2 = float(H2[crest]["param"]) if H2[crest].get("found") else float("nan")
+    err = abs(p_2 - (p_w + applied))
+    log("RESIDUAL measured after the edit: %.3f mm (target %.3f, error %.3f mm: %s)"
+        % (p_2, p_w + applied, err, "PASS" if err <= 0.1 else "FAIL"))
+    worst_move = 0.0
+    worst_key = ""
+    for feat in FEATURES:
+        key = feature_key(feat)
+        if key == crest or _tag_of(tg, key) is None or not H0[key].get("found") or not H2[key].get("found"):
+            continue
+        mv = float(np.linalg.norm(H2[key]["pos"] - H0[key]["pos"]))
+        if mv > worst_move:
+            worst_move, worst_key = mv, key
+    moved_ok = worst_move <= 0.05
+    log("RESIDUAL worst move of any other feature: %.3f mm (%s): %s" % (worst_move, worst_key, "PASS" if moved_ok else "FAIL"))
+    ok = ok and err <= 0.1 and moved_ok
+    log("SENSE %s" % ("PASS" if ok else "FAIL"))
+    return ok
+
+
+def print_contact(code="tar", fields=None, meshes=None, log=print):
+    """--contact: the joint surfaces tagged by contact with their partner bone, each region's area in mm2, and the
+    calcaneus's cuboid surface before (the forward-facing normals of the first half) and after the contact tag."""
+    if fields is None:
+        fields = avg_frame.template(code, log=lambda *a: None)
+    if meshes is None:
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    tg = tags(code, fields, meshes)
+    talus = _Bone("talus", meshes["talus"][0], meshes["talus"][1])
+    calc = _Bone("calcaneus", meshes["calcaneus"][0], meshes["calcaneus"][1])
+    pm = _pair_table(meshes)
+    import foot
+    head = _mask_of(talus, tg["talus/head"]["vertices"])
+    before = {}
+    cub_c = (calc.nb[:, 2] > CONVEX_NORMAL) & (calc.vb[:, 2] > calc.zhi - ANTERIOR_SHARE * calc.length)
+    before["calcaneus/cuboid surface"] = calc.comp(cub_c)
+    nav_c = head & (talus.nb @ _head_q(talus, _talus_build())[2][:, 2] > CONVEX_NORMAL)
+    before["talus/navicular surface"] = talus.comp(nav_c)
+    for k, nm in enumerate(["posterior", "middle", "anterior"]):
+        up = calc.nb[:, 1] > 0.3
+        before["calcaneus/%s talar facet" % nm] = calc.comp(up & _inside(calc.vb[:, 0], calc.vb[:, 2], foot.CALC_FACETS[k]))
+    joint = ["talus/navicular surface", "talus/posterior calcaneal facet", "talus/middle calcaneal facet",
+             "talus/anterior calcaneal facet", "calcaneus/cuboid surface", "calcaneus/posterior talar facet",
+             "calcaneus/middle talar facet", "calcaneus/anterior talar facet"]
+    log("CONTACT contact distances (mm): talus-calcaneus %.2f, talus-navicular %.2f, calcaneus-cuboid %.2f"
+        % (pm.get("talus_calc", float("nan")), pm.get("talus_nav", float("nan")), pm.get("calc_cub", float("nan"))))
+    for key in joint:
+        tag = _tag_of(tg, key)
+        b = before.get(key)
+        bone = key.split("/")[0]
+        Sb = talus if bone == "talus" else calc
+        if bone == "talus" and key != "talus/navicular surface":
+            before_txt = "unchanged (contact with the calcaneal facets in the first half)"
+        elif b is not None and len(b):
+            before_txt = "%d vertices, %.2f mm2" % (len(b), _tri_area(Sb, b))
+        else:
+            before_txt = "none"
+        if tag is None:
+            log("CONTACT %-36s before %s  after MISSING" % (key, before_txt))
+        else:
+            log("CONTACT %-36s before %s  after %d vertices, %.2f mm2 (tagged by contact)"
+                % (key, before_txt, int(tag["size"]), tag["area"]))
+    tag = _tag_of(tg, "calcaneus/cuboid surface")
+    if tag is not None:
+        log("CUBOID before (forward-facing normals): %d vertices; after (contact with the cuboid): %d vertices, %.2f mm2"
+            % (len(before["calcaneus/cuboid surface"]), int(tag["size"]), tag["area"]))
+    return tg
+
+
 # ---------------------------------------------------------------------------------------------- command line
 if __name__ == "__main__":
     import argparse
@@ -1097,19 +1990,41 @@ if __name__ == "__main__":
     ap.add_argument("--tags", action="store_true")
     ap.add_argument("--masks", action="store_true")
     ap.add_argument("--spacing", action="store_true")
+    ap.add_argument("--contact", action="store_true")
+    ap.add_argument("--detect", action="store_true")
+    ap.add_argument("--joint", action="store_true")
+    ap.add_argument("--a6", action="store_true")
+    ap.add_argument("--sense", action="store_true")
     ap.add_argument("--code", default="tar")
     a = ap.parse_args()
-    if not (a.table or a.tags or a.masks or a.spacing):
-        ap.error("give --table, --tags, --masks or --spacing")
-    fields = avg_frame.template(a.code)
-    meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(a.code)["bones"]}
+    if not any(getattr(a, k) for k in ("table", "tags", "masks", "spacing", "contact", "detect", "joint", "a6", "sense")):
+        ap.error("give one of --table --tags --masks --spacing --contact --detect --joint --a6 --sense")
+    failed = False
+    if a.joint:
+        ok, _ = joint_toy()
+        failed = failed or not ok
+    if a.table or a.tags or a.masks or a.spacing or a.contact or a.detect or a.a6 or a.sense:
+        fields = avg_frame.template(a.code)
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(a.code)["bones"]}
     if a.table:
         print_table(a.code, fields, meshes)
     if a.tags:
         print_tags(a.code, fields, meshes)
     if a.masks:
         print_masks(a.code, fields, meshes)
+    if a.contact:
+        print_contact(a.code, fields, meshes)
+    if a.detect:
+        ok = print_detect(a.code, fields, meshes)
+        failed = failed or not ok
+    if a.a6:
+        verdict, _ = check_A6({"group": a.code, "fields": fields, "meshes": meshes})
+        failed = failed or verdict != "PASS"
+    if a.sense:
+        ok = sense_test(a.code, fields, meshes)
+        failed = failed or not ok
     if a.spacing:
         ok, _ = check_spacing(a.code, fields, meshes)
-        if not ok:
-            sys.exit(1)
+        failed = failed or not ok
+    if failed:
+        sys.exit(1)

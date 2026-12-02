@@ -621,6 +621,10 @@ def _read_obj(path, size):
     if faces:
         groups.append((name, faces))
     V = np.array(verts, dtype=np.float32).reshape(-1, 3)
+    # Checked before the faces pick their vertices: a NaN or infinite 'v' line is refused even when no
+    # face uses it, because the picking below would otherwise drop it without a word.
+    if not np.isfinite(V).all():
+        raise ReadError("NaN or infinite coordinate in a vertex record")
     groups = [(g, f) for g, f in groups if f]
     if not groups:
         return [("obj", V, None)]
@@ -771,7 +775,9 @@ def _fan(idx):
     return np.concatenate(parts, axis=0)
 
 
-_IV_NUM = re.compile(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?")
+# A number in an Inventor point list. nan and inf are matched too, so that a non-finite coordinate reaches the
+# shared check in read_surface instead of being skipped (which would shift the triples).
+_IV_NUM = re.compile(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?|[-+]?(?:nan|inf(?:inity)?)", re.I)
 _IV_INT = re.compile(r"-?\d+")
 _IV_NODE = re.compile(r"\bCoordinate3\s*\{(.*?)\}|\bIndexedFaceSet\s*\{(.*?)\}", re.S)
 
@@ -795,7 +801,12 @@ def _read_iv(path, size):
             nums = _IV_NUM.findall(pm.group(1) if pm else "")
             if not nums or len(nums) % 3:
                 raise ReadError("Coordinate3 holds no triples")
-            coords = np.array(nums, dtype=np.float64).reshape(-1, 3)
+            # Checked before it replaces the last list: a later Coordinate3 would otherwise hide a NaN here
+            # from the shared check, which sees only the finished arrays.
+            new = np.array(nums, dtype=np.float64).reshape(-1, 3)
+            if not np.isfinite(new).all():
+                raise ReadError("Coordinate3 has a NaN or infinite coordinate")
+            coords = new
         else:
             if coords is None:
                 raise ReadError("IndexedFaceSet has no Coordinate3 before it")
@@ -851,12 +862,18 @@ def _mat_pairs(arrays):
     pts, ints = [], []
     for name, a in arrays:
         a = np.asarray(a)
+        # Before any shape filter, so that a NaN in a short or non-2-D float array is refused, not dropped.
+        # Every float array in the file is covered: a point array can be any shape the filters below skip.
+        # The cost is that a file with a NaN in an unrelated float variable is refused too.
+        if a.dtype.kind == "f" and not np.all(np.isfinite(a)):
+            raise ReadError("MATLAB array %s holds a NaN or infinite value" % name)
         if a.ndim != 2:
             continue
         if a.shape[1] != 3 and a.shape[0] == 3:
             a = a.T
         if a.shape[1] != 3 or a.shape[0] < 3:
             continue
+        # A float array of whole numbers is taken for face indices; an array of real coordinates is points.
         if a.dtype.kind == "f" and not np.all(a == np.round(a)):
             pts.append((name, a))
         elif a.dtype.kind in "fiu":
@@ -998,10 +1015,11 @@ def _read_mat(path, size):
                 # a header that claims 2^30 rows must not allocate them.
                 picked = []
                 def visit(name, obj):
-                    if isinstance(obj, h5py.Dataset) and obj.dtype.kind in "fiu" and obj.ndim == 2:
+                    # Whole-number 2-D datasets (faces) and every float dataset (checked for NaN in any shape).
+                    if isinstance(obj, h5py.Dataset) and obj.dtype.kind in "fiu" and (obj.ndim == 2 or obj.dtype.kind == "f"):
                         picked.append((name, obj))
                 hf.visititems(visit)
-                claimed = sum(int(d.shape[0]) * int(d.shape[1]) * int(d.dtype.itemsize) for _, d in picked)
+                claimed = sum(int(np.prod(d.shape, dtype=np.int64)) * int(d.dtype.itemsize) for _, d in picked)
                 _budget_check(size, claimed)
                 for name, d in picked:
                     arrays.append((name, d[()]))
@@ -1110,8 +1128,22 @@ _READERS = {"stl": _read_stl, "obj": _read_obj, "ply": _read_ply, "iv": _read_iv
 _EXT = {".stl": "stl", ".obj": "obj", ".ply": "ply", ".iv": "iv", ".mat": "mat", ".xls": "sh"}
 
 
+def _check_points(kind, items):
+    """The one check every reader's result passes through: a surface must hold points, and every point
+    must be a finite number. A NaN or infinite coordinate would otherwise reach the averages silently."""
+    if not items:
+        raise ReadError("%s file holds no surface" % kind)
+    for name, pts, _ in items:
+        if len(pts) == 0:
+            raise ReadError("%s file holds no vertex records (item %s)" % (kind, name))
+        if not np.isfinite(pts).all():
+            raise ReadError("%s file has a NaN or infinite coordinate (item %s)" % (kind, name))
+
+
 def read_surface(path, kind=None):
-    """Read a surface file. Returns [(name, points float32 (n,3), faces int32 (m,3) or None), ...]."""
+    """Read a surface file. Returns [(name, points float32 (n,3), faces int32 (m,3) or None), ...].
+    Raises ReadError, naming the kind, for an empty file, a body with no vertex records, a
+    non-finite coordinate, or anything the reader refuses. No call returns a surface with zero points."""
     path = os.fspath(path)
     if not os.path.isfile(path):
         raise ReadError("no such file")
@@ -1123,9 +1155,16 @@ def read_surface(path, kind=None):
     if reader is None:
         raise ReadError("no reader for this kind")
     size = os.path.getsize(path)
+    if size == 0:
+        raise ReadError("%s file is empty (0 bytes)" % kind)
     if size > BUDGET:
-        raise ReadError("file is larger than 1 GB")
-    return reader(path, size)
+        raise ReadError("%s file is larger than 1 GB" % kind)
+    try:
+        items = reader(path, size)
+    except ReadError as e:
+        raise ReadError("%s file: %s" % (kind, e))
+    _check_points(kind, items)
+    return items
 
 
 # ---------------------------------------------------------------- command line

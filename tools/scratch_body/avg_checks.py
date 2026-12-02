@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """avg_checks.py: the registry of the average's acceptance checks (CONSENSUS.md 9.3).
 
-  python3 avg_checks.py --check A1,A6 [--group tar] [--work <dir>] [--out <dir>] [--spec <spec.json>]
+  python3 avg_checks.py --check A1,A6 [--group tar] [--work <dir>] [--out <dir>]... [--spec <spec.json>]
   python3 avg_checks.py --list
 
 Each ID's code is check_A<n>(ctx) -> (verdict, text) in the module that owns it, imported only
@@ -86,7 +86,8 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--group", default="tar")
     ap.add_argument("--work", default=os.environ.get("SCRATCH_OUT"))
-    ap.add_argument("--out"); ap.add_argument("--spec")
+    ap.add_argument("--out", action="append", help="a result directory; repeat it for several (A16 judges each)")
+    ap.add_argument("--spec")
     a = ap.parse_args(argv)
     if a.list:
         for cid, (what, mods) in TABLE.items():
@@ -101,7 +102,8 @@ def main(argv=None):
         return 2
     ctx = {"group": a.group, "work": a.work}
     if a.out:
-        ctx["out"] = a.out
+        ctx["outs"] = a.out
+        ctx["out"] = a.out[0]
     if a.spec:
         with open(a.spec) as f:
             ctx["spec"] = json.load(f)

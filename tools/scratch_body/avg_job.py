@@ -10,11 +10,12 @@ logger's filter on its way to the public run.log); run the stale checks before
 any role code (A17); call avg_role_<role>.main(spec, work, out) (or the
 built-in role "dummy"); write timing.json; scan the results (A2) and, on a
 fault, delete them and exit 1. Exit codes: 0 done, 1 role failed or results
-refused, 3 job refused before it started.
+refused, 3 job refused before it started. A role's error is printed as its type
+and a withheld message; a role's line passes only as whitelisted key=value pairs.
 
 Owns check_A2, check_A16 and check_A17. Standard library only.
 """
-import argparse, collections, contextlib, importlib, importlib.util, io, json, math, os, re, shutil
+import argparse, base64, collections, contextlib, importlib, importlib.util, io, json, math, os, re, shutil
 import subprocess, sys, tarfile, tempfile, threading, time, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -46,8 +47,9 @@ A2_WORDS = word_re(A2_TERMS)
 LOG_WORDS = word_re(A2_TERMS + ("affine", "dim_info", "intent_", "cal_max", "cal_min", "scl_", "xyzt_units",
                                 "ImagePosition", "ImageOrientation", "PixelSpacing", "SliceThickness", "Patient",
                                 "StudyDate", "Institution", "space directions", "space origin"))
-# A 'description' word followed by text is a free-text field, not a number or an id.
-DESCRIPTION = re.compile(r"(?<![A-Za-z_])description(?![A-Za-z0-9_])\s*[:=]?\s*\S", re.I)
+# 'description' in any position, in any case: a key such as 't_description=' or 'n_description=', or free text such
+# as 'description: scanner text'. Such a line is withheld (CONSENSUS.md 13.4 never prints a description string).
+DESCRIPTION = re.compile(r"description", re.I)
 KV = re.compile(r"\b[A-Za-z_]\w*=\S*")
 # A number may carry a unit suffix ('12.3mm', '2.5s', '40MB', '7%'): it is a number for A2 and the logger too.
 NUM = re.compile(r"(?<![A-Za-z0-9_.])[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?(?:[A-Za-z]{1,4}|%)?(?![A-Za-z0-9_.])")
@@ -55,11 +57,19 @@ NUM = re.compile(r"(?<![A-Za-z0-9_.])[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?(?
 FLOAT = re.compile(r"(?<![A-Za-z0-9_.])(-?\d+\.\d+(?:[eE][-+]?\d+)?)([A-Za-z]{1,4}|%)?(?![A-Za-z0-9_.])")
 # A coordinate label (x, y or z) before a number: 'x: 1.2', 'y 3.4'. Three of them make a coordinate line.
 COORD = re.compile(r"(?<![A-Za-z0-9_])[xyzXYZ][ \t]*[:=]?[ \t]*[-+]?(?:\d|\.\d)")
-KEY_OK = re.compile(r"^(v|id|ids|\w+_id|name|role|group|build|round|step|stage|level|levels|class|stratum|bone|kind"
+# The keys a role's line may use. 'name', 'file', 'error' and 'message' are not among them: a role's value under
+# such a key is free text in practice ('name=SMITH^JOHN', 'file=/path', 'error=<subject id>'), and the harness
+# prints its own error lines through say(), never through this filter.
+KEY_OK = re.compile(r"^(v|id|ids|\w+_id|role|group|build|round|step|stage|level|levels|class|stratum|bone|kind"
                     r"|n|n_\w+|\w+_n|count|\w+_count|verdict|\w+_verdict|gate|g\d|pass|fail|ok|status|reason|check"
                     r"|seconds|total_s|\w+_seconds|t_\w+|peak_mb|rise_mb|base_mb|\w+_mb|\w+_kb|bytes|exit_code|rc"
-                    r"|error|type|message|file|line|func|withheld|\w+_withheld|procs|attempt|sha256|cases|failed"
+                    r"|type|line|func|withheld|\w+_withheld|procs|attempt|sha256|cases|failed"
                     r"|budget_\w+|max_\w+)$")
+# A whitelisted pair's value (CONSENSUS.md 13.4): at most 40 characters, only [A-Za-z0-9_.,:/+-], and no run of
+# 24 or more base64 characters, so that a header, a key or a blob printed as text is withheld (no raw bytes).
+VALUE_MAX = 40
+VALUE_CHARS = re.compile(r"[A-Za-z0-9_.,:/+-]*\Z")
+BASE64_RUN = re.compile(r"[A-Za-z0-9+/]{24,}")
 LOG_MAX_NUMBERS = 16          # the logger withholds a line with more numbers (A2 refuses over 32)
 
 TIMING = collections.OrderedDict()
@@ -82,6 +92,48 @@ def bare_numeric(line):
     return nums >= 2 and nums > words
 
 
+EVENT = re.compile(r"[a-z][a-z_]*$")       # a bare event word that may lead a role's line: 'counts n=3'
+KV_PAIR = re.compile(r"([A-Za-z_]\w*)=\S*$")  # one key=value token
+
+
+def whitelisted(line):
+    """True when the line is made of whitelisted key=value pairs, after one optional event word. Free text
+    ('note: the scan had 7 slices') is not, and is withheld with the reason 'free text'."""
+    if not line.strip():
+        return True
+    toks = line.split()
+    if EVENT.match(toks[0]):
+        toks = toks[1:]
+    if not toks:
+        return False
+    for t in toks:
+        m = KV_PAIR.match(t)
+        if not m or not KEY_OK.match(m.group(1)):
+            return False
+    return True
+
+
+def value_reason(line):
+    """Why a whitelisted pair's value is withheld ('long value', 'base64 value', 'value characters'), or None.
+    The key being whitelisted says nothing about its value, so every value is checked here."""
+    for tok in line.split():
+        if "=" not in tok:
+            continue
+        value = tok.split("=", 1)[1]
+        if len(value) > VALUE_MAX:
+            return "long value"
+        if BASE64_RUN.search(value):
+            return "base64 value"
+        if not VALUE_CHARS.match(value):
+            return "value characters"
+    return None
+
+
+def rounded(text):
+    """Numbers rounded to four significant figures, the unit kept ('12.3456789s' -> '12.35s')."""
+    return FLOAT.sub(lambda m: "%.4g" % float(m.group(1)) + (m.group(2) or ""), text)
+
+
 def judge(line):
     """(None, text to print) for a line that may be printed, or (reason, None) for one withheld."""
     if LOG_WORDS.search(line):
@@ -102,76 +154,157 @@ def judge(line):
         return "numeric", None
     if "{" in line and any(not KEY_OK.match(k) for k in re.findall(r"['\"]?([A-Za-z_][\w]*)['\"]?\s*:", line)):
         return "mapping", None
+    # A value is judged before the keys: base64 padding ('P0=') reads as a key, and the reason must be the value's.
+    why = value_reason(line)
+    if why:
+        return why, None
     if any(not KEY_OK.match(k) for k in re.findall(r"(?<![\w.])([A-Za-z_]\w*)=", line)):
         return "key", None
     if bare_numeric(line):
         return "numeric", None
-    # Numbers rounded to four significant figures: enough for a timing or a count, not a coordinate.
-    return None, FLOAT.sub(lambda m: "%.4g" % float(m.group(1)) + (m.group(2) or ""), line)[:400]
+    # A role's line passes only as whitelisted key=value pairs (CONSENSUS.md 13.4); free text is withheld.
+    if not whitelisted(line):
+        return "free text", None
+    return None, rounded(line)[:400]
 
 
 class Logger:
-    """Puts a filter between file descriptors 1 and 2 and the real output, so that
-    print, tracebacks and child processes all pass it. Keeps what it passed (for A2)."""
+    """Puts a filter between file descriptors 1 and 2 and the real output, so that print, tracebacks and child
+    processes all pass it. A role's line is judged (judge). A line of the harness itself (say) goes through the
+    same pipe behind a random tag, so it keeps its place in the order and is never judged. The logger keeps what
+    it passed (A2 reads it) and counts what it withheld. Its counts and passed lines are final only once stop()
+    has read the pipe to its end."""
 
     def __init__(self):
         self.passed, self.withheld = [], collections.Counter()
         self.a2_withheld = 0        # withheld lines that hold an A2 header word: a fault, not only a hidden line
+        self.tag = "@harness-%s@ " % os.urandom(12).hex()     # a role cannot know it, so it cannot forge a line
+        self.running, self.drained_ok = False, None
+        self.drained = threading.Event()
 
     def start(self):
         sys.stdout.flush(); sys.stderr.flush()
         self.real1, self.real2 = os.dup(1), os.dup(2)
-        r, w = os.pipe()
-        os.dup2(w, 1); os.dup2(w, 2); os.close(w)
-        self.r = r
+        self.r, self.w = os.pipe()
+        os.dup2(self.w, 1); os.dup2(self.w, 2)
         sys.stdout.reconfigure(line_buffering=True); sys.stderr.reconfigure(line_buffering=True)
+        self.running = True
         self.thread = threading.Thread(target=self.pump, daemon=True)
         self.thread.start()
 
-    def emit(self, line):
+    def write_harness(self, text):
+        os.write(self.w, (self.tag + text + "\n").encode())
+
+    def withhold(self, why, line=""):
+        self.withheld[why] += 1
+        if A2_WORDS.search(line):
+            self.a2_withheld += 1
+
+    def role_line(self, line):
         why, text = judge(line)
         if why:
-            self.withheld[why] += 1
-            if A2_WORDS.search(line):
-                self.a2_withheld += 1
-            text = "[withheld: %s]" % why
+            self.withhold(why, line)
+            os.write(self.real1, ("[withheld: %s]\n" % why).encode())
         else:
             self.passed.append(text)
-        os.write(self.real1, (text + "\n").encode())
+            os.write(self.real1, (text + "\n").encode())
+
+    def feed(self, line):
+        """One line read from the pipe. True at the end marker."""
+        if self.tag not in line:
+            self.role_line(line)
+            return False
+        before, _, rest = line.partition(self.tag)
+        if before:                          # a role's partial line, ended by a harness line
+            self.role_line(before)
+        if rest == "END":
+            return True
+        self.passed.append(rest)
+        os.write(self.real1, (rest + "\n").encode())
+        return False
 
     def pump(self):
         buf = b""
         while True:
             chunk = os.read(self.r, 65536)
-            if not chunk:
+            if not chunk:                   # EOF: every writer has closed
                 break
             buf += chunk
             *lines, buf = buf.split(b"\n")
-            for l in lines:
-                self.emit(l.decode("utf-8", "replace").rstrip("\r"))
+            for raw in lines:
+                if self.feed(raw.decode("utf-8", "replace").rstrip("\r")):
+                    self.drained.set()
+                    return
         if buf:
-            self.emit(buf.decode("utf-8", "replace"))
+            self.feed(buf.decode("utf-8", "replace"))
+        self.drained.set()
 
     def stop(self):
-        n = sum(self.withheld.values())
-        print("logger withheld=%d %s" % (n, " ".join("%s_withheld=%d" % kv for kv in sorted(self.withheld.items()))))
+        """Reads the pipe to its end (the end marker comes after everything written so far), then restores the
+        real descriptors. Returns True when the pipe was drained."""
+        if not self.running:
+            return bool(self.drained_ok)
         sys.stdout.flush(); sys.stderr.flush()
+        self.write_harness("END")
+        self.thread.join(timeout=300)
+        ok = self.drained.is_set()
         os.dup2(self.real1, 1); os.dup2(self.real2, 2)
-        self.thread.join(timeout=10)
-        os.close(self.r)
+        os.close(self.w)
+        if ok:
+            os.close(self.r)
+        self.running, self.drained_ok = False, ok
+        return ok
+
+    def counts(self):
+        kinds = " ".join("%s_withheld=%d" % (k.replace(" ", "_"), v) for k, v in sorted(self.withheld.items()))
+        return ("logger withheld=%d %s" % (sum(self.withheld.values()), kinds)).rstrip()
+
+
+def say(text):
+    """A line of the harness itself: one of its fixed messages, printed whole with its numbers rounded. It never
+    goes through the role's filter, so a refusal's reason and the logger's counts always print (A17)."""
+    text = rounded(str(text).replace("\n", " | "))
+    if LOGGER is not None and LOGGER.running:
+        LOGGER.write_harness(text)
+    else:
+        print(text, flush=True)
 
 
 def log(event, **kv):
-    """The way a role reports: an event word and whitelisted key=value pairs."""
+    """The way a role reports: an event word and whitelisted key=value pairs (the filter passes them)."""
     print(" ".join([event] + ["%s=%s" % (k, v) for k, v in kv.items()]))
 
 
+def hlog(event, **kv):
+    """The harness's own version of log(): the same words, printed as a harness line."""
+    say(" ".join([event] + ["%s=%s" % (k, v) for k, v in kv.items()]))
+
+
+def reason_of(e):
+    """The reason of a refusal or an error, as one line. A Refuse's text is the harness's own; any other
+    exception's message is text from a role or a library, so it passes the same filter as a role's line."""
+    if isinstance(e, Refuse):
+        return str(e)
+    first = (str(e).splitlines() or [""])[0][:300]
+    why, text = judge(first)
+    return "%s: %s" % (type(e).__name__, ("[withheld: %s]" % why) if why else text)
+
+
 def print_error(e):
-    """A traceback without local values or source lines: the frames, the type, the message (filtered)."""
+    """A role's error: its frames (file, line and function; no locals, no source text), its type, and its message.
+    The message is the role's text, so it passes the filter like any role line: free text, or a line with a header
+    word, is withheld with its reason and counted."""
     for fs in traceback.extract_tb(e.__traceback__):
-        print("  at %s:%d in %s" % (os.path.basename(fs.filename), fs.lineno, fs.name))
-    print("error type=%s" % type(e).__name__)
-    print("message: %s" % str(e)[:300])
+        say("  at %s:%d in %s" % (os.path.basename(fs.filename), fs.lineno, fs.name))
+    say("error type=%s" % type(e).__name__)
+    for line in (str(e).splitlines() or [""])[:5]:
+        why, text = judge(line[:300])
+        if why:
+            if LOGGER is not None:
+                LOGGER.withhold(why, line)
+            say("[withheld: %s] error message" % why)
+        else:
+            say("error message: %s" % text)
 
 
 # ----------------------------------------------------------------- memory and time
@@ -220,7 +353,7 @@ def git(args, cwd=None):
     r = subprocess.run(["git", "-c", "credential.helper=", "-c", "core.askPass=/bin/true"] + args, cwd=cwd,
                        stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=env, timeout=300)
     if r.returncode:
-        raise Refuse("git %s failed: %s" % (args[0], r.stderr.decode(errors="replace").strip()[:200]))
+        raise Refuse("git %s failed with exit code %d" % (args[0], r.returncode))
     return r.stdout.decode().strip()
 
 
@@ -281,11 +414,11 @@ def small_files(work, ref, kind, names=()):
             raise Refuse("%s %s meta.json exit_code=%s" % (kind, ref["branch"], meta.get("exit_code")))
     except Exception:
         for n in FETCHED:                        # every download is logged, refused or not (A17 counts them)
-            log("fetched", kind=kind, file=n)
+            hlog("fetched", kind=kind, file=n)
         shutil.rmtree(gd, ignore_errors=True)
         raise
     for n in FETCHED:
-        log("fetched", kind=kind, file=n)
+        hlog("fetched", kind=kind, file=n)
     return gd, got
 
 
@@ -392,14 +525,19 @@ def stale_checks(spec, work, out):
             raise Refuse("template.json fingerprint differs from its own result's by %.4f mm (limit %.2f)" % (diff, TPL_TOL_MM))
         unpack(gd, ref, os.path.join(work, "template"))
         TEMPLATE.update(fields=fields, diff_mm=diff)
-        log("template", ok=1, diff_mm=round(diff, 4))
+        hlog("template", ok=1, diff_mm=round(diff, 4))
     for ref in spec.get("prev") or []:
         gd, _ = small_files(work, ref, "prev")
         unpack(gd, ref, os.path.join(work, "prev"))
-        log("prev", ok=1, name=ref["branch"].split("-", 1)[1])
+        hlog("prev", ok=1, name=ref["branch"].split("-", 1)[1])
 
 
 # ----------------------------------------------------------------- result scan (A2)
+
+# An ASCII STL is a facet: 'facet normal', then 'outer loop' and a 'vertex' line (CONSENSUS.md 9.3, A2). The bare
+# words are not enough: a sentence of a report ('Solid agreement ... the talar facet was read') is no mesh.
+STL_ASCII = re.compile(rb"facet[ \t]+normal\b[^\n]*\n\s*outer[ \t]+loop\s*\n\s*vertex\b", re.I)
+
 
 def signature(path, size):
     # The whole file is read (results are under 2 MB): a text signature may sit after the first 4 KB.
@@ -417,8 +555,7 @@ def signature(path, size):
     if len(head) >= 4 and (int.from_bytes(head[:4], "little") in (348, 540) or int.from_bytes(head[:4], "big") in (348, 540)) \
             or head[344:348] in (b"n+1\0", b"ni1\0") or head[4:8] in (b"n+2\0", b"ni2\0"):
         return "nifti"
-    # An ASCII STL starts with 'solid' in any case and has 'facet' somewhere in the file.
-    if re.match(rb"\s*solid\b", body, re.I) and re.search(rb"facet", body, re.I):
+    if STL_ASCII.search(body):
         return "stl-ascii"
     if size >= 134 and size == 84 + 50 * int.from_bytes(head[80:84], "little"):
         return "stl-binary"
@@ -501,7 +638,7 @@ PLANTS = {
     "big": ("big.txt", b"x" * MAX_FILE),
     "subdir": ("sub/a.txt", b"ok\n"),
     "stl_late": ("late.txt", b"solid part\n" + b" " * 5000 + b"facet normal 0 0 1\n  outer loop\n   vertex 0 0 0\n"),
-    "stl_upper": ("upper.txt", b"SOLID X\n FACET NORMAL 0 0 1\n"),
+    "stl_upper": ("upper.txt", b"SOLID X\n FACET NORMAL 0 0 1\n  OUTER LOOP\n   VERTEX 0 0 0\n"),
     "gltf_late": ("late.json", b'{"asset": {"version": "2.0"},' + b" " * 5000 + b'"accessors": []}'),
     "obj_units": ("units.txt", b"v 1.0mm 2.0mm 3.0mm\nv 1.5mm 2.5mm 3.5mm\nv 0.1mm 0.2mm 0.3mm\n"),
     "logword": ("role.log", b"reading volume\npixdim 1 0.8 0.8 1.5\n"),
@@ -519,7 +656,7 @@ def dummy_prints():
     print(" ".join("%.3f" % (i * 0.37) for i in range(40)))
     print("spacing=0.79999 origin=-120.5")
     print("first points", [0.11, 7.25, -3.5, 12.0, 4.75])
-    print("gate g3 pass bone=talus t_register=1.98765")
+    print("gate g3=pass bone=talus t_register=1.98765")
     print("vertex 1.23456 2.34567 3.45678")                       # a bare numeric data line
     print("point [1.23456, 2.34567, 3.45678]")                    # a bracketed list of three numbers
     print("description: scanner text for s1767")                  # a free-text field
@@ -558,13 +695,21 @@ def role_dummy(spec, work, out):
 # ----------------------------------------------------------------- the job
 
 def run_role(spec, work, out):
-    if spec["role"] == "dummy":
-        main_fn = role_dummy
-    else:
-        main_fn = importlib.import_module("avg_role_" + spec["role"]).main
+    """Calls the role. Any way out of it (an exception, SystemExit with a message, KeyboardInterrupt, any other
+    BaseException) is an error of the job: printed as its type and a withheld message, exit code 1. A SystemExit
+    with a number, or none, is the role's own result (any nonzero number is a failed role)."""
     try:
+        if spec["role"] == "dummy":
+            main_fn = role_dummy
+        else:
+            main_fn = importlib.import_module("avg_role_" + spec["role"]).main
         return int(main_fn(spec, work, out) or 0)
-    except Exception as e:
+    except SystemExit as e:
+        if e.code is None or isinstance(e.code, int):
+            return 0 if not e.code else 1         # the role's own number: any nonzero is a failed role
+        print_error(e)
+        return 1
+    except BaseException as e:
         print_error(e)
         return 1
 
@@ -576,55 +721,74 @@ def a16_line(out, sampler, total_s):
         "PASS" if ok else "FAIL", total_s, sampler.peak, sampler.peak - sampler.base, big // 1024, BUDGET_S, BUDGET_MB)
 
 
+def close_log():
+    """Ends the logger, once: the pipe is read to its end, then the counts are printed. Returns whether the pipe
+    was drained. A2 reads the log only after this (CONSENSUS.md 13.4)."""
+    if LOGGER.running:
+        LOGGER.stop()
+        say(LOGGER.counts())
+    return bool(LOGGER.drained_ok)
+
+
 def job(spec_path, work, out):
     global LOGGER
     t0 = time.time()
     os.makedirs(work, exist_ok=True); os.makedirs(out, exist_ok=True)
     sampler = Sampler(); sampler.start()
     LOGGER = Logger(); LOGGER.start()
-    rc = 0
     try:
-        try:
-            with step("checks"):
-                with open(spec_path) as f:
-                    spec = json.load(f)
-                validate(spec)
-                stale_checks(spec, work, out)
-        except Exception as e:                  # any failure before the role starts is a refusal (A17)
-            print("refused: %s" % (e if isinstance(e, Refuse) else "%s: %s" % (type(e).__name__, str(e)[:200])))
-            wipe(out)
-            with open(os.path.join(out, "checks.txt"), "w") as f:
-                f.write("A17 FAIL refused: %s\n" % str(e)[:300])
-            return 3
-        log("start", role=spec["role"], build=spec["build"], group=spec["group"])
-        with step("role"):
-            rc = run_role(spec, work, out)
-        log("role", exit_code=rc)
-        with step("scan"):
-            sampler.stop()
-            total = time.time() - t0
-            with open(os.path.join(out, "timing.json"), "w") as f:
-                json.dump({"steps_s": TIMING, "total_s": round(total, 1), "peak_mb": round(sampler.peak),
-                           "base_mb": round(sampler.base), "rise_mb": round(sampler.peak - sampler.base),
-                           "samples": sampler.n, "period_s": sampler.period}, f, indent=1)
-            faults = scan(out, LOGGER.passed, LOGGER.a2_withheld)
-        if faults:
-            for x in faults:
-                print("A2 fault: %s" % x)
-            wipe(out)
-            with open(os.path.join(out, "checks.txt"), "w") as f:
-                f.write("A2 FAIL %d faults: %s\n" % (len(faults), "; ".join(faults)))
-            return 1
-        lines = ["A2 PASS %d files, 0 faults, %d log lines scanned" % (len(os.listdir(out)), len(LOGGER.passed)),
-                 a16_line(out, sampler, total)]
-        with open(os.path.join(out, "checks.txt"), "a") as f:
-            f.write("\n".join(lines) + "\n")
-        for l in lines:
-            print(l)
-        return rc
+        return _job(spec_path, work, out, sampler, t0)
+    except BaseException as e:              # nothing else may end the job untold: printed as an error, exit 1
+        print_error(e)
+        return 1
     finally:
         sampler.done.set()
-        LOGGER.stop()
+        close_log()
+
+
+def _job(spec_path, work, out, sampler, t0):
+    try:
+        with step("checks"):
+            with open(spec_path) as f:
+                spec = json.load(f)
+            validate(spec)
+            stale_checks(spec, work, out)
+    except BaseException as e:              # any failure before the role starts is a refusal (A17)
+        reason = reason_of(e)
+        say("refused: %s" % reason)
+        wipe(out)
+        with open(os.path.join(out, "checks.txt"), "w") as f:
+            f.write("A17 FAIL refused: %s\n" % reason[:300])
+        return 3
+    hlog("start", role=spec["role"], build=spec["build"], group=spec["group"])
+    with step("role"):
+        rc = run_role(spec, work, out)
+    hlog("role", exit_code=rc)
+    sampler.stop()
+    total = time.time() - t0
+    with open(os.path.join(out, "timing.json"), "w") as f:
+        json.dump({"steps_s": TIMING, "total_s": round(total, 1), "peak_mb": round(sampler.peak),
+                   "base_mb": round(sampler.base), "rise_mb": round(sampler.peak - sampler.base),
+                   "samples": sampler.n, "period_s": sampler.period}, f, indent=1)
+    drained = close_log()                   # the log is read only now, once the pipe has been drained (A2)
+    with step("scan"):
+        faults = scan(out, LOGGER.passed, LOGGER.a2_withheld)
+    if not drained:
+        faults.insert(0, "the log did not drain to its end")
+    if faults:
+        for x in faults:
+            say("A2 fault: %s" % x)
+        wipe(out)
+        with open(os.path.join(out, "checks.txt"), "w") as f:
+            f.write("A2 FAIL %d faults: %s\n" % (len(faults), "; ".join(faults)))
+        return 1
+    lines = ["A2 PASS %d files, 0 faults, %d log lines scanned" % (len(os.listdir(out)), len(LOGGER.passed)),
+             a16_line(out, sampler, total)]
+    with open(os.path.join(out, "checks.txt"), "a") as f:
+        f.write("\n".join(lines) + "\n")
+    for l in lines:
+        say(l)
+    return rc
 
 
 # ----------------------------------------------------------------- self-tests and checks
@@ -742,7 +906,7 @@ def selftest_a17(tmp):
             ok = r.returncode == want_rc and not os.path.exists(prev_dir) and not os.path.exists(prev_git) \
                 and os.path.exists(tpl_git) == bool(want_tpl) and counts_ok and (want is None or want in reason)
         bad += not ok
-        print("%s  %-48s exit=%d %s  %s" % ("PASS" if ok else "FAIL", label, r.returncode, fetched, reason[:110]))
+        print("%s  %-48s exit=%d %s  %s" % ("PASS" if ok else "FAIL", label, r.returncode, fetched, reason))
     return len(cases), bad
 
 
@@ -830,32 +994,46 @@ def selftest_log(tmp):
     print("--- after (the same role through the harness, plus a raised error holding a header):")
     print(r.stdout.rstrip())
     w = [l for l in r.stdout.splitlines() if l.startswith("[withheld")]
-    # The printed lines of dummy_prints: 10 are withheld, one reason for each kind of rule.
-    reasons = {l.split(": ", 1)[1].rstrip("]") for l in w}
-    want_reasons = {"numeric", "array", "description", "header", "key"}
-    ok = r.returncode == 1 and len(w) == 10 and want_reasons <= reasons \
+    reasons = {m.group(1) for m in (re.match(r"\[withheld: ([a-z ]+)\]", l) for l in w) if m}
+    # dummy_prints: 10 lines withheld, one reason for each kind of rule; the raised error's message is free text.
+    want_reasons = {"numeric", "array", "description", "header", "key", "free text"}
+    ok = r.returncode == 1 and len(w) == 11 and want_reasons <= reasons \
         and "pixdim" not in r.stdout and "120.5" not in r.stdout and "1.23456" not in r.stdout \
         and "scanner text" not in r.stdout and "srow_x" not in r.stdout.lower() and "QUATERN" not in r.stdout.upper() \
-        and "error type=ValueError" in r.stdout and "seconds=12.35" in r.stdout and ("logger withheld=10 " in r.stdout) \
-        and "after 3.142 s" in r.stdout and "3.14159" not in r.stdout and "A2 fault: header word" in r.stdout
-    # Lines a role may print that the logger must withhold: coordinates with labels or units, and a long
-    # unit-suffixed line. Each one must come back withheld from the same filter the logger uses.
+        and "could not read" not in r.stdout and "3.14159" not in r.stdout \
+        and "error type=ValueError" in r.stdout and "seconds=12.35" in r.stdout \
+        and re.search(r"^logger withheld=11 ", r.stdout, re.M) is not None and "A2 fault: header word" in r.stdout
+    # Lines a role may print that the logger must withhold: coordinates with labels or units, a long unit-suffixed
+    # line, and free text. Each one must come back withheld from the same filter the logger uses.
     data_lines = ["pt 12.345678mm 45.678912mm 78.912345mm", "[1.2345mm, 2.3456mm, 3.4567mm]",
                   "point at x 1.23 y 2.34 z 3.45 mm", "x: 12.345 y: 45.678 z: 78.912",
-                  " ".join("%.3fmm" % (i * 0.37) for i in range(40))]
+                  " ".join("%.3fmm" % (i * 0.37) for i in range(40)),
+                  "note: the scan had 7 slices", "centre 12.345678 45.678912 mm",
+                  "t_description=SCANNER_TEXT_OF_S1767", "n_description=scanner",
+                  # The 276 bytes of a header, base64 in an id: 368 characters, 371 with 'id='. Withheld by length.
+                  "id=" + base64.b64encode(bytes((i * 37) % 256 for i in range(276))).decode(),
+                  "name=SMITH^JOHN"]
     unit_ok = True
     for line in data_lines:
         why, _ = judge(line)
         print("%s  %s -> %s" % ("PASS" if why else "FAIL", line[:60], "withheld: " + why if why else "PRINTED"))
         unit_ok = unit_ok and why is not None
-    # A single value with a unit is printed, rounded like the others (four significant figures).
-    why, text = judge("pt 12.345678mm")
-    rounded = why is None and text == "pt 12.35mm"
-    print("%s  pt 12.345678mm -> %s" % ("PASS" if rounded else "FAIL", text))
-    ok = ok and unit_ok and rounded
-    print("%s  withheld %d lines (%s), no header word, affine, coordinate or description text in the output" % (
+    free_ok = judge("note: the scan had 7 slices")[0] == "free text"
+    # Whitelisted lines pass, with their numbers rounded to four significant figures.
+    pass_lines = {"counts n_points=11800 verdict=PASS seconds=12.3456789": "counts n_points=11800 verdict=PASS seconds=12.35",
+                  "gate g3=pass bone=talus t_register=1.98765": "gate g3=pass bone=talus t_register=1.988",
+                  "seconds=12.345678mm": "seconds=12.35mm",
+                  "counts n_points=11800 verdict=PASS": "counts n_points=11800 verdict=PASS"}
+    pass_ok = True
+    for line, want in pass_lines.items():
+        why, text = judge(line)
+        good = why is None and text == want
+        print("%s  %s -> %s" % ("PASS" if good else "FAIL", line, text if why is None else "withheld: " + why))
+        pass_ok = pass_ok and good
+    ok = ok and unit_ok and free_ok and pass_ok
+    print("%s  withheld %d lines (%s), no header word, affine, coordinate, description or free text in the output" % (
         "PASS" if ok else "FAIL", len(w), ",".join(sorted(reasons))))
-    return 1 + len(data_lines) + 1, 0 if ok else 1
+    return 1 + len(data_lines) + len(pass_lines) + 1, 0 if ok else 1
 
 
 def selftest(which):
@@ -896,29 +1074,50 @@ def check_A2(ctx):
 
 
 def check_A16(ctx):
-    """On ctx['out']'s timing.json (and meta.json) when given; else the 600 MB child self-test."""
-    out = (ctx or {}).get("out")
-    if out and os.path.isfile(os.path.join(out, "timing.json")):
+    """On each result directory given (ctx['outs'], or ctx['out']): its timing.json, its meta.json's seconds, and
+    the 2 MB rule on every file in it. A directory that is missing, or holds no timing.json, is a FAIL with its
+    reason. With no directory given, the 600 MB child self-test runs."""
+    ctx = ctx or {}
+    outs = ctx.get("outs") or ([ctx["out"]] if ctx.get("out") else [])
+    if not outs:
+        res, printed = captured(selftest, "A16")
+        if BUSY["flag"]:
+            # The check's verdicts are PASS or FAIL only: a busy host is not a pass, and it says why.
+            return "FAIL", "host too busy to judge (host memory moved over %d MB with no child); rerun in a quiet window" % IDLE_BUSY_MB
+        return _verdict(res, printed, what="memory-sampler")
+    bad, texts = [], []
+    for out in outs:
+        if not os.path.isdir(out):
+            bad.append("%s is missing or not a directory" % out)
+            continue
+        if not os.path.isfile(os.path.join(out, "timing.json")):
+            bad.append("%s holds no timing.json" % out)
+            continue
         with open(os.path.join(out, "timing.json")) as f:
             t = json.load(f)
         secs = t["total_s"]
         if os.path.isfile(os.path.join(out, "meta.json")):
             with open(os.path.join(out, "meta.json")) as f:
                 secs = json.load(f).get("seconds", secs)
-        big = max(e.stat().st_size for e in os.scandir(out) if e.is_file())
-        ok = secs <= BUDGET_S and t["peak_mb"] <= BUDGET_MB and big < MAX_FILE
-        return ("PASS" if ok else "FAIL"), "seconds=%d peak_mb=%d largest_kb=%d" % (secs, t["peak_mb"], big // 1024)
-    res, printed = captured(selftest, "A16")
-    if BUSY["flag"]:
-        # The check's verdicts are PASS or FAIL only: a busy host is not a pass, and it says why.
-        return "FAIL", "host too busy to judge (host memory moved over %d MB with no child); rerun in a quiet window" % IDLE_BUSY_MB
-    return _verdict(res, printed, what="memory-sampler")
+        big = max([e.stat().st_size for e in os.scandir(out) if e.is_file(follow_symlinks=False)] or [0])
+        texts.append("%s seconds=%d peak_mb=%d largest_kb=%d" % (out, secs, t["peak_mb"], big // 1024))
+        if not (secs <= BUDGET_S and t["peak_mb"] <= BUDGET_MB and big < MAX_FILE):
+            bad.append("%s is over budget or holds a file of 2 MB or more" % out)
+    if bad:
+        return "FAIL", "; ".join(bad)
+    return "PASS", "; ".join(texts)
 
 
 def check_A17(ctx):
+    """Every refusal case and logger case is printed, each with its printed reason and its download list; the
+    verdict says how many passed."""
     (n, bad), out1 = captured(selftest, "A17")
     (n2, bad2), out2 = captured(selftest, "LOG")
-    return _verdict((n + n2, bad + bad2), out1 + out2, what="stale-check and logger")
+    # The logger self-test's own raw 'before' block holds the fixture's header words: only its verdict lines print.
+    cases = out1 + "\n".join(l for l in out2.splitlines() if l.startswith(("PASS ", "FAIL "))) + "\n"
+    sys.stdout.write(cases)
+    sys.stdout.flush()
+    return _verdict((n + n2, bad + bad2), cases, what="stale-check and logger")
 
 
 def main(argv=None):
