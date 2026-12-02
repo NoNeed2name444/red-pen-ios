@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "id": "lumase-zenodo-7181338",
+   "admitted": true,
+   "licence_read": "Zenodo record JSON (https://zenodo.org/api/records/7181338): metadata.license = {\"id\": \"cc-by-4.0\"}. Record HTML: \"Creative Commons Attribution 4.0 International\" linking to https://creativecommons.org/licenses/by/4.0/legalcode. No separate rights, conditions or access restriction on the record (rights and access_conditions absent).",
+   "evidence_url": "https://zenodo.org/records/7181338",
+   "evidence_quote": "license: {'id': 'cc-by-4.0'}; \"Creative Commons Attribution 4.0 International\"",
+   "download_answers": true,
+   "size": "2,939,692,238 bytes (one zip, L1-L5FineSegMix-663case.zip). Only a ranged GET of the first 1024 bytes was made (HTTP 206); the body was not downloaded.",
+   "useful_for_shape": "Real 3D voxel segmentation masks of 663 lumbar vertebrae L1-L5 cropped from clinical CT (Philips, Siemens, Toshiba), split into seven sub-regions per vertebra (SAP, VB, TP, lamina, pedicle, SP, IAP). Shape in 3D, cropped to single vertebrae; no thoracic, sacral or whole-column content. Physical scale not confirmed (voxel spacing not read from the record).",
+   "problems": "Source patients are from one hospital; the record states exclusions (fractures, implants, tumours, foreign bodies) but gives no ethics or consent statement, which I could not verify. Physical voxel spacing unverified. Admitted on the licence the record states; the zip itself was not opened."
+  },
+  {
+   "id": "sketchfab-tcia-sacrum-unverified",
+   "admitted": false,
+   "licence_read": "could not read",
+   "evidence_url": "https://skfb.ly/owXYo",
+   "evidence_quote": "",
+   "download_answers": false,
+   "size": "",
+   "useful_for_shape": "Unknown: the model page could not be opened, so its content (a sacrum mesh derived from a TCIA CT collection) could not be inspected.",
+   "problems": "skfb.ly/owXYo and sketchfab.com/s/owXYo both returned HTTP 202 with an empty body on every attempt through the proxy (three tries plus an oEmbed request that returned 202 with no body). Licence not read from the page, so no CC BY 3.0 claim could be confirmed; the search-snippet licence is not evidence. Its TCIA upstream terms were also not read. Refused as unverified (not confirmed)."
+  },
+  {
+   "id": "sci-data-2024-thoracolumbar-fe-10.1038-s41597-024-03351-8",
+   "admitted": false,
+   "licence_read": "Article page (https://www.nature.com/articles/s41597-024-03351-8): \"licensed under a Creative Commons Attribution 4.0 International License\" (article licence, not the data). Data records: Zenodo 8107354 (16807 FE virtual meshes) and 8108354 (triangulated meshes), each metadata license {\"id\": \"cc-by-4.0\"}, access_right open.",
+   "evidence_url": "https://www.nature.com/articles/s41597-024-03351-8",
+   "evidence_quote": "\"The DICOM images were not shared due to an ethical approval for collected bi-planar EOS images from IRCCS Milan, mentioning that the images could be used for scientific reasons, but sharing the DICOM files of patients was not allowed.\" The shared virtual cohort is built from 42 patient-personalised EOS models via the SSM.",
+   "download_answers": true,
+   "size": "Zenodo 8107354 mean FE input file 104,166,327 bytes and 8108354 descriptive list 3,483,277 bytes (stated by the record); the whole dataset is 694 GB. Only ranged GETs of the first 1024 bytes were made (HTTP 206 for both).",
+   "useful_for_shape": "3D thoracolumbar spine hexahedral FE meshes (point coordinates only) and triangulated meshes of vertebrae, pelvis, sacrum and femoral heads, generated from a statistical shape model: a shape cohort of 16807 variants. Physical scale not verified.",
+   "problems": "Refused. The data are derived from 42 patient-specific bi-planar EOS reconstructions from a single Milan centre; the ethical approval permits use \"for scientific reasons\" only, so the derived SSM and the 16807-model virtual cohort inherit that restriction (a set derived from a restricted one inherits the restriction). The article's CC BY 4.0 does not cover the data's own terms. The per-record Zenodo CC BY 4.0 licence does not override the ethics limit stated in the paper. The claimed licence is therefore not admitted under the owner's rule (agreement-like restriction, unclear terms)."
+  }
+ ]
+}

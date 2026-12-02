@@ -1,0 +1,114 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1858-wellcome-fig72-clavicle",
+   "admitted": true,
+   "licence_read": "Manifest https://iiif.wellcomecollection.org/presentation/v2/b33951950 field \"license\": \"http://creativecommons.org/publicdomain/mark/1.0/\". Work page https://wellcomecollection.org/works/wkyuvavb: \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\" Site-wide footer says CC BY 4.0, but the item-level PDM overrides it for this item.",
+   "evidence_url": "https://wellcomecollection.org/works/wkyuvavb",
+   "download_answers": true,
+   "useful_for_shape": "Line engraving of the left clavicle in superior and inferior views (figs 72, 73), printed page 85. No physical scale. Usable for outline shape only.",
+   "size": "400px-wide JPEG, about 54 KB (observed via range/GET of thumbnail, not a full download). Server did not state a total size.",
+   "problems": "Claim's url b33951950 works page returns 404; the work is wkyuvavb. Canvas 0117 exists in the manifest (label page 85) and the image was viewed and matches fig 72/73. Authors: Gray d.1861 (metadata '1825-1861'/'1827-1861'); Carter d. 4 May 1897 per LSHTM blog and Wikipedia search snippets (pages not opened by me). Published 1858, pre-1929."
+  },
+  {
+   "id": "gray1858-wellcome-fig74-75-scapula",
+   "admitted": true,
+   "licence_read": "Same manifest and work page as fig72: \"license\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\"",
+   "evidence_url": "https://wellcomecollection.org/works/wkyuvavb",
+   "download_answers": true,
+   "useful_for_shape": "Line engravings of the left scapula (figs 74, 75), canvases 0119 and 0120 in the manifest. No physical scale. Content of canvas 0119 was not viewed by me; only its download address was checked.",
+   "size": "Thumbnail 400px JPEG; size not measured.",
+   "problems": "Only canvas 0119 was checked for download (200, image/jpeg); 0120 was not fetched. Content not visually confirmed."
+  },
+  {
+   "id": "gray1858-wellcome-fig77-78-humerus",
+   "admitted": true,
+   "licence_read": "Same manifest and work page: \"license\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\"",
+   "evidence_url": "https://wellcomecollection.org/works/wkyuvavb",
+   "download_answers": true,
+   "useful_for_shape": "Line engravings of the left humerus (figs 77, 78), canvases 0124 and 0126. No physical scale. Canvas 0126 content not viewed; only its download address was checked.",
+   "size": "Thumbnail 400px JPEG; size not measured.",
+   "problems": "Only canvas 0126 was checked for download (200, image/jpeg); 0124 not fetched. Content not visually confirmed."
+  },
+  {
+   "id": "gray1858-wellcome-fig80-forearm",
+   "admitted": true,
+   "licence_read": "Same manifest and work page: \"license\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\"",
+   "evidence_url": "https://wellcomecollection.org/works/wkyuvavb",
+   "download_answers": true,
+   "useful_for_shape": "Line engraving of the left ulna and radius together, anterior surface, printed page 96 (fig 80). Two whole bones in one view with muscle attachment outlines. No physical scale.",
+   "size": "Thumbnail 400px JPEG, about 32 KB (observed).",
+   "problems": "Viewed and confirmed the page 96 fig 80 image. The plate carries the printed title 'Bones of the Left Fore-Arm'."
+  },
+  {
+   "id": "gray1858-wellcome-second-copy-tbr7z7kv",
+   "admitted": false,
+   "licence_read": "Manifest https://iiif.wellcomecollection.org/presentation/v2/b21055075 \"license\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; work page https://wellcomecollection.org/works/tbr7z7kv: \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\"",
+   "evidence_url": "https://wellcomecollection.org/works/tbr7z7kv",
+   "download_answers": true,
+   "useful_for_shape": "None identified. The claim lists no structures and I did not map its canvases to any bone plate.",
+   "size": "Not measured.",
+   "problems": "Licence is clean, but the claim names no structure and the plates were not checked, so no shape can be attributed to it. Refused on the no-usable-shape rule. The manifest attribution is 'Wellcome Collection'; the catalogue names Countway Library as contributor. The manifest download answered 200 (about 2 MB)."
+  },
+  {
+   "id": "gray1859-wellcome-b33764086",
+   "admitted": false,
+   "licence_read": "archive.org/details/b33764086 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b33764086",
+   "download_answers": true,
+   "useful_for_shape": "OCR text only (djvu.txt). It carries prose and printed text, not the plates. Measures in the text were not verified because the body is excluded by the task rules. No structures claimed.",
+   "size": "Text file is about 3 MB by its range headers (not downloaded in full).",
+   "problems": "First range request returned HTTP 500 (170-byte HTML). The retry returned 206 with 1024 bytes. Refused: no structures claimed and the usable measures were not verified. Gray 1827-1861, publication 1859."
+  },
+  {
+   "id": "gray1860-archive-b20386424",
+   "admitted": false,
+   "licence_read": "archive.org/details/b20386424 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b20386424",
+   "download_answers": true,
+   "useful_for_shape": "The download is OCR text (djvu.txt, about 3.1 MB), not the plates. Prose describing the clavicle, scapula, joints and forearm is possible but was not verified, since the body is excluded.",
+   "size": "3104082 bytes (Content-Range header on a 1 KB range).",
+   "problems": "Licence is clean for the item. The claimed 'plate' kind does not match the text-only download. Illustrator Carter d. 4 May 1897 (search snippets); Westmacott and Gray dates are in the metadata as 'Dr' and '1825-1861'; Westmacott death year not found. Refused on the shape rule (download is text, not plates)."
+  },
+  {
+   "id": "gray1872-archive-b20386321",
+   "admitted": false,
+   "licence_read": "archive.org/details/b20386321 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b20386321",
+   "download_answers": true,
+   "useful_for_shape": "OCR text only. No structures claimed; measures not verified.",
+   "size": "3399155 bytes (Content-Range).",
+   "problems": "Refused: no structures claimed and no verified shape content. Editor Holmes 1825-1907 is in the metadata. Publication 1872."
+  },
+  {
+   "id": "gray1887-archive-b33764153",
+   "admitted": false,
+   "licence_read": "archive.org/details/b33764153 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b33764153",
+   "download_answers": true,
+   "useful_for_shape": "OCR text only. No structures claimed; the OCR head is garbled and measures not verified.",
+   "size": "3470545 bytes (Content-Range).",
+   "problems": "Refused: no structures claimed and no verified shape content."
+  },
+  {
+   "id": "gray1893-archive-b20402934",
+   "admitted": false,
+   "licence_read": "archive.org/details/b20402934 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b20402934",
+   "download_answers": true,
+   "useful_for_shape": "OCR text only. No structures claimed; measures not verified.",
+   "size": "4654670 bytes (Content-Range).",
+   "problems": "Refused: no structures claimed and no verified shape content. Editor Pick 1841-1919 in the metadata. Publication 1893."
+  },
+  {
+   "id": "gray1897-archive-b33764219",
+   "admitted": false,
+   "licence_read": "archive.org/details/b33764219 field rights: \"This work is available under the Creative Commons, Public Domain Mark\" linking http://creativecommons.org/publicdomain/mark/1.0/.",
+   "evidence_url": "https://archive.org/details/b33764219",
+   "download_answers": true,
+   "useful_for_shape": "OCR text only. No structures claimed; measures not verified.",
+   "size": "4291869 bytes (Content-Range).",
+   "problems": "Refused: no structures claimed and no verified shape content."
+  }
+ ]
+}

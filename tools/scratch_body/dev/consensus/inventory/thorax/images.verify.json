@@ -1,0 +1,124 @@
+{
+ "verdicts": [
+  {
+   "id": "img-cm-sobotta-1909-f31",
+   "admitted": false,
+   "licence_read": "Commons file page: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; 'The author died in 1945'; 'in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_31.png",
+   "download_answers": false,
+   "size": "7.28 MB (Commons file history)",
+   "useful_for_shape": "2D lithograph plate of the sternum with labelled bony landmarks, one view, no physical scale.",
+   "problems": "Licence reads as public domain, but the original-file address https://upload.wikimedia.org/wikipedia/commons/3/35/Sobo_1909_31.png returned HTTP 429 (Retry-After 600) on every attempt, so it was not verified through the proxy. Refused until the address answers."
+  },
+  {
+   "id": "img-cm-dixon-1912-f022",
+   "admitted": false,
+   "licence_read": "Commons file page: 'This work is in the public domain in its country of origin ... life plus 70 years or fewer'; 'published ... before January 1, 1931'; 'Public Domain Mark 1.0'. Author Andrew Francis Dixon (1868-1936).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Dixon%27s_Manual_of_human_osteology_(1912)_-_Fig_022.png",
+   "download_answers": false,
+   "size": "768 KB (Commons file history)",
+   "useful_for_shape": "Single 2D front-view drawing of the sternum, no physical scale.",
+   "problems": "Download address returned HTTP 429 on every attempt (Retry-After 600), not verified. The file's own date field reads 1887 against a 1912 book, which the claim does not mention. Refused."
+  },
+  {
+   "id": "img-cm-testut-1911-f107-108",
+   "admitted": false,
+   "licence_read": "Commons file page: 'This work is in the public domain in its country of origin ... life plus 70 years or fewer'; 'before January 1, 1931'; 'Public Domain Mark 1.0'. Author Leo Testut, 1849-1925.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Testut%27s_Treatise_on_Human_Anatomy_(1911)_-_Vol_1_-_Fig_107-108.png",
+   "download_answers": false,
+   "size": "861 KB (Commons file history)",
+   "useful_for_shape": "2D anterior and posterior drawings of the sternum with muscle attachments, no physical scale.",
+   "problems": "Download address returned HTTP 429 on every attempt, not verified. Refused until it answers."
+  },
+  {
+   "id": "img-cm-gerrish-1902-f154",
+   "admitted": false,
+   "licence_read": "Commons file page: 'This work is in the public domain in its country of origin ... life plus 70 years or fewer'; 'before January 1, 1931'; 'Public Domain Mark 1.0'. Author Frederick Henry Gerrish (1845-1920).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gerrish%27s_Text-book_of_Anatomy_(1902)_-_Fig._154.png",
+   "download_answers": false,
+   "size": "1.14 MB (Commons file history)",
+   "useful_for_shape": "2D front view of the thoracic skeleton, no physical scale.",
+   "problems": "Download address returned HTTP 429 on every attempt, not verified. Refused until it answers."
+  },
+  {
+   "id": "img-cm-morris-1933-f199",
+   "admitted": false,
+   "licence_read": "Commons file page gives 'Date 1933' and 'Source ... Morris' human anatomy ... 9th ed.(1933)', yet states it is US public domain 'because it was published ... before January 1, 1931'. That reason cannot hold for a 1933 publication.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Morris%27_human_anatomy_(1933)_-_Fig_199.png",
+   "download_answers": false,
+   "size": "1.07 MB (Commons file history)",
+   "useful_for_shape": "One rib (seventh, left) seen from below, a single rib only.",
+   "problems": "Fails the owner's rule for an old atlas: printed 1933, not before 1929. The US basis cited is wrong for a 1933 book. Download address not tested (429). Refused."
+  },
+  {
+   "id": "img-cm-holden-1899-plt40",
+   "admitted": false,
+   "licence_read": "Commons file page: 'This work is in the public domain in its country of origin ... life plus 70 years or fewer'; 'before January 1, 1931'; 'Public Domain Mark 1.0'. Author Luther Holden (1815-1905).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Holden%27s_human_osteology_(1899)_-_Plt40.png",
+   "download_answers": false,
+   "size": "2.67 MB (Commons file history)",
+   "useful_for_shape": "Plate of ribs with muscle attachments, 2D, no physical scale.",
+   "problems": "The claim's year 1899 conflicts with the page's 'Date 1887' and 'Holden's human osteology (1887)'. Download address returned HTTP 429, not verified. Refused until resolved."
+  },
+  {
+   "id": "img-cm-chauveau-arloing-1890-thorax",
+   "admitted": false,
+   "licence_read": "Commons file page: 'Public domain' with 'life plus 70 years or fewer', and 'décès des auteurs 1917 et 1911'. The page adds: 'This image may not be in the public domain in these countries' (Mexico, Jamaica, Colombia, Guatemala, Samoa).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:ThoraxHomChauveauCM1890.jpg",
+   "download_answers": false,
+   "size": "602 KB (Commons file history)",
+   "useful_for_shape": "Printed anterior view of the human thoracic bones from a comparative-anatomy treatise, 2D, no physical scale.",
+   "problems": "Download address returned HTTP 429, not verified. Commons itself says the image may not be public domain in several countries, a doubt the owner's rule resolves against admission. Refused."
+  },
+  {
+   "id": "img-cm-nih-nmhm-sternum-ns83",
+   "admitted": true,
+   "licence_read": "Commons file page: 'This file is licensed under the Creative Commons Attribution 2.0 Generic license.' Flickr original https://www.flickr.com/photos/medicalmuseum/4420017570 (fetched) carries JSON 'license': 'https://creativecommons.org/licenses/by/2.0/', author National Museum of Health and Medicine.",
+   "evidence_url": "https://www.flickr.com/photos/medicalmuseum/4420017570",
+   "download_answers": true,
+   "size": "Commons original 1 MB; the Flickr image address live.staticflickr.com/4030/4420017570_05a0d2736f_b.jpg answered HTTP 200, image/jpeg (about 248 KB returned, the range header was ignored)",
+   "useful_for_shape": "Photograph of one dry sternum with eight costal cartilages attached on the left, one view, no physical scale.",
+   "problems": "The Commons original address returned HTTP 429, so the verified address is the Flickr one, which carries the same photo and the same CC BY 2.0 licence. Admitted, with attribution required and a caveat that the specimen is single-view with no scale."
+  },
+  {
+   "id": "img-cm-charles-u-costae-collection",
+   "admitted": false,
+   "licence_read": "Commons file page: 'I, the copyright holder of this work, hereby publish it under the following license: ... CC0 1.0 Universal Public Domain Dedication'. Source: 'Own work'. Author MAKY.OREL.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Costae_-_collection.jpg",
+   "download_answers": false,
+   "size": "4.43 MB (Commons file history)",
+   "useful_for_shape": "Photograph of a group of human ribs, showing whole-rib outline in several views, no physical scale.",
+   "problems": "Licence is CC0 by the uploader. The download address returned HTTP 429, not verified. The Charles University collection terms were not read, only the uploader's dedication. Refused until the address answers."
+  },
+  {
+   "id": "img-cm-charles-u-costae-dex",
+   "admitted": false,
+   "licence_read": "Commons file page: 'CC0 1.0 Universal Public Domain Dedication' with 'Own work', author MAKY.OREL.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Costae_-_dex.jpg",
+   "download_answers": false,
+   "size": "4.59 MB (Commons file history)",
+   "useful_for_shape": "Photograph of a single human rib, one view, no physical scale.",
+   "problems": "Download address returned HTTP 429, not verified. Refused until it answers."
+  },
+  {
+   "id": "img-cm-charles-u-costae-articular-facets",
+   "admitted": false,
+   "licence_read": "Commons file page: 'CC0 1.0 Universal Public Domain Dedication' with 'Own work', author MAKY.OREL.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Costae_-_articular_facets.jpg",
+   "download_answers": false,
+   "size": "4.58 MB (Commons file history)",
+   "useful_for_shape": "Rib heads and articular facets only; gives no usable whole-rib or thoracic-cage shape.",
+   "problems": "Gives no usable shape for the thorax model, so refused. Download address returned HTTP 429, not verified."
+  },
+  {
+   "id": "img-cm-usgov-illu-thoracic-cage",
+   "admitted": false,
+   "licence_read": "Commons file page: 'Public domain' because 'a work prepared by an officer or employee of the United States Federal Government as part of that person's official duties'. Source URL http://training.seer.cancer.gov/module_anatomy/unit3_5_skeleton_divisions.html.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Illu_thoracic_cage.jpg",
+   "download_answers": false,
+   "size": "38 KB (Commons file history, 350 px wide)",
+   "useful_for_shape": "Small training-site illustration of the thoracic cage; likely a schematic, not checked by eye.",
+   "problems": "The cited SEER source page returned HTTP 404 ('Page Not Found'). The author and federal-employee basis cannot be checked at source, and the Commons file has no machine-readable author. The download address returned HTTP 429, not verified. Refused."
+  }
+ ]
+}

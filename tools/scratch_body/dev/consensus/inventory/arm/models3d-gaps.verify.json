@@ -1,0 +1,88 @@
+{
+ "verdicts": [
+  {
+   "id": "zen-uncg-left-humerus-10305970",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab (Zenodo record creator: uncgimaginglab)",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page https://zenodo.org/records/10305970 reads \"Rights License Creative Commons Attribution 4.0 International\". Description also says \"Source: Objaverse 1.0 / Sketchfab\"; no upstream Sketchfab licence was found or read.",
+   "evidence_url": "https://zenodo.org/api/records/10305970 ; https://zenodo.org/records/10305970",
+   "evidence_quote": "\"Rights License Creative Commons Attribution 4.0 International\" and \"Source: Objaverse 1.0 / Sketchfab\"",
+   "download_answers": true,
+   "size": "9954348 bytes (record metadata); HTTP 206 on ranged GET of first 1 KB through proxy",
+   "useful_for_shape": "Single whole left humerus, scanned from a real anthropology-collection specimen (NextEngine 3D scanner, metric scale plausible but not stated). Gives full bone surface in 3D.",
+   "problems": "Refused on the upstream-provenance rule: the item says it came from Objaverse 1.0 / Sketchfab, and I could not open the Sketchfab page or read its licence, so the CC BY 4.0 claim on Zenodo is the uploader's word for an item with unverified upstream terms. Admit only after the Sketchfab item's own licence is read and shown to be CC BY (or public domain). Physical scale not stated in the record."
+  },
+  {
+   "id": "zen-uncg-left-ulna-10294405",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page reads \"Rights License Creative Commons Attribution 4.0 International\" (same template as 10305970). Source line: \"Objaverse 1.0 / Sketchfab\"; upstream licence not read.",
+   "evidence_url": "https://zenodo.org/api/records/10294405 ; https://zenodo.org/records/10294405",
+   "evidence_quote": "license: cc-by-4.0 ; \"Source: Objaverse 1.0 / Sketchfab\"",
+   "download_answers": true,
+   "size": "7274080 bytes (record metadata); ranged GET of first 1 KB answered HTTP 206",
+   "useful_for_shape": "Single whole left ulna, scanned from a real specimen (NextEngine scanner). Full bone in 3D.",
+   "problems": "Refused on the same upstream-provenance gap as the humerus: Objaverse 1.0 / Sketchfab origin not verified against the Sketchfab item licence. Physical scale not stated."
+  },
+  {
+   "id": "zen-uncg-left-scapula-10270069",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page reads \"Rights License Creative Commons Attribution 4.0 International\". Source line: \"Objaverse 1.0 / Sketchfab\"; upstream licence not read.",
+   "evidence_url": "https://zenodo.org/api/records/10270069 ; https://zenodo.org/records/10270069",
+   "evidence_quote": "license: cc-by-4.0 ; \"Source: Objaverse 1.0 / Sketchfab\"",
+   "download_answers": true,
+   "size": "44943104 bytes (record metadata, about 43 MB, above the 20 MB fetch limit; not downloaded); ranged GET of first 1 KB answered HTTP 206",
+   "useful_for_shape": "Single whole left scapula, scanned from a real specimen. Full bone in 3D; scale not stated.",
+   "problems": "Refused on the upstream-provenance gap. Also larger than the 20 MB fetch cap, so its body was not checked."
+  },
+  {
+   "id": "zen-uncg-left-radius-10330314",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page reads \"Rights License Creative Commons Attribution 4.0 International\". Source line: \"Objaverse 1.0 / Sketchfab\"; upstream licence not read.",
+   "evidence_url": "https://zenodo.org/api/records/10330314 ; https://zenodo.org/records/10330314",
+   "evidence_quote": "license: cc-by-4.0 ; \"Source: Objaverse 1.0 / Sketchfab\"",
+   "download_answers": true,
+   "size": "8693632 bytes (record metadata); ranged GET of first 1 KB answered HTTP 206",
+   "useful_for_shape": "Single whole left radius, made by photogrammetry (Nikon D90 with Agisoft and Geomagic), so the surface is photo-derived; scale not stated.",
+   "problems": "Refused on the upstream-provenance gap. Photogrammetry source, physical scale not stated in the record."
+  },
+  {
+   "id": "zen-uncg-left-clavicle-10264723",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page reads \"Rights License Creative Commons Attribution 4.0 International\". Source line: \"Objaverse 1.0 / Sketchfab\"; upstream licence not read.",
+   "evidence_url": "https://zenodo.org/api/records/10264723 ; https://zenodo.org/records/10264723",
+   "evidence_quote": "license: cc-by-4.0 ; \"Source: Objaverse 1.0 / Sketchfab\"",
+   "download_answers": true,
+   "size": "6054580 bytes (record metadata); ranged GET of first 1 KB answered HTTP 206",
+   "useful_for_shape": "Single whole left clavicle, made by photogrammetry; scale not stated.",
+   "problems": "Refused on the upstream-provenance gap. Photogrammetry source, physical scale not stated."
+  },
+  {
+   "id": "zen-uncg-left-upper-limb-10383831",
+   "admitted": false,
+   "credit": "Cory Henderson, UNCG Imaging Lab",
+   "licence_read": "Zenodo record metadata: license {'id': 'cc-by-4.0'}. Landing page reads \"Rights License Creative Commons Attribution 4.0 International\". Description: compilation of three models from one individual, articulated in Geomagic Wrap. Source line: \"Objaverse 1.0 / Sketchfab\"; upstream licence not read.",
+   "evidence_url": "https://zenodo.org/api/records/10383831 ; https://zenodo.org/records/10383831",
+   "evidence_quote": "license: cc-by-4.0 ; \"Compilation of three different models created using specimens from the same individual ... The models were articulated in Geomagic Wrap.\"",
+   "download_answers": true,
+   "size": "29384764 bytes (record metadata); ranged GET of first 1 KB answered HTTP 206",
+   "useful_for_shape": "Radius, ulna and humerus of one individual, articulated relative to each other, so it gives the elbow and radio-ulnar relative pose. Mixed scanner and photogrammetry sources; physical scale not stated.",
+   "problems": "Refused on the upstream-provenance gap. This is the only item that gives articulated relative pose for the elbow and radio-ulnar joints, so it is the one to re-check first once the Sketchfab licence is read."
+  },
+  {
+   "id": "darus-arm26-2871",
+   "admitted": false,
+   "credit": "Wochner, Driess, Zimmermann, Haeufle, Toussaint, Schmitt (University of Stuttgart); cited in DaRUS as Frontiers in Computational Neuroscience 2020",
+   "licence_read": "DaRUS dataset API (https://darus.uni-stuttgart.de/api/datasets/:persistentId?persistentId=doi:10.18419/DARUS-2871) latestVersion.license: {'name': 'BSD 3-Clause', 'uri': 'https://spdx.org/licenses/BSD-3-Clause.html'}. Dataset page shows \"License/Data Use Agreement BSD 3-Clause\". The file download, however, is gated: the arm26.tgz API endpoint returned HTTP 400 with {\"status\":\"ERROR\",\"message\":\"You may not download this file without the required Guestbook response for guestbookID 12.\"}",
+   "evidence_url": "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/DARUS-2871",
+   "evidence_quote": "\"You may not download this file without the required Guestbook response for guestbookID 12.\"",
+   "download_answers": true,
+   "size": "17367461 bytes (arm26.tgz, from DaRUS file list); not obtained",
+   "useful_for_shape": "Unknown: the file was not obtained. It is a musculoskeletal (OpenSim-style) arm model; whether it carries bone surface meshes with physical scale could not be seen.",
+   "problems": "Refused: a guestbook response (data-use agreement) is required before the file can be downloaded, which the owner's rule treats as a restriction. The README (file id 149099) and the technical report are also behind the same gate, so the terms of use for the files could not be read. The dataset-level BSD 3-Clause label does not clear the gated file. The arm26 model is a musculoskeletal model, not a surface mesh, so its kind also fails the class rule until shown otherwise."
+  }
+ ]
+}

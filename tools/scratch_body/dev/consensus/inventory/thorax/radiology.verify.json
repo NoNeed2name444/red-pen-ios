@@ -1,0 +1,76 @@
+{
+ "verdicts": [
+  {
+   "id": "wc-haggstrom-lateral-cc0",
+   "admitted": true,
+   "credit": "Mikael Häggström (own work), CC0 (no credit required)",
+   "licence_read": "On the file page, Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" Structured-data block: \"Creative Commons CC0 License\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication",
+   "download_answers": false,
+   "size": "original file size not returned; original path answered HTTP 429 with Retry-After 600 on two attempts (not verified)",
+   "useful_for_shape": "2D lateral film projection of the thorax: sternum and rib silhouettes superimposed; no 3D, no physical scale stated; one real patient's film, so it is a single subject.",
+   "problems": "Original download address rate-limited (HTTP 429, Retry-After 600); retest later before use. Commons footer says unstructured page text is CC BY-SA; judged per item, the image's own licence block is CC0 and governs. CC0 rests on the uploader's own statement, which I could not check further."
+  },
+  {
+   "id": "wc-haggstrom-pa-cc0",
+   "admitted": true,
+   "credit": "Mikael Häggström (own work), CC0 (no credit required)",
+   "licence_read": "On the file page, Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" Structured-data block: \"Creative Commons CC0 License\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication",
+   "download_answers": true,
+   "size": "906335 bytes (from Content-Range of ranged GET, 206 Partial Content)",
+   "useful_for_shape": "2D posteroanterior film projection of the thorax: rib and sternum shadows superimposed on the lungs; no 3D, no physical scale stated; one real patient's film.",
+   "problems": "Commons footer CC BY-SA note for page text judged per item as above. CC0 rests on the uploader's own statement. Shape read from file-page metadata; the image itself was not viewed."
+  },
+  {
+   "id": "wc-chestxray-2346-cc0",
+   "admitted": true,
+   "credit": "Doctoroftcm (own work), CC0 (no credit required)",
+   "licence_read": "On the file page, Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" Structured-data block: \"Creative Commons CC0 License\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_2346.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication",
+   "download_answers": false,
+   "size": "1037307 bytes (data size on file page); original path answered HTTP 429 with Retry-After 600 (not verified)",
+   "useful_for_shape": "A camera photograph of a chest radiograph film (camera model stated on file page): 2D projection of the thorax with photographic artefacts; no 3D, no physical scale; projection not stated on the page.",
+   "problems": "Original download address rate-limited (HTTP 429, Retry-After 600); retest later before use. It is a photograph of a film, so the shape is weaker than a direct radiograph export. Commons footer CC BY-SA note judged per item as above."
+  },
+  {
+   "id": "wc-normal-lateral-heilman-cc-by-3",
+   "admitted": true,
+   "credit": "James Heilman, MD (Doc James / Jmh649), Wikimedia Commons, CC BY 3.0, with licence link and any changes stated",
+   "licence_read": "On the file page, Licensing section: \"This file is licensed under the Creative Commons Attribution 3.0 Unported license. You are free: to share ... to adapt the work ... attribution – You must give appropriate credit, provide a link to the license ...\" Template field: \"CC BY 3.0 Creative Commons Attribution 3.0\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_x-ray.jpg",
+   "evidence_quote": "This file is licensed under the Creative Commons Attribution 3.0 Unported license.",
+   "download_answers": true,
+   "size": "505972 bytes (from Content-Range of ranged GET, 206 Partial Content)",
+   "useful_for_shape": "2D lateral film projection of the thorax with sternum and rib shadows; no 3D, no physical scale stated.",
+   "problems": "CC BY requires attribution in the shipped product; the credit field must carry it. Commons footer CC BY-SA note judged per item as above. Shape read from file-page metadata; the image itself was not viewed."
+  },
+  {
+   "id": "wc-lateral-stillwaterising-cc0",
+   "admitted": true,
+   "credit": "Stillwaterising (own work), CC0 (no credit required)",
+   "licence_read": "On the file page, Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" Structured-data block: \"Creative Commons CC0 License\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Chest_Xray_Lateral_3-8-2010.png",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication",
+   "download_answers": false,
+   "size": "3934746 bytes (data size on file page, 1956 x 2412 px PNG); original path answered HTTP 429 with Retry-After 600 (not verified)",
+   "useful_for_shape": "2D lateral film projection of the thorax with sternum and rib shadows; no 3D, no physical scale stated.",
+   "problems": "Original download address rate-limited (HTTP 429, Retry-After 600); retest later before use. A thumbnail address I guessed returned HTTP 400, so it is not a usable substitute. Commons footer CC BY-SA note judged per item as above."
+  },
+  {
+   "id": "zenodo-5732746-pneumonia-normal-cc-by-4",
+   "admitted": false,
+   "credit": "Udodov V.D., Kurazhov A.P., Zorkaltsev M.A., Zavadovskaya V.D., Siberian State Medical University (Zenodo 5732746), CC BY 4.0 (would require credit)",
+   "licence_read": "Zenodo record page, Rights field: \"License Creative Commons Attribution 4.0 International\". Zenodo API (metadata.license): {'id': 'cc-by-4.0'}, rights: none. The record gives no related identifiers, no upstream source and no data-use agreement.",
+   "evidence_url": "https://zenodo.org/records/5732746",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "4185026327 bytes (4.2 GB; from Content-Range of ranged GET, 206 Partial Content; not downloaded)",
+   "useful_for_shape": "Whole-film frontal and lateral radiographs of patients with pneumonia and of normal patients; no rib, sternum or thoracic-cage labels, no scale, 2D only. Roughly half of the set is pathological lungs, so an average would mix disease into the shape.",
+   "problems": "Licence on the record is CC BY 4.0, but the record names no upstream data source and no statement of patient consent or data-use terms, so the provenance cannot be confirmed (refused on doubt). Shape is unlabelled whole-chest films, including pneumonia cases, with no scale or structure labels, so it is not a usable normal thoracic reference. The dataset tar was not downloaded (4.2 GB, over the 20 MB limit); only its address was tested."
+  }
+ ]
+}

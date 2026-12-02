@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "id": "ds005616-whole-spine-t1",
+   "admitted": false,
+   "credit": "Molinier N, Bédard S, Boudreau M, Callot V, Pageot C, Laines-Medina N, Alonso-Ortiz E, Valošek J, Cohen-Adad J. Whole-Spine Anatomical MRI dataset & B0 simulations. OpenNeuro ds005616.",
+   "licence_read": "S3 key ds005616/dataset_description.json: \"License\": \"CC0\". OpenNeuro GraphQL (https://openneuro.org/crn/graphql, latestSnapshot description): \"License\":\"CC0\". The landing page is JavaScript-rendered and gave no licence text. README lists derivatives (segmentation labels) made with TotalSegmentator MRI, Samseg and TotalSpineSeg; their licences were not opened.",
+   "evidence_url": "https://s3.amazonaws.com/openneuro.org/ds005616/dataset_description.json",
+   "evidence_quote": "\"License\": \"CC0\"",
+   "download_answers": true,
+   "useful_for_shape": "3D T1-weighted MPRAGE MRI at 1 mm isotropic with physical scale (mm), head-to-torso field of view including lungs, 60 adult volunteers. Real anatomy. Vertebrae exist only as derivative labels (TotalSpineSeg), and the README does not state lumbar or sacral coverage, so thoracic is plausible but not confirmed.",
+   "size": "dataset_description.json 412 bytes (HEAD 200, Content-Length 412); README 3091 bytes. Whole-dataset size not stated, not fetched.",
+   "problems": "(1) Refused for the vertebra use: the vertebral labels are derived with TotalSpineSeg, TotalSegmentator MRI and Samseg, whose licences I did not open, so a derived set may inherit unverified terms. The raw CC0 T1 volumes would be admissible on their own if the owner accepts MRI-only use. (2) Lumbar and sacral coverage is not stated. (3) Version mismatch: S3 file says DatasetDOI v1.1.6, GraphQL says v1.1.7. (4) The S3 bucket root listing returned NoSuchKey, so only named keys were checked. (5) The landing page gives no licence text of its own."
+  },
+  {
+   "id": "spine-generic-multi-subject-mri",
+   "admitted": false,
+   "credit": "Cohen-Adad J, Alonso-Ortiz E, et al. Spine Generic Public Database (Multi-Subject), spine-generic protocol. Zenodo 4299140, CC BY 4.0.",
+   "licence_read": "Zenodo API https://zenodo.org/api/records/4299140: metadata.license {\"id\": \"cc-by-4.0\"}. Record page https://zenodo.org/records/4299140 rights: \"The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.\" with \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode).",
+   "evidence_url": "https://zenodo.org/api/records/4299140",
+   "evidence_quote": "license: {'id': 'cc-by-4.0'}",
+   "download_answers": true,
+   "useful_for_shape": "None confirmed. The zip is 3.48 MB, while the record says the full dataset is about 10 GB and is fetched with git-annex from github.com/spine-generic/data-multi-subject. The zip's file list could not be read, so I could not see which scans it holds. The record text names spinal cord and MRI only, with no thoracic or lumbar coverage given.",
+   "size": "3483003 bytes (HEAD 200, Content-Length 3483003; ranged GET 206 for bytes 0-1023). Full dataset about 10 GB per the record text, not fetched.",
+   "problems": "Refused for no usable shape: the zip is too small to hold the scans and its contents could not be listed (zip central directory parse failed on the last 64 KB). Thoracic and lumbar coverage not verified. The git-annex repository linked from the record was not opened, so its licence is unchecked. Licence itself is in order."
+  },
+  {
+   "id": "figshare-3493643-dried-lumbar-vertebrae-models",
+   "admitted": true,
+   "credit": "Bennani H, McCane B, Cornwall J. 3D Lumbar Vertebrae Data Set. figshare, 2017, doi on figshare article 3493643. CC BY 4.0.",
+   "licence_read": "figshare API https://api.figshare.com/v2/articles/3493643: \"license\": {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}. The file entries (the manuscript PDF and the zip) carry no licence of their own. The landing page returned HTTP 202 with no licence text, so the API field is the reading.",
+   "evidence_url": "https://api.figshare.com/v2/articles/3493643",
+   "evidence_quote": "\"license\": {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}",
+   "download_answers": true,
+   "useful_for_shape": "Real lumbar vertebrae: 86 OBJ surface meshes reconstructed from dried bones with an image-based algorithm (API description). 3D, lumbar only, levels not stated. Physical scale and mesh units not stated in the metadata.",
+   "size": "3DLumbarVertebraeDataSet.zip 84533267 bytes per API (not downloaded, above 20 MB). Manuscript PDF 2100908 bytes per API.",
+   "problems": "(1) The claimed download_url is the landing page, which returns 202 and no file; the real file is https://ndownloader.figshare.com/files/9438925. (2) HEAD on that file returns 403, but a ranged GET of bytes 0-1023 returns 206, so the address answers. (3) Scale and units of the OBJ meshes not verified, since the zip body was not downloaded. (4) Vertebral levels not stated. (5) The manuscript PDF was not opened."
+  }
+ ]
+}

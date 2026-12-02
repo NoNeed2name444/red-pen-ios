@@ -1,0 +1,160 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-8108354-thoracolumbar-meshes",
+   "admitted": true,
+   "licence_read": "CC BY 4.0. Zenodo record API (https://zenodo.org/api/records/8108354) metadata: \"license\": {\"id\": \"cc-by-4.0\"}, \"access_right\": \"open\". No other terms found in the record description.",
+   "evidence_url": "https://zenodo.org/api/records/8108354",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}",
+   "download_answers": true,
+   "credit": "Morteza Rasouligandomani (Pompeu Fabra University), per record description",
+   "size": "42-patient set \"42 Patient-Specific stl files.rar\" 87,250,029 bytes; stl.part01.rar 4,293,918,720 bytes (multi-GB parts, not downloaded); Descriptive_List.xlsx 3,483,277 bytes. Ranged GETs returned 206 for the 42-patient set, stl.part01.rar and Descriptive_List.xlsx.",
+   "useful_for_shape": "Real patient thoracolumbar meshes (vertebrae, pelvis, sacrum, femoral head) reconstructed from bi-planar radiographs for 42 patients, plus 16,807 virtual-cohort meshes sampled from a statistical shape model. Gives 3D surface meshes of the thoracic and lumbar vertebrae, sacrum and the column with its curves. Physical scale is implied by the radiographic reconstruction but not stated in the record.",
+   "problems": "Level labels (T1-L5) are not stated per vertebra. Only range probes were run; no body downloaded. The 16,807 virtual-cohort set is synthetic samples from the SSM of the 42 patients, so it is not independent shape data."
+  },
+  {
+   "id": "hra-pelvis-vh-v1.3",
+   "admitted": false,
+   "licence_read": "Not reached at item level. Library page https://humanatlas.io/3d-reference-library states: \"All HRA 3D reference objects are released under Attribution 4.0 International (CC BY 4.0).\" It also cites the NLM Visible Human data. The item page for pelvis-male did not render (\"This page isn't available\").",
+   "evidence_url": "https://humanatlas.io/3d-reference-library",
+   "evidence_quote": "All HRA 3D reference objects are released under Attribution 4.0 International (CC BY 4.0).",
+   "download_answers": false,
+   "credit": "HRA / HuBMAP CCF 3D Reference Object Library (Schlehlein, Herr, Quardokus, Bueckle, Borner)",
+   "size": "not known",
+   "useful_for_shape": "Would be a 3D pelvis reference organ with sacrum and coccyx from Visible Human male. Not verified: the item could not be opened.",
+   "problems": "https://purl.humanatlas.io/ref-organ/pelvis-male/v1.3 returns HTTP 404 through the proxy (the unversioned purl also 404). The humanatlas.io item page does not render. The HRA data files are on GitHub, and the proxy refused github.com with 403. No download address answered, so the item is refused as unverified."
+  },
+  {
+   "id": "hra-intervertebral-disk-vh-v1.0",
+   "admitted": false,
+   "licence_read": "Not reached at item level. Same site-wide statement as the pelvis item: \"All HRA 3D reference objects are released under Attribution 4.0 International (CC BY 4.0).\" The item page did not render.",
+   "evidence_url": "https://humanatlas.io/3d-reference-library",
+   "evidence_quote": "All HRA 3D reference objects are released under Attribution 4.0 International (CC BY 4.0).",
+   "download_answers": false,
+   "credit": "HRA / HuBMAP CCF 3D Reference Object Library",
+   "size": "not known",
+   "useful_for_shape": "Would be a disk stack only, not vertebrae. It gives no vertebral surface, so it is of little use for the spine vertebrae.",
+   "problems": "https://purl.humanatlas.io/ref-organ/intervertebral-disk-male/v1.0 returns HTTP 404 through the proxy. Item page did not render. Refused as unverified, and it would be disks only in any case."
+  },
+  {
+   "id": "nih3d-000307-vh-l1",
+   "admitted": false,
+   "licence_read": "3d.nih.gov entry page shows \"Licensing:\" linked to https://creativecommons.org/licenses/by/4.0/ with image alt \"CC-BY\". Entry metadata: \"license\":\"CC-BY\" (version not written, the link resolves to 4.0). Upstream: NLM Visible Human page says the VHP provides a \"public-domain library\" of images and that \"a license is no longer required to access the VHP datasets\".",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-000307",
+   "evidence_quote": "license\":\"CC-BY\" ; href=\"https://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "Bill Lorensen (created 2014-06-18), NIH 3D 3DPX-000307",
+   "size": "not known",
+   "useful_for_shape": "A single L1 vertebra surface mesh, hand-segmented from Visible Human male cryo photographs (vtkDiscreteMarchingCubes then windowed-sinc smoothing), from the 1 mm-spaced VH male dataset. Gives real-anatomy 3D of one lumbar level with physical scale from the slice spacing.",
+   "problems": "Mesh file not located. /entries/download/307/3 returns an HTML page, not a file. The output-file 840911 listed on the entry is a PNG image. The licence is confirmed, but no mesh download address answered, so it is refused as unverified."
+  },
+  {
+   "id": "osu-sketchfab-spine-set",
+   "admitted": false,
+   "licence_read": "Sketchfab API for model 9ef040d718cd4c269844cc5cabf6ceaa (name \"Vertebral Column\", user osuecampus): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\" Item page: \"License: CC Attribution\".",
+   "evidence_url": "https://api.sketchfab.com/v3/models/9ef040d718cd4c269844cc5cabf6ceaa",
+   "evidence_quote": "\"requirements\": \"Author must be credited. Commercial use is allowed.\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "Oregon State University | Ecampus (osuecampus)",
+   "size": "not known; 561.7k triangles, 280.8k vertices",
+   "useful_for_shape": "One whole vertebral column model with its curves (surface mesh, 280.8k vertices). Physical scale not stated. The single-bone items (T1 to T12, L1 to L5, sacrum, coccyx) were not found.",
+   "problems": "The claim's single-bone list is unsupported: the cited URL is only the whole-column item, its description is empty, and a Sketchfab search for user osuecampus with query \"vertebra\" returned zero results. Refused as stated. The whole-column item alone carries a CC Attribution licence and could be re-listed on its own. No download was tested: Sketchfab file download needs an account token."
+  },
+  {
+   "id": "uncg-l5",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model 26187e5e5a05475691e8ebf73e880546 (\"Fifth Lumbar Vertebra\", user UNCG Imaging Lab): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/26187e5e5a05475691e8ebf73e880546",
+   "evidence_quote": "\"fullName\": \"Creative Commons Attribution\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "UNCG Imaging Lab (University of North Carolina at Greensboro)",
+   "size": "180,000 faces",
+   "useful_for_shape": "One fifth lumbar vertebra surface scan (photogrammetry, Agisoft PhotoScan). Physical scale not stated in the record.",
+   "problems": "Item API answered (HTTP 200). No download address in the claim; Sketchfab file download needs an account token, so the file was not tested."
+  },
+  {
+   "id": "uncg-lumbar",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model da43de500e614feea3458da2e6bc8e5f (\"Human Lumbar Vertebra\", user UNCG Imaging Lab): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/da43de500e614feea3458da2e6bc8e5f",
+   "evidence_quote": "\"fullName\": \"Creative Commons Attribution\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "UNCG Imaging Lab (University of North Carolina at Greensboro)",
+   "size": "1,498,858 faces",
+   "useful_for_shape": "One lumbar vertebra surface scan; level not stated, so it is any lumbar level.",
+   "problems": "Item API answered (HTTP 200). No download address in the claim, so the file was not tested (token needed). Level is not stated."
+  },
+  {
+   "id": "uncg-sacrum",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model 3f7cfb377bb74b49aaf3a98e8933e94b (\"Sacrum\", user UNCG Imaging Lab): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/3f7cfb377bb74b49aaf3a98e8933e94b",
+   "evidence_quote": "\"fullName\": \"Creative Commons Attribution\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "UNCG Imaging Lab (University of North Carolina at Greensboro)",
+   "size": "972,614 faces",
+   "useful_for_shape": "One sacrum surface scan (NextEngine desktop 3D scanner). Physical scale plausible from the scanner but not stated.",
+   "problems": "Item API answered (HTTP 200). No download address in the claim; token needed for the file. The record mentions a Zenodo copy (10312016) that was not checked."
+  },
+  {
+   "id": "ebauer-sacrum",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model 49aafdac520046ab97afc33a26d47d0c (\"Human Sacrum\", user Eric Bauer): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/49aafdac520046ab97afc33a26d47d0c",
+   "evidence_quote": "\"fullName\": \"Creative Commons Attribution\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "Eric Bauer (Elon University, per the sibling item description)",
+   "size": "976,996 faces",
+   "useful_for_shape": "Sacrum with coccyx as one surface mesh. Physical scale not stated.",
+   "problems": "Item API answered (HTTP 200). Description is one line (\"Model of a human sacrum and coccyx.\"). No download address in the claim; token needed for the file."
+  },
+  {
+   "id": "ebauer-t5t6",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model abd1b3a2116a449f94bccb86d1e17f54 (\"Human Thoracic Vertebra (T5 or T6)\", user Eric Bauer): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/abd1b3a2116a449f94bccb86d1e17f54",
+   "evidence_quote": "\"fullName\": \"Creative Commons Attribution\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "credit": "Eric Bauer, Elon University (per item description)",
+   "size": "2,807,964 faces",
+   "useful_for_shape": "One real thoracic vertebra scan, described as \"likely T5 or T6\". Gives a thoracic bone surface with physical scale not stated.",
+   "problems": "The level is uncertain (\"likely T5 or T6\"), so it cannot be labelled a specific level. Item API answered (HTTP 200). No download address in the claim; token needed for the file."
+  },
+  {
+   "id": "sketchfab-pelvis-lumbar-dicom",
+   "admitted": false,
+   "licence_read": "Sketchfab API for model cf5425eee19b449bb5bd83ccb81a5a7d (user ramon.gonzalez.cabrera): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/cf5425eee19b449bb5bd83ccb81a5a7d",
+   "evidence_quote": "\"The original dicom files has been transformed to stl file with 3D SLICER(free software).\"",
+   "download_answers": false,
+   "credit": "ramon.gonzalez.cabrera (Sketchfab user)",
+   "size": "707,400 faces",
+   "useful_for_shape": "Male pelvis with L1 to L5, sacrum and coccyx from CT DICOM. Gives real-scale 3D of the lumbar column and sacrum.",
+   "problems": "The source of the original DICOM data is not named. A dataset from a restricted or agreement-bound source would pass its restriction on, and when in doubt the rule is to refuse. Refused on provenance. Item API answered (HTTP 200); no download address in the claim."
+  },
+  {
+   "id": "sketchfab-mri-pelvis-25f",
+   "admitted": true,
+   "licence_read": "Sketchfab API for model f51dda64294c46e48b0fc7b19601af13 (\"Bony Pelvis from MRI\", user audreybyrd): license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://api.sketchfab.com/v3/models/f51dda64294c46e48b0fc7b19601af13",
+   "evidence_quote": "\"url\": \"http://creativecommons.org/licenses/by/4.0/\" ; \"The imaging was produced at the Oklahoma State University Biomedical Imaging Laboratory\"",
+   "download_answers": false,
+   "credit": "audreybyrd (Oklahoma State University Biomedical Imaging Laboratory, per description)",
+   "size": "610,718 faces",
+   "useful_for_shape": "Female bony pelvis from MRI of one 25-year-old woman, with lumbar vertebrae, discs, sacrum and coccyx. Real-scale 3D from MRI, one subject.",
+   "problems": "The description names the imaging lab as the producer, so no restricted upstream source is named. Consent for the imaged person is not stated (not a licence term). Item API answered (HTTP 200); no download address in the claim."
+  },
+  {
+   "id": "leeds-730-lumbar-input-stl",
+   "admitted": true,
+   "licence_read": "Leeds Research Data Repository record https://archive.researchdata.leeds.ac.uk/730: \"License: Creative Commons Attribution 4.0 International (CC BY 4.0)\" on the record and on the file entry InputSTL.zip (\"STL files describing the geometry of the input vertebrae\").",
+   "evidence_url": "https://archive.researchdata.leeds.ac.uk/730",
+   "evidence_quote": "InputSTL.zip ... Description: STL files describing the geometry of the input vertebrae. ... License: Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "download_answers": true,
+   "credit": "Gavin A. Day, Alison Jones, Ruth Wilcox (University of Leeds), DOI 10.5518/874",
+   "size": "InputSTL.zip 6,419,434 bytes (Content-Range bytes 0-1023/6419434, HTTP 206 from https://archive.researchdata.leeds.ac.uk/730/3/InputSTL.zip)",
+   "useful_for_shape": "STL surface geometry of 14 human lumbar vertebrae derived from micro-CT scans. Physical scale from micro-CT. Levels are not stated.",
+   "problems": "Levels L1-L5 are not stated per vertebra. Only the first kilobyte was read. The upstream micro-CT donor terms are not stated on the record, and the record gives no separate restriction, so it is admitted on the record's CC BY 4.0."
+  }
+ ]
+}

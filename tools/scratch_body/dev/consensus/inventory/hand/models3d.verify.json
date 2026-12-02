@@ -1,0 +1,100 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-3728255-forearm-mesh",
+   "admitted": true,
+   "credit": "Hamze N, Harders M, Walzthoni M, Carrillo F, Furnstahl P. A 3D geometric model for the human forearm. Zenodo, doi:10.5281/zenodo.3728255 (CC BY 4.0)",
+   "licence_read": "On https://zenodo.org/records/3728255 the record metadata reads 'Rights License Creative Commons Attribution 4.0 International'. No other licence, data-use term or upstream restriction appears on the record page.",
+   "evidence_url": "https://zenodo.org/records/3728255",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "1,711,229 bytes (forearm_model.zip, 1.7 MB). Ranged GET of https://zenodo.org/records/3728255/files/forearm_model.zip?download=1 returned HTTP 206, Content-Range bytes 0-1023/1711229.",
+   "useful_for_shape": "Surface meshes in .obj and .stl of the radius and ulna bones, a set of carpal bones not named one by one, plus interosseous membrane, carpal ligaments, TFCC and landmarks. Gives the wrist-end shape of radius and ulna and the carpal set. Physical scale is not stated on the record.",
+   "problems": "Admitted on the record's licence and a working download. Caveats: the description says 'radius and ulna bones' and does not say 'whole' (the claim's 'whole bone' is an inference); the carpal bones are not named individually, so mapping them to the eight carpals needs checking inside the zip; scale not stated; the CT or specimen origin is not described and no upstream terms are given. The zip was not opened (only its first kilobyte was read)."
+  },
+  {
+   "id": "nih-3dpx-008089-third-metacarpal-capitate",
+   "admitted": false,
+   "credit": "rgventer, NIH 3D 3DPX-008089 (CC0 per the item)",
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-008089 the Licensing field is an image linking to https://creativecommons.org/publicdomain/zero/1.0/ with alt text 'Public Domain'.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-008089",
+   "evidence_quote": "Licensing: <a href='https://creativecommons.org/publicdomain/zero/1.0/'><img alt='Public Domain'>",
+   "download_answers": false,
+   "size": "not stated",
+   "useful_for_shape": "CT-derived surface of an isolated third metacarpal (intramedullary canal included) and the capitate, from one 28-year-old male right hand. Physical scale not stated.",
+   "problems": "Licence confirmed as CC0. Refused on download: the entry's download route https://3d.nih.gov/entries/download/8089/3 returned an HTML page (HTTP 200, text/html, about 258 KB), not a file; the mesh object https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/987503/patient50-nih3d.stl returned 403 AccessDenied through the proxy. The file format of 'patient50' is not confirmed. The CT study's own data terms were not checked (the cited paper was not opened). Re-check when the file is reachable."
+  },
+  {
+   "id": "nih-3dpx-016815-wrist-bones-full-hand",
+   "admitted": false,
+   "credit": "My Segmenter, NIH 3D 3DPX-016815 (CC BY 4.0 per the item)",
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-016815 the Licensing field is an image linking to https://creativecommons.org/licenses/by/4.0/ with alt text 'CC-BY'.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016815",
+   "evidence_quote": "Licensing: <a href='https://creativecommons.org/licenses/by/4.0/'><img alt='CC-BY'>",
+   "download_answers": false,
+   "size": "not stated",
+   "useful_for_shape": "One output mesh named 'wrist_bones' (STL, GLB, WRL, OBJ listed). The bones it contains are not itemised on the page, so the shape is unverified.",
+   "problems": "Licence confirmed as CC BY 4.0 by the item badge. Refused on coverage and download: the page names only 'wrist_bones' and does not confirm the carpals; https://3d.nih.gov/entries/download/16815/3 returned HTML (HTTP 200), not a file; https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/2144616/wrist_bones-nih3d.stl returned 403 AccessDenied. The Source Data Details field is empty on the page."
+  },
+  {
+   "id": "nih-3dpx-017237-healthy-adult-hand-template",
+   "admitted": false,
+   "credit": "hegde, NIH 3D 3DPX-017237 (CC BY 4.0 per the item)",
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-017237 the Licensing field is an image linking to https://creativecommons.org/licenses/by/4.0/ with alt text 'CC-BY'.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-017237",
+   "evidence_quote": "Licensing: <a href='https://creativecommons.org/licenses/by/4.0/'><img alt='CC-BY'>",
+   "download_answers": false,
+   "size": "not stated",
+   "useful_for_shape": "Outer envelope of a whole adult hand: a registration template averaged from T1-weighted MRI of 27 hands (21 subjects) using ANTs. No individual bones are itemised, so it gives hand outline and an averaged envelope, not bone shape.",
+   "problems": "Licence confirmed as CC BY 4.0 by the item badge. Refused: no bone-level shape; the template is an average of MRI of 21 volunteers and the terms of that data are not stated on the page; the STL object https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/2011288/t_template_masked.nii_.gz__0_resaved_1-nih3d.stl returned 403 AccessDenied through the proxy."
+  },
+  {
+   "id": "nih-3dpx-000456-hand-anatomy-print-kit",
+   "admitted": false,
+   "credit": "creator as listed on NIH 3D 3DPX-000456 (CC BY 4.0 per the item)",
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-000456 the Licensing field is an image linking to https://creativecommons.org/licenses/by/4.0/ with alt text 'CC-BY'.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-000456",
+   "evidence_quote": "Licensing: <a href='https://creativecommons.org/licenses/by/4.0/'><img alt='CC-BY'>",
+   "download_answers": false,
+   "size": "not stated",
+   "useful_for_shape": "A hand-modelled 3D print construct (Blender 2.71) with the 1st to 5th metacarpals and a gross configuration of the carpals. Each carpal is hollow and the marrow spaces are altered. Not patient-derived, so this is a stylised shape, not an anatomical one.",
+   "problems": "Licence badge confirmed as CC BY 4.0. Refused: a stylised, hollow-walled construct rather than anatomy, and the download did not answer as a file: https://3d.nih.gov/entries/download/456/3 returned HTML (HTTP 200), and https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/845726/wristhandnobin-nih3d.stl returned 403 AccessDenied. The page says the model was 'templated roughly from' 3DPX-000391, which its own page licenses as CC0 (https://creativecommons.org/publicdomain/zero/1.0/, alt 'Public Domain'), so that upstream is not a barrier."
+  },
+  {
+   "id": "sketchfab-333266-bones-of-the-hand",
+   "admitted": false,
+   "credit": "Alex, as stated in the upload's licence line (original 'Bones of the hand' via https://skfb.ly/o6qZ9)",
+   "licence_read": "The upload's own description reads: 'From: Bones of the hand. (https://skfb.ly/o6qZ9) by Alex is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).' No structured licence field was found in the fetched HTML. The upload is by DrB1000, who is not stated to be the author.",
+   "evidence_url": "https://sketchfab.com/3d-models/bones-of-the-hand-333266124b574829946b5a6e49f1fba5",
+   "evidence_quote": "From: Bones of the hand. (https://skfb.ly/o6qZ9) by Alex is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).",
+   "download_answers": true,
+   "size": "not stated",
+   "useful_for_shape": "Unknown. The structures are not stated (carpals, metacarpals or phalanges not named), so the shape cannot be confirmed.",
+   "problems": "Refused. The attribution rests on the uploader's text, which points to a different original, https://skfb.ly/o6qZ9. That short link redirected to https://sketchfab.com/3d-models/bones-of-the-hand-29647c0c8c7846b0846ad870b0aa855d, which returned HTTP 202 with an AWS WAF challenge page, so the original and its licence could not be read. The uploader is not stated to be the author. The page answered (HTTP 200), but the model file itself was not tested."
+  },
+  {
+   "id": "nih-3dpx-016814-hand-bone-files",
+   "admitted": false,
+   "credit": "My Segmenter, NIH 3D 3DPX-016814 (CC BY 4.0 per the item)",
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-016814 the Licensing field is an image linking to https://creativecommons.org/licenses/by/4.0/ with alt text 'CC-BY'. This confirms the item's own licence, which the claim had left unconfirmed.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016814",
+   "evidence_quote": "Licensing: <a href='https://creativecommons.org/licenses/by/4.0/'><img alt='CC-BY'>",
+   "download_answers": false,
+   "size": "not stated",
+   "useful_for_shape": "The download page lists 40 input STL meshes ('Input Mesh Files (40)'): capitate, hamate, lunate and pisiform (both sides); metacarpals 1 to 5 (both sides); distal phalanges 1 to 5 (both sides); middle phalanges 2 to 5 (both sides); proximal phalanges 1 and 2 (both sides). The scaphoid, triquetral, trapezium and trapezoid are not in the list. Physical scale not stated.",
+   "problems": "Refused on coverage and download. Coverage is partial: four of the eight carpals, and proximal phalanges 3 to 5 are absent from the input list. The download route https://3d.nih.gov/entries/download/16814/2 returned an HTML file-list page (HTTP 200, about 598 KB), not the meshes, and no direct mesh address was found or tested. Source data (CT origin) is not stated on the page."
+  },
+  {
+   "id": "usc-hand-mri-dataset",
+   "admitted": false,
+   "credit": "USC, per the dataset's citation request on its page",
+   "licence_read": "The Download/FAQ page reads 'This work is licensed under a Creative Commons Attribution 4.0 International License.' The main page also reads 'Released for free under a Creative Commons Attribution 2.5 License' and, in its licence section, 'licensed under the Attribution 4.0 International (CC BY 4.0) license.' The same site gives two licence versions.",
+   "evidence_url": "https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/index.html",
+   "evidence_quote": "Released for free under a Creative Commons Attribution 2.5 License ... licensed under the Attribution 4.0 International (CC BY 4.0) license.",
+   "download_answers": true,
+   "size": "not stated. A ranged GET of the index page returned HTTP 206 (first 1 KB).",
+   "useful_for_shape": "MRI slices (16-bit PNG) of 4 subjects in 12 hand poses. No segmentation, no surface meshes and no structure labels, so it gives voxel intensities, not bone surfaces.",
+   "problems": "Refused. Two licence versions (2.5 and 4.0) appear on the same site, so the licence is unclear. The kind is an MRI volume, not the surface-mesh class, and no structure is labelled. The image files were not tested."
+  }
+ ]
+}

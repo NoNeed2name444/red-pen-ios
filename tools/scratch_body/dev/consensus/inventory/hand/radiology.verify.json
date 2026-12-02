@@ -1,0 +1,30 @@
+{
+ "verdicts": [
+  {
+   "id": "rad-usc-hand-mri-multipose",
+   "admitted": false,
+   "credit": "Bohan Wang, George Matcuk, Jernej Barbic: Hand MRI dataset, University of Southern California, 2020 (as requested on the site)",
+   "licence_read": "Download page (https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/download.php): \"This work is licensed under a Creative Commons Attribution 4.0 International License.\" Index page (.../index.html): \"It is licensed under the Attribution 4.0 International (CC BY 4.0) license.\" But the index and screenshots pages both carry the footer \"Copyright (c) 2020 Bohan Wang and Jernej Barbic. All rights reserved.\" The footer conflicts with the CC BY statement and was not resolved on the site.",
+   "evidence_url": "https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/index.html; https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/download.php; https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/screenshots.html",
+   "evidence_quote": "It is licensed under the Attribution 4.0 International (CC BY 4.0) license. / Copyright (c) 2020 Bohan Wang and Jernej Barbic. All rights reserved.",
+   "download_answers": false,
+   "size": "not stated; the download address does not return the data directly",
+   "useful_for_shape": "Real 3D MRI volumes of four healthy adult hands (2 male, 2 female) in 12 poses, PD-weighted 3D fast spin echo, 3T, stated 0.5 mm slice spacing with a stated 1 mm in-plane pixel (FOV 25.6 cm / 256 px), so physical scale is given. Structures per the site: bones, muscles, tendons. Carpal and metacarpal shapes not checked on pixels.",
+   "problems": "(1) Licence conflict: CC BY 4.0 statement vs. 'All rights reserved' footer on the same site. (2) Download address (download-file.php?file_id=1) returns 302 to form.php, a form asking for First and Last Name and Organization before any download; I did not submit it. The form is a registration gate. (3) Scale: the site says 'isovoxel 0.5 mm', but FOV 25.6 cm over a 256 matrix gives 1.0 mm in-plane, so the isotropic claim is inconsistent. (4) No body was fetched, so the file was not checked. Refused under the 'when in doubt' rule.",
+   "confirmed": false
+  },
+  {
+   "id": "rad-commons-wrist-lateral-cc0",
+   "admitted": true,
+   "credit": "Mikael Häggström, M.D. (Wikimedia Commons uploader; CC0 dedication)",
+   "licence_read": "Commons file page (https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg), Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" The page's general text line says text is CC BY-SA, but that covers the page text, not the file.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication. / Source: Own work (self-exam) / Author: Mikael Häggström, M.D. / Date: 29 October 2017",
+   "download_answers": true,
+   "size": "97,783 bytes (Content-Length from HEAD via upload.wikimedia.org, image/jpeg); a 1 KB ranged GET returned 206 with JPEG magic bytes. The full-file fetch was rate-limited (HTTP 429) twice, so the pixels were not viewed.",
+   "useful_for_shape": "One 2D lateral wrist radiograph (crop) of a healthy 31-year-old male. It shows the distal radius and ulna and the carpal silhouette in one projection. It gives no physical scale, no depth and no full hand. Metacarpal visibility unverified. Usable only as a 2D silhouette check.",
+   "problems": "(1) The page text is CC BY-SA, but the file licence is CC0 and that is what applies to the image. (2) Image pixels not viewed because of 429 rate limits, so the structure list is taken from the description and not checked. (3) Single projection with no scale. (4) Self-exam image of a real person (uploader's own hand); it is not a patient record and carries no patient fields in the page.",
+   "confirmed": true
+  }
+ ]
+}

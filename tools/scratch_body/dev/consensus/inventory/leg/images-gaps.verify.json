@@ -1,0 +1,114 @@
+{
+ "verdicts": [
+  {
+   "id": "nlm-vesalius-femur-101437468",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 133",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", where \"More information\" links to https://creativecommons.org/publicdomain/mark/1.0/ . Site policy (https://www.nlm.nih.gov/hmd/copyright/index.html): \"The NLM does not own the copyright to the images in the database, nor do we charge access or permission fees for their use.\" Same policy: \"NLM cannot guarantee the copyright status for any item\" (https://www.nlm.nih.gov/web_policies.html).",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437468-img",
+   "download_answers": true,
+   "size": "about 1.2 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, anterior and posterior views of the femur; outline and proportions only, no physical scale",
+   "problems": "Publication year on this item page not given; it is an item of De humani corporis fabrica (parent record DNLM 2295009R, not opened). Book date 1543 is inferred from the same book (confirmed on sibling item 101437485). Public-domain status rests on the NLM statement plus age, and NLM disclaims guaranteeing copyright status. Range request ignored by server (HTTP 200 full body, image/jpeg); body deleted after check. Dublin Core export (.dc_xml) is empty, so no rights field there."
+  },
+  {
+   "id": "nlm-vesalius-tibia-fibula-101437470",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 136",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . Same NLM policy disclaimers as above (https://www.nlm.nih.gov/hmd/copyright/index.html; https://www.nlm.nih.gov/web_policies.html).",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437470-img",
+   "download_answers": true,
+   "size": "about 1.1 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, anterior and posterior views of the tibia and fibula with their articulations; outline only, no physical scale",
+   "problems": "Date inferred from the parent book (not on the item page; parent record not opened). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-patella-101437472",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 141",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437472-img",
+   "download_answers": true,
+   "size": "about 1.2 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, front and back views of the patella; outline only, no physical scale",
+   "problems": "Date inferred from the parent book (not on the item page). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-pelvis-side-101437467",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 127",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437467-img",
+   "download_answers": true,
+   "size": "about 1.3 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut of one side of the pelvis (hip bone, sacrum view); outline only, no physical scale; a single side, not a man/woman pair",
+   "problems": "Date inferred from the parent book (not on the item page). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-muscle-plate-leg-101437523",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 214",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437523-img",
+   "download_answers": true,
+   "size": "about 1.1 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut of the femur, tibia and fibula with knee ligaments in one view; outline only, no physical scale",
+   "problems": "Date inferred from the parent book (not on the item page). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-skeleton-frontal-101437485",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543)",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437485-img",
+   "download_answers": true,
+   "size": "about 1.0 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, full-length frontal skeleton including hip bones, femur, tibia and fibula; proportions only, no physical scale",
+   "problems": "Only item of this set with the date on its own page (\"Publication: 1543\"). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-skeleton-posterior-101437489",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437489-img",
+   "download_answers": true,
+   "size": "about 1.0 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, posterior view of a skeleton including hip bones, femur, tibia and fibula; proportions only, no physical scale",
+   "problems": "Date not on item page; parent book is the 1543 De humani corporis fabrica (sibling 101437485 confirms 1543), inferred. Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-vesalius-skeleton-side-101437487",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Vesalius, De humani corporis fabrica (1543), p. 164",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437487-img",
+   "download_answers": true,
+   "size": "about 0.9 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, full-length side view of a skeleton (hip bones, femur, tibia, fibula); proportions only, no physical scale",
+   "problems": "Date inferred from the parent book (not on the item page). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-geminus-1545-muscles-bones-101436104",
+   "admitted": true,
+   "credit": "National Library of Medicine, Images from the History of Medicine; Thomas Geminus, Compendiosa totius anatomie delineatio (Londini: [Joanni Herfordie, 1545])",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . Item record also states: \"Author(s): Geminus, Thomas, -1562\" and \"Publication: Londini: [Joanni Herfordie, 1545]\". NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101436104-img",
+   "download_answers": true,
+   "size": "about 1.0 MB (full body returned; see problems)",
+   "useful_for_shape": "2D woodcut, full-length rear view with muscles partly removed to show bones (hip bones, femur, tibia, fibula, foot); proportions only, no physical scale",
+   "problems": "Publication 1545 and author death 1562 both on the item page (author died 1562, well over 70 years ago; publication before 1929). Same disclaimer caveat. Range request ignored; body deleted."
+  },
+  {
+   "id": "nlm-base-spine-hip-bones-101449070",
+   "admitted": false,
+   "credit": "National Library of Medicine, Images from the History of Medicine; wood engraving, undated",
+   "licence_read": "Item page: \"Copyright: The National Library of Medicine believes this item to be in the public domain. (More information)\", linking to https://creativecommons.org/publicdomain/mark/1.0/ . No publication date, no author or artist, no parent record on the item page. NLM policy disclaimers as above.",
+   "evidence_url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101449070-img",
+   "download_answers": true,
+   "size": "about 0.7 MB (full body returned; see problems)",
+   "useful_for_shape": "2D wood engraving of the base of the spine and hip bones; partial view, no physical scale",
+   "problems": "Refused: the only basis for public domain is NLM's belief on the page. With no publication date and no creator on the record, the age test (printed before 1929, author dead more than 70 years) cannot be run, and NLM says it cannot guarantee copyright status for any item. Under the when-in-doubt rule this is refused. Range request ignored; body deleted."
+  }
+ ]
+}

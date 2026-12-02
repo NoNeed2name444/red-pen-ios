@@ -1,0 +1,124 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-20305534-elbow-201-healthy",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0'; description: 'All data are publicly available under a CC BY 4.0 license via the Zenodo platform.' No conditions field set (access_right 'open').",
+   "evidence_url": "https://zenodo.org/api/records/20305534",
+   "download_answers": true,
+   "useful_for_shape": "CT-segmented STL meshes of the distal humerus and proximal ulna (elbow ends only) from 201 healthy adults aged 16-86; CT gives physical scale. No scapula, clavicle, radius or whole bones.",
+   "size": "Per-zip 344 MB to 584 MB (files list); total not measured. Patient066-070.zip answered ranged GET 206, 584,219,775 bytes.",
+   "problems": "Elbow-only coverage. Description says CT scans were de-identified; no licence conflict found."
+  },
+  {
+   "id": "figshare-28245599-elbow-201-healthy-mirror",
+   "admitted": true,
+   "licence_read": "api.figshare.com/v2/articles/28245599 license field: {'value': 1, 'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}.",
+   "evidence_url": "https://api.figshare.com/v2/articles/28245599",
+   "download_answers": true,
+   "useful_for_shape": "Manually modelled STL-type elbow meshes (distal humerus and proximal ulna) from CT of 201 healthy adults, with CT masks; CT gives physical scale. No scapula, clavicle, radius or whole bones.",
+   "size": "Features.rar 144,648 bytes (ranged GET 206). Per-subject zips 34 MB to 164 MB.",
+   "problems": "Appears to be the same 201-person elbow cohort as zenodo-20305534 (same authors; same count). Not byte-checked, but averaging must count it once, not twice."
+  },
+  {
+   "id": "zenodo-19077748-henninger-scapula-humerus-stl",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: '3D models of the human scapula and humerus (*.stl) derived from computed tomography (CT) scans'.",
+   "evidence_url": "https://zenodo.org/api/records/19077748",
+   "download_answers": true,
+   "useful_for_shape": "Whole scapula and humerus STL meshes from CT (275 shoulders, paired and complete bones) with landmarks; physical scale from CT.",
+   "size": "database_v1.11.zip 1,057,429,297 bytes (ranged GET 206).",
+   "problems": "Convenience sample mixing healthy and pathologic bones. Its related identifiers point to 10.5281/zenodo.10972004, the concept record of zenodo-14889478, so subjects may overlap."
+  },
+  {
+   "id": "zenodo-21102041-roboshoulder-cadaver-ct",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: 3D models 'constructed from segmentation of specimen CT-scan together with a set of landmarks'.",
+   "evidence_url": "https://zenodo.org/api/records/21102041",
+   "download_answers": true,
+   "useful_for_shape": "CT-segmented 3D models of the clavicle, scapula and humerus (and thorax per the claim) from 5 cadaveric specimens (10 shoulders), with landmarks; CT gives physical scale.",
+   "size": "RS001_L.zip 37,257,348 bytes (ranged GET 206 at https://zenodo.org/api/records/21102041/files/RS001_L.zip/content). The claimed download_url is the HTML record page (200, 103,496 bytes), not a file.",
+   "problems": "Cadaveric, 5 specimens only. Thorax content not confirmed in the record text."
+  },
+  {
+   "id": "zenodo-14889478-henninger-shoulder-kinematics-ct-models",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: 3D models of the humerus and scapula 'constructed from each subject's CT scan'.",
+   "evidence_url": "https://zenodo.org/api/records/14889478",
+   "download_answers": true,
+   "useful_for_shape": "Scapula and humerus 3D models from each subject's CT, used for kinematics; CT gives physical scale.",
+   "size": "database_1.1.zip 227,731,615 bytes (ranged GET 206).",
+   "problems": "Probably overlaps zenodo-19077748 (same lab, linked concept DOIs). Count subjects once."
+  },
+  {
+   "id": "hf-bonehub-visible-human-3d-models",
+   "admitted": true,
+   "licence_read": "Hugging Face front matter 'license: cc-by-4.0'. README 'Licensing & Attribution': 'This dataset is released under CC BY 4.0, consistent with the source dataset's license.' Upstream: Digital Commons @ DU page reads 'This work is licensed under a Creative Commons Attribution 4.0 International License'; NLM Visible Human page: 'a public-domain library of cross-sectional cryosection, CT, and MRI images'.",
+   "evidence_url": "https://huggingface.co/api/datasets/BoneHub/visible-human-3d-models",
+   "download_answers": true,
+   "useful_for_shape": "CT-derived STL meshes and NURBS of clavicle, scapula, humerus, radius and ulna, both sides, male and female, plus CT volumes and segmentation masks (file listing confirms the claim's uncertain bones). Physical scale from CT.",
+   "size": "Dataset page 200 (143,017 bytes HTML). HUMERUS_LEFT.stl ranged GET 206, X-Linked-Size 4,035,484 bytes. Whole-repo size not stated.",
+   "problems": "README says the elbow CT is incomplete: distal humerus and proximal radius and ulna are truncated, so elbow shape is incomplete. Only two subjects. The DU licence block sits in the DU data-record section; the CT item's own licence line was not seen separately."
+  },
+  {
+   "id": "zenodo-22688904-totalsegmentator-v3",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: 'Dataset with segmentations of 117 anatomical structures in 1939 CT images'.",
+   "evidence_url": "https://zenodo.org/api/records/22688904",
+   "download_answers": true,
+   "useful_for_shape": "CT volumes with 117-structure segmentations (clavicle, scapula, humerus both sides per the claim); adult and pediatric; CT gives physical scale.",
+   "size": "Totalsegmentator_dataset_v300.zip 37,415,622,057 bytes (ranged GET 206).",
+   "problems": "Includes 291 pediatric CT images, which dilutes an adult arm average. Supersedes v2 (1228 scans), so it overlaps zenodo-10047292 and hf-yongcheng-totalsegmentator-ct-lite. The arm labels were not read from a v3 label file, only the 117-structure title and the v2 label list."
+  },
+  {
+   "id": "zenodo-10047292-totalsegmentator-v2",
+   "admitted": true,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: 'Dataset with segmentations of 117 anatomical structures in 1228 CT images (v2.0.1)'.",
+   "evidence_url": "https://zenodo.org/api/records/10047292",
+   "download_answers": true,
+   "useful_for_shape": "1228 CT volumes with 117-structure segmentations including humerus, scapula and clavicle (both sides); CT gives physical scale.",
+   "size": "Totalsegmentator_dataset_v201.zip 23,581,218,285 bytes (ranged GET 206).",
+   "problems": "Same scans as hf-yongcheng-totalsegmentator-ct-lite and a subset of zenodo-22688904; count once."
+  },
+  {
+   "id": "hf-yongcheng-totalsegmentator-ct-lite",
+   "admitted": true,
+   "licence_read": "Hugging Face front matter 'license: cc-by-4.0'. README: 'This dataset is released under the CC-BY-4.0 license.' It cites the upstream Zenodo record 10047292 as CC-BY-4.0.",
+   "evidence_url": "https://huggingface.co/datasets/YongchengYAO/TotalSegmentator-CT-Lite",
+   "download_answers": true,
+   "useful_for_shape": "1228 CT images with merged masks; labels 69-74 are humerus_left/right, scapula_left/right, clavicula_left/right (README label list); CT gives physical scale.",
+   "size": "Masks.zip 822,625,943 bytes (ranged GET 206). Images.zip not measured.",
+   "problems": "Derivative of zenodo-10047292 (same 1228 CT images); count once."
+  },
+  {
+   "id": "nih-3dpx-016807-upper-left-extremity",
+   "admitted": false,
+   "licence_read": "Entry page https://3d.nih.gov/discover/3dpx-016807 shows 'Licensing:' with a link to https://creativecommons.org/licenses/by/4.0/ (image alt 'CC-BY'). Entry creator is the user 'My Segmenter' (created 2/16/22).",
+   "evidence_url": "https://3d.nih.gov/discover/3dpx-016807",
+   "download_answers": false,
+   "useful_for_shape": "Unverified. Keywords list radius, ulna, scapula, humerus, clavicle, but the file could not be opened to confirm the mesh content or scale.",
+   "size": "Download address returned an NIH 3D HTML page (text/html, 264,075 bytes), not the model file.",
+   "problems": "The download address does not return the file through this proxy. The imaging source of the entry (CT or other) is not stated on the page, and the creator is a user account, so upstream terms cannot be checked. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "zenodo-3728255-forearm-3d-geometric-model",
+   "admitted": false,
+   "licence_read": "Zenodo record metadata license id 'cc-by-4.0', access_right 'open'. Description: 'A set of 3D meshes for a human forearm including radius and ulna bones, carpal bones, interosseous membrane, carpal ligaments, TFCC'. The record does not name any imaging modality.",
+   "evidence_url": "https://zenodo.org/api/records/3728255",
+   "download_answers": true,
+   "useful_for_shape": "Surface meshes (.obj and .stl) of the whole radius and ulna and carpal bones; scale not stated in the record.",
+   "size": "forearm_model.zip 1,711,229 bytes (ranged GET 206).",
+   "problems": "The record does not say the meshes were made from CT, so the CT class is not established. Refused unless the source paper confirms CT origin."
+  },
+  {
+   "id": "nlm-visible-human-ct-male-female",
+   "admitted": true,
+   "licence_read": "Dataverse DOI 10.7910/DVN/3JDZCT metadata: license {'name': 'CC0 1.0', 'uri': 'http://creativecommons.org/publicdomain/zero/1.0'}; no restricted files. NLM page: 'the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images'; 'As of 2019, a license is no longer required to access the VHP datasets.' NLM web policy notes NLM cannot guarantee copyright status for every item.",
+   "evidence_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/3JDZCT",
+   "download_answers": true,
+   "useful_for_shape": "1 mm CT DICOM volumes for male and female, as series: Shoulder (460 male, 450 female), Head, Pelvis, Hip, Knee, Ankle. No elbow or forearm series among the 2,979 files; CT gives physical scale.",
+   "size": "Single shoulder DICOM file 525,710 bytes (ranged GET via /api/access/datafile/7581932 returned 206 with Content-Range total 525,710). Dataset-wide total not measured. The DICOM header was not read or stored.",
+   "problems": "The claimed elbow, radius and ulna coverage is not in this copy: the only arm-region series is shoulder. Usable shape is clavicle, scapula and proximal humerus only. The depositor is a third-party account (McCarville, Alan), not NLM, so CC0 is the depositor's declaration and the public-domain status rests on the NLM page."
+  }
+ ]
+}

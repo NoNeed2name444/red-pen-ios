@@ -1,0 +1,89 @@
+{
+ "verdicts": [
+  {
+   "id": "openear-zenodo-1473724",
+   "admitted": true,
+   "licence_read": "Zenodo record API metadata: \"license\": {\"id\": \"cc-by-4.0\"}; record HTML rights: \"Creative Commons Attribution 4.0\" with legalcode link https://creativecommons.org/licenses/by/4.0/legalcode. Nature Scientific Data article (sdata2018297): \"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format\". Paper states no ethics approval needed because specimens were used anonymously; the paper says the custom software is available \"without restrictions\". No share-alike, NC, ND or data-use agreement found.",
+   "evidence_url": "https://zenodo.org/api/records/1473724 ; https://zenodo.org/records/1473724 ; https://www.nature.com/articles/sdata2018297",
+   "download_answers": true,
+   "useful_for_shape": "Real 3D: micro-slicing and CBCT-registered voxel data plus triangulated surface models of eight human temporal bones. The paper's segmentation list includes malleus, incus and stapes, provided at 125 micron isotropic, so physical scale is given. Cadaveric adult ear, so it fits the ossicles region.",
+   "credit": "OpenEar dataset, Sieber D.M. et al., Zenodo 1473724, CC BY 4.0",
+   "size": "EPSILON.zip 4,038,828,923 bytes (stated by Zenodo; not downloaded)",
+   "problems": "Ranged GET of the first 1024 bytes returned 206 through the proxy. Per-file ossicle presence in EPSILON.zip specifically was not opened; it rests on the paper's segmentation list covering the set. The file is over 20 MB, so no body was fetched."
+  },
+  {
+   "id": "figshare-22211893-microct-oct-cadaver",
+   "admitted": true,
+   "licence_read": "Figshare API per-item licence field: {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}. The publisher's own page (opticapublishing.figshare.com) returned HTTP 202 with an empty body, so its text could not be read directly. The per-item API field is the only licence text read.",
+   "evidence_url": "https://api.figshare.com/v2/articles/22211893",
+   "download_answers": true,
+   "useful_for_shape": "Micro-CT volume of a cadaveric human middle ear, co-registered with OCT, in a 3D Slicer scene (.mrb). Micro-CT volumes carry physical scale. Whether the scene holds ossicle segmentations was not verified because the 167 MB file was not downloaded.",
+   "credit": "Farrell J. et al., Optica (figshare 22211893), CC BY 4.0",
+   "size": "167,631,298 bytes (stated by figshare)",
+   "problems": "Publisher page unreadable (HTTP 202, empty body). Ossicle segmentations are asserted by the claim, not seen. Scene is a zip of volumes and OCT data, so a checker should confirm the contents before averaging. Admitted on the per-item licence only."
+  },
+  {
+   "id": "zenodo-6108435-halle-skull-microct",
+   "admitted": false,
+   "licence_read": "Zenodo record API: \"license\": {\"id\": \"cc-by-4.0\"}. Description: \"a micro-CT data set of a human skull - including raw data, a 3D reconstruction and a bone segmentation\".",
+   "evidence_url": "https://zenodo.org/api/records/6108435",
+   "download_answers": true,
+   "useful_for_shape": "Whole-skull micro-CT at 0.125 mm isotropic (header: sizes 1150 1700 1400, spacing 0.125). The segmentation is a whole-skull bone mask, and the record names no ossicle labels. Ossicles would have to be cut out of it, so no ossicle shape is given directly.",
+   "size": "halle_skull.nrrd 2,833,296,569 bytes (stated by Zenodo)",
+   "problems": "Refused for shape, not licence: the claim lists no structures, and the item is a whole skull rather than an ossicle set. The ranged GET of the first 1024 bytes returned 206 through the proxy."
+  },
+  {
+   "id": "figshare-28800872-incus-landmarks",
+   "admitted": false,
+   "licence_read": "Figshare API per-item licence field: {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}.",
+   "evidence_url": "https://api.figshare.com/v2/articles/28800872",
+   "download_answers": true,
+   "useful_for_shape": "Only 3D landmark coordinates in mm (Slicer markups JSON, LPS) for incus, about 74 KB per file, from micro-CT at 100 micron on 53 body donors. No surface or volume, so it cannot be averaged into a mesh or volume without a template.",
+   "credit": "Millard J., figshare 28800872, CC BY 4.0",
+   "size": "each landmark file about 74 KB (stated by figshare)",
+   "problems": "Refused for shape: a landmark set gives no surface or volume. Its derivation from micro-CT segmentations of body donors is not documented, so upstream terms could not be checked. The ranged GET of the first 1024 bytes returned 206."
+  },
+  {
+   "id": "figshare-26866924-oct-ct-fusion-scenes",
+   "admitted": true,
+   "licence_read": "Figshare API per-item licence field: {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}. Description: each file \"contains de-identified imaging data from the fused scans\".",
+   "evidence_url": "https://api.figshare.com/v2/articles/26866924",
+   "download_answers": true,
+   "useful_for_shape": "Clinical CT volume from a living patient (case I is a 57-year-old male, healthy-control ear), inside a 3D Slicer scene with OCT. CT carries physical scale. A temporal-bone CT normally shows the ossicles, but the ossicle labels are not confirmed.",
+   "credit": "Wang J. et al., figshare 26866924, CC BY 4.0",
+   "size": "case I.mrb 360,842,359 bytes (stated by figshare)",
+   "problems": "Admitted on the per-item licence only. The .mrb is 360 MB, so its contents were not opened and the malleus, incus and stapes content is inferred. The data are de-identified clinical patient CT, and no data-use agreement is stated. A checker should confirm there is no agreement behind it. The ranged GET of the first 1024 bytes returned 206 through the proxy."
+  },
+  {
+   "id": "thiel-microct-jorl-2021-figures",
+   "admitted": false,
+   "licence_read": "Springer article page: \"This article is licensed under a Creative Commons Attribution 4.0 International License\". The article JSON-LD gives \"license\": \"http://creativecommons.org/publicdomain/zero/1.0/\", which conflicts with the text. Either reading is admitted.",
+   "evidence_url": "https://link.springer.com/article/10.1186/s40463-021-00522-0",
+   "download_answers": true,
+   "useful_for_shape": "2D figures only (Fig 1 is a PNG render of the micro-CT 3D model). No volume, mesh or scale is given. Figures cannot be averaged into a 3D model.",
+   "credit": "Journal of Otolaryngology - Head & Neck Surgery 2021, DOI 10.1186/s40463-021-00522-0",
+   "problems": "Refused for shape: 2D figures only. Licence is admitted, but the item gives no usable 3D data. The metadata's CC0 and the text's CC BY 4.0 disagree, which is harmless here. The ranged check was not needed because the page itself returned HTTP 200 with 434,262 bytes."
+  },
+  {
+   "id": "plos-one-2024-elephant-human-microct-fig2",
+   "admitted": false,
+   "licence_read": "Figshare API per-item licence field: {\"value\": 1, \"name\": \"CC BY 4.0\", \"url\": \"https://creativecommons.org/licenses/by/4.0/\"}. PLOS article page: \"is an open access article distributed under the terms of the Creative Commons Attribution License\" (http://creativecommons.org/licenses/by/4.0/).",
+   "evidence_url": "https://api.figshare.com/v2/articles/25580321 ; https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0298535",
+   "download_answers": true,
+   "useful_for_shape": "A single 2D TIFF figure (593 KB) showing a microscope view with laser targets, plus micro-CT images of elephant and human ossicles. Views only, with no 3D data or volume. Elephant ossicles are not human.",
+   "credit": "O'Connell-Rodwell C.E. et al., PLOS ONE 2024, 10.1371/journal.pone.0298535, CC BY 4.0",
+   "size": "593,328 bytes (stated by figshare)",
+   "problems": "Refused for shape: 2D figure, and the elephant content is a species mix that cannot feed a human average. The ranged GET of the first 1024 bytes returned 206 through the proxy."
+  },
+  {
+   "id": "mdpi-osteology-2023-microct-middle-ear",
+   "admitted": false,
+   "licence_read": "Article page reached via the DOI: \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\".",
+   "evidence_url": "https://doi.org/10.3390/osteology3020007 (resolves to https://www.mdpi.com/2673-4036/3/2/7)",
+   "download_answers": true,
+   "useful_for_shape": "2D figures (Figures 2 to 4) of micro-CT reconstructions of the human middle ear. Renders only, with no volume or mesh data and no scale in the text I could read.",
+   "credit": "Osteology 2023, 3(2), DOI 10.3390/osteology3020007 (article title 'Human Middle Ear Anatomy Based on Micro-Computed Tomography and Reconstruction: An Immersive Virtual Reality Development')",
+   "problems": "Refused for shape: figures only. The claimed URL https://www.mdpi.com/2674-0931/3/2/7 returns HTTP 404; the DOI resolves to a different path and still reads as the same article. The DOI reached HTTP 200 with 363,986 bytes."
+  }
+ ]
+}

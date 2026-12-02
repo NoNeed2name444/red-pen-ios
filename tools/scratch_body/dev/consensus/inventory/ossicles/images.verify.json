@@ -1,0 +1,172 @@
+{
+ "verdicts": [
+  {
+   "id": "illu-seer-ossicles-jpg",
+   "admitted": false,
+   "credit": "US Government (NCI SEER training site), per Commons",
+   "licence_read": "Commons file page: \"Public domain ... This work is in the public domain in the United States because it is a work prepared by an officer or employee of the United States Federal Government as part of that person's official duties under the terms of Title 17, Chapter 1, Section 105\". Source given: http://training.seer.cancer.gov/module_anatomy/popup_illustrations/images/illu_auditory_ossicles.jpg. That source URL now returns HTTP 404, so the item's own page could not be read. NCI reuse policy (https://www.cancer.gov/policies/copyright-reuse) says: \"Graphics (photos, illustrations) used in National Cancer Institute (NCI) information products are a mix of copyrighted and copyright-free materials ... Graphics created and owned by private-sector designers will be credited to individuals or companies.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Illu_auditory_ossicles.jpg",
+   "evidence_quote": "This work is in the public domain in the United States because it is a work prepared by an officer or employee of the United States Federal Government",
+   "download_answers": true,
+   "size": "21337 bytes (from Content-Range of a 0-1023 ranged GET through the proxy)",
+   "useful_for_shape": "A schematic 2D drawing of the three ossicles (malleus, incus, stapes) in one view. No 3D information, no physical scale.",
+   "problems": "Per-item licence not confirmed: the SEER source page returns 404 and NCI's own policy says NCI graphics are a mix of copyrighted and free material, so a US-government credit on Commons cannot be verified for this item. Refused under the when-in-doubt rule. Schematic, 2D only."
+  },
+  {
+   "id": "illu-seer-ossicles-svg",
+   "admitted": false,
+   "credit": "Derivative of illu-seer-ossicles-jpg (SVG by Angelito7)",
+   "licence_read": "Commons file page: \"Public domain ... This work is in the public domain in the United States because it is a work prepared by an officer or employee of the United States Federal Government\". Source field: \"Illu auditory ossicles.jpg\". The licence therefore depends entirely on the raster item above, whose licence could not be confirmed.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Illu_auditory_ossicles-en.svg",
+   "evidence_quote": "Source Illu auditory ossicles.jpg Author Illu auditory ossicles.jpg : US Government (original); SVG version: Angelito7",
+   "download_answers": false,
+   "size": "not known: Wikimedia upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "The same schematic 2D drawing as the JPG (three ossicles, one view), no scale.",
+   "problems": "Inherits the unverified licence of the JPG. Download address refused with HTTP 429 from upload.wikimedia.org (Varnish, retry-after 600), so not tested."
+  },
+  {
+   "id": "sobotta-1909-sobo-796",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909); illustrator not named",
+   "licence_read": "Commons file page: \"Public domain ... This media file is in the public domain in the United States. This applies to U.S. works where the copyright has expired, often because its first publication occurred prior to January 1, 1931\". Author on page: \"Dr. Johannes Sobotta\". Same wording on the 793 to 800 pages.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_796.png",
+   "evidence_quote": "Author Dr. Johannes Sobotta ... This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing of the incus (per category), in views; no 3D data, no physical scale.",
+   "problems": "Publication year 1909 is before 1929. Author Johannes Sobotta died 20 April 1945 (age 76), per https://en.wikipedia.org/wiki/Johannes_Sobotta, which is more than 70 years ago. The plate illustrators are not named on the Commons page and were not identified, so their death years are unknown (the rule requires saying which is unknown). Licence is US-only public domain; the page itself says it may not be public domain elsewhere. Download refused with HTTP 429, so not tested. Refused under the when-in-doubt rule. Same verdict for the other seven Sobotta items."
+  },
+  {
+   "id": "sobotta-1909-sobo-797",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_797.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (incus category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed for the plate. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-798",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_798.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (stapes category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-799",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_799.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (stapes category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-793",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_793.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (human malleus category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-794",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_794.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (human malleus category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-795",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_795.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (human malleus category); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "sobotta-1909-sobo-800",
+   "admitted": false,
+   "credit": "Johannes Sobotta, Atlas and Text-book of Human Anatomy (1909)",
+   "licence_read": "Commons file page: \"Public domain ... in the public domain in the United States ... first publication occurred prior to January 1, 1931\". Author: \"Dr. Johannes Sobotta\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_800.png",
+   "evidence_quote": "This media file is in the public domain in the United States.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "2D atlas plate drawing (human ossicles category, all three); views only, no 3D data, no scale.",
+   "problems": "Illustrator not identified, so the death-year test cannot be completed. Download refused with HTTP 429, not tested. Refused under the when-in-doubt rule."
+  },
+  {
+   "id": "ingrassia-ingrassia-3",
+   "admitted": false,
+   "credit": "Giovanni Filippo Ingrassia (1510-1580), In Galeni librum de ossibus commentaria",
+   "licence_read": "Commons file page: \"This is a faithful photographic reproduction of a two-dimensional, public domain work of art ... in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer ... This file has been identified as being free of known restrictions under copyright law\". Author death 1580 per https://en.wikipedia.org/wiki/Giovanni_Filippo_Ingrassia. The CC Public Domain Mark 1.0 deed I read at https://creativecommons.org/publicdomain/mark/1.0/ says \"No Copyright\" and \"Public Domain Mark 1.0 Universal\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Ingrassia_3.jpg",
+   "evidence_quote": "This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "A 16th-century 2D engraving of the ossicles, schematic, in views; no 3D data, no physical scale. Image not viewed (download refused).",
+   "problems": "Licence is acceptable (author died 1580, so the public domain holds in any country). Download address refused with HTTP 429 from upload.wikimedia.org (retry-after 600), so the file was not fetched or viewed and its shape could not be checked. Admitted=false until re-probed. Commons page shows the public-domain template, not the CC PDM tag claimed; the licence is still public domain."
+  },
+  {
+   "id": "ingrassia-stapes",
+   "admitted": false,
+   "credit": "Giovanni Filippo Ingrassia (1510-1580)",
+   "licence_read": "Commons file page: \"This is a faithful photographic reproduction of a two-dimensional, public domain work of art ... author's life plus 100 years or fewer ... free of known restrictions under copyright law\". Author: Giovanni Filippo Ingrassia (died 1580, per Wikipedia). CC PDM 1.0 deed read at https://creativecommons.org/publicdomain/mark/1.0/ (\"No Copyright\").",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Ingrassia_stapes.jpg",
+   "evidence_quote": "This is a faithful photographic reproduction of a two-dimensional, public domain work of art.",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "A 16th-century 2D engraving of the stapes (illustration of ear ossicles); schematic, views only, no 3D data, no scale. Image not viewed.",
+   "problems": "Licence acceptable. Download refused with HTTP 429, so the drawing was not fetched or viewed. Admitted=false until re-probed. Its shape gives only one 2D ossicle, so it adds little to a three-bone average even if admitted."
+  },
+  {
+   "id": "liverpool-malleus-flickr",
+   "admitted": false,
+   "credit": "University of Liverpool Medical Archive (Flickr user liverpoolhls)",
+   "licence_read": "Flickr item page https://www.flickr.com/photos/liverpoolhls/10826098213/ carries \"license\": \"https://creativecommons.org/licenses/by-sa/2.0/\" and the link text \"CC BY-SA 2.0\". The Commons page claims CC BY 2.0, which the item's own page contradicts.",
+   "evidence_url": "https://www.flickr.com/photos/liverpoolhls/10826098213/",
+   "evidence_quote": "\"license\": \"https://creativecommons.org/licenses/by-sa/2.0/\" ... title=\"CC BY-SA 2.0\"",
+   "download_answers": false,
+   "size": "not known: upload host answered HTTP 429 (retry-after 600)",
+   "useful_for_shape": "Unknown: the subject (photograph of a specimen, model or drawing) was not seen.",
+   "problems": "Share-alike licence (CC BY-SA 2.0) on the source page, which the owner's rule refuses. The Commons CC BY 2.0 claim is wrong for this item. Subject not identified. Download refused with HTTP 429, not tested."
+  },
+  {
+   "id": "blausen-0330-middle-ear",
+   "admitted": false,
+   "credit": "Blausen Medical (BruceBlaus), Blausen gallery",
+   "licence_read": "Commons file page: \"This file is licensed under the Creative Commons Attribution 3.0 Unported license\" with the wording of the deed. Blausen.com itself could not be read: http://blausen.com/?Topic=8814 and https://blausen.com/ returned no connection through the proxy (code 000) and one returned 503, so the site-wide terms were not checked.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Blausen_0330_EarAnatomy_MiddleEar.png",
+   "evidence_quote": "This file is licensed under the Creative Commons Attribution 3.0 Unported license.",
+   "download_answers": true,
+   "size": "2627332 bytes (Content-Range total of a 0-1023 ranged GET, HTTP 206)",
+   "useful_for_shape": "A stylised cartoon of the middle ear with ossicles; no physical scale and no reliable 3D proportions. Treated as a cartoon.",
+   "problems": "Site-wide terms at blausen.com unread (site unreachable). Commons licence is CC BY 3.0, which the owner's rule admits, but the item is a stylised cartoon that gives no usable anatomical shape, so refused."
+  }
+ ]
+}

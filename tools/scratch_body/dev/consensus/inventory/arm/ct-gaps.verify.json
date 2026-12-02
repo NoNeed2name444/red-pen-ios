@@ -1,0 +1,76 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-elbow201-zenodo-20305534",
+   "admitted": true,
+   "credit": "Wang, Jun; Zhang, Yongxing; Ding, Xiying; Zhang, Qing; Wu, Yan (Zenodo record 20305534)",
+   "licence_read": "Record page: \"All data are publicly available under a CC BY 4.0 license via the Zenodo platform.\" Rights: \"Creative Commons Attribution 4.0 International\", id cc-by-4.0. DOI JSON-LD: \"license\": \"https://creativecommons.org/licenses/by/4.0/legalcode\". No data-use agreement, registration or share-alike term found on the record.",
+   "evidence_url": "https://zenodo.org/records/20305534",
+   "evidence_quote": "All data are publicly available under a CC BY 4.0 license via the Zenodo platform.",
+   "download_answers": true,
+   "size": "Total 15.5 GB in the record; patient001-005.zip is 278,978,698 bytes (ranged GET https://zenodo.org/api/records/20305534/files/patient001-005.zip/content returned HTTP 206, Content-Range bytes 0-1023/278978698).",
+   "useful_for_shape": "CT-derived, scaled: manually segmented STL surface meshes of the distal humerus and the proximal ulna (elbow ends only), from 201 de-identified healthy adults aged 16-86. Gives no radius, no shoulder, no whole humerus or ulna.",
+   "problems": "Partial coverage only: distal humerus and proximal ulna, not whole bones. Elbow joint content is in scope. Not downloaded beyond the first kilobyte."
+  },
+  {
+   "id": "ct-elbow201-figshare-28245599",
+   "admitted": true,
+   "credit": "Chinese elbow CT dataset, figshare item 28245599 (author names not read)",
+   "licence_read": "figshare API record (https://api.figshare.com/v2/articles/28245599): \"license\": {'value': 1, 'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. The HTML page and the DOI link both returned HTTP 202 with an empty body, so the item-level licence was read from the API, not the page.",
+   "evidence_url": "https://api.figshare.com/v2/articles/28245599",
+   "evidence_quote": "license: {'value': 1, 'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}",
+   "download_answers": true,
+   "size": "001.zip is 34,733,732 bytes (ranged GET https://ndownloader.figshare.com/files/63070588 returned HTTP 206, Content-Range bytes 0-1023/34733732). Full set about 47 MB across 001-...zip parts and Features.rar at 144,648 bytes.",
+   "useful_for_shape": "CT-derived, scaled: manually modelled 3D distal humerus and proximal ulna (elbow ends only) from CT of 201 healthy adults. Gives no radius, no shoulder, no whole bones.",
+   "problems": "Partial coverage only (distal humerus and proximal ulna). The page itself returned HTTP 202 empty, so the licence rests on the API record. Claimed page address is not confirmed by a 200 response. Admitted on the API licence field alone."
+  },
+  {
+   "id": "mesh-forearm-zenodo-3728255",
+   "admitted": false,
+   "credit": "Hamze, Noura; Harders, Matthias; Walzthoni, Markus; Carrillo, Fabio; Furnstahl, Philipp (Zenodo record 3728255)",
+   "licence_read": "Zenodo record: rights \"Creative Commons Attribution 4.0 International\", id cc-by-4.0, and page shows \"Creative Commons Attribution 4.0\" licence block. Licence itself is on the admitted list.",
+   "evidence_url": "https://zenodo.org/records/3728255",
+   "evidence_quote": "A set of 3D meshes for a human forearm including; - radius and ulna bones - carpal bones - interosseous membrane - carpal ligaments - triangular fibrocartilage complex - landmarks at the connection sites between bones and ligaments",
+   "download_answers": true,
+   "size": "forearm_model.zip is 1,711,229 bytes (ranged GET https://zenodo.org/records/3728255/files/forearm_model.zip?download=1 returned HTTP 206, Content-Range bytes 0-1023/1711229).",
+   "useful_for_shape": "Meshes of radius and ulna (whole-bone status not stated) plus carpals, in .obj and .stl. No physical scale stated.",
+   "problems": "Class not met: the record never says the meshes are made from CT. Its description has no mention of CT, tomography or cadaver. The claimed cadaveric IOM study and Sci Rep 2020 citation do not appear on the record, and no related-identifier field exists. Whole-bone status and physical scale are not stated. Refused as unverified modality, per the when-in-doubt rule."
+  },
+  {
+   "id": "ct-wrist-4dct-zenodo-18353473",
+   "admitted": false,
+   "credit": "Andreassen, Thor E.; Trentadue, Taylor P.; Thoreson, Andrew R.; An, Kai-Nan; Kakar, Sanjeev; Zhao, Kristin D. (Zenodo record 18353473)",
+   "licence_read": "README.txt on the record: \"Licensing - This work is provided under a Creative Commons Attribution 4.0 International.\" Record metadata: license {'id': 'cc-by-4.0'}. The README also states the data were \"shared with IRB approval (25-012254)\". No separate data-use agreement is named, so the licence itself reads as admitted.",
+   "evidence_url": "https://zenodo.org/api/records/18353473",
+   "evidence_quote": "This work is provided under a Creative Commons Attribution 4.0 International. ... This work is shared with IRB approval (25-012254).",
+   "download_answers": true,
+   "size": "Data.zip is 37,753,485 bytes (ranged GET https://zenodo.org/api/records/18353473/files/Data.zip/content returned HTTP 206, Content-Range bytes 0-1023/37753485). A guessed files-archive URL returned 404 and was not used.",
+   "useful_for_shape": "Wrist only: STL surface geometries of right-wrist carpal bones for 3 participants (CT-segmented). No shoulder, no elbow, no whole humerus, radius or ulna shown in the README geometry list. Radius geometry is not confirmed.",
+   "problems": "Outside the arm region: carpals only. Radius is only a motion reference frame and its geometry is not confirmed. Refused because it gives no usable arm-region shape."
+  },
+  {
+   "id": "hf-bonehub-visible-human-models",
+   "admitted": false,
+   "credit": "BoneHub (Hugging Face dataset BoneHub/visible-human-3d-models; DOI 10.57967/hf/10464)",
+   "licence_read": "HF README and dataset metadata: \"license\": \"cc-by-4.0\". README: \"That source release is licensed CC BY 4.0\" (the Denver source). NLM Visible Human page: \"the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images\" and \"As of 2019, a license is no longer required to access the VHP datasets.\" Denver DOI page (digitalcommons.du.edu/visiblehuman/): \"This work is licensed under a Creative Commons Attribution 4.0 International License\". The upstream chain is consistent with admitted terms, though the item's own licence is the depositor's CC BY 4.0.",
+   "evidence_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/main/README.md",
+   "evidence_quote": "\"license\": \"https://choosealicense.com/licenses/cc-by-4.0/\"; That source release is licensed CC BY 4.0 ...",
+   "download_answers": true,
+   "size": "README.md is 10,814 bytes (ranged GET https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/main/README.md returned HTTP 206, Content-Range bytes 0-1023/10814). Dataset data not sized. Top folder visible_human_3d_models/CT contains Image, Mesh, NURBS, Segmentation and metadata.json.",
+   "useful_for_shape": "CT-derived, scaled: individually labelled bone STL meshes for two whole-body subjects (male 39 y, female 59 y; cadaver). Upper-limb bone labels not read: the Mesh folder lists only two subject folders and no bone file names were found.",
+   "problems": "Arm region not confirmed: the per-bone list for the arm was not read. The source's own Known Issues say the elbow region is incomplete: \"the distal humerus and the proximal radius and ulna are incomplete, and the elbow joint cannot be reconstructed in full.\" So whole humerus, radius and ulna are not usable. Refused."
+  },
+  {
+   "id": "mesh-scapula-humerus-zenodo-19077748",
+   "admitted": true,
+   "credit": "Henninger, Heath B. (contact); University of Utah (Zenodo record 19077748)",
+   "licence_read": "Record: rights \"Creative Commons Attribution 4.0 International\", id cc-by-4.0; record metadata license cc-by-4.0. Page text gives no data-use agreement or share-alike term. Related datasets Zenodo 10972004 and 16537556 are both cc-by-4.0, and they are kinematics datasets, not bone shape.",
+   "evidence_url": "https://zenodo.org/records/19077748",
+   "evidence_quote": "This repository contains 3D models of the human scapula and humerus (*.stl) derived from computed tomography (CT) scans ... 125 complete humeri, 25 complete scapulae",
+   "download_answers": true,
+   "size": "database_v1.11.zip is 1,057,429,297 bytes (ranged GET https://zenodo.org/records/19077748/files/database_v1.11.zip?download=1 returned HTTP 206, Content-Range bytes 0-1023/1057429297).",
+   "useful_for_shape": "CT-derived STL meshes of whole scapulae (25 complete) and whole humeri (125 complete), with landmarks and measured radii (glenoid, humeral head and shaft). Scaled from CT.",
+   "problems": "Convenience sample: the record says it includes \"a mix of healthy and pathologic bones\". That is a shape caveat for the average, not a licence issue. No clavicle, radius or ulna in this item. Admitted on licence and whole-bone content."
+  }
+ ]
+}

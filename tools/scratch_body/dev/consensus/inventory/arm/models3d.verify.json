@@ -1,0 +1,59 @@
+{
+ "verdicts": [
+  {
+   "id": "nih3d-3dpx-016809-humerus",
+   "admitted": false,
+   "licence_read": "Entry page https://3d.nih.gov/entries/16809 shows 'Licensing:' with a link to https://creativecommons.org/licenses/by/4.0/ and the image alt 'CC-BY'; the per-item record carries \"license\":\"CC-BY\". NIH 3D Terms (https://3d.nih.gov/terms, section 4.3) say: 'NIH 3D does not enforce license terms on behalf of contributors ... others may have more restrictive terms. Visitors and other Users must review and comply with the licensing terms associated with each file before use.'",
+   "evidence_url": "https://3d.nih.gov/entries/16809",
+   "evidence_quote": "Licensing: [CC-BY] https://creativecommons.org/licenses/by/4.0/ ... \"license\":\"CC-BY\"",
+   "download_answers": false,
+   "size": "not confirmed; the claimed address returns HTML, and the STL on the entry's file store returns 403",
+   "useful_for_shape": "A right humerus (and left humerus files) as a segmented surface mesh from a human skeleton (3DPX); no physical scale stated on the page.",
+   "problems": "The claimed download_url https://3d.nih.gov/entries/download/16809/2 answers 200 with text/html (the entry page, not a mesh); /16809/3 also returns text/html. The mesh files listed on the page (e.g. https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1057883/humerous-right-nih3d.stl) return 403 AccessDenied through the proxy, so no mesh was obtained. The licence itself reads CC BY 4.0 per item and the terms page does not override it, but nothing usable could be downloaded, so it is refused for now. Patient-identity note: NIH 3D terms section 3.3 restricts identifiable facial data and raw scans; this is skeletal, and no raw scan is shown on the page."
+  },
+  {
+   "id": "nih3d-3dpx-016811-radius",
+   "admitted": false,
+   "licence_read": "Entry page https://3d.nih.gov/entries/16811 shows 'Licensing:' with a link to https://creativecommons.org/licenses/by/4.0/ and alt 'CC-BY'; per-item record \"license\":\"CC-BY\". Same NIH 3D terms as above (section 4.3: the uploader chooses the licence, and NIH 3D does not enforce it).",
+   "evidence_url": "https://3d.nih.gov/entries/16811",
+   "evidence_quote": "Licensing: [CC-BY] https://creativecommons.org/licenses/by/4.0/ ... \"license\":\"CC-BY\"",
+   "download_answers": false,
+   "size": "not confirmed; the claimed address returns HTML, and the STL files return 403",
+   "useful_for_shape": "A radius (left and right output files STL/OBJ/GLB) as a segmented surface mesh from a human skeleton; no physical scale stated.",
+   "problems": "The claimed download_url https://3d.nih.gov/entries/download/16811/2 answers 200 with text/html, not a mesh. The listed S3 files (e.g. https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1057971/radius-right-nih3d.stl) return 403 AccessDenied through the proxy. No mesh obtained, so refused for now."
+  },
+  {
+   "id": "nih3d-3dpx-016807-upper-left-extremity",
+   "admitted": false,
+   "licence_read": "Entry page https://3d.nih.gov/entries/16807 shows 'Licensing:' with a link to https://creativecommons.org/licenses/by/4.0/ and alt 'CC-BY'; per-item record \"license\":\"CC-BY\".",
+   "evidence_url": "https://3d.nih.gov/entries/16807",
+   "evidence_quote": "Licensing: [CC-BY] https://creativecommons.org/licenses/by/4.0/ ... \"license\":\"CC-BY\"",
+   "download_answers": false,
+   "size": "not confirmed; the STL returns 403",
+   "useful_for_shape": "One surface mesh named 'upper_left_extremity' (STL/OBJ/GLB) from a human skeleton; the page text does not name the bones inside, so the claimed humerus, radius and ulna cannot be confirmed from the page.",
+   "problems": "The claimed download_url https://3d.nih.gov/entries/download/16807/2 answers 200 with text/html, not a mesh. The listed S3 file https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1058070/upper_left_extremity-nih3d.stl returns 403 AccessDenied. The 'structures' list (humerus, radius, ulna) is not evidenced on the page. Refused."
+  },
+  {
+   "id": "zenodo-10264723-left-clavicle",
+   "admitted": true,
+   "licence_read": "Zenodo record API https://zenodo.org/api/records/10264723 gives \"rights\": {\"id\": \"cc-by-4.0\"} and the record page reads 'Rights License Creative Commons Attribution 4.0 International'. The upstream Sketchfab item for the same file (uid b58db46ed8564fedade966310a3e95ae, the GLB name in the Zenodo record) reads, via https://api.sketchfab.com/v3/models/b58db46ed8564fedade966310a3e95ae: license label \"CC Attribution\", url \"http://creativecommons.org/licenses/by/4.0/\", requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://zenodo.org/records/10264723",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International; Sketchfab: \"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\"",
+   "download_answers": true,
+   "size": "6054580 bytes (Content-Length from HEAD; ranged GET of first 1 KB returned 206 with the glTF magic)",
+   "useful_for_shape": "A single human left clavicle as a photogrammetry surface mesh (GLB), with no physical scale stated; the record gives no dimensions.",
+   "problems": "The claim's download_url is empty; the file was found in the record API at https://zenodo.org/api/records/10264723/files/b58db46ed8564fedade966310a3e95ae.glb/content and answers through the proxy. Provenance: the record says 'Source: Objaverse 1.0 / Sketchfab', and the upstream Sketchfab item carries the same CC Attribution licence, so no stricter upstream term was found. The bone comes from a university anthropology collection, modelled 'with the permission of Dr. Robert Anemone'; no donor identity is given. Scale is unverified. Admitted on the licence evidence."
+  },
+  {
+   "id": "sketchfab-elon-human-radius",
+   "admitted": false,
+   "licence_read": "Sketchfab model page https://sketchfab.com/3d-models/human-radius-5859fa73306d45fe96049d60468ec996 shows 'License: CC Attribution Creative Commons Attribution' linking http://creativecommons.org/licenses/by/4.0/. The API https://api.sketchfab.com/v3/models/5859fa73306d45fe96049d60468ec996 reads: \"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\".",
+   "evidence_url": "https://sketchfab.com/3d-models/human-radius-5859fa73306d45fe96049d60468ec996",
+   "evidence_quote": "License: CC Attribution Creative Commons Attribution; \"requirements\": \"Author must be credited. Commercial use is allowed.\"",
+   "download_answers": false,
+   "size": "not known; no anonymous download address",
+   "useful_for_shape": "A real human radius scanned with a structured-light scanner (469172 faces on the Sketchfab record), with no physical scale stated.",
+   "problems": "The claim gives no download_url. The model is flagged isDownloadable, but the download endpoint https://api.sketchfab.com/v3/models/5859fa73306d45fe96049d60468ec996/download answers 401 with {\"detail\":\"Authentication credentials were not provided.\"}, so a mesh cannot be fetched without an account token. No credential was requested. The licence itself reads CC BY 4.0, but without an obtainable file it is refused."
+  }
+ ]
+}

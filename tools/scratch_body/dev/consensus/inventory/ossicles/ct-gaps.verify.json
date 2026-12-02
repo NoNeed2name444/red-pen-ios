@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-nlm-vhp-male-head-ct",
+   "admitted": true,
+   "credit": "Courtesy of the U.S. National Library of Medicine",
+   "licence_read": "Overview https://www.nlm.nih.gov/research/visible/visible_human.html: \"the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images\" and \"As of 2019, a license is no longer required to access the VHP datasets.\" Male folder README https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Male-Images/README: \"Image data usage is approved in accordance with the conditions as stated in the NLM Terms and Conditions at https://www.nlm.nih.gov/databases/download/terms_and_conditions.html\". Male normalCT and frozenCT READMEs (.../Male-Images/radiological/normalCT/README and .../frozenCT/README) carry the same sentence. NLM Terms page (last reviewed May 21, 2019): \"No charges, usage fees or royalties are paid to NLM for this data.\" and users agree to \"acknowledge NLM as the source of the data by including the phrase 'Courtesy of the U.S. National Library of Medicine' in a clear and conspicuous manner, not indicate or imply that NLM has endorsed its products/services/applications.\" Redistributors agree to keep data current or say it is not current. No share-alike, no non-commercial, no no-derivatives term found. NLM Web Policies https://www.nlm.nih.gov/web_policies.html: \"Works produced by the U.S. government are not subject to copyright protection in the United States.\"",
+   "evidence_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+   "evidence_quote": "No charges, usage fees or royalties are paid to NLM for this data.",
+   "download_answers": true,
+   "size": "Per-file sizes from the normalCT and frozenCT index pages are about 170-280 KB each (sample HEAD of c_vm1012.fre.Z, normalCT: HTTP 200, content-length 217459). Total folder size not stated in the index; body not downloaded.",
+   "useful_for_shape": "Whole-body normal CT stack of an adult male cadaver (normalCT: \"The full set of normal CT male images\"; frozenCT is a second whole-body CT series), 512x512 frames, 3D when stacked. Physical pixel size is said to be in each file header (\"SEE FILE HEADER\"), not verified by me. Head coverage and slice spacing are not verified, so ossicle resolution is unknown.",
+   "problems": "(1) Admitted on licence grounds only; I did not read the headers, so pixel size, slice spacing and whether the head and middle ear are in range are unverified. Ossicles may be only a few voxels across. (2) The male image index also lists 'Visible Human 2.0 - Peter Ratiu/' with its own paper and 'Misc', 'Movies', 'Seriel Head', 'Stained sections' folders; it is not CT and was not checked, and must not be added to this item. (3) The HEAD test passed for one file only, not the whole series. (4) The licence cites the NLM Terms page but the NLM Terms do not themselves restate a licence grant; the grant is the 'no charges' and 'approved in accordance with' sentences. (5) Page metadata or per-item licence fields were not present in the index beyond the README, so the README is the per-item licence."
+  },
+  {
+   "id": "ct-nlm-vhp-female-ct",
+   "admitted": false,
+   "credit": "",
+   "licence_read": "Female folder README https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Female-Images/README says \"Image data usage is approved in accordance with the conditions as stated in the NLM Terms and Conditions\". But the female CT subfolder README https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Female-Images/radiological/normalCT/README says: \"Image data usage is approved in accordance with the conditions as stated in the written license agreement.\" The two READMEs conflict. A written licence agreement is a data-use agreement that restricts what may be made from the data, so it is refused under the owner's rule. The claim's licence_url_claimed (the Female-Images index page) is not a licence. The female normalCT README also mislabels its content as 'the full set of normal CT male images' and refers to male file names (c_vm1001...), so it is internally inconsistent.",
+   "evidence_url": "https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Female-Images/radiological/normalCT/README",
+   "evidence_quote": "Image data usage is approved in accordance with the conditions as stated in the written license agreement.",
+   "download_answers": true,
+   "size": "Sample HEAD of c_vf1001.fre.Z in normalCT: HTTP 200, content-length 171292. Body not downloaded.",
+   "useful_for_shape": "Whole-body normal CT stack of a female cadaver (per the top-level README and the claim); it would give 3D shape, but it is refused on licence.",
+   "problems": "Refused: the claimed 'admitted on the same basis' is wrong, because the female CT README points to a written licence agreement rather than to the NLM Terms, and the NLM Terms do not cover a separate written agreement. The licence agreement itself was not found or read, so its terms are unknown. Whether the female README contradiction is an error in NLM's text or a real agreement, the owner's rule says when in doubt, refuse. Re-admit only if someone reads the written agreement and it is one of the admitted types."
+  }
+ ]
+}

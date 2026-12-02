@@ -4789,10 +4789,11 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         check of the whole-body search still to rerun).
     [ ] S: six more source searches (hand; arm and forearm; spine;
         thorax; pelvis and leg; ossicles), each licence read twice.
-        All six searched (2 Dec); their verdicts go into
-        dev/consensus/inventory/<region> and the ledger once T1c is
-        accepted, with the review queue's rulings (misfiled classes,
-        duplicate donors, holds). The arm and spine checkers refused
+        All six searched (2 Dec); their verdicts are filed in
+        dev/consensus/inventory/<region> (3 Dec, 00:05; private paths
+        replaced; the leg's Gray page list kept as gray-pages.json) and
+        go into the ledger in T1e, with the review queue's rulings
+        (misfiled classes, duplicate donors, holds). The arm and spine checkers refused
         Gray plates on the 1918 editor's death year; ruled in
         CONSENSUS-SKELETON.md section 3: the plate's draughtsman counts.
     [x] G: Gray's name, pages, figures and every named part for all
@@ -4804,10 +4805,13 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         condition (the NIH 3D version question was ruled; see
         CONSENSUS-SKELETON.md section 3). T1c accepted 23:43 (checked
         again here: 263 rows, 0 rule breaks, counts add up), so T1 is
-        done. Next for the ledger: T1d moves its build script and
-        decision table into the repo (it lives in a scratch folder
-        today) and joins status_reason parts with "; "; then T1e adds
-        the six regions. T5a2: an empty or non-OBJ file
+        done. T1d accepted 00:05: the ledger's builder and decision
+        table are in the repo (dev/avg_ledger_build.py, reading only
+        committed files); it rebuilds the old ledger byte for byte, and
+        status_reason parts are now joined with "; " (rebuilt here, same
+        sha). Next, T1e adds the six regions (its two text leftovers:
+        the 'about' line still names a scratch build, and two reasons
+        read ".;"). T5a2: an empty or non-OBJ file
         and NaN or infinite coordinates must be clear read errors. T0b:
         the logger kept on every way out of a role, its counts read
         after the pipe drains, free text withheld, harness refusals

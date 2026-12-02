@@ -1,0 +1,124 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-23834517-rib4-right-cc-by",
+   "admitted": true,
+   "licence_read": "LICENSE.txt in the record: 'This dataset (de-identified fourth-rib surface meshes, case list, split file and accompanying documentation) is licensed under the Creative Commons Attribution 4.0 International License. ... for any purpose, even commercially'. Zenodo metadata license id: cc-by-4.0. The code archive is MIT and is not part of the claimed item.",
+   "evidence_url": "https://zenodo.org/api/records/23834517 and https://zenodo.org/api/records/23834517/files/LICENSE.txt/content",
+   "download_answers": true,
+   "size": "410,758,319 bytes (ranged GET 0-1023 returned 206 with Content-Range bytes 0-1023/410758319; body not downloaded)",
+   "useful_for_shape": "Right fourth rib only: 453 de-identified binary STL surfaces in millimetres (225 men, 228 women, aged 18.0-99.8), shaft and sternal end with ossified costal cartilage where present, from 1.00 mm clinical chest CT. Real scale, one rib level only.",
+   "problems": "Covers rib 4 right only, so it does not fill any other rib level. Upstream data are institutional clinical CT (ethics approval 2025/09-11, consent waived); the record states no data-use agreement, and the CC BY licence sits on the deposit as published. Noted as a caveat, not a refusal."
+  },
+  {
+   "id": "nih-3dpx-016838-human-skeleton-mysegmenter",
+   "admitted": false,
+   "licence_read": "API metadata field license: 'CC-BY' (https://3d.nih.gov/api/entries/16838). Entry page: 'Licensing: CC-BY' linking to creativecommons.org/licenses/by/4.0/. NIH 3D Terms s4.3: 'NIH 3D does not enforce license terms on behalf of contributors ... others may have more restrictive terms. Visitors and other Users must review and comply with the licensing terms associated with each file before use.'",
+   "evidence_url": "https://3d.nih.gov/api/entries/16838 ; https://3d.nih.gov/entries/3DPX-016838 ; https://3d.nih.gov/terms",
+   "download_answers": false,
+   "size": "Input mesh Skeleton.stl 26,643,984 bytes per metadata (not fetched)",
+   "useful_for_shape": "Whole adult skeleton surface from CT (includes thorax); real scale in mm. Ribs and sternum are not separated, costal cartilage is not stated.",
+   "problems": "The claimed download pattern https://3d.nih.gov/entries/download/16838/1 returned 200 text/html (a page, not a mesh). The stored mesh address returned 403 Forbidden. The file was therefore not obtained. The upstream CT source is not named, so an inherited restriction cannot be excluded, and NIH does not check licences. Refused."
+  },
+  {
+   "id": "sketchfab-4aba9b2c-human-thorax-thunderpig",
+   "admitted": false,
+   "licence_read": "Sketchfab API license object: label 'CC Attribution', url http://creativecommons.org/licenses/by/4.0/, requirements 'Author must be credited. Commercial use is allowed.'",
+   "evidence_url": "https://api.sketchfab.com/v3/models/4aba9b2ced344bdf8f09656c6a298b50 ; https://api.sketchfab.com/v3/models/4aba9b2ced344bdf8f09656c6a298b50/download",
+   "download_answers": false,
+   "size": "vertexCount 853496, faceCount 1690040 (no file size stated)",
+   "useful_for_shape": "Adult male thorax surface: ribs and costal cartilages (cartilage hand-modelled in ZBrush, not measured), thoracic vertebrae and discs. Scale not stated. Sternum not named in the description.",
+   "problems": "Download address returned HTTP 401 (sign-in required); the mesh was not obtained. Sternum not listed. Cartilage is modelled, not measured. Refused."
+  },
+  {
+   "id": "zenodo-10316074-first-left-rib-uncg",
+   "admitted": true,
+   "licence_read": "Zenodo metadata license: {'id': 'cc-by-4.0'}. Sketchfab API license for the same item: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/.",
+   "evidence_url": "https://zenodo.org/api/records/10316074 ; https://api.sketchfab.com/v3/models/6e9f7dc6d7cb4b9ab343ca95ea3459d2",
+   "download_answers": true,
+   "size": "5,090,940 bytes (ranged GET 0-1023 returned 206; body not downloaded)",
+   "useful_for_shape": "Whole first rib, left side (single dry bone, NextEngine laser scan). Shape is usable; scale is not stated in the record.",
+   "problems": "Physical scale not stated. Description says 'modeled with the permission of Dr. Robert Anemone'; this is a permission statement, not a licence term, and the record's own licence is CC BY 4.0. Left-side specimen, so it needs mirroring if the model uses right-side ribs."
+  },
+  {
+   "id": "zenodo-10297978-second-left-rib-uncg",
+   "admitted": true,
+   "licence_read": "Zenodo metadata license: {'id': 'cc-by-4.0'}. Sketchfab API license for the same item: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/.",
+   "evidence_url": "https://zenodo.org/api/records/10297978 ; https://api.sketchfab.com/v3/models/6d4c1e0e0bc042ec8c36d3ec16ccaf62",
+   "download_answers": true,
+   "size": "8,674,872 bytes (ranged GET 0-1023 returned 206; body not downloaded)",
+   "useful_for_shape": "Whole second rib, left side (single dry bone, NextEngine laser scan). Shape is usable; scale is not stated in the record.",
+   "problems": "Physical scale not stated. Same permission sentence as the first rib, which is not a licence term. Left-side specimen."
+  },
+  {
+   "id": "zenodo-10304587-right-central-rib-uncg",
+   "admitted": false,
+   "licence_read": "Zenodo metadata license: {'id': 'cc-by-4.0'}. Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/.",
+   "evidence_url": "https://zenodo.org/api/records/10304587 ; https://api.sketchfab.com/v3/models/6ca3afdf9a084b0db8b6141f50a94f49",
+   "download_answers": true,
+   "size": "2,288,848 bytes (ranged GET 0-1023 returned 206; body not downloaded)",
+   "useful_for_shape": "One right rib surface, level unknown. Shape is real, but its place in the rib series cannot be assigned.",
+   "problems": "Level is not stated ('central' is not a rib number), so it cannot be placed among the first to twelfth ribs of the region. Refused for the average on that ground, not for its licence."
+  },
+  {
+   "id": "zenodo-10353292-twelfth-right-rib-uncg",
+   "admitted": true,
+   "licence_read": "Zenodo metadata license: {'id': 'cc-by-4.0'}. Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/.",
+   "evidence_url": "https://zenodo.org/api/records/10353292 ; https://api.sketchfab.com/v3/models/4d0e5894afdd4a0b8a327c45e905859f",
+   "download_answers": true,
+   "size": "4,999,936 bytes (ranged GET 0-1023 returned 206; body not downloaded)",
+   "useful_for_shape": "Whole twelfth rib, right side (single dry bone, NextEngine laser scan). Shape is usable; scale is not stated in the record.",
+   "problems": "Physical scale not stated. Single specimen. Same permission sentence as the other UNCG items."
+  },
+  {
+   "id": "zenodo-10264747-sternum-uncg",
+   "admitted": true,
+   "licence_read": "Zenodo metadata license: {'id': 'cc-by-4.0'}. Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/.",
+   "evidence_url": "https://zenodo.org/api/records/10264747 ; https://api.sketchfab.com/v3/models/394e7d34bf8a4614be125d90fa11e87e",
+   "download_answers": true,
+   "size": "16,653,928 bytes (ranged GET 0-1023 returned 206; body not downloaded)",
+   "useful_for_shape": "Whole sternum as one surface (single dry bone, NextEngine laser scan). Manubrium, body and xiphoid are not labelled, so they cannot be separated from this file. Scale not stated.",
+   "problems": "Parts not labelled; physical scale not stated. Admitted as a whole sternum only."
+  },
+  {
+   "id": "sketchfab-83d435a0-thorax-skeletonwars",
+   "admitted": false,
+   "licence_read": "Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/, requirements 'Author must be credited. Commercial use is allowed.' (user: skeletonwars)",
+   "evidence_url": "https://api.sketchfab.com/v3/models/83d435a04aa945898161eae1a2a9cf04 ; .../download",
+   "download_answers": false,
+   "size": "vertexCount 51144, faceCount 102141 (no file size)",
+   "useful_for_shape": "Articulated ribs, sternum and thoracic column as one set. Scale not stated.",
+   "problems": "Download address returned HTTP 401 (sign-in required); the mesh was not obtained. Scale not stated. Refused."
+  },
+  {
+   "id": "sketchfab-83f6b46c-sternum-skeletonwars",
+   "admitted": false,
+   "licence_read": "Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/ (user: skeletonwars)",
+   "evidence_url": "https://api.sketchfab.com/v3/models/83f6b46cbf2447beaf8213e2a917cb07 ; .../download",
+   "download_answers": false,
+   "size": "vertexCount 10861, faceCount 21676 (no file size)",
+   "useful_for_shape": "A sternum as one surface; parts not stated. Scale not stated.",
+   "problems": "Download address returned HTTP 401 (sign-in required); the mesh was not obtained. Parts and scale not stated. Refused."
+  },
+  {
+   "id": "sketchfab-fd87cc2a-wide-ribs-skeleton-bcxrlab",
+   "admitted": false,
+   "licence_read": "Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/ (user: bcxrlab)",
+   "evidence_url": "https://api.sketchfab.com/v3/models/fd87cc2a8bcc4def93198903d4b9c60f ; .../download",
+   "download_answers": false,
+   "size": "vertexCount 19131, faceCount 38057 (no file size)",
+   "useful_for_shape": "A 3D scan of a skeleton with a broad rib cage; the description is about rib spacing and arrangement. Scale not stated.",
+   "problems": "Download address returned HTTP 401 (sign-in required); the mesh was not obtained. The rib cage is described as broad, which is atypical and would skew an average. Source, sex and age not stated. Refused."
+  },
+  {
+   "id": "sketchfab-9b24894e-ribcage-pelvis-chummy-island",
+   "admitted": false,
+   "licence_read": "Sketchfab API license: 'CC Attribution', http://creativecommons.org/licenses/by/4.0/ (user: chummy-island)",
+   "evidence_url": "https://api.sketchfab.com/v3/models/9b24894e318d4f37b7a10692d77b8343 ; .../download",
+   "download_answers": false,
+   "size": "vertexCount 287, faceCount 578 (no file size)",
+   "useful_for_shape": "A simplified ribcage with 287 vertices; schematic, not a measured anatomy surface. No scale.",
+   "problems": "Download address returned HTTP 401 (sign-in required); the mesh was not obtained. Simplified geometry gives no usable rib shape. Refused."
+  }
+ ]
+}

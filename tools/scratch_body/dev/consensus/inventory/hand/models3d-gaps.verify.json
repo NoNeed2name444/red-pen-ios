@@ -1,0 +1,88 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-6614647-athens-long-bones",
+   "admitted": true,
+   "credit": "Zenodo record 6614647, Athens modern reference collection, csg-toolkit long-bone dataset",
+   "licence_read": "Zenodo record page, Rights field: \"License Creative Commons Attribution 4.0 International\". Record is CC BY 4.0.",
+   "evidence_url": "https://zenodo.org/records/6614647",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "ABH074-Ulna_R.obj 21,656,908 bytes (21.7 MB, HEAD content-length); body not fetched",
+   "useful_for_shape": "Whole right ulna as a photogrammetry surface mesh of a real bone, stated accuracy 0.02 mm, so physical scale is given. Only the ulna is in the region; humerus, femur and tibia are not.",
+   "problems": "The record calls the dataset 'provided for testing and demonstration purposes for the csg-toolkit'. That states a purpose, not a use restriction, and the record licence is CC BY 4.0, so it is admitted; the owner may wish to note the purpose statement. The distal-end claim was not checked by download. Only the HEAD of the OBJ was tested; the zip was not fetched."
+  },
+  {
+   "id": "zenodo-3728255-forearm-set",
+   "admitted": true,
+   "credit": "Zenodo record 3728255, human forearm 3D geometric model",
+   "licence_read": "Zenodo record page, Rights field: \"License Creative Commons Attribution 4.0 International\". The zip has no licence file of its own.",
+   "evidence_url": "https://zenodo.org/records/3728255",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "forearm_model.zip 1,711,229 bytes (1.7 MB). Downloaded into its own folder and listed with python3 -I; not extracted or run.",
+   "useful_for_shape": "Separate OBJ meshes under bones/: Ulna, Radius, Scaphoid, Lunate, Triquetrum, Pisiform, Trapezium, Trapezoid, Capitate, Hamate, and one MetaCarpal.obj with no number, so the metacarpal is unidentified. Also ligaments and landmarks. Real bones from an unnamed source; the record gives no physical scale statement.",
+   "problems": "Claimed carpal and radius and ulna names are confirmed by the zip listing. Bone provenance (which scan or specimen) is not stated. No licence file is in the zip, so the licence rests on the record alone. The metacarpal is one file with no index. The 'carpal ligament' content is not used for the shape."
+  },
+  {
+   "id": "zenodo-5607291-febio-proximal-carpal-row",
+   "admitted": true,
+   "credit": "Zenodo record 5607291, proximal carpal row FEBio model",
+   "licence_read": "Zenodo record page, Rights field: \"License Creative Commons Attribution 4.0 International\". Resource type is Software.",
+   "evidence_url": "https://zenodo.org/records/5607291",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "FEBIO MODELS.zip 487,736,272 bytes (487.7 MB, HEAD content-length); body not fetched, over the 20 MB limit",
+   "useful_for_shape": "Bones from real medical images (per the record): scaphoid, lunate, capitate and radius, inside an FE model with cartilage and ligaments. Physical scale is implied by the mm FE model but not stated. Only the proximal carpal row and the radius are in the region.",
+   "problems": "Record says the bones were 'extracted from real medical images' but does not say whose, or what consent or data terms apply to the images. A surface mesh must be extracted from .feb files, which is non-trivial. The 487.7 MB file is over the fetch limit, so its contents were not read. Admitted on the record licence, with the image provenance as an open question for the owner."
+  },
+  {
+   "id": "nih-3dpx-016810-ulna-right",
+   "admitted": false,
+   "credit": "NIH 3D entry 3DPX-016810, Ulna_Human Skeleton",
+   "licence_read": "NIH 3D entry page, Licensing field: image alt \"CC-BY\" linked to https://creativecommons.org/licenses/by/4.0/. NIH 3D Terms section 4.3 says the licence is per entry: \"Users are responsible for selecting and applying the appropriate license to their content... others may have more restrictive terms. Visitors and other Users must review and comply with the licensing terms associated with each file before use.\"",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016810",
+   "evidence_quote": "Licensing: ... alt=\"CC-BY\" ... https://creativecommons.org/licenses/by/4.0/",
+   "download_answers": false,
+   "size": "unknown; the S3 address returned HTTP 403 with XML Code AccessDenied, so no size was read",
+   "useful_for_shape": "A whole right ulna from a segmented skeleton ('Created by My Segmenter', category Anatomy). Shape is real; physical scale not stated; the segmentation source is not stated on the page.",
+   "problems": "Download address https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1057905/ulna-right_-nih3d.stl returns 403 AccessDenied through the proxy (origin S3 response, not a proxy block), so the mesh cannot be obtained. Refused until a reachable address is confirmed. The NIH terms also say uploaders must certify consent for scan data; the 'Source Data' section was not readable."
+  },
+  {
+   "id": "nih-3dpx-016811-radius-right",
+   "admitted": false,
+   "credit": "NIH 3D entry 3DPX-016811, Radius_Human Skeleton",
+   "licence_read": "NIH 3D entry page, Licensing field: image alt \"CC-BY\" linked to https://creativecommons.org/licenses/by/4.0/ (same site-level terms as above, section 4.3).",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016811",
+   "evidence_quote": "Licensing: ... alt=\"CC-BY\" ... https://creativecommons.org/licenses/by/4.0/",
+   "download_answers": false,
+   "size": "unknown; S3 address returned HTTP 403 AccessDenied",
+   "useful_for_shape": "A whole right radius from a segmented skeleton. Shape is real; scale not stated; the distal end is not verified because the file could not be fetched.",
+   "problems": "Download address https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1057971/radius-right-nih3d.stl returns 403 AccessDenied through the proxy. Refused until a reachable address is confirmed. Segmentation source not stated."
+  },
+  {
+   "id": "nih-3dpx-016807-upper-left-extremity",
+   "admitted": false,
+   "credit": "NIH 3D entry 3DPX-016807, Upper Left Extremity_Human Skeleton",
+   "licence_read": "NIH 3D entry page, Licensing field: image alt \"CC-BY\" linked to https://creativecommons.org/licenses/by/4.0/ (same site-level terms, section 4.3).",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016807",
+   "evidence_quote": "Licensing: ... alt=\"CC-BY\" ... https://creativecommons.org/licenses/by/4.0/",
+   "download_answers": false,
+   "size": "unknown; S3 address returned HTTP 403 AccessDenied",
+   "useful_for_shape": "One whole upper-limb file (humerus, radius, ulna, scapula, clavicle) from a segmented skeleton. Shape is real; no carpal bones are named on the page (the word 'carpal' does not appear), so the wrist-bone claim is refuted as unconfirmed.",
+   "problems": "Download address https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/1058070/upper_left_extremity-nih3d.stl returns 403 AccessDenied through the proxy. Wrist bones are not named on the page and could not be checked in the file. The claimed right-side counterpart 016808 was not opened. Refused."
+  },
+  {
+   "id": "sketchfab-b1458050-wrist-anatomy-mdct",
+   "admitted": false,
+   "credit": "Sketchfab model b1458050b7e54487b495e350683cafdf, Wrist Anatomy MDCT",
+   "licence_read": "Sketchfab API v3 model record (the model page itself returned HTTP 202 with no body, twice). Field license: label \"CC Attribution\", fullName \"Creative Commons Attribution\", requirements \"Author must be credited. Commercial use is allowed.\", url http://creativecommons.org/licenses/by/4.0/, slug \"by\".",
+   "evidence_url": "https://api.sketchfab.com/v3/models/b1458050b7e54487b495e350683cafdf",
+   "evidence_quote": "\"label\": \"CC Attribution\", \"requirements\": \"Author must be credited. Commercial use is allowed.\", \"url\": \"http://creativecommons.org/licenses/by/4.0/\"",
+   "download_answers": false,
+   "size": "unknown; API gives vertexCount 225586, faceCount 450880, isDownloadable true, but download_url is empty and no download address was obtained",
+   "useful_for_shape": "A downloadable wrist model described as 'Wrist bones anatomy from MDCT/STL'. Shape is real (MDCT) and fine-grained, but the API gives no per-bone names and no physical scale, and the carpal identity is unverified.",
+   "problems": "Licence reads CC BY 4.0 from the API, but no download address was available, the model page returned 202 both times, and the carpal bones are not named, so the item cannot be checked against the region. Refused. The Sketchfab download step needs a signed-in user, so it could not be tested here."
+  }
+ ]
+}

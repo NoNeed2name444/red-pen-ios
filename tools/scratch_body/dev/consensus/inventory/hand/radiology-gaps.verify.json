@@ -1,0 +1,148 @@
+{
+ "verdicts": [
+  {
+   "id": "commons-hand-dorsoplantar-31m",
+   "admitted": true,
+   "credit": "Mikael Häggström, M.D. (Wikimedia Commons; source: Own work)",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\" Copyright holder declaration: \"I, the copyright holder of this work, hereby publish it under the following license\".",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+   "download_answers": true,
+   "size": "505312 bytes (original file, stated by server in Content-Range; page states 493 KB, 1466 x 2082 px)",
+   "useful_for_shape": "2D dorsoplantar projection of a normal hand: metacarpals, finger and thumb phalanges clear; carpal bones overlap in projection. No physical scale stated. Projection only, not 3D.",
+   "problems": "Radiograph is a 2D projection; carpal bones overlap and cannot be separated. No scale stated on the page. Download address answered via the proxy (HTTP 206, first 1 KB ranged GET). The page's Commons description and licence were read directly; no contrary restriction found on the page."
+  },
+  {
+   "id": "commons-hand-lateral-31m",
+   "admitted": true,
+   "credit": "Mikael Häggström, M.D. (Wikimedia Commons; source: Own work (self-exam))",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_lateral_projection.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+   "download_answers": true,
+   "size": "252377 bytes (original file, from Content-Range); page states 686 x 2123 px, 246 KB",
+   "useful_for_shape": "2D lateral projection of a normal hand: metacarpals and phalanges, carpal bones only partly separated in projection. No physical scale stated. Projection only.",
+   "problems": "First attempt on the Commons page was rate-limited (HTTP 429); the page was read on a later attempt. 2D projection, no scale. Download answered on a ranged GET (HTTP 206)."
+  },
+  {
+   "id": "commons-hand-oblique-31m",
+   "admitted": true,
+   "credit": "Mikael Häggström, M.D. (Wikimedia Commons; source: Own work (self-exam))",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_oblique_projection.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+   "download_answers": true,
+   "size": "page states 1003 x 2098 px, 379 KB; ranged GET of the first 1 KB answered (Content-Range not recorded in this run)",
+   "useful_for_shape": "2D oblique projection of a normal hand: metacarpals and phalanges; carpal bones partly overlapping. No physical scale stated.",
+   "problems": "2D projection, no scale. Download answered with HTTP 206 on the first ranged GET; the first Commons retry was rate-limited (429) and succeeded on retry."
+  },
+  {
+   "id": "commons-wrist-lateral-31m-uncropped",
+   "admitted": true,
+   "credit": "Mikael Häggström (Wikimedia Commons; source: Own work)",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+   "download_answers": true,
+   "size": "page states 559 x 1756 px, 194 KB (original file)",
+   "useful_for_shape": "2D lateral projection of the wrist: distal radius and ulna, carpal bones overlapping, metacarpal bases. No physical scale stated.",
+   "problems": "The page lists a separate 'Cropped' version under Other versions, so this file is probably the uncropped one, but that was not confirmed from the page alone. The claim's 'uncropped' label is unverified. Download answered with HTTP 206."
+  },
+  {
+   "id": "commons-wrist-dorsoplantar-31m",
+   "admitted": true,
+   "credit": "Mikael Häggström, M.D. (Wikimedia Commons; source: Own work (self-exam))",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection.jpg",
+   "evidence_quote": "This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+   "download_answers": true,
+   "size": "page states original 690 x 2122 px, 364 KB",
+   "useful_for_shape": "2D dorsoplantar projection of the wrist: distal radius and ulna, carpal bones overlapping, metacarpal bases. No physical scale stated.",
+   "problems": "Projection only; no scale. Download answered with HTTP 206 on the ranged GET."
+  },
+  {
+   "id": "commons-accessory-bones-wrist-schematic",
+   "admitted": false,
+   "credit": "Mikael Häggström (Wikimedia Commons; source: Own work)",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Accessory_bones_of_the_wrist.jpg",
+   "evidence_quote": "X-ray of the left wrist, with figures indicating where common accessory bones would be, colored by their prevalence, and with representative shapes.",
+   "download_answers": false,
+   "size": "page states original 2499 x 2103 px, 943 KB; download not confirmed",
+   "useful_for_shape": "Gives a radiograph with drawn overlays: 'representative shapes' of accessory carpal bones placed by prevalence. These are schematic, not measured anatomy. Refused on that ground.",
+   "problems": "Licence is CC0 as read, but the item is schematic: the accessory-bone shapes are drawn overlays on the wrist X-ray (page description), which would add invented shapes to the average. Download attempts were rate-limited (HTTP 429, three times), so the download address is not confirmed."
+  },
+  {
+   "id": "commons-sesamoid-fingers-schematic",
+   "admitted": false,
+   "credit": "Mikael Häggström (Wikimedia Commons; source: Own work)",
+   "licence_read": "Commons Licensing section: \"This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sesamoid_bones_of_the_fingers.jpg",
+   "evidence_quote": "X-ray of the right hand, areas representing where sesamoid bones would be, colored by their prevalences, and with representative shapes.",
+   "download_answers": false,
+   "size": "page states original 1760 x 2500 px, 688 KB; download not confirmed",
+   "useful_for_shape": "Hand radiograph with drawn overlays marking where sesamoid bones would be, with representative shapes. Schematic, not measured anatomy. Refused.",
+   "problems": "Licence is CC0 as read, but the overlays are schematic (page description: 'representative shapes'). The download address was rate-limited (HTTP 429) on two attempts, so it is not confirmed."
+  },
+  {
+   "id": "nih-3dpx-017237-hand-template-mri",
+   "admitted": false,
+   "credit": "NIH 3D entry 3DPX-017237 (created by an NIH contributor; no further attribution read)",
+   "licence_read": "Entry page 'Licensing:' field links to https://creativecommons.org/licenses/by/4.0/ with the badge alt text \"CC-BY\". The entry text reads: 'We created the template using T1-weighted MR images of 27 different healthy adult hands from 21 different subjects.'",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-017237",
+   "evidence_quote": "Licensing: CC-BY (link to creativecommons.org/licenses/by/4.0/)",
+   "download_answers": false,
+   "size": "unknown; the mesh file address returned 403 with an XML error body of 263 bytes",
+   "useful_for_shape": "A registration template: a 3D STL of the whole hand, segmented from an averaged MRI template. It gives whole-hand outer shape with bones in an averaged template, scale unstated. Usable in principle, but the template is an average of 21 subjects, not a single anatomy.",
+   "problems": "Refused: (1) the mesh address https://nih3d-v2-data-cln-media-prod.s3.amazonaws.com/2011288/... returned HTTP 403 through the proxy, so the file cannot be fetched; (2) the entry does not state the terms of the 27 upstream MR images from 21 subjects, so an upstream restriction cannot be excluded, and when in doubt the source is refused. The entry page itself is the item-level licence read (CC BY 4.0)."
+  },
+  {
+   "id": "nih-3dpx-000456-hand-print-kit",
+   "admitted": false,
+   "credit": "NIH 3D entry 3DPX-000456 (creator listed on page; contact details not recorded)",
+   "licence_read": "Entry page 'Licensing:' field links to https://creativecommons.org/licenses/by/4.0/ with badge alt text \"CC-BY\".",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-000456",
+   "evidence_quote": "The .stl model was templated roughly from Model ID 3DPX-000391 found here.",
+   "download_answers": false,
+   "size": "unknown; the mesh file address returned 403 (XML error body, 263 bytes)",
+   "useful_for_shape": "A printable hand and wrist construct: metacarpals 1-5 and the gross configuration of the carpal bones. The page says the carpal bones are hollow and the metacarpal cores are hollow, with solid ends, so the anatomy is deliberately altered. Scale unstated.",
+   "problems": "Refused: (1) the entry is templated from 3DPX-000391, whose licence was not checked, so an inherited restriction cannot be excluded; (2) the page describes deliberate anatomical changes (hollow carpals and marrow cavities, solid epiphyses), which would distort the average; (3) the mesh address returned HTTP 403 through the proxy."
+  },
+  {
+   "id": "mendeley-9kx5xp7h6d-v2-dynamic-wrist-mri",
+   "admitted": true,
+   "credit": "Azadeh Sharafi and Kevin Koch (Mendeley Data, DOI 10.17632/9kx5xp7h6d.2)",
+   "licence_read": "Dataset page: \"Licence CC BY 4.0 Learn more\". Site-wide footer: \"All rights are reserved, including those for text and data mining, AI training and similar technologies. For all open access content, the Creative Commons licensing terms apply.\"",
+   "evidence_url": "https://data.mendeley.com/datasets/9kx5xp7h6d/2",
+   "evidence_quote": "Licence CC BY 4.0. ... For all open access content, the Creative Commons licensing terms apply.",
+   "download_answers": true,
+   "size": "7931535485 bytes (whole-dataset zip, from Content-Range); not downloaded, far above the 20 MB limit",
+   "useful_for_shape": "Real 3D MRI volumes (static and 4D dynamic) of the wrist joint: carpal bones, distal radius and ulna. Physical scale is expected from the MRI headers but was not verified here. Mixed population: 20 symptomatic and 35 asymptomatic participants, so some scans may show pathology.",
+   "problems": "Admitted on the item-level CC BY 4.0 licence. The site-wide footer reserves TDM and AI-training rights, but defers to CC terms for open-access content, which this item is. Upstream participant consent and data-use terms are not stated on the page. The download is 7.9 GB, so only the header was checked. Segmentation of the bones would be needed before use."
+  },
+  {
+   "id": "zenodo-3728255-forearm-meshes",
+   "admitted": true,
+   "credit": "Noura Hamze, Matthias Harders, Markus Walzthöni, Fabio Carrillo, Philipp Fürnstahl (Zenodo record 3728255, 2020-03-26)",
+   "licence_read": "Zenodo release metadata (https://zenodo.org/api/records/3728255): \"license\": {\"id\": \"cc-by-4.0\"}, \"access\": open.",
+   "evidence_url": "https://zenodo.org/api/records/3728255",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}",
+   "download_answers": true,
+   "size": "1711229 bytes (forearm_model.zip, from Content-Range)",
+   "useful_for_shape": "3D meshes (.obj and .stl) of the radius and ulna, carpal bones, interosseous membrane, ligaments and the TFCC. This is genuine 3D mesh shape of the wrist region. The physical scale is not stated on the page.",
+   "problems": "Scale not stated. The upstream source of the meshes (imaging modality, subject, ethics) is not stated on the record, so an upstream restriction cannot be excluded from the record alone. The licence itself is CC BY 4.0 and the download answered."
+  },
+  {
+   "id": "wellcome-lairesse-1739-hand-plate",
+   "admitted": false,
+   "credit": "Wellcome Collection (engraving after G. de Lairesse, 1739; Lugduni Batavorum [Leiden]: Apud Johannem Arnoldum Langerak, 1739)",
+   "licence_read": "Item page: \"Public Domain Mark. You can use this work for any purpose without restriction under copyright law.\" Site footer: \"content on this site is licensed under a Creative Commons Attribution 4.0 International Licence\" (the item-level mark overrides it).",
+   "evidence_url": "https://wellcomecollection.org/works/amfjvg2v",
+   "evidence_quote": "Public Domain Mark. You can use this work for any purpose without restriction under copyright law.",
+   "download_answers": true,
+   "size": "166835 bytes (760 px JPEG via IIIF, fetched in full at 200)",
+   "useful_for_shape": "A 2D engraved plate of the palmar and dorsal hand and the carpal bones in detail (fig. 3). Drawn, not a radiograph or MRI, and not to scale. Out of the radiology class.",
+   "problems": "Refused as out of class: an 1739 engraving is not plain radiography or MRI, and it has no physical scale. The licence passes (Public Domain Mark, 1739 is before 1929), but the artist's death year was not read on the page, so the 70-year test is unconfirmed. The item is a drawing, so it would add non-radiological shape to the average."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-10316074-first-left-rib",
+   "admitted": true,
+   "credit": "UNCG Imaging Lab (Zenodo 3DBigDataSpace); scanned by Cory Henderson; Sketchfab uploader UNCG Imaging Lab",
+   "licence_read": "Zenodo record: \"Rights License Creative Commons Attribution 4.0 International\"; Zenodo API metadata license id \"cc-by-4.0\". Sketchfab API for the same uid 6e9f7dc6d7cb4b9ab343ca95ea3459d2: license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://zenodo.org/records/10316074 ; https://zenodo.org/api/records/10316074 ; https://api.sketchfab.com/v3/models/6e9f7dc6d7cb4b9ab343ca95ea3459d2",
+   "download_answers": true,
+   "size": "file 6e9f7dc6d7cb4b9ab343ca95ea3459d2.glb, 5,090,940 bytes (Zenodo API); HEAD via proxy returned 200",
+   "useful_for_shape": "One scanned human left first rib (anthropology collection, NextEngine scan) as a single glb mesh. Real bone shape, one rib only, no costal cartilage; physical scale not stated on the page.",
+   "problems": "Upstream is Sketchfab/Objaverse; the Sketchfab per-item licence agrees with the Zenodo licence, so no conflict found. Page says modelled \"with the permission of Dr. Robert Anemone\", which is a permission credit, not a use restriction. Specimen age and sex not stated."
+  },
+  {
+   "id": "zenodo-10264747-sternum",
+   "admitted": true,
+   "credit": "UNCG Imaging Lab (Zenodo 3DBigDataSpace); scanned by Cory Henderson; Sketchfab uploader UNCG Imaging Lab",
+   "licence_read": "Zenodo record: \"Rights License Creative Commons Attribution 4.0 International\"; Zenodo API metadata license id \"cc-by-4.0\". Sketchfab API for uid 394e7d34bf8a4614be125d90fa11e87e: license label \"CC Attribution\", url http://creativecommons.org/licenses/by/4.0/, requirements \"Author must be credited. Commercial use is allowed.\"",
+   "evidence_url": "https://zenodo.org/records/10264747 ; https://zenodo.org/api/records/10264747 ; https://api.sketchfab.com/v3/models/394e7d34bf8a4614be125d90fa11e87e",
+   "download_answers": true,
+   "size": "file 394e7d34bf8a4614be125d90fa11e87e.glb, 16,653,928 bytes (Zenodo API); HEAD via proxy returned 200",
+   "useful_for_shape": "One scanned human sternum as a single glb mesh (whole bone, manubrium, body and xiphoid not separated). Real bone shape; no ribs or costal cartilages; physical scale not stated on the page.",
+   "problems": "Same upstream Sketchfab/Objaverse chain as the rib; licences agree. Specimen details not stated. Mesh is not split into manubrium, body and xiphoid, so the split must come from elsewhere. Download is 16.7 MB, under the 20 MB limit for probing; the body was not downloaded."
+  },
+  {
+   "id": "nih-3dpx-021619-manubrium-female",
+   "admitted": false,
+   "credit": "NIH HRA 3D Reference Object Library (Human Reference Atlas), NIAID / NIH 3D",
+   "licence_read": "Entry page licence block: \"Licensing:\" followed by a link to https://creativecommons.org/licenses/by/4.0/ with badge alt \"CC-BY\". The entry does not show a CC licence for its upstream source. Its description says: \"created using data from the Visible Human Dataset, provided by the National Library of Medicine (Spitzer and Whitlock 2002).\" NLM Visible Human page: \"As of 2019, a license is no longer required to access the VHP datasets.\" No NLM statement of reuse terms was found on the pages read.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-021619 ; https://www.nlm.nih.gov/research/visible/visible_human.html",
+   "download_answers": false,
+   "size": "not stated on the page; S3 GLB links on the entry (nih3d-v2-data-cln-media-prod.s3.amazonaws.com/2307613/3d-vh-f-manubrium.glb and .../2320516/3d-vh-f-manubrium-nih3d.glb) returned HTTP 403 AccessDenied (XML error) through the proxy; /entries/download/21619/2 returned 200 text/html, not a model file",
+   "useful_for_shape": "A reference organ (manubrium, female) built from the Visible Human Dataset: a 3D surface of the upper sternum at the model's own scale. Shape is real-anatomy-derived; physical scale not stated on the page.",
+   "problems": "Upstream data is the Visible Human Dataset, whose reuse terms were not established from pages read (the NLM page gives only the 2019 no-licence-required statement, not a quoted usage licence). The owner rule refuses data behind an agreement that restricts use, and the upstream terms cannot be confirmed, so refused under the when-in-doubt rule. The glb file could not be fetched (403), so the item is also not checked as a usable mesh. Licence on the NIH page is CC BY 4.0 per-item, not refuted on its own, but the inherited upstream terms are unconfirmed."
+  }
+ ]
+}

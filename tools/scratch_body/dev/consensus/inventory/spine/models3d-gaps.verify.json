@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "id": "sketchfab-kontny-t11",
+   "admitted": true,
+   "licence_read": "API per-item field (https://api.sketchfab.com/v3/models/25976f75d8574566b4da59e71421b990): license.label \"CC Attribution\", license.url \"http://creativecommons.org/licenses/by/4.0/\", license.requirements \"Author must be credited. Commercial use is allowed.\". Own page (https://sketchfab.com/3d-models/25976f75d8574566b4da59e71421b990, second try): \"License: CC Attribution / Creative Commons Attribution\". Site Terms of use not read; no collection-level or data-use terms found on the page.",
+   "evidence_url": "https://api.sketchfab.com/v3/models/25976f75d8574566b4da59e71421b990",
+   "download_answers": false,
+   "useful_for_shape": "Single bone surface scan of a thoracic vertebra, labelled T11 (173,646 vertices, 347,292 faces by API). Real bone scan, so anatomically usable for a thoracic vertebra. Physical scale not stated on the page (Sketchfab metadata has no units).",
+   "size": "not stated by the server (download needs a Sketchfab login: /v3/models/<id>/download answers HTTP 401 without a token)",
+   "problems": "File not downloaded: the download endpoint answers 401 without an account token, and the model page did not give a direct file address. Format and scale unverified. Sketchfab 'Terms of use' not read. The collection is the Varna Medical University 3D-scan bone collection; its own terms were not found."
+  },
+  {
+   "id": "sketchfab-kontny-t12",
+   "admitted": true,
+   "licence_read": "API per-item field (https://api.sketchfab.com/v3/models/619fc903db9b4fb986f7e514d20c9e5d): license.label \"CC Attribution\", license.url \"http://creativecommons.org/licenses/by/4.0/\", requirements \"Author must be credited. Commercial use is allowed.\". Own page (https://sketchfab.com/3d-models/619fc903db9b4fb986f7e514d20c9e5d, HTTP 200) shows \"License: CC Attribution / Creative Commons Attribution\" and the same licence JSON. Site Terms of use not read.",
+   "evidence_url": "https://sketchfab.com/3d-models/619fc903db9b4fb986f7e514d20c9e5d",
+   "download_answers": false,
+   "useful_for_shape": "Single bone surface scan of a thoracic vertebra, labelled T12 (25,000 vertices, 50,000 faces by API). Real bone scan, so anatomically usable. Physical scale not stated.",
+   "size": "not stated by the server (download needs a Sketchfab login: HTTP 401 without a token)",
+   "problems": "File not downloaded: download endpoint answers 401 without an account token. Format and scale unverified. Sketchfab 'Terms of use' not read."
+  },
+  {
+   "id": "sketchfab-kontny-thoracica",
+   "admitted": true,
+   "licence_read": "API per-item field (https://api.sketchfab.com/v3/models/dae3e43c899e422d93701b2ff4b688ea): license.label \"CC Attribution\", license.url \"http://creativecommons.org/licenses/by/4.0/\", requirements \"Author must be credited. Commercial use is allowed.\". Own page (https://sketchfab.com/3d-models/dae3e43c899e422d93701b2ff4b688ea) returned HTTP 202 with an empty body on three tries, so the page's own licence text was not read.",
+   "evidence_url": "https://api.sketchfab.com/v3/models/dae3e43c899e422d93701b2ff4b688ea",
+   "download_answers": false,
+   "useful_for_shape": "Single bone surface scan of one thoracic vertebra, level not stated (50,012 vertices by API). Usable as a generic thoracic vertebra; level unknown. Physical scale not stated.",
+   "size": "not stated by the server (download needs a Sketchfab login: HTTP 401 without a token)",
+   "problems": "Own page never returned content (HTTP 202, empty body), so the licence is confirmed only from the per-item API field. File not downloaded. Level not stated, so it may not add a specific level. Confirm the page licence before relying on it."
+  },
+  {
+   "id": "sketchfab-kontny-sacrum",
+   "admitted": true,
+   "licence_read": "API per-item field (https://api.sketchfab.com/v3/models/c7628ff7a69643af9dc7493f799a68e2): license.label \"CC Attribution\", license.url \"http://creativecommons.org/licenses/by/4.0/\", requirements \"Author must be credited. Commercial use is allowed.\". Own page (https://sketchfab.com/3d-models/c7628ff7a69643af9dc7493f799a68e2, second try, HTTP 200) shows \"License: CC Attribution / Creative Commons Attribution\". Site Terms of use not read.",
+   "evidence_url": "https://sketchfab.com/3d-models/c7628ff7a69643af9dc7493f799a68e2",
+   "download_answers": false,
+   "useful_for_shape": "Single bone surface scan of the sacrum (49,986 vertices by API). Real bone scan, so anatomically usable. Physical scale not stated.",
+   "size": "not stated by the server (download needs a Sketchfab login: HTTP 401 without a token)",
+   "problems": "File not downloaded: download endpoint answers 401 without an account token. Format and scale unverified. Sketchfab 'Terms of use' not read."
+  }
+ ]
+}

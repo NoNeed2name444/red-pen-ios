@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "mri-shoulder-us-mosaic-pa001-005",
+   "admitted": true,
+   "credit": "Sewify, Ahmed; Steffens, Marian; Perrier, Naomie; Antico, Maria; Lavaill, Maxence; Edwards, Christopher; Pivonka, Peter; Fontanarosa, Davide. Shoulder 3D Ultrasound Mosaicking Dataset (Pose Estimation vs Hybrid Alignment), Zenodo, doi 10.5281/zenodo.20283247, published 2026-05-19",
+   "licence_read": "Record page https://zenodo.org/records/20283247 (embedded metadata, rights field): id \"cc-by-4.0\", title \"Creative Commons Attribution 4.0 International\", props url https://creativecommons.org/licenses/by/4.0/legalcode, description \"The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited.\" API record (https://zenodo.org/api/records/20283247) metadata.license = {\"id\": \"cc-by-4.0\"}. No separate data-use agreement, access request or site-wide override found on the record. Only one file in the record (the 8.5 GB zip).",
+   "evidence_url": "https://zenodo.org/records/20283247",
+   "evidence_quote": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited. / id: cc-by-4.0",
+   "download_answers": true,
+   "size": "8503198147 bytes (about 8.5 GB) per Content-Length on HEAD; ranged GET of first 1 KB returned HTTP 206 through the proxy. Body not downloaded.",
+   "useful_for_shape": "Real 3D MRI-derived bone surface meshes (STL) of clavicle, scapula and humerus for 5 healthy adult shoulders (PA001 to PA005), one set per participant. Shoulder only: no elbow, radius, ulna or forearm joints. Physical scale presumed from MRI but the STL units were not opened, so scale is unverified. The zip also carries ultrasound volumes, which add nothing to shape.",
+   "problems": "Licence checked at item level via the record, which covers the whole zip. The STL files themselves were not opened, so the structure list rests on the record description (\"humerus, scapula, and clavicle STL files for each participant\"), not on the files. Download is 8.5 GB; only the 1 KB range test was run. No upstream-restricted source is named in the record."
+  },
+  {
+   "id": "totalseg-mri-v3",
+   "admitted": false,
+   "credit": "Wasserthal, Jakob; Akinci D'Antonoli, Tugba. TotalSegmentator MRI dataset v3.0.0, Zenodo, doi 10.5281/zenodo.22688334, published 2026-09-10",
+   "licence_read": "Record page https://zenodo.org/records/22688334 (embedded rights field): id \"cc-by-4.0\", title \"Creative Commons Attribution 4.0 International\", url https://creativecommons.org/licenses/by/4.0/legalcode. API metadata.license = {\"id\": \"cc-by-4.0\"}. The record's own description says: \"Moreover, it contains some images from IDC for further data diversity (see column \\\"source\\\" in meta.csv).\" The IDC images carry the licence of their IDC/TCIA collection, which I did not open, and meta.csv sits inside the 15 GB zip, which I did not download. The record also offers a Dropbox copy, which I did not open.",
+   "evidence_url": "https://zenodo.org/records/22688334",
+   "evidence_quote": "it contains some images from IDC for further data diversity (see column \"source\" in meta.csv)",
+   "download_answers": true,
+   "size": "15201570846 bytes (about 15.2 GB) per Content-Length on HEAD; ranged GET of first 1 KB returned HTTP 206 through the proxy. Body not downloaded.",
+   "useful_for_shape": "Real 3D whole-body and multi-region MRI volumes with volumetric segmentations of the 50 TotalSegmentator 'total' structures, adult and pediatric; the humerus, scapula and clavicle are in that list per the claim, but the label list was not opened. Physical scale from voxel spacing, not verified. Shape information would be real and usable if admitted.",
+   "problems": "Refused on licence risk, not on the record's own badge. The item mixes sources: an unknown share of images come from NCI Imaging Data Commons, and each image's licence follows its IDC collection, which I could not read (meta.csv not opened). Under the rule that a set derived from a restricted source inherits the restriction, and that when in doubt we refuse, this is refused until meta.csv is read and every IDC collection used is confirmed CC BY, public domain or U.S. government. Also, the images are from clinical routine, and the record gives no consent or data-use statement that I could read."
+  }
+ ]
+}

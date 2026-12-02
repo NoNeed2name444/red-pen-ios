@@ -1,0 +1,25 @@
+{
+ "verdicts": [
+  {
+   "id": "nih-bioart-244-upper-leg",
+   "admitted": false,
+   "licence_read": "Could not read the item's own licence. The page served at https://bioart.niaid.nih.gov/bioart/244 contains no BIOART-000244 item: the served HTML shows BIOART-000367 (Mosquito Pupa, 'Licensing: Public Domain', 'Creator Ryan Kissinger'), and the strings 'BIOART-000244', 'Upper Leg' and 'femur' do not occur on the page. The site-wide terms page https://bioart.niaid.nih.gov/terms says: 'free for any use, including educational, research, informational, and commercial purposes. Please review the license associated with the specific entry for any attribution requirements.' Because the per-entry licence for item 244 is what governs, and that entry could not be read, the claimed 'Public Domain (U.S. government work, NIAID)' is unconfirmed.",
+   "evidence_url": "https://bioart.niaid.nih.gov/bioart/244 ; https://bioart.niaid.nih.gov/terms",
+   "download_answers": false,
+   "useful_for_shape": "Unverified: the claimed contents (tagged pelvis and femur in a vector drawing) could not be seen on the page served for this address. A flat drawing would give no physical scale or 3D form in any case.",
+   "credit": "Claimed: NIAID Visual & Medical Arts. Not confirmed for item 244.",
+   "problems": "Wrong item served at the claimed address (BIOART-000367 instead of 000244), so the item's licence, creator, date and structures are unread. No download address for item 244 was found on any page read. Refused under 'when in doubt, refuse'. The Mosquito Pupa item 367 is not a leg source and was not evaluated."
+  },
+  {
+   "id": "commons-human-femur-stl-bauer",
+   "admitted": false,
+   "licence_read": "The Commons file page https://commons.wikimedia.org/wiki/File:Human_femur.stl says: 'This file is licensed under the Creative Commons Attribution 4.0 International license.' and the template reads 'CC BY 4.0 Creative Commons Attribution 4.0'. But the Source field says: 'From the gallery of Eric Bauer, released under the Attribution 4.0 International (CC BY 4.0) license, also with written permission.' The file is a derived copy ('Lighter version of the original file. Face count and file size reduce by ~95% using decimate mod...', uploaded 30 June 2021). The original Sketchfab gallery of Eric Bauer (https://sketchfab.com/ebauer4) returned HTTP 202 with an empty body on two attempts, so the original licence and the 'written permission' condition could not be read. The Commons page also states that unstructured text is under CC BY-SA; that covers the description text, not the mesh.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Human_femur.stl ; https://sketchfab.com/ebauer4 (unreadable, HTTP 202)",
+   "download_answers": false,
+   "evidence_quote": "released under the Attribution 4.0 International (CC BY 4.0) license, also with written permission.",
+   "size": "8,678,984 bytes (stated on the Commons file page, structured data 'data size')",
+   "useful_for_shape": "A whole human femur as a 3D triangle mesh (STL), one bone only; decimated about 95 percent. No physical scale is stated on the page. Gives no hip, knee or tibia.",
+   "problems": "(1) The original upstream Sketchfab licence could not be read, and the file states 'also with written permission', a condition that is not on the page; a derived set inherits the restriction, so this cannot be confirmed as CC BY. (2) The download address https://upload.wikimedia.org/wikipedia/commons/6/6d/Human_femur.stl answered through the proxy but returned HTTP 429 (rate-limited, 3513-byte HTML body) on two ranged GETs of the first 1 KB, so no file bytes were obtained and the file was not verified to be the page's file. The Commons page address itself answered HTTP 200. Refused under 'when in doubt, refuse'. Retrying later might resolve the 429 and the Sketchfab 202, which would be needed before admission."
+  }
+ ]
+}

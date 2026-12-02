@@ -1,0 +1,92 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-vhp-male-female-nlm",
+   "admitted": true,
+   "licence_read": "NLM Terms and Conditions page (terms_and_conditions.html, 'Last Reviewed: May 21, 2019'): 'No charges, usage fees or royalties are paid to NLM for this data.' Users must 'acknowledge NLM as the source of the data by including the phrase Courtesy of the U.S. National Library of Medicine' and must not imply NLM endorsement. VHP overview page (visible_human.html): 'the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images obtained from one male cadaver and one female cadaver'; 'As of 2019, a license is no longer required to access the VHP datasets.' Admitted as a U.S. government work (NLM, federal), not on a named licence. No share-alike, NC or ND term found.",
+   "evidence_url": "https://www.nlm.nih.gov/research/visible/visible_human.html",
+   "download_answers": true,
+   "size": "not stated by the source; not measured",
+   "useful_for_shape": "Whole-body axial CT of one male and one female cadaver, so all leg bones are present as raw CT volumes (no labels; bones must be segmented here). Physical voxel spacing not verified from the fetched text.",
+   "problems": "Terms are NLM's own wording, not a named licence; admitted on the U.S. government works category because the VHP page calls the library public domain. Attribution condition applies. The datadiscovery about_data page (HEAD 200 after redirect; ranged GET of first kB returned 302 then 200) carries no licence text beyond site navigation. Same two cadavers reappear in the BoneHub and Denver entries, so averaging them counts the same people more than once.",
+   "credit": "U.S. National Library of Medicine (Courtesy of the U.S. National Library of Medicine)"
+  },
+  {
+   "id": "ct-bonehub-vh-full-skeleton-labels",
+   "admitted": true,
+   "licence_read": "Hugging Face dataset card YAML: 'license: cc-by-4.0'. Card body: 'This dataset is released under CC BY 4.0, consistent with the source dataset's license.' Card states the CT came from the Denver aligned CT (DICOM) release, which is CC BY 4.0 on its own page. Upstream NLM VHP data is public domain as above, so no stricter term is inherited.",
+   "evidence_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/raw/main/README.md",
+   "download_answers": true,
+   "size": "not stated in the card; not measured",
+   "useful_for_shape": "Whole-body CT-derived per-bone segmentation labels (voxel), STL meshes and NURBS surfaces for 142 male and 143 female individually labeled bones, in physical units from the CT. Lower-extremity folders cover leg bones.",
+   "problems": "The claimed label names HIP_LEFT, HIP_RIGHT, FEMUR, PATELLA, TIBIA and FIBULA do not appear in the card text I read; the card names only folders LOWER_EXTREMITY_LEFT/RIGHT and the label SACRUM (which includes the coccyx). Per-label names unverified. The card notes the dataset is the same two cadavers as the VHP CT entry. The HF page itself also returned HTTP 200.",
+   "credit": "BoneHub (Visible Human segmentation derived from University of Denver Center for Orthopaedic Biomechanics release)"
+  },
+  {
+   "id": "ct-denver-vh-lower-extremity-meshes",
+   "admitted": false,
+   "licence_read": "Denver collection page: 'License Creative Commons License This work is licensed under a Creative Commons Attribution 4.0 International License'. The licence is on the admitted list, but the item is off-class.",
+   "evidence_url": "https://digitalcommons.du.edu/visiblehuman/",
+   "download_answers": true,
+   "size": "not measured (page HEAD 200; the mesh folders are not fetched)",
+   "useful_for_shape": "3D lower-body meshes built from cryosection photographs (not CT). Real 3D shape with scale, but the entry is not CT, so it is outside the CT class for this consensus.",
+   "problems": "Refused on class, not licence: the page says the geometries were 'extracted from the cryosections', and the claim itself says kind is stl-mesh/masks from cryosection photographs. The Denver page also offers an Aligned CT DICOM release under the same CC BY 4.0 page licence; that is a separate CT item that was not verified as its own entry here and would need its own record.",
+   "credit": "University of Denver Center for Orthopaedic Biomechanics (Andreassen et al.)"
+  },
+  {
+   "id": "ct-totalsegmentator-v3",
+   "admitted": true,
+   "licence_read": "Zenodo API record 22688904: 'license': {'id': 'cc-by-4.0'}; 'access_right' open. Record description contains no terms of use, data-use agreement or non-commercial wording. Text states the CT images 'were randomly sampled from clinical routine'.",
+   "evidence_url": "https://zenodo.org/api/records/22688904",
+   "download_answers": true,
+   "size": "37,415,622,057 bytes (Zenodo file metadata, Totalsegmentator_dataset_v300.zip); ranged GET of first 1 kB returned HTTP 206; not downloaded",
+   "useful_for_shape": "Whole-body clinical CT volumes with 117-structure label masks (physical units in the CT). Leg structures claimed: hip bones, femur, sacrum. Tibia, fibula and patella are not in the claimed list for this source.",
+   "problems": "CT images are clinical-routine patients; I found no consent or usage restriction in the record, but this is an upstream-provenance question I could not close further. Overlaps with v2 (possibly the same subjects) - not verified.",
+   "credit": "Jakob Wasserthal (TotalSegmentator dataset v3.0.0)"
+  },
+  {
+   "id": "ct-totalsegmentator-v2",
+   "admitted": true,
+   "licence_read": "Zenodo API record 10047292: 'license': {'id': 'cc-by-4.0'}; 'access_right' open. Record description contains no terms of use or non-commercial wording; CT images described as 'randomly sampled from clinical routine'.",
+   "evidence_url": "https://zenodo.org/api/records/10047292",
+   "download_answers": true,
+   "size": "23,581,218,285 bytes (Zenodo file metadata, Totalsegmentator_dataset_v201.zip); ranged GET of first 1 kB returned HTTP 206; not downloaded",
+   "useful_for_shape": "Whole-body clinical CT volumes with 117-structure label masks (physical units in the CT). Leg structures claimed: hip bones, femur, sacrum.",
+   "problems": "Same provenance caveat as v3. Likely overlaps v3 (same cohort family) - not verified, so the average could count subjects twice.",
+   "credit": "Jakob Wasserthal (TotalSegmentator dataset v2.0.1)"
+  },
+  {
+   "id": "ct-totalsegmentator-v2-hip-bone-corrected",
+   "admitted": true,
+   "licence_read": "Zenodo API record 18853791: 'license': {'id': 'cc-by-4.0'}; 'access_right' open. Description: masks 'manually corrected by the authors based on original ground truth within the TotalSegmentator dataset'. Upstream TotalSegmentator is CC BY 4.0 (as read above), so the derivative inherits no stricter term.",
+   "evidence_url": "https://zenodo.org/api/records/18853791",
+   "download_answers": true,
+   "size": "1,751,873 bytes (Zenodo file metadata); ranged GET of first 1 kB returned HTTP 206; not downloaded",
+   "useful_for_shape": "3D hip-bone label masks for 104 eligible hips from the TotalSegmentator small subset, CT-derived. Hip bone only; physical scale of the masks not verified.",
+   "problems": "Derived from TotalSegmentator ground truth, so it shares that provenance. Hip-only, so it adds nothing for femur, patella, tibia or fibula.",
+   "credit": "Zhang S, Mohankumar R, Naraghi A, Whyne C, Wong AKO (corrected hip masks)"
+  },
+  {
+   "id": "ct-figshare-femur-section-microct",
+   "admitted": false,
+   "licence_read": "Figshare API v2 article 14097263: 'license': {'value': 1, 'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. Licence on the admitted list.",
+   "evidence_url": "https://api.figshare.com/v2/articles/14097263",
+   "download_answers": true,
+   "size": "1,218,139,244 bytes (figshare file metadata, human_femur_subsection_77yr_female.tif); ranged GET of first 1 kB via ndownloader.figshare.com returned HTTP 206; direct HEAD on the signed storage URL returned 403 (not a refusal of the file, a signed-URL HEAD rejection); not downloaded",
+   "useful_for_shape": "Micro-CT of a femur section only (voxel 0.01 mm, one 77-year-old female). Gives shape of a fragment of the femur, not a whole femur, so it gives no whole-bone shape for the leg model.",
+   "problems": "Refused: a section, not the whole femur, and the region needs whole bones. Single donor. Its category is 'Animal structure and function', which the record does not explain.",
+   "credit": "Herbst EC, Ajami S, Liu C, Felder A, Evans L, Javaheri B, Pitsillides A"
+  },
+  {
+   "id": "landmarks-modern-human-articular",
+   "admitted": false,
+   "licence_read": "Zenodo API record 7838110: 'license': {'id': 'cc-by-4.0'}; 'access_right' open. Licence on the admitted list.",
+   "evidence_url": "https://zenodo.org/api/records/7838110",
+   "download_answers": true,
+   "size": "Raw Femur Coordinates.xlsx 276,625 bytes; Raw Tibia Coordinates.xlsx 108,907 bytes (Zenodo file metadata); ranged GET of first 1 kB of the femur file returned HTTP 206; not downloaded",
+   "useful_for_shape": "Sparse articular landmark coordinates (femur, tibia, os coxa, scapula, ulna) placed on CT-derived surfaces. Points only, no outline or surface, so it gives no usable shape for an average bone model.",
+   "problems": "Refused: landmark points are not a shape. The source itself was built from CT stacks in Avizo/Matlab, but the released data are only points.",
+   "credit": "Haley Horbaly (Modern Human Articular Landmarks)"
+  }
+ ]
+}

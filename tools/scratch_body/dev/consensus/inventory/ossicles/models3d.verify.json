@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "openear-zenodo-1473724",
+   "admitted": true,
+   "credit": "Daniel Manuel Sieber, Peter Erfurt, Samuel John, Gabriel Ribeiro dos Santos, Daniel Schurzig, Mads Sølvsten Sørensen, Thomas Lenarz. The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing. Zenodo, doi 10.5281/zenodo.1473724; Scientific Data 6:180297 (2019).",
+   "licence_read": "Zenodo API record (https://zenodo.org/api/records/1473724), metadata.license = {\"id\": \"cc-by-4.0\"}, access_right = \"open\". Zenodo HTML record page: \"Rights License Creative Commons Attribution 4.0 International\". Nature Scientific Data article (https://www.nature.com/articles/sdata2018297, the paper documenting the dataset): \"They may be shared, used and adapted even for commercial use with the requirement of attributing to this original work as per a Creative Commons Attribution 4.0 License.\" and \"The Creative Commons Public Domain Dedication waiver http://creativecommons.org/publicdomain/zero/1.0/ applies to the metadata files made available in this article.\" No share-alike, NC, ND, research-only, educational-only or data-use-agreement wording found on the record or article pages.",
+   "evidence_url": "https://zenodo.org/api/records/1473724 ; https://zenodo.org/records/1473724 ; https://www.nature.com/articles/sdata2018297",
+   "evidence_quote": "license: {\"id\": \"cc-by-4.0\"}; \"Creative Commons Attribution 4.0 International\"; \"They may be shared, used and adapted even for commercial use with the requirement of attributing to this original work as per a Creative Commons Attribution 4.0 License.\"; \"The Creative Commons Public Domain Dedication waiver ... applies to the metadata files\"",
+   "download_answers": true,
+   "size": "Eight per-specimen zip files, about 59.1 GB in total by the record's file list (ALPHA 7.26 GB, BETA 7.50 GB, GAMMA 13.51 GB, DELTA 13.97 GB, EPSILON 4.04 GB, ETA 4.62 GB, THETA 4.36 GB, ZETA 3.87 GB). The download address serves the files with a content-length; EPSILON.zip returned HTTP 200 on HEAD (content-length 4038828923) and HTTP 206 for a 1 KiB ranged GET through the proxy. The file bodies were not downloaded.",
+   "problems": "(1) The zip contents (the per-specimen Malleus, Incus and Stapes PLY files) were not opened; the shape claim rests on the Nature Scientific Data article, which says triangulated PLY models of the segments, including malleus, incus and stapes, are in the data repository (\"Segmentations of ... malleus, incus, stapes ... provided at a 125 μm isotropic voxel resolution\"; PLY at about 70 vertices/mm2). Confirm the zip layout before use. (2) The CC0 waiver the claim cites covers only the metadata files (ISA-Tab), not the meshes, which are CC BY 4.0. (3) The PMC copy (https://pmc.ncbi.nlm.nih.gov/articles/PMC6326113/) returned a Google reCAPTCHA challenge page, not the article; it was not used as evidence. (4) The zips are 4 to 14 GB each, far above the 20 MB fetch limit, so they were not downloaded here.",
+   "useful_for_shape": "Real human adult temporal bones (eight specimens from four adult body donors, fresh cadaveric), CBCT at 125 µm isotropic, with physical scale in mm; the segmented malleus, incus and stapes are triangulated surface meshes at about 70 vertices/mm2. Shape is real anatomy with physical scale, in 3D, for the three ossicles."
+  },
+  {
+   "id": "sketchfab-jeb246-ossicles",
+   "admitted": false,
+   "credit": "",
+   "licence_read": "Sketchfab model page (https://sketchfab.com/3d-models/ossicles-6259b35c09a74e678b4aaae54af254dd), License field: \"CC Attribution\" with link http://creativecommons.org/licenses/by/4.0/ and metadata \"Share & adapt with credit\", \"Author must be credited. Commercial use is allowed.\" The page does not say \"CC BY 4.0\" in words beyond the link. The item's description reads: \"No description provided.\"",
+   "evidence_url": "https://sketchfab.com/3d-models/ossicles-6259b35c09a74e678b4aaae54af254dd",
+   "evidence_quote": "License: CC Attribution (http://creativecommons.org/licenses/by/4.0/); \"No description provided.\"",
+   "download_answers": false,
+   "size": "faceCount 251245; vertexCount 125608 (page metadata). No download file address was found.",
+   "problems": "(1) No download address: the claim's download_url is empty, and the page exposes no downloadable file. The Sketchfab download endpoint (https://sketchfab.com/i/models/6259b35c09a74e678b4aaae54af254dd/download) returned HTTP 401 {\"detail\":\"Authentication credentials were not provided.\"}, so the mesh cannot be obtained without a login. (2) No description, no source of the scan or anatomy, no stated structures (the claim's structures list is empty), and no stated scale or specimen. The model's own tiny thumbnail (595 bytes) does not show what anatomy or scale it is. The title alone does not establish that it is a human ossicle set. (3) The page licence is the item's own badge, but the uploader is not identified by any licence or data-source statement; the model's underlying data origin is unknown.",
+   "useful_for_shape": "Unknown. The page gives a 251k-triangle mesh titled \"Ossicles\", but no description, source, scale or anatomical labels; the shape cannot be verified from what could be read here."
+  }
+ ]
+}

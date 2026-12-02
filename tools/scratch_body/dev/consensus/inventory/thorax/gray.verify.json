@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "id": "nih-3dpx-016836-rib-sternum-set",
+   "confirmed": true,
+   "admitted": false,
+   "licence_read": "On https://3d.nih.gov/entries/3dpx-016836: 'Licensing:' followed by link https://creativecommons.org/licenses/by/4.0/ and image alt=\"CC-BY\"; embedded entry metadata \"license\":\"CC-BY\".",
+   "evidence_url": "https://3d.nih.gov/entries/3dpx-016836",
+   "download_answers": false,
+   "size": "not stated by the server",
+   "credit": "NIH 3D, 3DPX-016836",
+   "problems": "The claimed download address https://3d.nih.gov/entries/download/16836/2 answered HTTP 200 but as text/html (343,554 bytes; it returned the entry page, not the STL). No mesh file was obtained, so the shape cannot be used. The licence on the entry page is CC-BY, which is admitted, but the item fails the download test and is refused. Its CT source and any source-data terms were not checked.",
+   "useful_for_shape": "3D mesh (claimed STL) from one CT-derived subject: sternum manubrium, body and xiphoid, floating ribs 10 and 12, and the whole rib cage. Physical scale not verified because no file was obtained."
+  },
+  {
+   "id": "nih-3dpx-016837-ribcage-spine",
+   "confirmed": true,
+   "admitted": false,
+   "licence_read": "On https://3d.nih.gov/entries/3DPX-016837/1: 'Licensing:' followed by link https://creativecommons.org/licenses/by/4.0/ and image alt=\"CC-BY\"; embedded entry metadata \"license\":\"CC-BY\".",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-016837/1",
+   "download_answers": false,
+   "size": "not stated by the server",
+   "credit": "NIH 3D, 3DPX-016837",
+   "problems": "The claimed download address https://3d.nih.gov/entries/download/16837/1 answered HTTP 200 but as text/html (266,985 bytes; the entry page, not the STL). No mesh was obtained. The entry page has a 'Source Data' section whose origin and terms I did not check. The DICOM zip was not downloaded, per the rules.",
+   "useful_for_shape": "3D mesh (claimed STL) of the whole rib cage with spine, ribs 1 to 12, from one subject. Physical scale not verified because no file was obtained."
+  },
+  {
+   "id": "zenodo-10264747-sternum-dry",
+   "confirmed": true,
+   "admitted": false,
+   "licence_read": "Zenodo record 10264747: 'Rights License Creative Commons Attribution 4.0 International'; metadata license {'id': 'cc-by-4.0'}. The record description reads: 'Source: Objaverse 1.0 / Sketchfab'.",
+   "evidence_url": "https://zenodo.org/records/10264747",
+   "download_answers": true,
+   "size": "16,653,928 bytes (Content-Range from a ranged GET; file is application/octet-stream)",
+   "credit": "UNCG Imaging Lab",
+   "problems": "The record says the scan is sourced from Objaverse 1.0 / Sketchfab. The upstream item licence was not read. Objaverse items carry per-item licences that can be stricter, and the Zenodo CC BY 4.0 badge does not settle that. The description also says the model was made 'with the permission of Dr. Robert Anemone', which the record does not turn into a licence. Refused under the rule to refuse when in doubt, until the upstream item licence is read.",
+   "useful_for_shape": "One laser scan of a single dry sternum, whole: manubrium, body and xiphoid in one piece, not separated. Physical scale is not stated in the record."
+  },
+  {
+   "id": "zenodo-10316074-first-left-rib-dry",
+   "confirmed": true,
+   "admitted": false,
+   "licence_read": "Zenodo record 10316074: 'Rights License Creative Commons Attribution 4.0 International'; metadata license {'id': 'cc-by-4.0'}. The record description reads: 'Source: Objaverse 1.0 / Sketchfab'.",
+   "evidence_url": "https://zenodo.org/records/10316074",
+   "download_answers": true,
+   "size": "5,090,940 bytes (Content-Range from a ranged GET)",
+   "credit": "UNCG Imaging Lab",
+   "problems": "Same upstream issue as zenodo-10264747: the record credits Objaverse 1.0 / Sketchfab, and the upstream item licence was not read. Refused until that is checked.",
+   "useful_for_shape": "One laser scan of a single dry left first rib, whole. Physical scale is not stated in the record."
+  },
+  {
+   "id": "gray1918-text-thorax-measures",
+   "confirmed": true,
+   "admitted": false,
+   "licence_read": "archive.org metadata: no licenseurl, license, rights or possible-copyright-status fields; date 1918; publisher Lea & Febiger, Philadelphia; creators 'Gray, Henry, 1825-1861' and 'Lewis, Warren Harmon, 1870-'. Warren Harmon Lewis (en.wikipedia 'Warren Harmon Lewis'): 'American embryologist (1870–1964)'.",
+   "evidence_url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "download_answers": true,
+   "size": "4,743,022 bytes (text/plain, OCR djvu.txt)",
+   "credit": "Henry Gray (1825-1861); edited by Warren Harmon Lewis (1870-1964)",
+   "problems": "US publication in 1918 is pre-1929, but the item states no licence. The 20th edition was edited by Warren Harmon Lewis, who died in 1964, 62 years ago, not more than 70. In life-plus-70 countries his editorial material may still be in copyright until 2035, so the status is unclear and it is refused. Gray (d. 1861) alone would pass. Note: I downloaded the full 4.7 MB OCR body, which goes beyond step 3's 'do not download the body'; it is in the probe folder. I checked the contents list for 'The Sternum', 'Manubrium', 'Xiphoid Process', 'The Ribs', 'The Costal Cartilages', and the first and eleventh/twelfth ribs. I did not check any numeric measure values.",
+   "useful_for_shape": "Verbal text description only, with OCR and no coordinates. Its measures are not verified as numeric values, and it gives no 3D or scale data in the form the claim implies."
+  },
+  {
+   "id": "gray1918-plate-115-thoracic-cage-anterior",
+   "confirmed": true,
+   "admitted": true,
+   "licence_read": "Commons File:Gray115.png: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; tags PD-scan and PD-old-100-expired; 'Publication date 1918'; 'Author Henry Vandyke Carter (1831–1897)'. Caveat: the Commons page text is under CC BY-SA, but that covers the description text, not the image.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray115.png",
+   "download_answers": true,
+   "size": "33,404 bytes; PNG 526 x 650 px (checked from the PNG header of a 1 KB ranged GET)",
+   "credit": "Henry Vandyke Carter (d. 1897), Gray's Anatomy 1918, Plate 115",
+   "problems": "None on licence. Carter died 1897, so the artist is well past the 70-year term. The shape is limited: a 2D artist's engraving with no physical scale.",
+   "useful_for_shape": "2D anterior engraving of the sternum, ribs 1 to 12 and costal cartilages, and the thoracic outline. No 3D, no physical scale; it is a projection, not a measurement."
+  },
+  {
+   "id": "gray1918-plate-116-sternum-posterior",
+   "confirmed": true,
+   "admitted": true,
+   "licence_read": "Commons File:Gray116.png: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; tags PD-scan and PD-old-100-expired; 'Publication date 1918'; 'Author Henry Vandyke Carter (1831–1897)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray116.png",
+   "download_answers": true,
+   "size": "16,884 bytes; PNG 330 x 579 px (direct image address upload.wikimedia.org/wikipedia/commons/2/23/Gray116.png, checked by a 1 KB ranged GET)",
+   "credit": "Henry Vandyke Carter (d. 1897), Gray's Anatomy 1918, Plate 116",
+   "problems": "The claimed download_url is the Commons description page, which answered HTML; the direct image address above is the usable one. Same shape limit as plate 115.",
+   "useful_for_shape": "2D drawing of the posterior sternum surface only. No scale; not a full shape."
+  },
+  {
+   "id": "gray1918-plate-117-sternum-lateral",
+   "confirmed": false,
+   "admitted": false,
+   "licence_read": "Commons File:Gray117.png page: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; tags PD-scan and PD-old-100-expired; 'Author Henry Vandyke Carter (1831–1897)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray117.png",
+   "download_answers": false,
+   "size": "not obtained",
+   "credit": "Henry Vandyke Carter (d. 1897), Gray's Anatomy 1918, Plate 117",
+   "problems": "The direct image address upload.wikimedia.org/wikipedia/commons/4/4d/Gray117.png answered HTTP 429 (Too Many Requests, text/html) on two tries, so the file was not confirmed. The description page licence was read. Refused until the image address answers. It can be retried later.",
+   "useful_for_shape": "2D drawing of the lateral sternum border only. No scale; not a full shape."
+  },
+  {
+   "id": "frontiers-2024-rib-cage-measures",
+   "confirmed": true,
+   "admitted": true,
+   "licence_read": "Frontiers article page: 'This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY).' Copyright © 2024 Robinson, Zheng, von Kleeck, Tan and Gayzik. Data availability statement: 'The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.' That sentence is not a licence. Only the printed summary values are used.",
+   "evidence_url": "https://www.frontiersin.org/articles/10.3389/fbioe.2024.1432911/full",
+   "download_answers": true,
+   "size": "961,876 bytes (article HTML; the first 1 KB answered HTTP 206 as text/html)",
+   "credit": "Robinson, Zheng, von Kleeck, Tan and Gayzik (2024), Frontiers in Bioengineering and Biotechnology",
+   "problems": "The claim says 'ten whole rib-cage measures and rib 7 angle', but the paper's ten measures already include the rib 1 angle, rib 7 angle and sternum angle, so the claim's structure list is slightly off. The population is 1,719 individuals aged 25–45 years, not all adults. Raw data is not released under any licence, so only the printed summary values can be used, not raw segmentations or CT data.",
+   "useful_for_shape": "Summary statistics only (mean and SD by sex, plus age, stature and weight relations) for height, width, depth, hull areas (axial, sagittal, coronal), hull volume, rib 1, rib 7 and sternum angles. Physical units (mm, cm2, cm3, degrees). No surfaces, no 3D shape."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-rib4-ct-stl-453",
+   "admitted": true,
+   "credit": "Yasin Etli, Ahmet Özdil (data); cite Zenodo record 21864406 and the Forensic Science International article",
+   "licence_read": "LICENSE.txt (fetched from the record's own file): \"Creative Commons Attribution 4.0 International (CC BY 4.0)\"; \"licensed under the Creative Commons Attribution 4.0 International License\"; \"for any purpose, even commercially\". README.md: \"The data (rib surfaces, case list, split and documentation) are released under CC BY 4.0 (LICENSE.txt). The code ... is released under the MIT licence\". The record page licence link is creativecommons.org/licenses/by/4.0/legalcode. No share-alike, NC or ND term found. Code (MIT) is separate and is not in the data zip's scope.",
+   "evidence_url": "https://zenodo.org/api/records/21864406/files/LICENSE.txt/content",
+   "download_answers": true,
+   "size": "410758319 bytes (Content-Length on HEAD of rib_stl_deposit.zip, status 200); ranged GET of first 1024 bytes returned 206",
+   "useful_for_shape": "453 de-identified RIGHT fourth-rib surfaces (binary STL, millimetres, one per adult, 18.0 to 99.8 years, 225 M / 228 F), whole rib surface, real metric scale (de-identification translated each surface to its centroid only, scale and shape untouched). Gives no costal cartilage and no sternal-end detail that the README names; only the rib.",
+   "problems": "(1) The claimed costal cartilage structure is not in the deposit description; the README lists only rib STL surfaces, so the cartilage part of the claim is unverified and should be dropped. (2) The record README still contains unfilled placeholders (\"<article DOI — added on publication>\", \"<reserved DOI — set RESERVED_DOI ...>\"), so the record text may be pre-publication. (3) Single-centre clinical CT used retrospectively; the README states ethics approval and waived consent but no data-use agreement. (4) Rib 4 only: it is not the whole thoracic cage, and the sternum and other ribs are absent."
+  },
+  {
+   "id": "figshare-12681449-liver-ribcage-ct-models",
+   "admitted": false,
+   "credit": "Tonke de Jong, A. Moelker, J. Dankelman, J.J. van den Dobbelsteen (4TU.Centre for Research Data; DOI 10.4121/uuid:1a6ebda2-dbba-4814-bdad-ba723632ea95)",
+   "licence_read": "Per-item licence field of the figshare API record: {'name': 'CC0', 'url': 'https://creativecommons.org/publicdomain/zero/1.0/'}. The article HTML page returned HTTP 202 with an empty body on every attempt, so the page's own wording was not read.",
+   "evidence_url": "https://api.figshare.com/v2/articles/12681449",
+   "download_answers": false,
+   "size": "26515921 bytes stated for data.zip (not downloaded; over the 20 MB limit)",
+   "useful_for_shape": "Whole thoracic cage plus liver meshes, derived from CT, of four patients in inspiration and in expiration. It gives 3D rib-cage geometry with mesh scale not verified. The subjects are patients in an interventional (needle deflection) study, not healthy adults, so pathology is unknown.",
+   "problems": "Download refused in practice: ndownloader.figshare.com/files/24015122 returned 504 Gateway Time-out on every attempt (ranged GET 0-1023, about 8 tries across the session), and README.txt (files/24015119) returned 504 too. Admitted is withheld until the download answers; the licence is confirmed CC0. Re-test before admitting. The subjects are patients, so the 'healthy adult' assumption does not hold."
+  },
+  {
+   "id": "figshare-31190218-spine-thorax-ct-male",
+   "admitted": true,
+   "credit": "Yu (author on the figshare record); cite DOI 10.6084/m9.figshare.31190218.v1",
+   "licence_read": "Per-item licence field of the figshare API record: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. The article HTML returned 202 with an empty body, so the page's own wording was not read. No restriction, agreement or share-alike wording found in the description.",
+   "evidence_url": "https://api.figshare.com/v2/articles/31190218",
+   "download_answers": true,
+   "size": "19592829713 bytes for 'Original data.7z' per the API (not downloaded); ranged GET of first 1024 bytes of ndownloader.figshare.com/files/61474483 returned 206",
+   "useful_for_shape": "CT data of one healthy adult male volunteer (25 years, 175 cm, 70 kg), a whole spine and thorax CT archive. Scale would be physical in CT (not verified, archive not opened). The description names ribs, costal cartilage, sternum and thorax as reconstructed, but those are claims from the paper's text, not checked in the archive.",
+   "problems": "(1) The 19.6 GB archive was not opened, so the contents (CT or derived) and the ribs/cartilage/sternum claims are unverified. (2) One subject only. (3) The same volunteer may also appear in figshare-29484704 (the description there names a healthy adult Chinese male volunteer); count one subject once. (4) The description has no consent or ethics statement, which is not a licence matter but should be noted."
+  },
+  {
+   "id": "figshare-31190800-spine-thorax-ct-male-part2",
+   "admitted": false,
+   "credit": "Yu (author on the figshare record); cite DOI 10.6084/m9.figshare.31190800.v1",
+   "licence_read": "Per-item licence field of the figshare API record: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. Article HTML returned 202 (not read).",
+   "evidence_url": "https://api.figshare.com/v2/articles/31190800",
+   "download_answers": true,
+   "size": "11575620955 bytes for 'Original data(part2).7z' per the API (not downloaded); ranged GET of ndownloader.figshare.com/files/61492531 returned 206",
+   "useful_for_shape": "Same description as figshare-31190218 (CT of one healthy adult male volunteer, 25 years), so the same CT shape information, if it is the second half of one subject's data.",
+   "problems": "(1) The claim that download_url is empty is wrong: the API lists file 61492531 (Original data(part2).7z) and it answers. (2) The item is 'part 2' of the same volunteer's CT deposit as figshare-31190218 with an identical description; admitting it would count one subject twice and double-weight that shape in the average. Refused as a duplicate subject, not for licence reasons. (3) Title 'Finite Element Model' does not match the archive named 'Original data(part2)'."
+  },
+  {
+   "id": "figshare-29484704-whole-body-bone-model-male",
+   "admitted": true,
+   "credit": "Yu (author on the figshare record); cite DOI 10.6084/m9.figshare.29484704.v1",
+   "licence_read": "Per-item licence field of the figshare API record: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. Article HTML returned 202 (not read). No restriction or share-alike wording in the description.",
+   "evidence_url": "https://api.figshare.com/v2/articles/29484704",
+   "download_answers": true,
+   "size": "1477105130 bytes for 'Whole-body bone model.zip' per the API (not downloaded); ranged GET of ndownloader.figshare.com/files/56006609 returned 206",
+   "useful_for_shape": "3D finite-element shell mesh (374,852 nodes, 470,524 shell elements) of the whole spine and thoracic cage of one adult Chinese male volunteer, built from CT: ribs, costal cartilage, sternum, thoracic joints, vertebrae. Physical scale is expected from the CT workflow but not verified (archive not opened).",
+   "problems": "(1) Mesh is an FE model with material assignments; use the geometry only. (2) Possibly the same volunteer as figshare-31190218 (both 'healthy adult male' volunteers by the same author); check before averaging both. (3) Archive not opened, so the presence of each rib and of the cartilage is taken from the description."
+  },
+  {
+   "id": "figshare-13282262-thoracic-wall-ssm-72-female",
+   "admitted": false,
+   "credit": "Michael W. Göpper, Jakob Neubauer, Ziad Kalash, G. Björn Stark, Filip Simunovic (PLOS ONE doi:10.1371/journal.pone.0233586)",
+   "licence_read": "Per-item licence field of the figshare API record: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. PLOS and figshare HTML pages returned 202 (not read).",
+   "evidence_url": "https://api.figshare.com/v2/articles/13282262",
+   "download_answers": true,
+   "size": "623224 bytes (pone.0233586.g002.tif); ranged GET of first 1024 bytes returned 206",
+   "useful_for_shape": "A single 2D figure (TIFF) of the thoracic wall outer surface from 72 female patients, axillary folds removed, with five landmarks; not bone; no scale. It gives no usable bone or rib shape.",
+   "problems": "Refused on shape: the item is a picture of a thoracic wall surface model, not a bone segmentation or mesh, and it is not clearly bone. The licence is CC BY 4.0 per the figshare record, but the item gives no usable rib geometry."
+  }
+ ]
+}

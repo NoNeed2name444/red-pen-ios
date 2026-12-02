@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "id": "pmc11475627-elbow-traction-mri-2024",
+   "admitted": false,
+   "credit": "Yamamoto et al., Diagnostics 2024 (MDPI), doi 10.3390/diagnostics14192165",
+   "licence_read": "Europe PMC full-text XML permissions element (publisher's licence text, not the PMC web page, which served a reCAPTCHA challenge): \"Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).\" Europe PMC record field license = \"cc by\".",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11475627/fullTextXML (also https://www.mdpi.com/2075-4418/14/19/2165, HTML fetched 200)",
+   "evidence_quote": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+   "download_answers": true,
+   "size": "full-text XML 95649 bytes; no shape asset (no 3D or mesh file)",
+   "useful_for_shape": "Only 2D sagittal and coronal MR slices at traction (0, 3, 5, 7 kg) in 30 volunteers, plus joint-space and cartilage measurements. No 3D bone model; the joints are distracted by traction, so the shape is not a resting shape. Usable shape: none.",
+   "problems": "Claimed PMC URL served a reCAPTCHA challenge page to this machine (HTTP 200, no article), so the licence was read from the publisher text in the Europe PMC XML. Licence itself is CC BY and not refused; refused on shape only. Data availability: 'Data are contained within the article'."
+  },
+  {
+   "id": "pmc10969044-elbow-traction-mri-2024-optimisation",
+   "admitted": false,
+   "credit": "Diagnostics 2024 14(6):630 (MDPI), doi 10.3390/diagnostics14060630",
+   "licence_read": "Europe PMC full-text XML permissions element: \"Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).\" Europe PMC record field license = \"cc by\".",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10969044/fullTextXML (also https://www.mdpi.com/2075-4418/14/6/630, HTML fetched 200)",
+   "evidence_quote": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+   "download_answers": true,
+   "size": "full-text XML 84174 bytes; no shape asset",
+   "useful_for_shape": "Only representative 2D MR images (coronal and sagittal) of the radiocapitellar joint under 0, 3, 5 and 7 kg traction, and joint-width and cartilage-visibility grades. No 3D model. Traction-distracted joint, so not a resting shape. Usable shape: none.",
+   "problems": "Claimed PMC URL served a reCAPTCHA challenge page to this machine; licence read from the publisher text in the Europe PMC XML. Licence is CC BY; refused on shape only. Data availability: 'Data are contained within the article'. The article abstract lists 'healthy volunteers' with traction; no patient data."
+  },
+  {
+   "id": "pmc7907139-ar-elbow-arthroscopy-volunteer-3d",
+   "admitted": false,
+   "credit": "Yamamoto M, Oyama S, Otsuka S et al., Scientific Reports 11, 4650 (2021), doi 10.1038/s41598-021-84062-7",
+   "licence_read": "Scientific Reports page (nature.com, fetched 200 after redirect) and Europe PMC XML: \"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format ... The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.\"",
+   "evidence_url": "https://www.nature.com/articles/s41598-021-84062-7 ; https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7907139/fullTextXML",
+   "evidence_quote": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License ... The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.",
+   "download_answers": true,
+   "size": "full-text XML 85496 bytes (ranged GET of first 1024 bytes returned 200); no shape asset",
+   "useful_for_shape": "Photographs of one life-size stereolithographic print of a healthy volunteer's elbow (humerus, radius, ulna, nerves) on a support frame, plus CT-derived bone segmentation. The segmentation STL is not published: 'The datasets during the current study are available from the corresponding author on reasonable request.' The printed model is only seen in photographs, so no usable mesh or scale-checked shape can be taken from the item. A cadaveric Japanese monkey elbow is also used in the paper (animal, must not enter a human average).",
+   "problems": "Licence is CC BY 4.0 and passes the licence rule. Refused on shape: data are not in hand (on request from the corresponding author; no repository), so the item gives photographs of a printed model, not the source geometry. Claimed structure 'nerves and skin': the paper describes organs (bones) and nerves in the model; skin was not confirmed. The claimed PMC URL served a reCAPTCHA challenge page to this machine; the Scientific Reports page and the Europe PMC XML were read instead. The paper also contains monkey (non-human) anatomy, which would have to be excluded."
+  }
+ ]
+}

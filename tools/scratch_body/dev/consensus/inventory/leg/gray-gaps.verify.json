@@ -1,0 +1,184 @@
+{
+ "verdicts": [
+  {
+   "id": "gray-1918-249",
+   "admitted": true,
+   "licence_read": "Public domain template: 'This work is in the public domain in the United States because it was published ... before January 1, 1931.' Category PD-old-100-expired.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray249.png",
+   "download_answers": false,
+   "useful_for_shape": "2D drawn longitudinal midsection of the left femur (after Koch), 4/9 natural size per caption; 173x600 px; no physical scale beyond that fraction.",
+   "problems": "Download host returned HTTP 429; size unknown."
+  },
+  {
+   "id": "gray-1918-235",
+   "admitted": true,
+   "licence_read": "Same PD-old template and categories as Gray249.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray235.png",
+   "download_answers": false,
+   "useful_for_shape": "2D drawing of the right os innominatum, external surface; 793x911 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-236",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray236.png",
+   "download_answers": false,
+   "useful_for_shape": "2D drawing of the right hip bone, internal surface; 485x700 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-241",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray241.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the male pelvis; 960x776 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-242",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray242.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the female pelvis; 450x321 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-240",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray240.png",
+   "download_answers": false,
+   "useful_for_shape": "2D vertical midsection of the pelvis with axes; 296x422 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-243",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray243.png",
+   "download_answers": false,
+   "useful_for_shape": "2D view of the upper femur from behind and above; 500x376 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-244",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray244.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the right femur; 250x671 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-245",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray245.png",
+   "download_answers": false,
+   "useful_for_shape": "2D posterior view of the right femur; 250x667 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-246",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray246.png",
+   "download_answers": false,
+   "useful_for_shape": "2D view of the lower femur from below; 500x217 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-255",
+   "admitted": true,
+   "licence_read": "Same PD-old template (page reloaded on retry after a Wikimedia error page).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray255.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the right patella; 197x200 px; no scale.",
+   "problems": "Download host HTTP 429. First fetch returned a Wikimedia error page; the retry carried the licence."
+  },
+  {
+   "id": "gray-1918-256",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray256.png",
+   "download_answers": false,
+   "useful_for_shape": "2D posterior view of the right patella; 196x200 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-353",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray353.png",
+   "download_answers": false,
+   "useful_for_shape": "2D posterior patella with femoral contact areas in several positions; 224x206 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-257",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray257.png",
+   "download_answers": false,
+   "useful_for_shape": "2D view of the upper surface of the right tibia; 324x324 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-349",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray349.png",
+   "download_answers": false,
+   "useful_for_shape": "2D view of the tibial head from above with menisci and ligament attachments; 400x326 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-258",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray258.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the right tibia and fibula; 250x723 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-259",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray259.png",
+   "download_answers": false,
+   "useful_for_shape": "2D posterior view of the right tibia and fibula; 250x681 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-262",
+   "admitted": true,
+   "licence_read": "Same PD-old template.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray262.png",
+   "download_answers": false,
+   "useful_for_shape": "2D medial view of the lower right fibula; 303x400 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-345",
+   "admitted": true,
+   "licence_read": "Same PD-old template; category 'Gray's Anatomy plates of joints'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray345.png",
+   "download_answers": false,
+   "useful_for_shape": "2D anterior view of the right knee joint; 276x575 px; no scale.",
+   "problems": "Download host HTTP 429."
+  },
+  {
+   "id": "gray-1918-341",
+   "admitted": true,
+   "licence_read": "Same PD-old template; category 'Gray's Anatomy plates of joints'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray341.png",
+   "download_answers": false,
+   "useful_for_shape": "2D view of the left hip joint opened from within the pelvis; 512x500 px; no scale.",
+   "problems": "Download host HTTP 429."
+  }
+ ]
+}

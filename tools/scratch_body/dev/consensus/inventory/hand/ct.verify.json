@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-brown-carpal-db-simtk",
+   "admitted": false,
+   "licence_read": "On https://simtk.org/projects/carpal-database the dataset's 'License:' link opens a popover titled 'MIT Use Agreement' whose text reads: 'Copyright (c) 2019, Brown University. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files ... to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies ...'. That is the standard MIT text. The page also says 'CT images of wrists from 90 healthy volunteers ... The outer cortical surfaces of the carpal bones, radius, and ulna in a 3D format' and 'The database does not include soft tissue or the cartilage information'. The page does not say the data is separately licensed from the software; the dataset's own README and manuscript licence were not opened.",
+   "evidence_url": "https://simtk.org/projects/carpal-database",
+   "download_answers": false,
+   "useful_for_shape": "3D outer cortical surface models of carpal bones, radius and ulna from CT of 90 healthy adult wrists, in several wrist positions. Individual carpal bone names are not listed on the page; the download file is named Scaphoid_SurfaceModels.7z, so the file may be scaphoid only. Physical scale is not stated on the page. Shape information is usable if the file is obtained.",
+   "problems": "(1) The download address https://simtk.org/frs/download_confirm.php/file/6045/Scaphoid_SurfaceModels.7z?group_id=1665 answered HTTP 200 (HEAD, text/html, no Content-Length) and a ranged GET returned HTTP 206 with 200 bytes, but the body is a script redirect to /account/login.php, so the file itself was not reached: a SimTK login is required. A registration wall is not a data-use agreement in the owner's rule, but the file could not be inspected or its size confirmed. (2) Only the MIT text was read, not the dataset README or manuscript terms. (3) The download file name suggests scaphoid only; the claim lists carpal bones, radius and ulna under one licence. (4) No size stated on the page. Refused because the item could not be fetched and its contents and per-file licence cannot be confirmed here.",
+   "size": "not stated; the download address returned a login redirect (about 200 bytes), not the file",
+   "credit": "Brown University (Carpal Database; Akhbari, Moore, Laidlaw, Akelman, Weiss, Wolfe, Crisco). Cite Akhbari et al. 2019, J Orthop Res, DOI 10.1002/jor.24435, as the page requests.",
+   "evidence_quote": "License: BrownUniversity Carpal Dataset ... title=\"MIT Use Agreement\" ... Copyright (c) 2019, Brown University. Permission is hereby granted, free of charge, to any person obtaining a copy of this software"
+  },
+  {
+   "id": "ct-tani-2025-cbct-hand-fig2",
+   "admitted": false,
+   "licence_read": "EurekAlert figure page: 'Credit must be given to the creator. License CC BY'. Springer article https://link.springer.com/article/10.1007/s00256-025-05077-z (Skeletal Radiology 2026; 55:1385-1392; DOI 10.1007/s00256-025-05077-z) states: 'This article is licensed under a Creative Commons Attribution 4.0 International License ... The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.' The licence is therefore confirmed as CC BY 4.0 on both pages; the article was reachable through doi.org.",
+   "evidence_url": "https://www.eurekalert.org/multimedia/1135918",
+   "download_answers": false,
+   "useful_for_shape": "One 2D coronal CT image of the carpal region of two healthy volunteers, ultra-high resolution. It is a single plane, not a volume or surface; carpal bones are not labelled in the caption; no physical scale or pixel size is stated. It gives no usable 3D shape for averaging.",
+   "problems": "(1) The EurekAlert page HTML contains no direct image address to test, so the image download was not tested. (2) It is a single 2D plate, so it cannot contribute a 3D shape to an average. (3) No scale. Refused on shape grounds; licence (CC BY 4.0) is confirmed.",
+   "size": "not tested (no image address found in the page)",
+   "credit": "W. Tani, K. Ichikawa, H. Kawashima et al. (Kanazawa University), Skeletal Radiology 2026, DOI 10.1007/s00256-025-05077-z",
+   "evidence_quote": "License CC BY ... Credit 🄫 W. Tani et al., Skeletal Radiology (2025) ... This article is licensed under a Creative Commons Attribution 4.0 International License"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-pl220-hand-volar",
+   "admitted": true,
+   "licence_read": "Commons file page (read by me): \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original\"; Categories: CC-PD-Mark, PD-old-100-expired, PD-scan (PD-old-100-expired). Book: Gray (1918), Philadelphia / New York City, Bartleby. Author Henry Vandyke Carter (1831-1897); Henry Gray (d. 1861). US publication 1918 (before 1929). Structured data is CC0; the image itself is PD-scan.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray220.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original",
+   "download_answers": true,
+   "size": "733 x 900 px, 73 KB (Commons page); image URL https://upload.wikimedia.org/wikipedia/commons/e/e5/Gray220.png answered HTTP 200 with 75260 bytes",
+   "useful_for_shape": "A 2D engraved plate of the whole hand's bones in one view, with labels; no physical scale. Shows carpals, metacarpals and phalanges as a group. Problem: the Commons description says 'Volar surface' but the image's labels (1st/2nd dorsal interosseous, extensor tendon insertions) show the dorsal side, so the stated view is wrong. Licence is unaffected.",
+   "problems": "The view in the claim (volar) conflicts with the image content (dorsal). The download_url is the Commons file page, not the image file; the image file itself also answered."
+  },
+  {
+   "id": "gray1918-pl219-hand-palmar",
+   "admitted": true,
+   "licence_read": "Commons file page: \"This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer\"; Categories: CC-PD-Mark, PD-old-100-expired, PD-scan (PD-old-100-expired), Gray's Anatomy plates of bones. Publication 1918, Bartleby source. Carter (1831-1897) died more than 70 years ago.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray219_-_Fifth_metacarpal_bone.png",
+   "evidence_quote": "Bones of the left hand. Palmar surface. Fifth metacarpal bone (shown in yellow).",
+   "download_answers": true,
+   "size": "650 x 831 px, 284 KB (Commons page). The image URL (upload.wikimedia.org/.../3/37/Gray219_-_Fifth_metacarpal_bone.png) returned HTTP 429 on three attempts, so the image itself could not be re-fetched; the file page answered 200.",
+   "useful_for_shape": "A 2D engraved plate of one bone (fifth metacarpal) in palmar view, highlighted in yellow; no physical scale.",
+   "problems": "The image itself was not viewed (rate-limited). Licence and description were read from the file page."
+  },
+  {
+   "id": "gray1918-pl422-wrist-transverse",
+   "admitted": false,
+   "licence_read": "Commons file page: \"This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer\"; Categories: CC-PD-Mark, PD-old-100-expired, \"Gray's Anatomy plates of muscles\", Capitate bone. The licence itself is clean.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray422_-_Capitate_bone.png",
+   "evidence_quote": "Transverse section across the wrist. Palm on top, thumb on left. Capitate bone shown in yellow.",
+   "download_answers": true,
+   "size": "650 x 386 px (Commons page); image URL returned HTTP 429 on repeated attempts, so the size of the file was not confirmed.",
+   "useful_for_shape": "One 2D transverse section through the wrist, at most an outline of the carpal bones; no physical scale. The individual carpal bones were not confirmed, and the file sits in a 'plates of muscles' category.",
+   "problems": "Refused on shape: the claimed structures (wrist carpal bones and distal radius and ulna in section) could not be verified from the image, the Commons category says 'plates of muscles', and the image could not be fetched (429). Licence is not the problem."
+  },
+  {
+   "id": "usc-hand-mri-4subjects",
+   "admitted": true,
+   "licence_read": "Download page: \"This work is licensed under a Creative Commons Attribution 4.0 International License.\" FAQ: \"Can I use this dataset commercially? Any use consistent with the license is permitted.\" Also: \"This dataset is free.\" No separate data-use agreement was found on the page. Subjects: \"The subjects are anonymous volunteers who consented to the scans and a public release of their data.\"",
+   "evidence_url": "https://viterbi-web.usc.edu/~jbarbic/hand-mri-dataset/download.php",
+   "evidence_quote": "This work is licensed under a Creative Commons Attribution 4.0 International License.",
+   "download_answers": true,
+   "size": "Not stated on the page. download.php answered HTTP 200 (15429 bytes for the page). download-file.php?file_id=1 answered HTTP 200 on HEAD but with content-type text/html and no length, so the dataset archive's real size and type were not confirmed.",
+   "useful_for_shape": "Real 3D MRI volumes (3 T, PD CUBE 3D fast spin echo, 1 mm slices, 256 x 256 matrix, FOV 25.6 cm) of four healthy adult hands in 12 poses each, with a physical scale. Shows bones, but the bones are not labelled on the page.",
+   "problems": "Confirm the archive file's own licence before use: the claim relies on the page badge. Download address confirmed only as HTTP 200; file type and size unconfirmed."
+  },
+  {
+   "id": "gray1918-text-hand-skeleton",
+   "admitted": false,
+   "licence_read": "The archive.org item page (https://archive.org/details/anatomyofhumanbo1918gray) has no licence or rights statement: no 'public domain' and no 'licence' text was found. It shows only \"Terms of Service (last updated 12/31/2014)\". The Terms of Service page (https://archive.org/about/terms.php) returned only a shell saying \"Javascript is required for this site\", so its terms could not be read.",
+   "evidence_url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "evidence_quote": "Terms of Service (last updated 12/31/2014)",
+   "download_answers": true,
+   "size": "The text stream answered HTTP 200 and returned the full body without honouring the Range request: 4,887,149 bytes (about 4.9 MB). Item size shown as 2.6G.",
+   "useful_for_shape": "Prose only: text describing the bones and their measures in Gray's words. It gives measures and names, not a shape.",
+   "problems": "No licence on the item and the site Terms of Service could not be read, so the rule 'when in doubt, refuse' applies. Publication 1918 (US, before 1929) would otherwise satisfy the rule, but the item states no rights. Warren Harmon Lewis (1870-1964), listed as co-author, is not dead more than 70 years, so the 70-year test is not met for him either."
+  },
+  {
+   "id": "nih-3dpx-017249-hand-wrist-gpl",
+   "admitted": false,
+   "licence_read": "NIH 3D entry page (https://3d.nih.gov/entries/3DPX-017249/2): \"Licensing: GNU GPLv3\". Description: a segmented version of a 3D model of an anatomical template of a healthy adult hand, segmented in 3D Slicer.",
+   "evidence_url": "https://3d.nih.gov/entries/3DPX-017249/2",
+   "evidence_quote": "Licensing: GNU GPLv3",
+   "download_answers": true,
+   "size": "Not stated. The entry page answered HTTP 200 (333,858 bytes for the page).",
+   "useful_for_shape": "A segmented 3D mesh of an adult hand template; it has real 3D shape, but the wrist bones are named only in the title and the scale is not stated on the page.",
+   "problems": "GNU GPLv3 is copyleft (share-alike) and is not on the admitted list, so refused. It is also derived from an upstream template whose terms were not checked. The GPL text fetch failed through the proxy (ws_closed_mid_exchange), which does not change the verdict."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "verdicts": [
+  {
+   "id": "medpelvis3d-zenodo-23290740",
+   "admitted": true,
+   "licence_read": "Zenodo record API field license = cc-by-4.0; record page reads \"License Creative Commons Attribution 4.0 International\"",
+   "evidence_url": "https://zenodo.org/api/records/23290740",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"} ; page: \"License Creative Commons Attribution 4.0 International\"",
+   "download_answers": true,
+   "size": "100 zip files, per-case zips about 120-165 MB (sampled from the record file list; total not summed)",
+   "useful_for_shape": "3D: per-case NIfTI CT with voxel masks (LeftHipBone, RightHipBone, Sacrum) and regenerated STL surfaces in mm (LPS); sacrum is real 3D with physical scale. Pelvis only; no lumbar or coccyx masks.",
+   "problems": "none found for the licence; the description names no data-use agreement or share-alike term; the paper it supplements (10.1038/s41597-026-08541-0) was not read"
+  },
+  {
+   "id": "bonehub-vh-skeleton-ct",
+   "admitted": true,
+   "licence_read": "Hugging Face dataset card YAML license: cc-by-4.0; README: \"This dataset is released under **CC BY 4.0**, consistent with the source dataset's license.\" Upstream Denver page: \"This work is licensed under a Creative Commons Attribution 4.0 International License\"",
+   "evidence_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/raw/main/README.md",
+   "evidence_quote": "license: cc-by-4.0 ; \"released under **CC BY 4.0**\" ; Denver Digital Commons: \"This work is licensed under a Creative Commons Attribution 4.0 International License\"",
+   "download_answers": true,
+   "size": "not stated in the card; STL size not read",
+   "useful_for_shape": "3D: per-vertebra STL surfaces and CT segmentation labels in physical scale for both subjects, SPINAL_COLUMN folder: VERTEBRA_C1-C7, T1-T12, L1-L5 (male), L6 (female), SACRUM (sacrum with coccyx merged). Confirmed in the HF file tree (890 files).",
+   "problems": "Derived from the NLM Visible Human CT via Denver's CC BY release; NLM's own page says it \"cannot guarantee the copyright status for any item\", so the chain rests on Denver's CC BY statement. Coccyx is not separate. Elbow gap is outside the spine. HEAD test was on VERTEBRA_T1.stl (model/stl)."
+  },
+  {
+   "id": "lumase-zenodo-7181338",
+   "admitted": true,
+   "licence_read": "Zenodo record API license cc-by-4.0; record page: \"Rights License Creative Commons Attribution 4.0 International\"",
+   "evidence_url": "https://zenodo.org/records/7181338",
+   "evidence_quote": "\"Rights License Creative Commons Attribution 4.0 International\"",
+   "download_answers": true,
+   "size": "2,939,692,238 bytes (one zip, from the record file list)",
+   "useful_for_shape": "3D: NIfTI crops of L1-L5 CT with voxel segmentations, physical scale from affine; the zip central directory (read from the tail) lists 663 image and 663 seg pairs, e.g. 101005189133_L1.nii.gz and 101003571875_L1_seg.nii.gz. Record says seven regions per vertebra; union equal to whole vertebra is stated in the claim, not verified in the record text.",
+   "problems": "none on licence. Crops, not whole spine; cases with fractures, implants or tumours excluded (a selection bias for the average). Zip also holds __MACOSX resource-fork entries (ignored)."
+  },
+  {
+   "id": "lumvbcanseg-zenodo-8181250",
+   "admitted": false,
+   "licence_read": "Zenodo record API license cc-by-4.0",
+   "evidence_url": "https://zenodo.org/api/records/8181250",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}",
+   "download_answers": true,
+   "size": "10,075,438,693 bytes (zip64; central directory not parsed)",
+   "useful_for_shape": "Cancellous interior of the lumbar vertebral bodies L1-L5 only (labels 1-5). It has no cortical outline, so the outer vertebral body surface is not represented; an average built from it would be inside the real bone. Not usable as outer shape.",
+   "problems": "Licence is fine; refused on shape. Zip central directory not parsed (zip64), so file list not confirmed."
+  },
+  {
+   "id": "totalsegmentator-v3-zenodo22688904",
+   "admitted": true,
+   "licence_read": "Zenodo record API license cc-by-4.0 (record title \"Dataset with segmentations of 117 important anatomical structures in 1939 CT images\"); no restriction words in the record description",
+   "evidence_url": "https://zenodo.org/api/records/22688904",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}",
+   "download_answers": true,
+   "size": "37,415,622,057 bytes (single zip; not downloaded)",
+   "useful_for_shape": "3D: CT volumes with label masks in physical scale. Spine labels confirmed in the TotalSegmentator repo class map (raw GitHub map_to_binary.py): vertebrae_C1-C7, vertebrae_T1-T12, vertebrae_L1-L5 (L6 also listed), vertebrae_S1 and sacrum. No coccyx class in that map.",
+   "problems": "Spine label list comes from the repo class map, not from the dataset's own label file (the 37 GB zip was not fetched). The repo README restricts some other tasks to non-commercial licences (e.g. brain_aneurysm, CC BY-NC) and asks for a licence for body-stats and aorta tools; those are models or tools, not this dataset. Dataset itself is CC BY 4.0 on Zenodo. Coccyx not confirmed."
+  },
+  {
+   "id": "nlm-visible-human-ct-male-female",
+   "admitted": false,
+   "licence_read": "NLM terms page: \"No charges, usage fees or royalties are paid to NLM for this data\"; users must acknowledge NLM. NLM Web Policies page: \"Works produced by the U.S. government are not subject to copyright protection in the United States\" but also \"NLM cannot guarantee the copyright status for any item.\" Neither page names public domain for this CT set.",
+   "evidence_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions.html",
+   "evidence_quote": "\"NLM cannot guarantee the copyright status for any item\"",
+   "download_answers": false,
+   "size": "not stated; no data download address was given in the claim",
+   "useful_for_shape": "Raw aligned whole-body CT with no masks in this entry. It gives shape only after the team segments it; not a shape product by itself.",
+   "problems": "Copyright status not confirmed as public domain for this item (NLM disclaims it). The terms page is attribution and no-warranty, not a public-domain or CC grant. No data URL was supplied, so only the terms page answered (HTTP 200)."
+  },
+  {
+   "id": "ctpelvic1k-zenodo-4588403",
+   "admitted": false,
+   "licence_read": "Zenodo record API license cc-by-4.0; record description: \"Annotations and new collected clinical data in CTPelvic1K dataset. Details can be found in https://github.com/ICT-MIRACLE-lab/CTPelvic1K\"",
+   "evidence_url": "https://zenodo.org/api/records/4588403",
+   "evidence_quote": "\"Annotations and new collected clinical data in CTPelvic1K dataset.\"",
+   "download_answers": true,
+   "size": "dataset7 CT tar.gz 6,003,611,133 bytes (HEAD only)",
+   "useful_for_shape": "Pelvic masks including sacrum; CT present in dataset 7 (new data). Hip bones are not in this region.",
+   "problems": "The record holds annotations and new data only; the original CT images of CTPelvic1K's earlier datasets are not in this record and their terms could not be read. The GitHub repo page returned HTTP 403 through the proxy and raw README/LICENSE returned 404 on both main and master, so upstream terms are unverified. Refused on upstream terms."
+  },
+  {
+   "id": "zenodo-8378504-thoracic-ct",
+   "admitted": false,
+   "licence_read": "Zenodo record API license cc-by-4.0",
+   "evidence_url": "https://zenodo.org/api/records/8378504",
+   "evidence_quote": "\"license\": cc-by-4.0 (record API)",
+   "download_answers": true,
+   "size": "497,181,659 bytes (HEAD only)",
+   "useful_for_shape": "Only 2D PNG slices (CT_SPINE_PNG_B08, _B12divB04, _B16, _BoneWnd: 1008 each) plus CT_SPINE_ROI PNGs, named per thoracic level (e.g. T6-T11). Read from the zip central directory (5043 entries). No 3D volume; slice order and orientation not established, so no 3D shape without reconstruction. Pixel spacing sits in a separate CSV that was not downloaded.",
+   "problems": "Licence fine; refused on shape. cite.txt and the CSV were not read (small files near the zip start, not in the fetched tail)."
+  },
+  {
+   "id": "dv-t12-landmarks-doi-10.7910-DVN-AJ3LGL",
+   "admitted": false,
+   "licence_read": "Dataverse dataset API latestVersion.license: name \"CC0 1.0\", uri http://creativecommons.org/publicdomain/zero/1.0, SPDX CC0-1.0",
+   "evidence_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/AJ3LGL",
+   "evidence_quote": "\"name\": \"CC0 1.0\", \"uri\": \"http://creativecommons.org/publicdomain/zero/1.0\"",
+   "download_answers": false,
+   "size": "139,365 bytes (one xlsx, from the metadata)",
+   "useful_for_shape": "Sparse landmark coordinates of T12 (Procrustes-aligned coordinates, centroid size, PC scores) in one xlsx. Not surfaces or volumes; no full bone shape.",
+   "problems": "Refused on shape (sparse, Procrustes-normalised landmarks). Direct access/datafile request returned HTTP 403 through the proxy."
+  },
+  {
+   "id": "dv-l1-landmarks-doi-10.7910-DVN-TESZMN",
+   "admitted": false,
+   "licence_read": "Dataverse dataset API latestVersion.license: name \"CC0 1.0\", uri http://creativecommons.org/publicdomain/zero/1.0, SPDX CC0-1.0",
+   "evidence_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/TESZMN",
+   "evidence_quote": "\"name\": \"CC0 1.0\", \"uri\": \"http://creativecommons.org/publicdomain/zero/1.0\"",
+   "download_answers": false,
+   "size": "509,535 bytes (one xlsx, from the metadata)",
+   "useful_for_shape": "Summary statistics only (PC scores, covariance matrix, pooled by sex, ancestry, age). No per-specimen surfaces or landmark sets are listed, so no usable L1 shape.",
+   "problems": "Refused on shape. Direct access/datafile request returned HTTP 403 through the proxy."
+  }
+ ]
+}

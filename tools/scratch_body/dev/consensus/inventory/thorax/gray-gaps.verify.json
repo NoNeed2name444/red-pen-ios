@@ -1,0 +1,172 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-text-measures",
+   "admitted": false,
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed. (Philadelphia: Lea & Febiger, 1918), ed. Warren H. Lewis; digitised by Internet Archive with Brigham Young University",
+   "licence_read": "could not read a licence. The item page https://archive.org/details/anatomyofhumanbo1918gray contains no 'licen', 'public domain', 'rights' or 'copyright' text. The metadata JSON returns licenseurl: None, rights: None, possible-copyright-status: None. Only the 1918 date suggests public domain, which is inference, not a licence statement.",
+   "evidence_url": "https://archive.org/metadata/anatomyofhumanbo1918gray",
+   "evidence_quote": "licenseurl: None, rights: None, possible-copyright-status: None (metadata fields as returned)",
+   "download_answers": true,
+   "size": "4,743,022 bytes (Content-Length of the _djvu.txt on HEAD with redirects followed, 200); a ranged GET of the first 1024 bytes returned 206",
+   "useful_for_shape": "Numeric measures in running text, possibly with physical units, for the sternum and thoracic inlet. Not verified: only the title page was read, so the measures are unconfirmed. No 3D and no views.",
+   "problems": "Refused: no licence read on the item, so the 'when in doubt, refuse' rule applies. Only the title-page front matter was read; the sternum and thoracic-inlet measures are unverified. Author Henry Gray is listed as 1825-1861 and the reviser Warren H. Lewis as 1870-1964 (en.wikipedia.org/wiki/Warren_Harmon_Lewis, died July 3, 1964); the 1918 date is pre-1929, but that is not a licence statement."
+  },
+  {
+   "id": "gray1918-pl112-thorax-front",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 112; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original, or – from the available evidence – is so similar to such a scan or photocopy that no copyright protection can be expected to arise.\" Also: \"PDM Creative Commons Public Domain Mark 1.0\" (https://creativecommons.org/publicdomain/mark/1.0/).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray112.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "73,595 bytes (Commons imageinfo size); 436x600 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn plate of the thorax from in front (Commons description: 'The thorax from in front. (Spalteholz.)'). Gives the cage outline and sternum in one view. No 3D, no physical scale bar. The image itself was not viewed.",
+   "problems": "Commons' Artist field is Henry Vandyke Carter (1831-1897, d. 1897), but the description credits 'Spalteholz' in parentheses; this attribution is unresolved. The file's source is Bartleby.com, whose terms could not be read (see the plate-set note). The 'PD-old-100-expired' template is present but not relied on for the verdict."
+  },
+  {
+   "id": "gray1918-pl113-thorax-behind",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 113; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original, or – from the available evidence – is so similar to such a scan or photocopy that no copyright protection can be expected to arise.\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray113.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "71,239 bytes (Commons imageinfo); 413x600 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn plate of the thorax from behind (per file title; the Commons description was not read). Cage outline and ribs in one view. No 3D, no physical scale.",
+   "problems": "Shares the plate-set open items: the Bartleby source terms were not read, and the Artist field is Carter, not Spalteholz. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl114-thorax-right",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 114; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray114.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": false,
+   "size": "49,067 bytes (Commons imageinfo). The upload host answered HTTP 429 (rate limit) on every try across about 15 minutes; not confirmed.",
+   "useful_for_shape": "A 2D drawn plate of the thorax from the right (per file title). Cage outline in one view. No 3D, no physical scale.",
+   "problems": "Download unconfirmed (429 on repeated HEAD and ranged-GET tries). The licence was read on the Commons page. Plate-set open items as for plate 112 apply."
+  },
+  {
+   "id": "gray1918-pl115-sternum-anterior",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 115; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray115.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "33,404 bytes (Commons imageinfo); 526x650 px. Ranged GET (retry) returned 206.",
+   "useful_for_shape": "A 2D drawn view of the anterior sternum and costal cartilages (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl116-sternum-posterior",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 116; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray116.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "16,884 bytes (Commons imageinfo); 330x579 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn view of the posterior sternum (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl117-sternum-lateral",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 117; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray117.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "15,383 bytes (Commons imageinfo); 337x500 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn view of the lateral sternal border with costal facets (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl122-typical-rib-inferior",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 122; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray122.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "21,897 bytes (Commons imageinfo); 464x800 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn inferior view of a central (typical) left rib (Commons description: 'A central rib of the left side. Inferior aspect.'). Rib profile only. No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl123-typical-rib-posterior",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 123; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray123.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "20,533 bytes (Commons imageinfo); 550x296 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn posterior view of a typical left rib with head and neck (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl124-first-rib-superior",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 124; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:First_rib_Gray.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "13,527 bytes (Commons imageinfo); 410x315 px. Ranged GET (retry) returned 206.",
+   "useful_for_shape": "A 2D drawn superior view of the first rib (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl125-second-rib",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 125; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Second_rib_Gray.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "14,268 bytes (Commons imageinfo); 600x357 px. Ranged GET (retry) returned 206.",
+   "useful_for_shape": "A 2D drawn view of the second rib (per file title). No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl126-peculiar-rib",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 126; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray126.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": false,
+   "size": "7,253 bytes (Commons imageinfo); 587x158 px. The upload host answered HTTP 429 on repeated tries; not confirmed.",
+   "useful_for_shape": "A 2D drawn view of a rib with a single articular facet (per the claim's own note). Which rib it shows is not verified. No 3D, no physical scale.",
+   "problems": "Download unconfirmed (429). Identity of the rib is unverified in the claim and was not checked here, so this item may not match the thoracic-rib structures claimed. Admitted on licence grounds only; the parent should decide whether it is usable."
+  },
+  {
+   "id": "gray1918-pl127-peculiar-rib",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 127; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray127.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "5,755 bytes (Commons imageinfo); 595x149 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn view of a rib with a single articular facet (per the claim's own note). Which rib it shows is not verified. No 3D, no physical scale.",
+   "problems": "Rib identity unverified in the claim and not checked here. Licence read on the Commons page. The image itself was not viewed."
+  },
+  {
+   "id": "gray1918-pl390-sternum-costal-posterior-muscles",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), illustrator, in Henry Gray, Anatomy of the Human Body (1918), plate 390; via Wikimedia Commons",
+   "licence_read": "Commons licensing section: \"This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original…\" PDM Creative Commons Public Domain Mark 1.0 present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray390.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original; PDM Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "91,517 bytes (Commons imageinfo); 391x626 px. Ranged GET of the first 1024 bytes returned 206.",
+   "useful_for_shape": "A 2D drawn posterior view of the sternum and costal cartilages with the transversus thoracis muscle (per file title). Muscles overlay the shape. No 3D, no physical scale.",
+   "problems": "Plate-set open items as for plate 112. The image itself was not viewed."
+  }
+ ]
+}

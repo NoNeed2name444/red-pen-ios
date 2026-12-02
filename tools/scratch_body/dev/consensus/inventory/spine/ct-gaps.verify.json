@@ -1,0 +1,44 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-lumbar-leeds-microct-14",
+   "admitted": true,
+   "licence_read": "Record page, per file: \"License: Creative Commons Attribution 4.0 International (CC BY 4.0)\" (readme.txt, Scan_Data.zip, InputFEA.zip, InputSTL.zip, Results.xlsx and the others, each marked the same). No site-wide or dataset-level terms found on the page; no data-use agreement or registration; access \"Security: Anyone\".",
+   "evidence_url": "https://archive.researchdata.leeds.ac.uk/730",
+   "download_answers": true,
+   "size": "Scan_Data.zip 1,690,631,342 bytes (HEAD Content-Length, not downloaded); InputSTL.zip 6,419,434 bytes; ranged GET of first 1 KB returned 206 for both",
+   "useful_for_shape": "3D micro-CT volumes of 14 human lumbar vertebrae (raw scan zip) plus STL geometry of the input vertebrae (InputSTL.zip) and of the generated vertebrae (OutputSTL.zip). Gives lumbar 3D shape; micro-CT, not clinical CT; individual levels not stated. Physical scale not verified (STL unit not read).",
+   "problems": "Scan data is 1.69 GB, above the 20 MB probe limit, so not downloaded; only its header was checked. Specimen provenance (donor source, consent) is not stated on the page; no licence term restricts use. The readme names a journal paper, which is not the licence source."
+  },
+  {
+   "id": "ct-lumbar-lumbarsr-zenodo-30",
+   "admitted": true,
+   "licence_read": "Record JSON-LD: \"license\": \"https://creativecommons.org/licenses/by/4.0/legalcode\"; record Rights list: \"Creative Commons Attribution 4.0 International\" (cc-by-4.0) and \"MIT License\" (opensource.org/licenses/MIT). Both are on the admitted list; the record does not say which applies to which file, and either leaves the data usable.",
+   "evidence_url": "https://zenodo.org/records/19404387",
+   "download_answers": true,
+   "size": "lumbarSR.zip 344,417,851 bytes (HEAD Content-Length), split into lumbarSR.z01 to z06 plus BoneMask.zip; ranged GET of first 1 KB returned 206",
+   "useful_for_shape": "3D volumes of 30 dry human lumbar vertebral specimens: clinical helical CT (195 and 586 um in-plane, 500 and 1000 um slices) and photon-counting micro-CT, with a 105 um isotropic reference and BoneMask ROI volumes. Physical scale given in the record (um resolutions). Lumbar only; individual levels not stated.",
+   "problems": "The linked challenge repository (github.com/FrankZhangRp/LumbarSR-Challenge) returned 403 through the proxy and was not read, so any terms on it are unchecked; the data licence on the record is CC BY 4.0. The archive is multi-part, so all parts are needed."
+  },
+  {
+   "id": "ct-lumbar-lumase-zenodo-663",
+   "admitted": true,
+   "licence_read": "Record Rights: \"Creative Commons Attribution 4.0 International\" (cc-by-4.0, https://creativecommons.org/licenses/by/4.0/legalcode); JSON-LD \"license\": \"https://creativecommons.org/licenses/by/4.0/legalcode\". Access status: \"The record and files are publicly accessible.\" No data-use agreement or other licence on the page.",
+   "evidence_url": "https://zenodo.org/records/7181338",
+   "download_answers": true,
+   "size": "L1-L5FineSegMix-663case.zip 2,939,692,238 bytes (HEAD Content-Length, not downloaded); ranged GET of first 1 KB returned 206",
+   "useful_for_shape": "3D CT volumes cropped per vertebra, L1 to L5, each with a voxel-level segmentation mask (*_seg.nii.gz, seven anatomical regions). Lumbar 3D shape with NIfTI voxel spacing (not verified in the header).",
+   "problems": "The central directory in the last 128 KB shows NIfTI names such as L1-L5FineSegMix-663case/101004509272_L2_seg.nii.gz, but that is a partial listing, so the full 663-case count was not checked. The page says the scans came from ShengJing Hospital patients; no consent or access term is stated, and the record carries only CC BY 4.0."
+  },
+  {
+   "id": "ct-thoracic-piorkowski-zenodo-8378504",
+   "admitted": false,
+   "licence_read": "Record Rights: \"Creative Commons Attribution 4.0 International\" (cc-by-4.0); JSON-LD \"license\": \"https://creativecommons.org/licenses/by/4.0/legalcode\". The licence itself is admissible; the item is refused on shape.",
+   "evidence_url": "https://zenodo.org/record/8378504",
+   "download_answers": true,
+   "size": "CT_Spine_dataset.zip 497,181,659 bytes (HEAD Content-Length, not downloaded); ranged GET of first 1 KB returned 206",
+   "useful_for_shape": "None usable for a 3D average. The archive's central directory (last 128 KB, 999 entries) lists only CT_Spine_dataset/CT_SPINE_ROI/*.png (for example 096_32847_T8m_m.png), i.e. 2D PNG crops of single thoracic slices, with no volume files, no mask files and no physical scale.",
+   "problems": "The record's 'with Segmentation' claim is not confirmed: no mask or label files appear in the listing, and the record's own description lists only 2D intensity variants (B08, B16, B12, BoneWnd). The per-vertebra masks claim is therefore not supported. Refused on shape, not licence."
+  }
+ ]
+}

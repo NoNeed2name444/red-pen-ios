@@ -1,0 +1,16 @@
+{
+ "verdicts": [
+  {
+   "id": "zen-nhanes2-spine-xray-labels-10223910",
+   "admitted": false,
+   "credit": "Zenodo record 10223910 by Mo, Yuanhan; Papiez, Bartlomiej; Chen, Yao; Mandal, Indrajeet; Faiz, Jabbra (published 2023-11-30). Annotations by two internal radiologists; scans from NHANES II (NLM link in description).",
+   "licence_read": "Item page https://zenodo.org/records/10223910, Rights section: \"Rights License Creative Commons Attribution 4.0 International\". API metadata https://zenodo.org/api/records/10223910: \"license\": {\"id\": \"cc-by-4.0\"}; rights and conditions fields are empty; access_right \"open\". Parent record https://zenodo.org/api/records/10145564 also \"cc-by-4.0\". Upstream NHANES II scans: the NLM link in the description (https://www.nlm.nih.gov/databases/download/nhanes.html) returned a 'Not Found' page with no licence or public-domain statement, so the upstream terms could not be read.",
+   "evidence_url": "https://zenodo.org/records/10223910",
+   "evidence_quote": "License Creative Commons Attribution 4.0 International (item page); \"license\": {\"id\": \"cc-by-4.0\"} (API). Upstream NLM page: \"We can't find the page you requested.\"",
+   "download_answers": true,
+   "size": "1017496285 bytes (about 1.02 GB, Content-Length; body not downloaded)",
+   "useful_for_shape": "2D lateral radiographs of the cervical and lumbar spine, with vertebral mask files (nhanes/*_cervical_masks_4.pkl and nhanes/*_lumbar_masks_4.pkl; 275 cervical mask names seen, plus lumbar names in the sampled tail of the zip) and C2 and S1 reference points. No thoracic vertebrae, no 3D, no physical scale seen. Sacrum only as the S1 point. Gives no usable thoracic or whole-column shape.",
+   "problems": "Refused on licence, not on download. (1) The item is CC BY 4.0 on its own page, but the shape is derived from NHANES II scans whose upstream terms could not be read (NLM link 404, no public-domain statement found), and the owner's rule refuses anything unclear when in doubt. (2) Only the last 1 MB of the zip's central directory was read (544 entries); no LICENSE or README entry was seen there, but the full directory was not read, so a per-file licence inside the archive could not be ruled out. (3) The download was not fetched beyond the first and last kilobytes, so the image content was not inspected. (4) Region coverage is cervical and lumbar, not thoracic, and sacrum only as S1 point, so it adds little to the thoracic, lumbar, sacral and coccygeal gaps. (5) The claimed structure list is partly wrong: the archive names show cervical and lumbar masks, not only C2 and S1. Probe folders: <scratch>, zen-parent, zen-range, zen-tail, zen-html."
+  }
+ ]
+}

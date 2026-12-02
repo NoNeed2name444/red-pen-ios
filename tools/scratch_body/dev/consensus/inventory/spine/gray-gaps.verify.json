@@ -1,0 +1,136 @@
+{
+ "verdicts": [
+  {
+   "id": "gray-fig97-sacrum-coccyx-lateral",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field; Gray (1918) as source",
+   "licence_read": "Commons file page (read 2026-12-02): 'Public domain' box: 'This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer.' Tags on page: PD-old, PD-old-100-expired, PD-scan, PDM (CC-PD-Mark). Commons 'Plate InfoField 97'; 'Source Henry Gray (1918) Anatomy of the Human Body'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray97.png",
+   "evidence_quote": "This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer.",
+   "download_answers": true,
+   "size": "41002 bytes (Content-Range 0-1023/41002 via https://upload.wikimedia.org/wikipedia/commons/5/5a/Gray97.png)",
+   "useful_for_shape": "One 2D engraved view of the lateral surfaces of sacrum and coccyx (Commons summary: 'Lateral surfaces of sacrum and coccyx'). No 3D, no physical scale.",
+   "problems": "Shape read from the Commons title and summary; the image body was not viewed (only the first 1 KB was fetched, per the rule). The Commons imageinfo API returned 429, so the per-item licence field was read from the file page HTML instead. Editor of the 1918 edition, Warren Harmon Lewis (1870-1964, died 62 years ago), is named in the book section; the illustrator credited here is Carter (dead 129 years), so the 70-year test is met for the illustrator."
+  },
+  {
+   "id": "gray-fig95-sacrum-pelvic",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field",
+   "licence_read": "Commons file page for Gray95.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present; 'Source Henry Gray (1918)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray95.png",
+   "evidence_quote": "Henry Vandyke Carter (1831–1897)",
+   "download_answers": true,
+   "size": "71508 bytes (Content-Range 0-1023/71508 via https://upload.wikimedia.org/wikipedia/commons/e/ec/Gray95.png)",
+   "useful_for_shape": "One 2D engraved view of the pelvic (anterior) surface of the sacrum. No 3D, no physical scale.",
+   "problems": "Shape read from the Commons title only; image body not viewed. Same Lewis-as-editor caveat as gray-fig97. The imageinfo API was rate limited, so the licence is read from the file page."
+  },
+  {
+   "id": "gray-fig96-sacrum-dorsal",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field",
+   "licence_read": "Commons file page for Gray96.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present; 'Source Henry Gray (1918)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray96.png",
+   "evidence_quote": "Henry Vandyke Carter (1831–1897)",
+   "download_answers": true,
+   "size": "46040 bytes (Content-Range 0-1023/46040 via https://upload.wikimedia.org/wikipedia/commons/e/e7/Gray96.png)",
+   "useful_for_shape": "One 2D engraved view of the dorsal (posterior) surface of the sacrum. No 3D, no physical scale.",
+   "problems": "Shape read from the Commons title only; image body not viewed. Same Lewis-as-editor caveat as gray-fig97."
+  },
+  {
+   "id": "gray-fig98-sacrum-base",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field",
+   "licence_read": "Commons file page for Gray98.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present; 'Source Henry Gray (1918)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray98.png",
+   "evidence_quote": "Henry Vandyke Carter (1831–1897)",
+   "download_answers": true,
+   "size": "43235 bytes (Content-Range 0-1023/43235 via https://upload.wikimedia.org/wikipedia/commons/b/bc/Gray98.png)",
+   "useful_for_shape": "One 2D engraved view of the base (superior articular outline) of the sacrum. No 3D, no physical scale.",
+   "problems": "Shape read from the Commons title only; image body not viewed. Same Lewis-as-editor caveat as gray-fig97."
+  },
+  {
+   "id": "gray-fig99-sacrum-median-section",
+   "admitted": false,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field",
+   "licence_read": "Commons file page for Gray99.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present (page read; same template as the other plates).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray99.png",
+   "evidence_quote": "",
+   "download_answers": false,
+   "size": "not determined",
+   "useful_for_shape": "A median sagittal section (2D) of the sacrum, if it answers; not confirmed by image.",
+   "problems": "Download address https://upload.wikimedia.org/wikipedia/commons/e/ee/Gray99.png returned HTTP 429 (Wikimedia 'Wikimedia Error' page) on three attempts over about three minutes; not tested, so refused on the download rule. Also the image was not viewed."
+  },
+  {
+   "id": "gray-fig100-coccyx",
+   "admitted": true,
+   "credit": "Henry Vandyke Carter (1831-1897), per Commons 'Author' field",
+   "licence_read": "Commons file page for Gray100.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present; 'Source Henry Gray (1918)'.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray100.png",
+   "evidence_quote": "Henry Vandyke Carter (1831–1897)",
+   "download_answers": true,
+   "size": "13233 bytes (Content-Range 0-1023/13233 via https://upload.wikimedia.org/wikipedia/commons/9/91/Gray100.png)",
+   "useful_for_shape": "One 2D engraved view of the coccyx. No 3D, no physical scale.",
+   "problems": "Shape read from the Commons title only; image body not viewed. Same Lewis-as-editor caveat as gray-fig97."
+  },
+  {
+   "id": "gray-fig111-vertebral-column-lateral",
+   "admitted": false,
+   "credit": "Henry Gray (1918) edition; editor Warren Harmon Lewis",
+   "licence_read": "archive.org item page https://archive.org/details/anatomyofhumanbo1918gray: no licence or rights statement found in the page text. Item metadata (https://archive.org/metadata/anatomyofhumanbo1918gray) has no licenseurl, rights or possible-copyright-status field.",
+   "evidence_url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "evidence_quote": "",
+   "download_answers": true,
+   "size": "139273607 bytes (PDF Content-Range 0-1023/139273607, over the 20 MB limit; not fetched beyond 1 KB)",
+   "useful_for_shape": "A lateral view of the vertebral column would be 2D if it exists in the PDF; not inspected.",
+   "problems": "No licence stated on the item, so the licence is unclear and refused. The 1918 edition's editor, Warren Harmon Lewis (1870-1964, per Wikipedia), died 62 years ago, which fails the owner's 70-year test for authors. Also larger than 20 MB and not inspected."
+  },
+  {
+   "id": "gray-text-vertebral-column-measures",
+   "admitted": false,
+   "credit": "Henry Gray (1825-1861) with Warren Harmon Lewis (1870-1964), editor",
+   "licence_read": "archive.org item page: no licence statement. Metadata: no licenseurl or rights field. Item text: 'Includes bibliographies and index'.",
+   "evidence_url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "evidence_quote": "",
+   "download_answers": true,
+   "size": "text, not fetched beyond 1 KB; the PDF is 139273607 bytes",
+   "useful_for_shape": "Text measures of lengths and curves; gives numbers, not shape, so no usable 3D or view information.",
+   "problems": "Licence unclear (none stated) and refused under the owner's rule. Editor Lewis (died 1964) fails the 70-year test. Gray died 1861 (passes). Text measures are not a shape source in any case."
+  },
+  {
+   "id": "gray-text-sacrum-coccyx-sex",
+   "admitted": false,
+   "credit": "Henry Gray (1825-1861) with Warren Harmon Lewis (1870-1964), editor",
+   "licence_read": "archive.org item page: no licence statement; metadata has no licenseurl or rights field.",
+   "evidence_url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "evidence_quote": "",
+   "download_answers": true,
+   "size": "text, not fetched beyond 1 KB; the PDF is 139273607 bytes",
+   "useful_for_shape": "Text on sacral and coccygeal sex differences; numeric or descriptive, not a shape source.",
+   "problems": "Licence unclear and refused. Editor Lewis (died 1964) fails the 70-year test. Gives no usable shape."
+  },
+  {
+   "id": "gray-fig112-thorax-front",
+   "admitted": false,
+   "credit": "Henry Vandyke Carter (1831-1897) per Commons 'Author'; Spalteholz named in description (Werner Spalteholz died 1940)",
+   "licence_read": "Commons file page for Gray112.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray112.png",
+   "evidence_quote": "Henry Vandyke Carter (1831–1897)",
+   "download_answers": true,
+   "size": "73595 bytes (Content-Range 0-1023/73595 via https://upload.wikimedia.org/wikipedia/commons/8/88/Gray112.png)",
+   "useful_for_shape": "A front view of the thorax; the vertebral bodies sit behind the viscera and are not usable for spine shape. Only T1 and L1 level labels are present.",
+   "problems": "Refused: no usable spine shape from the front. Licence and download are otherwise fine. Image body not viewed."
+  },
+  {
+   "id": "gray-fig113-thorax-back",
+   "admitted": false,
+   "credit": "Henry Vandyke Carter (1831-1897) per Commons 'Author'; Spalteholz named in description",
+   "licence_read": "Commons file page for Gray113.png: tags PD-old, PD-scan, PDM, CC-PD-Mark; 'Public domain' template present.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray113.png",
+   "evidence_quote": "",
+   "download_answers": false,
+   "size": "not determined",
+   "useful_for_shape": "A back view of the thorax may show the spinous processes in 2D; not confirmed by image.",
+   "problems": "Download address https://upload.wikimedia.org/wikipedia/commons/9/9b/Gray113.png returned HTTP 429 on three attempts; not tested, so refused on the download rule. Image not viewed."
+  }
+ ]
+}

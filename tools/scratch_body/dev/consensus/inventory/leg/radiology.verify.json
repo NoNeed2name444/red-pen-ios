@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "id": "pmc-13701393-gjh-knee-ssm-mri",
+   "admitted": false,
+   "credit": "Wiley/MDPI article, Europe PMC copy (author statement: \"© 2026 by the authors. Licensee MDPI, Basel, Switzerland.\")",
+   "licence_read": "\"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\", link https://creativecommons.org/licenses/by/4.0/ (read in the fullTextXML permissions block)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13701393/fullTextXML",
+   "evidence_quote": "The datasets generated and analyzed during the current study are available from the corresponding author on reasonable request.",
+   "download_answers": true,
+   "size": "fullTextXML 143150 bytes; no download_url was given",
+   "useful_for_shape": "MRI statistical shape model of knee bones (femur, tibia, patella) from 80 right knees with scale-preserved models, but the surfaces exist only as rendered figures; the model data are request-only.",
+   "problems": "Shape data are available only on request from the authors, so no usable model can be obtained from the source. The europepmc.org/article HTML page returned HTTP 403 to curl through the proxy; only the REST XML was tested."
+  },
+  {
+   "id": "pmc-13787967-discoid-lateral-meniscus-ssm-mri",
+   "admitted": false,
+   "credit": "Nagawa et al. (Copyright 2026, Nagawa et al.)",
+   "licence_read": "\"This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\" (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13787967/fullTextXML",
+   "evidence_quote": "This article is available from https://cureus.com/articles/539458-...",
+   "download_answers": true,
+   "size": "fullTextXML 83891 bytes",
+   "useful_for_shape": "MRI surface statistical shape model, but only of distal femur and proximal tibia (not whole bones), and only in knees with discoid lateral meniscus (a pathological population); no patella, fibula or hip.",
+   "problems": "Pathological population and partial bones, so it does not meet the region or the healthy-shape requirement. The article is a Cureus publication mirrored in Europe PMC; the Cureus copy's licence was not read. No data availability statement was found."
+  },
+  {
+   "id": "pmc-13185998-healthy-young-adult-weightbearing-leg-radiographs",
+   "admitted": false,
+   "credit": "\"© 2026 The Author(s)\"",
+   "licence_read": "\"This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).\"",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13185998/fullTextXML",
+   "evidence_quote": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+   "download_answers": true,
+   "size": "fullTextXML 96885 bytes",
+   "useful_for_shape": "None usable in 3D: the paper reports 2D weight-bearing radiograph measurements (angles and landmarks) in healthy young adults. No radiograph images or shape data are shared in the full text.",
+   "problems": "Only measurements are reported; the figures are the only images, and they are not a shape source. Refused for giving no usable shape."
+  },
+  {
+   "id": "pmc-13181803-dynamic-knee-mri-patella-healthy",
+   "admitted": false,
+   "credit": "\"© 2026 The Author(s).\" Journal of Experimental Orthopaedics, published by Wiley",
+   "licence_read": "\"This is an open access article under the terms of the ... License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.\" (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13181803/fullTextXML",
+   "evidence_quote": "Research data are not shared.",
+   "download_answers": true,
+   "size": "fullTextXML 74792 bytes",
+   "useful_for_shape": "None usable: the study reports sagittal-plane patellar and trochlear index measurements from dynamic MRI, not surface shape.",
+   "problems": "The data are explicitly not shared. The item gives index values only, so it cannot inform a shape."
+  },
+  {
+   "id": "pmc-13369436-lower-extremity-measurement-guide-hip",
+   "admitted": false,
+   "credit": "\"© The Author(s) 2026\"",
+   "licence_read": "\"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit ...\" plus \"The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.\" (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13369436/fullTextXML",
+   "evidence_quote": "The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.",
+   "download_answers": true,
+   "size": "fullTextXML 242834 bytes",
+   "useful_for_shape": "None usable: a measurement guide with drawn schematic diagrams of the pelvis and hip in 2D. No real images or 3D shape.",
+   "problems": "Schematic, and the third-party clause means individual figures could carry their own credit lines, which were not checked. Refused on shape grounds."
+  },
+  {
+   "id": "pmc-13139256-lower-extremity-measurement-guide-knee",
+   "admitted": false,
+   "credit": "\"© The Author(s) 2026, modified publication 2026\"",
+   "licence_read": "\"This article is licensed under a Creative Commons Attribution 4.0 International License ...\" plus the same third-party-material clause as the hip guide (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13139256/fullTextXML",
+   "evidence_quote": "The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material.",
+   "download_answers": true,
+   "size": "fullTextXML 157342 bytes",
+   "useful_for_shape": "None usable: a 2D measurement guide with schematic drawings of the distal femur, patella, proximal tibia and fibula head. No 3D shape.",
+   "problems": "Schematic. The copyright line says \"modified publication 2026\", so the version and its figures were not confirmed as CC BY. Refused on shape grounds."
+  },
+  {
+   "id": "pmc-13349223-acetabular-morphotype-supine-standing-pelvis",
+   "admitted": false,
+   "credit": "\"Copyright © 2026 The Authors. Published by The Journal of Bone and Joint Surgery, Incorporated.\"",
+   "licence_read": "\"This is an open access article distributed under the Creative Commons Attribution License 4.0 (CCBY), which permits unrestricted us[e] ...\" (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13349223/fullTextXML",
+   "evidence_quote": "This is an open access article distributed under the Creative Commons Attribution License 4.0 (CCBY)",
+   "download_answers": true,
+   "size": "fullTextXML 118647 bytes",
+   "useful_for_shape": "None usable: 2D supine versus standing pelvic radiographic measurements (pelvic tilt, acetabular orientation). No shape data are shared.",
+   "problems": "Measurements only, so the item gives no usable shape. The europepmc.org/article HTML page returned 403 to curl."
+  },
+  {
+   "id": "pmc-13743690-mri-virtual-pelvis-radiographs",
+   "admitted": false,
+   "credit": "\"© The Author(s) 2026\"",
+   "licence_read": "\"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source...\" (link https://creativecommons.org/licenses/by/4.0/)",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13743690/fullTextXML",
+   "evidence_quote": "The segmentation algorithms and datasets used and/or analyzed during the current study are available from the corresponding author upon reasonable request.",
+   "download_answers": true,
+   "size": "fullTextXML 100046 bytes",
+   "useful_for_shape": "MRI-based pelvis segmentation exists, but the output used in the paper is 2D virtual radiographs and acetabular metrics; the 3D segmentation is request-only.",
+   "problems": "Datasets and segmentation algorithms are available only on request, so no shape can be obtained from the source. Supplementary material was not fetched."
+  },
+  {
+   "id": "pmc-13029800-mri-lower-limb-healthy-8-adults",
+   "admitted": false,
+   "credit": "Stansfield et al.",
+   "licence_read": "\"This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\" (link https://creativecommons.org/licenses/by/4.0/). The article's licence is CC BY; the separate data repository's licence was not read.",
+   "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13029800/fullTextXML",
+   "evidence_quote": "Code, models and motion capture data are available at https://github.com/katya-stanzy/thin-plate-spline_personalised_muscoloskeletal_model",
+   "download_answers": false,
+   "size": "fullTextXML 189192 bytes; the GitHub repository was not downloaded",
+   "useful_for_shape": "Real 3D bone geometry of the pelvis, femur and tibia in 8 healthy adults from MRI, with physical scale; the usable meshes are in the external repository.",
+   "problems": "The shape models sit in a GitHub repository whose licence could not be read: github.com and api.github.com returned HTTP 403 through the proxy, and raw LICENSE returned 404. Its licence is unconfirmed, so it is refused under the when-in-doubt rule. The article CC BY does not cover the separate models."
+  }
+ ]
+}

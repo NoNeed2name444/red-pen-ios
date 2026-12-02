@@ -1,0 +1,60 @@
+{
+ "verdicts": [
+  {
+   "id": "spalteholz-handatlas-1923-v3",
+   "admitted": true,
+   "credit": "Werner Spalteholz (1861-1940), ed. and transl. Lewellys F. Barker; Philadelphia: Lippincott, 1923",
+   "licence_read": "archive.org metadata: \"licenseurl\": \"http://creativecommons.org/publicdomain/mark/1.0/\"; item page: \"Usage Public Domain Mark 1.0\"; \"Publisher Philadelphia, Lippincott\"; \"date 1923\"",
+   "evidence_url": "https://archive.org/metadata/handatlashumananatomy1923v3 and https://archive.org/details/handatlashumananatomy1923v3",
+   "evidence_quote": "\"licenseurl\": \"http://creativecommons.org/publicdomain/mark/1.0/\" ; creator \"Spalteholz, Werner, 1861-1940\" ; date 1923",
+   "download_answers": true,
+   "size": "djvu.txt about 1.1 MB (Content-Length 1103516, via 302 redirect, HTTP 200 through proxy); the PDF item is 514.0 MB and was not fetched",
+   "useful_for_shape": "Scanned 2D plates of the ossicles in views: malleus figs 933 and 942-949, incus figs 942, 945, 948, stapes fig 951 (\"Right stirrup, viewed from above. Magn.: 6:1.\"). Gives a stated magnification, so a relative scale, not a 3D model.",
+   "problems": "Barker (editor and translator) has no death year in the source; the rule asks that this be stated as unknown. Spalteholz's death year (1940) is from the archive.org metadata. The OCR text carries a 'Digitized by Google' stamp only; no non-commercial request or other usage notice was found (checked for 'commercial', 'custodian', 'copyright', 'legal', 'Terms of'). The item page's 'Terms of Service' link is archive.org's general terms, not a restriction on this item. The Barker death year is not verified."
+  },
+  {
+   "id": "sobotta-atlas-1914-ossicles-793-799",
+   "admitted": false,
+   "licence_read": "archive.org metadata has no licenseurl; \"possible-copyright-status\": \"NOT_IN_COPYRIGHT\", \"copyright-region\": \"US\", \"Scanner google\". The scanned book's own text carries Google's usage notice: \"We also ask that you: + Make non-commercial use of the files ... we have taken steps to prevent abuse by commercial parties, including placing technical restrictions on automated querying.\"",
+   "evidence_url": "https://archive.org/download/atlasandtextboo06sobogoog/atlasandtextboo06sobogoog_djvu.txt and https://archive.org/details/atlasandtextboo06sobogoog",
+   "evidence_quote": "\"We also ask that you: Make non-commercial use of the files ... placing technical restrictions on automated querying\"",
+   "download_answers": true,
+   "size": "djvu.txt 1389047 bytes (Content-Length, HTTP 200 after 302 via proxy)",
+   "useful_for_shape": "Text confirms 'THE AUDITORY OSSICLES ... (Figs. 793 to 799)' as drawn views of the three ossicles; the 7x enlargement claim was not checked. It would give 2D views with a magnification, but the item is refused on licence.",
+   "problems": "Refused: Google's digitisation notice asks for non-commercial use and states technical restrictions, which is a restriction on what may be made from the scan, not a licence on the admitted list. The notice also says public-domain status 'may vary country to country'. Author Sobotta (1869-1945), McMurrich (1859-1939) and Thomas were read from metadata only. The 1914 date is accepted; the licence is not."
+  },
+  {
+   "id": "sobotta-1909-commons-798-799",
+   "admitted": false,
+   "licence_read": "Commons File:Sobo_1909_798.png, Licensing: \"Public domain ... This media file is in the public domain in the United States. This applies to U.S. works where the copyright has expired, often because its first publication occurred prior to January 1, 1931\"",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Sobo_1909_798.png",
+   "evidence_quote": "\"This media file is in the public domain in the United States . This applies to U.S. works where the copyright has expired, often because its first publication occurred prior to January 1, 1931\"",
+   "download_answers": false,
+   "size": "not known (the image could not be fetched)",
+   "useful_for_shape": "Unverified. The Commons description says only \"An anatomical illustration from the 1909 edition of Sobotta's Anatomy\". The stapes claim could not be checked against the image.",
+   "problems": "upload.wikimedia.org answered HTTP 429 to every attempt (HEAD and GET, the 798 file and the 799 file, with waits of about 45-60 s; the Special:FilePath route also returned 429). The shape therefore cannot be confirmed. Refused because no usable shape was verified, even though the Commons PD-US tag reads acceptably (1909, pre-1929; Sobotta d. 1945 per the 1914 metadata, not the 1909 page). The Commons tag is an uploader's claim that was not checked against the 1909 book's own page."
+  },
+  {
+   "id": "commons-illu-auditory-ossicles",
+   "admitted": false,
+   "licence_read": "Commons File:Illu_auditory_ossicles.jpg: \"Author US Government\", \"Public domain ... This work is in the public domain in the United States because it is a work prepared by an officer or employee of the United States Federal Government as part of that person's official duties\". The NCI reuse page says: \"Graphics (photos, illustrations) used in National Cancer Institute (NCI) information products are a mix of copyrighted and copyright-free materials.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Illu_auditory_ossicles.jpg ; https://www.cancer.gov/policies/copyright-reuse",
+   "evidence_quote": "\"Graphics (photos, illustrations) used in National Cancer Institute (NCI) information products are a mix of copyrighted and copyright-free materials.\" and \"Permission to reuse these copyrighted graphics must be negotiated directly with the creators, and not NCI.\"",
+   "download_answers": false,
+   "size": "not known (upload.wikimedia.org HTTP 429; the original SEER address training.seer.cancer.gov/module_anatomy/popup_illustrations/images/illu_auditory_ossicles.jpg returned HTTP 404 through the proxy)",
+   "useful_for_shape": "Unverified. The medium and the content could not be seen. The Commons summary names malleus, incus and stapes (\"Auditory ossicles: Malleus, incus and stapes\").",
+   "problems": "Refused: the US Government claim is the uploader's, and the image is credited to the SEER training site with no creator named. NCI says its graphics are a mix of copyrighted and free materials, and that privately made graphics need permission. The original address returned 404, the Commons file returned 429, and the medium and shape could not be read. The SEER site disclaimer is also not a licence."
+  },
+  {
+   "id": "commons-ingrassia-3",
+   "admitted": false,
+   "licence_read": "Commons File:Ingrassia_3.jpg: \"This is a faithful photographic reproduction of a two-dimensional, public domain work of art ... This work is in the public domain in its country of origin and other countries ... the author's life plus 100 years or fewer\". Also: \"In other jurisdictions, re-use of this content may be restricted; see Reuse of PD-Art photographs for details.\"",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Ingrassia_3.jpg",
+   "evidence_quote": "\"In other jurisdictions, re-use of this content may be restricted; see Reuse of PD-Art photographs for details.\"",
+   "download_answers": false,
+   "size": "not known (upload.wikimedia.org HTTP 429)",
+   "useful_for_shape": "Unverified. The description gives \"Image of the ear ossicles as per Ingrassia\" from a 16th-century commentary. It is likely a schematic historical drawing with no physical scale, which is weak for an average shape.",
+   "problems": "Refused: the Commons PD-Art tag itself warns that re-use may be restricted outside the US, which is unclear terms. The page gives no birth or death years for Ingrassia, so the 70-year rule cannot be checked from the source. The page has no publication date for the commentary. The file could not be fetched (HTTP 429), so the medium and the shape are unread. The PMC source article (PMC3825043) was not opened for its own licence terms."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-mayo-wrist-4dct-stl",
+   "admitted": true,
+   "credit": "Andreassen TE, Trentadue TP, Thoreson AR, An KN, Kakar S, Zhao KD. Rapid Personalized Computational Modeling of the Wrist - Data. Zenodo, record 18353473 (v2, published 2026-01-23), CC BY 4.0. Also cite arXiv:2505.19282 as the README asks.",
+   "licence_read": "Record page https://zenodo.org/records/18353473 shows 'Rights License Creative Commons Attribution 4.0 International'. Zenodo API https://zenodo.org/api/records/18353473 gives metadata.license.id = 'cc-by-4.0'. README.txt (record file, 8230 bytes) under 'Licensing': 'This work is provided under a Creative Commons Attribution 4.0 International. You are free to use the work for your own purposes; however, we ask that you cite the work that made it possible'. No data-use agreement, NC, ND or SA term found in the README or record. The README's IRB note ('This work is shared with IRB approval (25-012254)') is not a usage restriction.",
+   "evidence_url": "https://zenodo.org/records/18353473 ; https://zenodo.org/api/records/18353473 ; README at https://zenodo.org/records/18353473/files/README.txt?download=1",
+   "evidence_quote": "Rights License Creative Commons Attribution 4.0 International ... This work is provided under a Creative Commons Attribution 4.0 International.",
+   "download_answers": true,
+   "size": "Data.zip 37,753,485 bytes (37.8 MB), content-type application/octet-stream; HEAD via proxy returned 200 at https://zenodo.org/api/records/18353473/files/Data.zip/content. Ranged GETs only (first 1 KB, last 64 KB, and the 37,308-byte central directory); body not downloaded.",
+   "useful_for_shape": "Real 3D bone surfaces (ASCII and binary STL) from static CT segmentation of healthy adult right wrists/hands, in two participants (Participant_1_R and Participant_2_R, per the zip listing). Confirmed by zip central directory: Raw and Smoothed folders contain Capitate, Lunate, Scaphoid, Trapezium, Trapezoid, Triquetrum, Pisiform, Hamate (all 8 carpals), Mc1-Mc5, Radius_Ac, Ulna_Ac (full bones, not only the lower ends), and 14 phalanx-type meshes per participant labelled Fp1-5, Sp2-5, Tp1-5 (label meaning not explained in the README). Physical scale: CT-derived, so likely mm, but the README I read does not state units.",
+   "problems": "(1) README says 'Data is provided for Participant 2' but the zip also holds Participant_1_R; the item covers two people, not one. (2) README names only Capitate as an example bone; the carpal set was confirmed from the zip listing, not from the README. (3) Fp/Sp/Tp labels are unexplained, so the phalanx mapping is not confirmed. (4) README cites DOI 10.5281/zenodo.18166549 and a 14 Jan 2026 date for the data, while this v2 record is 18353473 and dated 23 Jan 2026; attribution should use this record. (5) Units are not stated in the README I read. (6) Attribution required under CC BY. (7) Upstream: the README says the data come from an earlier IRB-approved healthy-control CT study (NCT03193996); no restriction on reuse was found in the text read, so it is not used to refuse, but the record's own text is the only licence evidence."
+  },
+  {
+   "id": "ct-morphosource-kuleuven-hand-project",
+   "admitted": false,
+   "credit": "not established (licence not read)",
+   "licence_read": "could not read",
+   "evidence_url": "https://morphosource.org/projects/00000C419 (redirected to https://www.morphosource.org/projects/00000C419)",
+   "evidence_quote": "Making sure you're not a bot! ... Anubis could not load its JavaScript ... Sadly, you must enable JavaScript to get past this challenge.",
+   "download_answers": false,
+   "size": "not tested (no download address was given and the project page could not be opened)",
+   "useful_for_shape": "Unknown: the project page returned an anti-bot proof-of-work page (HTTP 200, 1544 characters of text), not the project, so no per-bone list or item was seen. A probe of https://www.morphosource.org/api/v1/projects/00000C419 returned HTTP 404. Not counted as a source of shape.",
+   "problems": "The MorphoSource project page is behind an Anubis proof-of-work challenge that requires JavaScript; this checker cannot run it, so the licence, the per-item licences, the data-use terms and the bone list are all unread. Refused under the rule that a source with no verdict counts as refused. MorphoSource media often carry per-item licences that may differ from the project; each item would need its own reading before any admission."
+  }
+ ]
+}

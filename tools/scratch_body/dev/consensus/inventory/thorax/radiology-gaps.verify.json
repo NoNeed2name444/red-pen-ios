@@ -1,0 +1,107 @@
+{
+ "verdicts": [
+  {
+   "id": "cxr-lat-haggstrom-cc0",
+   "admitted": true,
+   "licence_read": "Item Licensing block: 'I, the copyright holder of this work, hereby publish it under the following license:' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en (CC0 1.0). Site footer mentions CC BY-SA, but the item-level CC0 licence governs this file.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+   "evidence_quote": "Source: Own work; Author: Mikael Häggström; Date: 28 June 2017",
+   "download_answers": true,
+   "size": "1114909 bytes (HEAD 200 on retry; first attempt was HTTP 429)",
+   "useful_for_shape": "2D lateral projection radiograph of the thoracic cage (rib arcs, sternum, spine). No physical scale. Not 3D. Structures not verified by viewing the image; the page describes a normal chest.",
+   "credit": "Mikael Häggström, CC0",
+   "problems": "Upload-side download returned HTTP 429 on the first probe; succeeded on a later HEAD. Page describes a real patient (21-year-old woman); the licence rule does not cover consent, so the owner may wish to note this."
+  },
+  {
+   "id": "cxr-pa-haggstrom-cc0",
+   "admitted": true,
+   "licence_read": "Item Licensing block: 'I, the copyright holder of this work, hereby publish it under the following license:' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en (CC0 1.0). Site footer CC BY-SA text does not override the item licence.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+   "evidence_quote": "Source: Own work; Author: Mikael Häggström; Date: 28 June 2017",
+   "download_answers": true,
+   "size": "906335 bytes (HEAD 200)",
+   "useful_for_shape": "2D posteroanterior projection radiograph of the thoracic cage (rib arcs, clavicles, scapular edges). No physical scale. Not 3D. Structures not verified by viewing the image.",
+   "credit": "Mikael Häggström, CC0",
+   "problems": "Same consent note as the lateral item: the page describes a real patient. Upload-side download returned HTTP 429 on one earlier probe in this run; the later HEAD succeeded."
+  },
+  {
+   "id": "cxr-lat-heilman-cc-by-3",
+   "admitted": true,
+   "licence_read": "Item Licensing block: 'This file is licensed under the Creative Commons Attribution 3.0 Unported license' with link https://creativecommons.org/licenses/by/3.0. Site footer CC BY-SA text does not override the item licence.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_x-ray.jpg",
+   "evidence_quote": "Source: Own work; Author: James Heilman, MD; Description: Normal lateral chest xray",
+   "download_answers": true,
+   "size": "505972 bytes (HEAD 200)",
+   "useful_for_shape": "2D lateral projection radiograph of the thoracic cage (sternum, rib arcs). No physical scale. Not 3D.",
+   "credit": "James Heilman, MD; CC BY 3.0 Unported (attribution required)",
+   "problems": "The input gave no download_url; the original-file address was taken from the item's own page (upload.wikimedia.org/wikipedia/commons/a/aa/Normal_lateral_chest_x-ray.jpg). Attribution must be carried into the product."
+  },
+  {
+   "id": "cxr-ap-normal-heilman-cc-by-3",
+   "admitted": true,
+   "licence_read": "Item Licensing block: 'This file is licensed under the Creative Commons Attribution 3.0 Unported license' with link https://creativecommons.org/licenses/by/3.0.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Normal_AP.JPG",
+   "evidence_quote": "Source: Own work; Author: James Heilman, MD; Date: 11 May 2009; Description: Normal AP chest xray",
+   "download_answers": true,
+   "size": "834210 bytes (HEAD 200)",
+   "useful_for_shape": "2D anteroposterior projection radiograph of the thoracic cage (rib arcs, clavicles). No physical scale. Not 3D. AP projections magnify and superimpose structures compared with PA.",
+   "credit": "James Heilman, MD; CC BY 3.0 Unported (attribution required)",
+   "problems": "The input gave no download_url; the original-file address was taken from the item's own page (upload.wikimedia.org/wikipedia/commons/8/8d/Normal_AP.JPG)."
+  },
+  {
+   "id": "cxr-pa-stillwater-3-8-2010-cc0",
+   "admitted": false,
+   "licence_read": "Item Licensing block: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png",
+   "evidence_quote": "Source: Own work; Author: Stillwaterising; Description: Chest X-ray PA",
+   "download_answers": false,
+   "size": "unknown; the server returned HTTP 429 with 3513-byte body on every probe (HEAD, and a ranged GET of bytes 0-1023), across about 6 minutes of spaced retries",
+   "useful_for_shape": "Not verified. Per the page, a PA chest radiograph (2D projection); no physical scale.",
+   "problems": "Download address (upload.wikimedia.org/wikipedia/commons/c/c8/Chest_Xray_PA_3-8-2010.png, taken from the item's own page) could not be confirmed through the proxy: rate-limited (429) every time. The licence itself was read and is CC0, but without a confirmed download the item is refused. Re-check later."
+  },
+  {
+   "id": "cxr-lat-stillwater-3-8-2010-cc0",
+   "admitted": false,
+   "licence_read": "Item Licensing block: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Chest_Xray_Lateral_3-8-2010.png",
+   "evidence_quote": "Source: Own work; Author: Stillwaterising; Date: 8 March 2010; Description: Lateral chest x-ray",
+   "download_answers": false,
+   "size": "unknown; HTTP 429 with 3513-byte body on every probe, including ranged GET of bytes 0-1023",
+   "useful_for_shape": "Not verified. Per the page, a lateral chest radiograph (2D projection); no physical scale.",
+   "problems": "Download address (upload.wikimedia.org/wikipedia/commons/9/9d/Chest_Xray_Lateral_3-8-2010.png, taken from the item's own page) could not be confirmed through the proxy: rate-limited (429) every time. Licence read as CC0; refused until the download answers."
+  },
+  {
+   "id": "cxr-pa-healthy-man-cc0",
+   "admitted": false,
+   "licence_read": "Item Licensing block: 'I, the copyright holder of this work, hereby publish it under the following license:' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en (CC0 1.0).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_2346.jpg",
+   "evidence_quote": "Description: The chest X-ray photo of a 30-years-old healthy man; Source: Own work; Author: Doctoroftcm; Date: 16 November 2010",
+   "download_answers": false,
+   "size": "unknown; HTTP 429 with 3513-byte body on every probe, including ranged GET of bytes 0-1023",
+   "useful_for_shape": "Not verified. Per the page, a chest radiograph of a healthy adult male (2D projection); no physical scale.",
+   "problems": "Download address (upload.wikimedia.org/wikipedia/commons/8/83/Chest_X-ray_2346.jpg, taken from the item's own page) could not be confirmed through the proxy: rate-limited (429). Input download_url was empty. Licence read as CC0; refused until the download answers."
+  },
+  {
+   "id": "cxr-costodiaphragmatic-healthy-man-cc0",
+   "admitted": false,
+   "licence_read": "Item Licensing block: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Costodiaphragmatic_recess.jpg",
+   "evidence_quote": "Description: Chest X-ray of a 30-year-old healthy man, with the costodiaphragmatic recess label in red ellipse; Date: 17 May 2011; Source: (blank); Author: Mikael Häggström",
+   "download_answers": true,
+   "size": "780183 bytes (HEAD 200)",
+   "useful_for_shape": "2D chest radiograph with a red ellipse annotation drawn over the costodiaphragmatic recess. Lower-thorax coverage only as far as the page states. No physical scale.",
+   "problems": "The Source line is blank. The licence rests only on the uploader's copyright statement, with no own-work or source claim, so the licence cannot be traced; refused on the rule that when in doubt, refuse. The item carries a drawn annotation, a derivative of the radiograph. The input download_url was empty; the original-file address (upload.wikimedia.org/wikipedia/commons/b/b1/Costodiaphragmatic_recess.jpg) was taken from the item's page."
+  },
+  {
+   "id": "cxr-aortopulmonary-angle-cc0",
+   "admitted": false,
+   "licence_read": "Item Licensing block: 'I, the copyright holder of this work, hereby publish it under the following license:' with link http://creativecommons.org/publicdomain/zero/1.0/deed.en (CC0 1.0).",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Aortopulmonary_angle.jpg",
+   "evidence_quote": "Description: The aortopulmonary angle seen on a normal chest radiograph. Reference: (2004). 'Aortopulmonary Window or Angle on the Chest Radiograph?'. American Journal of Roentgenology 182 (4): 1085-1086. DOI 10.2214/ajr.182.4.1821085; Date: 21 August 2017; Source: Own work",
+   "download_answers": true,
+   "size": "284011 bytes (HEAD 200; first attempts were HTTP 429)",
+   "useful_for_shape": "Mediastinum and aortopulmonary contour only. Not a thoracic cage view for the sternum, rib or cage average. No physical scale.",
+   "problems": "No usable thorax-cage shape for the target region. Provenance is doubtful: the description cites a published journal article (AJR 2004, DOI given) yet says 'Own work'. A figure reproduced from a journal may carry that journal's rights. Refused on both counts."
+  }
+ ]
+}

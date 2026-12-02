@@ -1,0 +1,64 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-p916-malleus",
+   "admitted": true,
+   "credit": "Henry Gray (1827-1861) and Henry Vandyke Carter (1831-1897), per the Commons page",
+   "licence_read": "Commons file page https://commons.wikimedia.org/wiki/File:Gray916.png: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; 'This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.'; 'This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer.' Licence badges on the page: PD-scan, PD-old-100-expired, CC-PD-Mark, PDM 'Creative Commons Public Domain Mark 1.0'. Publication date on the page: 1918.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray916.png",
+   "evidence_quote": "This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.",
+   "download_answers": true,
+   "size": "12,919 bytes (structured data on the page); 450 x 275 px. HEAD https://upload.wikimedia.org/wikipedia/commons/6/6b/Gray916.png returned 200 image/png through the proxy; ranged GET of bytes 0-1023 returned 206.",
+   "useful_for_shape": "A 2D engraved plate of the left malleus in views; no 3D data and no physical scale on the page (only pixel dimensions).",
+   "problems": "Commons' footer says unstructured page text is under CC BY-SA. That covers the descriptive text of the page, not the image, whose own licence is public domain, so the item is judged on its own licence. Not checked: the death years on the page are the only author dates read (Gray 1861, Carter 1897); both are well beyond the 70-year rule."
+  },
+  {
+   "id": "gray1918-p917-incus",
+   "admitted": true,
+   "credit": "Henry Gray (1827-1861) and Henry Vandyke Carter (1831-1897), per the Commons page",
+   "licence_read": "Commons file page https://commons.wikimedia.org/wiki/File:Gray917.png: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; 'This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.' Badges: PD-scan, PD-old-100-expired, CC-PD-Mark, PDM 1.0.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray917.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original",
+   "download_answers": true,
+   "size": "16,326 bytes stated on the page; 400 x 253 px. The claim left download_url empty; the file's own metadata gives https://upload.wikimedia.org/wikipedia/commons/d/df/Gray917.png. HEAD returned 429 (rate limit, text/html) but a ranged GET of bytes 0-1023 returned 206 image/png, so the address answers.",
+   "useful_for_shape": "A 2D engraved plate of the left incus in views; no 3D data and no physical scale.",
+   "problems": "download_url was empty in the claim, so the address was taken from the file page. Same Commons footer CC BY-SA text note as p916; judged item by item on the image's public-domain licence."
+  },
+  {
+   "id": "gray1918-p918-stapes",
+   "admitted": true,
+   "credit": "Henry Gray (1827-1861) and Henry Vandyke Carter (1831-1897), per the Commons page",
+   "licence_read": "Commons file page https://commons.wikimedia.org/wiki/File:Gray918.png: 'This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original'; 'This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.' Badges: PD-scan, PD-old-100-expired, CC-PD-Mark, PDM 1.0.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray918.png",
+   "evidence_quote": "This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.",
+   "download_answers": true,
+   "size": "5,623 bytes stated on the page; 313 x 177 px. Claim download_url empty; the file's metadata gives https://upload.wikimedia.org/wikipedia/commons/c/c1/Gray918.png. HEAD returned 200 image/png; ranged GET of bytes 0-1023 returned 206.",
+   "useful_for_shape": "A 2D engraved plate of the left stapes in views; no 3D data and no physical scale. Smallest of the three plates.",
+   "problems": "download_url was empty in the claim, so the address was taken from the file page. The page carries a Template:Other_date tag, but the page states publication 1918 and the US pre-1931 line. Same Commons footer CC BY-SA text note as p916."
+  },
+  {
+   "id": "zenodo6108435-microct-skull",
+   "admitted": false,
+   "credit": "Kirchner, Thomas (2022), Zenodo DOI 10.5281/zenodo.6108435",
+   "licence_read": "Zenodo record https://zenodo.org/records/6108435: 'Creative Commons Attribution 4.0 International' with licence link https://creativecommons.org/licenses/by/4.0/legalcode; record metadata 'license': 'https://creativecommons.org/licenses/by/4.0/legalcode'. The record's Terms of Use section gives the same CC BY 4.0 licence. Licence is admitted; the item is refused on shape.",
+   "evidence_url": "https://zenodo.org/records/6108435",
+   "evidence_quote": "Creative Commons Attribution 4.0 International",
+   "download_answers": true,
+   "size": "halle_skull.nrrd 2,833,296,569 bytes (about 2.83 GB); whole record 16.92 GB. HEAD not used; ranged GET of https://zenodo.org/records/6108435/files/halle_skull.nrrd bytes 0-1023 returned 206. The claim's address https://zenodo.org/records/6108435/files/halle_skull.nrrd/content returned 404 through the proxy; the working path is the one without /content.",
+   "useful_for_shape": "A whole human skull micro-CT volume, 3D, with a bone segmentation (halle_skull_segmented.nrrd). The record names the skull, not the ossicles, and the ossicles are not listed as a segmented structure. It gives no ossicle shape as the record reads, so it is refused for this region.",
+   "problems": "Region mismatch: the claim lists no structures and the record describes the skull only. The ossicles' presence or segmentation was not confirmed, and the README.pdf was not opened. The file is 2.8 GB, far over the 20 MB probe limit, so only the ranged test was run. The claim's download path with /content is wrong."
+  },
+  {
+   "id": "figshare28800872-incus-landmarks",
+   "admitted": true,
+   "credit": "Jonathan Millard, figshare 28800872 (published 2025-04-15)",
+   "licence_read": "figshare API https://api.figshare.com/v2/articles/28800872: 'license': {'value': 1, 'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}. The article's own page https://figshare.com/articles/dataset/Statistical_Shape_Analysis_of_the_Incus_from_CT_Segmentations_-_raw_landmark_coordinates/28800872 returned HTTP 202 with an empty body, so the licence was read from the API record, which is the per-item licence field. No separate data-use agreement or restriction is named in the description.",
+   "evidence_url": "https://api.figshare.com/v2/articles/28800872",
+   "evidence_quote": "'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'",
+   "download_answers": true,
+   "size": "article total 3,952,522 bytes; 53 files of about 74 KB each (.mrk.json). Download ndownloader.figshare.com/files/53682677 redirected (302) to figshare's storage, and a ranged GET of bytes 0-1023 returned 206.",
+   "useful_for_shape": "3D landmark coordinates on the incus from 53 donors' micro-CT scans at 100 micrometre resolution (Bruker Skyscan 1276), in 3DSlicer .mrk.json files. Gives 3D shape through landmark sets and a PCA of the shape; the physical scale comes from the micro-CT calibration, but the units inside the files were not checked.",
+   "problems": "The article HTML page returned 202, so the licence is read from the API record only. The landmark files were not opened, so the units were not confirmed. The article is a landmark set, not a mesh or volume, so the model would need a shape reconstruction step."
+  }
+ ]
+}
