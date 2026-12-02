@@ -1,0 +1,7271 @@
+{
+ "zip_bytes": 23581218285,
+ "subjects_sampled": 20,
+ "subjects": [
+  {
+   "folder": "s0000",
+   "grid_dims": [
+    294,
+    192,
+    179
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 69349,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 73391,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "hip_left": {
+     "voxels": 42124,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_right": {
+     "voxels": 48727,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 13,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 3804,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 175807,
+   "seconds": 30.1
+  },
+  {
+   "folder": "s0081",
+   "grid_dims": [
+    135,
+    153,
+    153
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 3010,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 3098,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 1223,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 1759,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 1315,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 714,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 1189,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 1696,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 1147,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 569,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 3571,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "scapula_right": {
+     "voxels": 3826,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "skull": {
+     "voxels": 114477,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 5707,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 6593,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 4429,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 3965,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 4307,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 4916,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 6241,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 8560,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 8256,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 5683,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 1339,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 180364,
+   "seconds": 28.1
+  },
+  {
+   "folder": "s0161",
+   "grid_dims": [
+    246,
+    181,
+    300
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 21695,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 64729,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 58544,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 135364,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 132972,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 2724,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 3956,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 2169,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 81,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 1410,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 1882,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 3465,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 3935,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 2185,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 1053,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 1814,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_9": {
+     "voxels": 2636,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sacrum": {
+     "voxels": 50617,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 17502,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 22253,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 39018,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 21705,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 21834,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 16184,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 373,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 14163,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 14726,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 361393,
+   "seconds": 35.1
+  },
+  {
+   "folder": "s0241",
+   "grid_dims": [
+    257,
+    257,
+    171
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 5752,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 4322,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 33291,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 29572,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "humerus_right": {
+     "voxels": 3941,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 2103,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 1899,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 836,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_12": {
+     "voxels": 42,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_2": {
+     "voxels": 1958,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 1993,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 2545,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 3444,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 3585,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 3985,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 3370,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 3384,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_1": {
+     "voxels": 2437,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 1936,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 857,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_12": {
+     "voxels": 18,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_2": {
+     "voxels": 2287,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 2486,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 2683,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 3605,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 3895,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 4226,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 3632,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 3514,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 18914,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 17961,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 12802,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 1006,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 5693,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T10": {
+     "voxels": 8414,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 9130,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 7902,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T2": {
+     "voxels": 5655,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 5318,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 5331,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 5772,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 6146,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 6739,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 7040,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 7532,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 259391,
+   "seconds": 36.8
+  },
+  {
+   "folder": "s0320",
+   "grid_dims": [
+    272,
+    272,
+    282
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 21739,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 59206,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 55278,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 135303,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 131746,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 4425,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 3560,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 1741,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 6,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 1201,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_8": {
+     "voxels": 2464,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_9": {
+     "voxels": 3115,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 4435,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 3217,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 1414,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 843,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 2178,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_9": {
+     "voxels": 2948,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sacrum": {
+     "voxels": 62451,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 17867,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 19505,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 21793,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 23178,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 25753,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 17198,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 1585,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T11": {
+     "voxels": 15777,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T12": {
+     "voxels": 16138,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 6,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 360461,
+   "seconds": 55.0
+  },
+  {
+   "folder": "s0391",
+   "grid_dims": [
+    193,
+    193,
+    112
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 27360,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 1882,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 643,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 846,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_4": {
+     "voxels": 2001,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_5": {
+     "voxels": 2854,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_6": {
+     "voxels": 3957,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_7": {
+     "voxels": 4778,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_8": {
+     "voxels": 3504,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_9": {
+     "voxels": 2860,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 1980,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 594,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 768,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_4": {
+     "voxels": 1780,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_5": {
+     "voxels": 2805,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_6": {
+     "voxels": 4013,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_7": {
+     "voxels": 5332,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 4067,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_9": {
+     "voxels": 3231,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 5504,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 4922,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 7397,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 10792,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 11532,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 6191,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 34,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T6": {
+     "voxels": 4339,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T7": {
+     "voxels": 8264,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 8827,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 9567,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 195923,
+   "seconds": 28.9
+  },
+  {
+   "folder": "s0465",
+   "grid_dims": [
+    123,
+    123,
+    113
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 31701,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 699,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_left_4": {
+     "voxels": 685,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_left_5": {
+     "voxels": 520,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_left_6": {
+     "voxels": 128,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 6,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_3": {
+     "voxels": 133,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 23,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 1,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 15327,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 1256,
+     "touches_edge": true,
+     "axes_touching": [
+      1,
+      2
+     ]
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 89,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "vertebrae_T11": {
+     "voxels": 460,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "vertebrae_T12": {
+     "voxels": 2629,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 104327,
+   "seconds": 28.4
+  },
+  {
+   "folder": "s0537",
+   "grid_dims": [
+    198,
+    198,
+    166
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 6647,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 7736,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 1113,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 26,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "humerus_right": {
+     "voxels": 45,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 2925,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 3518,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_3": {
+     "voxels": 2402,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_4": {
+     "voxels": 1927,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_5": {
+     "voxels": 906,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 3107,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 3707,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_3": {
+     "voxels": 2574,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_4": {
+     "voxels": 2415,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_5": {
+     "voxels": 1749,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 7486,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 15402,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 120775,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sternum": {
+     "voxels": 6727,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C1": {
+     "voxels": 3786,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 5237,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 3797,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 3757,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 3922,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 4265,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 4931,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 5660,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 5797,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 5570,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 5955,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T5": {
+     "voxels": 3332,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 223150,
+   "seconds": 29.9
+  },
+  {
+   "folder": "s0613",
+   "grid_dims": [
+    272,
+    272,
+    417
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 3577,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 3842,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 46735,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 58073,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 53972,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 116204,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 115596,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 4156,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "humerus_right": {
+     "voxels": 5044,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 3515,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_10": {
+     "voxels": 4441,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 2703,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 1071,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 4296,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 4830,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 6534,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 6808,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 7816,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 8270,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 7391,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 6302,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 3498,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_10": {
+     "voxels": 4597,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 2257,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 983,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 4376,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 4846,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 6226,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 7487,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 7326,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 8311,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 7700,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 6606,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 49042,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 32647,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 29900,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 807,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sternum": {
+     "voxels": 19535,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 1123,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 16685,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 18587,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 20612,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 19505,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 20547,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 13254,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 6443,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T10": {
+     "voxels": 12592,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 12996,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 14754,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 6920,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 6758,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 7333,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 8156,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 8276,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 9707,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 10404,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 11701,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 540448,
+   "seconds": 101.2
+  },
+  {
+   "folder": "s0681",
+   "grid_dims": [
+    203,
+    203,
+    167
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 8132,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 7289,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 41254,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 18354,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "humerus_right": {
+     "voxels": 14406,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 4091,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_10": {
+     "voxels": 3633,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 1329,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 5125,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 6284,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 7321,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 8593,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 9338,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 8623,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_8": {
+     "voxels": 6248,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_9": {
+     "voxels": 5249,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_1": {
+     "voxels": 4116,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_10": {
+     "voxels": 3030,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 1247,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 4725,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 6095,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 7612,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 8985,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 8960,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 8610,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 7107,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_9": {
+     "voxels": 5456,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 40237,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 37553,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 29433,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 289,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 3755,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T10": {
+     "voxels": 15766,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 15627,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T12": {
+     "voxels": 5052,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T2": {
+     "voxels": 8223,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T3": {
+     "voxels": 8184,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 8582,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 9543,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 10613,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 11669,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 12282,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 14063,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 356184,
+   "seconds": 30.8
+  },
+  {
+   "folder": "s0752",
+   "grid_dims": [
+    248,
+    248,
+    240
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 7751,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 6549,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 78002,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 18562,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "humerus_right": {
+     "voxels": 9689,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 4203,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 6058,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 3527,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_12": {
+     "voxels": 1026,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_2": {
+     "voxels": 4672,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 6107,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 7049,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 8498,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 9043,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 11023,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 8686,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 7452,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 3552,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 5333,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 3207,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_12": {
+     "voxels": 1229,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_2": {
+     "voxels": 5181,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 5835,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 7160,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 8370,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 9925,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 9948,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 8314,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 6464,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 45241,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 42310,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 26994,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 950,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C7": {
+     "voxels": 5889,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 20380,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L2": {
+     "voxels": 3541,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 8171,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 13830,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 15477,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 17052,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 9007,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 8297,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 8825,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 9700,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 10284,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 11306,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 12089,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 13079,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 442107,
+   "seconds": 41.9
+  },
+  {
+   "folder": "s0825",
+   "grid_dims": [
+    153,
+    153,
+    134
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 791,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 1348,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 26218,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      1,
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 2092,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_10": {
+     "voxels": 1512,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 3207,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_3": {
+     "voxels": 4205,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 5637,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 5582,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 6247,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 6651,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 4808,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_9": {
+     "voxels": 3223,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_1": {
+     "voxels": 1465,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_10": {
+     "voxels": 660,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 752,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_3": {
+     "voxels": 761,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_right_4": {
+     "voxels": 782,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_right_5": {
+     "voxels": 854,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_right_6": {
+     "voxels": 567,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_right_7": {
+     "voxels": 731,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 699,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "rib_right_9": {
+     "voxels": 430,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 20689,
+     "touches_edge": true,
+     "axes_touching": [
+      1,
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 20,
+     "touches_edge": true,
+     "axes_touching": [
+      0
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 22818,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 5,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T10": {
+     "voxels": 9818,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T11": {
+     "voxels": 1683,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 4488,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T3": {
+     "voxels": 6177,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 6301,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "vertebrae_T5": {
+     "voxels": 6622,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 7304,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "vertebrae_T7": {
+     "voxels": 8116,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 8733,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 9895,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 193141,
+   "seconds": 28.7
+  },
+  {
+   "folder": "s0903",
+   "grid_dims": [
+    333,
+    333,
+    427
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 9894,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 4011,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 30514,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 75372,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 56528,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 108611,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 104149,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 52638,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 61463,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 2759,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 4114,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 2807,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 1455,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 2762,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 3455,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 3579,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 4770,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 6177,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 6485,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 5650,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 5257,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 3325,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 4162,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 2717,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 1830,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 3202,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 2813,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 4052,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 5055,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 6160,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 6892,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 5313,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 5420,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 25172,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 22559,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 22168,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "sternum": {
+     "voxels": 21243,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 2,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 1407,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C6": {
+     "voxels": 1640,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C7": {
+     "voxels": 5709,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 14947,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 19199,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 32528,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 20910,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 18104,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 8236,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 7555,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 11329,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 12100,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 12746,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 6653,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 6930,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 6925,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 7792,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 8304,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 8641,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 9662,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 9961,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 403959,
+   "seconds": 74.2
+  },
+  {
+   "folder": "s0981",
+   "grid_dims": [
+    221,
+    221,
+    174
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 5,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 70139,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 68829,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 130847,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 132063,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 52791,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 671,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L4": {
+     "voxels": 19562,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L5": {
+     "voxels": 21269,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 15238,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 254148,
+   "seconds": 29.6
+  },
+  {
+   "folder": "s1050",
+   "grid_dims": [
+    255,
+    122,
+    218
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 74690,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 88875,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 111605,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 114868,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 46511,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 5665,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L4": {
+     "voxels": 16626,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 17348,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 12627,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 254460,
+   "seconds": 29.7
+  },
+  {
+   "folder": "s1131",
+   "grid_dims": [
+    365,
+    180,
+    299
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 14254,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 38133,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 40950,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 91801,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 89069,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 3833,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 2388,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 1459,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 303,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 1455,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_8": {
+     "voxels": 2063,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_9": {
+     "voxels": 4364,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 3854,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 2306,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 1642,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 23,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 64,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 1249,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_8": {
+     "voxels": 2746,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 4946,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 55618,
+     "touches_edge": true,
+     "axes_touching": [
+      1
+     ]
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 13536,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 15063,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 16772,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 18540,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 17648,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 13535,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 9579,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 9872,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 11265,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 413,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 8525,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 365903,
+   "seconds": 39.5
+  },
+  {
+   "folder": "s1207",
+   "grid_dims": [
+    301,
+    301,
+    405
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 6268,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 6008,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 30736,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 30918,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 32827,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 85490,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 87231,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 25221,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 21750,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 2452,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 3103,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 2062,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 595,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 2885,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 2964,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 3975,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 4031,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 4598,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 4236,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 3592,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 3206,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 2279,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 2715,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 1751,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 481,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 2691,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 2848,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 3326,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 3951,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 4253,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 4143,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 3917,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 3050,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 48111,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 25247,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 23920,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 10852,
+     "touches_edge": true,
+     "axes_touching": [
+      1,
+      2
+     ]
+    },
+    "sternum": {
+     "voxels": 13271,
+     "touches_edge": true,
+     "axes_touching": [
+      1,
+      2
+     ]
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 24,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C4": {
+     "voxels": 769,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C5": {
+     "voxels": 1792,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C6": {
+     "voxels": 3509,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_C7": {
+     "voxels": 6094,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 13579,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 15236,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 16050,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 17786,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 17840,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 12969,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 5606,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 10286,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 11111,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 11908,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 5516,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 4991,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 5469,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 6005,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 6485,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 7341,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 8303,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 9246,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 535627,
+   "seconds": 64.8
+  },
+  {
+   "folder": "s1285",
+   "grid_dims": [
+    233,
+    233,
+    263
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 5211,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "clavicula_right": {
+     "voxels": 3727,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "costal_cartilages": {
+     "voxels": 58134,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_left": {
+     "voxels": 1217,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_right": {
+     "voxels": 2431,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "humerus_left": {
+     "voxels": 9724,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "humerus_right": {
+     "voxels": 4927,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_1": {
+     "voxels": 4590,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_10": {
+     "voxels": 5308,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 3890,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 1219,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 4080,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 5034,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 6174,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 6527,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 7747,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 9344,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 7317,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 6731,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 2861,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_10": {
+     "voxels": 5344,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 3524,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 1344,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 4612,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 4792,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 6054,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 7052,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 7897,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 7997,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 7003,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 6677,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 36161,
+     "touches_edge": true,
+     "axes_touching": [
+      0,
+      2
+     ]
+    },
+    "scapula_right": {
+     "voxels": 33704,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 26200,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 378,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L1": {
+     "voxels": 15293,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 16814,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 18595,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 13008,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L5": {
+     "voxels": 129,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_S1": {
+     "voxels": 32,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T1": {
+     "voxels": 6346,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_T10": {
+     "voxels": 12125,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 12328,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 13487,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 7416,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 7098,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 7357,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 7943,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 8600,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 9574,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 9981,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 10621,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 399210,
+   "seconds": 40.1
+  },
+  {
+   "folder": "s1355",
+   "grid_dims": [
+    299,
+    299,
+    201
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 524,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_left": {
+     "voxels": 35622,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 34847,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 86527,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 90056,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 14,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_11": {
+     "voxels": 129,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 282,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_11": {
+     "voxels": 484,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "rib_right_12": {
+     "voxels": 89,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 45472,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 1669,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L2": {
+     "voxels": 15252,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L3": {
+     "voxels": 16933,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 18767,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L5": {
+     "voxels": 17331,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_S1": {
+     "voxels": 11704,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 240609,
+   "seconds": 34.7
+  },
+  {
+   "folder": "s1429",
+   "grid_dims": [
+    296,
+    296,
+    168
+   ],
+   "voxel_mm": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "bone_labels_found": 63,
+   "labels": {
+    "clavicula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "clavicula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "costal_cartilages": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "femur_left": {
+     "voxels": 35884,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "femur_right": {
+     "voxels": 35970,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "hip_left": {
+     "voxels": 65953,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "hip_right": {
+     "voxels": 66898,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "humerus_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_left_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "rib_right_9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sacrum": {
+     "voxels": 35518,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_left": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "scapula_right": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "skull": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "sternum": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_C7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_L4": {
+     "voxels": 287,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_L5": {
+     "voxels": 13330,
+     "touches_edge": true,
+     "axes_touching": [
+      2
+     ]
+    },
+    "vertebrae_S1": {
+     "voxels": 10571,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T1": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T10": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T11": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T12": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T2": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T3": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T4": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T5": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T6": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T7": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T8": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    },
+    "vertebrae_T9": {
+     "voxels": 0,
+     "touches_edge": false,
+     "axes_touching": []
+    }
+   },
+   "grid_mismatch": [],
+   "bytes_transferred": 205454,
+   "seconds": 31.4
+  }
+ ],
+ "label_files_fetched": 1260,
+ "fetched_names_distinct": [
+  "clavicula_left.nii.gz",
+  "clavicula_right.nii.gz",
+  "costal_cartilages.nii.gz",
+  "femur_left.nii.gz",
+  "femur_right.nii.gz",
+  "hip_left.nii.gz",
+  "hip_right.nii.gz",
+  "humerus_left.nii.gz",
+  "humerus_right.nii.gz",
+  "rib_left_1.nii.gz",
+  "rib_left_10.nii.gz",
+  "rib_left_11.nii.gz",
+  "rib_left_12.nii.gz",
+  "rib_left_2.nii.gz",
+  "rib_left_3.nii.gz",
+  "rib_left_4.nii.gz",
+  "rib_left_5.nii.gz",
+  "rib_left_6.nii.gz",
+  "rib_left_7.nii.gz",
+  "rib_left_8.nii.gz",
+  "rib_left_9.nii.gz",
+  "rib_right_1.nii.gz",
+  "rib_right_10.nii.gz",
+  "rib_right_11.nii.gz",
+  "rib_right_12.nii.gz",
+  "rib_right_2.nii.gz",
+  "rib_right_3.nii.gz",
+  "rib_right_4.nii.gz",
+  "rib_right_5.nii.gz",
+  "rib_right_6.nii.gz",
+  "rib_right_7.nii.gz",
+  "rib_right_8.nii.gz",
+  "rib_right_9.nii.gz",
+  "sacrum.nii.gz",
+  "scapula_left.nii.gz",
+  "scapula_right.nii.gz",
+  "skull.nii.gz",
+  "sternum.nii.gz",
+  "vertebrae_C1.nii.gz",
+  "vertebrae_C2.nii.gz",
+  "vertebrae_C3.nii.gz",
+  "vertebrae_C4.nii.gz",
+  "vertebrae_C5.nii.gz",
+  "vertebrae_C6.nii.gz",
+  "vertebrae_C7.nii.gz",
+  "vertebrae_L1.nii.gz",
+  "vertebrae_L2.nii.gz",
+  "vertebrae_L3.nii.gz",
+  "vertebrae_L4.nii.gz",
+  "vertebrae_L5.nii.gz",
+  "vertebrae_S1.nii.gz",
+  "vertebrae_T1.nii.gz",
+  "vertebrae_T10.nii.gz",
+  "vertebrae_T11.nii.gz",
+  "vertebrae_T12.nii.gz",
+  "vertebrae_T2.nii.gz",
+  "vertebrae_T3.nii.gz",
+  "vertebrae_T4.nii.gz",
+  "vertebrae_T5.nii.gz",
+  "vertebrae_T6.nii.gz",
+  "vertebrae_T7.nii.gz",
+  "vertebrae_T8.nii.gz",
+  "vertebrae_T9.nii.gz"
+ ],
+ "ct_files_fetched": 0,
+ "pass_estimate": {
+  "subjects_in_archive": 1228,
+  "mean_seconds_per_subject_serial": 40.9,
+  "pass_hours_serial": 13.97,
+  "pass_hours_at_4_in_flight": 3.49,
+  "mean_bytes_per_subject": 302603,
+  "pass_gigabytes": 0.37
+ },
+ "http": {
+  "requests": 1266,
+  "bytes": 20321809,
+  "retries": 0
+ },
+ "steps": {
+  "range support": 0.4,
+  "central directory": 16.6
+ }
+}
