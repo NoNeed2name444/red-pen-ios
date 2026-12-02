@@ -1,0 +1,57 @@
+A17 selftest exit=0
+selftest A17
+PASS  clean case runs the role                         exit=0 template: meta.json,template.json; prev: meta.json  (ran)
+PASS  code_commit is not SRC's HEAD                    exit=3 template: nothing; prev: nothing  refused: code_commit 000000000000 is not SRC's HEAD eef88fadc6ec
+PASS  ledger_sha256 differs                            exit=3 template: nothing; prev: nothing  refused: ledger sha256 31851727f99a is not the spec's ffffffffffff
+PASS  template fingerprint off by 0.02 mm              exit=3 template: nothing; prev: nothing  refused: template fingerprint differs from template_ref's by 0.02 mm (limit 0.01)
+PASS  template fingerprint off by 0.005 mm (within)    exit=0 template: meta.json,template.json; prev: meta.json  (ran)
+PASS  prev branch head is not the commit named         exit=3 template: nothing; prev: nothing  refused: prev shots/scratch-t-ok head is d55693d29976, not 99dbac70d011
+PASS  prev meta.json exit_code 2                       exit=3 template: meta.json,template.json; prev: meta.json  refused: prev shots/scratch-t-bad meta.json exit_code=2
+PASS  name does not carry the build id                 exit=3 template: nothing; prev: nothing  refused: job name avg-t-b8-dummy does not carry build id b9
+PASS  ledger module absent                             exit=3 template: nothing; prev: nothing  refused: avg_ledger is absent
+9 cases, 0 failed
+A2 selftest exit=0
+selftest A2
+PASS  clean    exit=0 left=checks.txt,dummy.json,timing.json  no fault
+PASS  stl      exit=1 left=checks.txt  stl-ascii signature in mesh.txt
+PASS  ply      exit=1 left=checks.txt  ply signature in cloud.txt
+PASS  obj      exit=1 left=checks.txt  obj-vertices signature in shape.txt
+PASS  nifti    exit=1 left=checks.txt  nifti signature in vol.json
+PASS  dicom    exit=1 left=checks.txt  dicom signature in slice.json
+PASS  nrrd     exit=1 left=checks.txt  nrrd signature in vol.txt
+PASS  gltf     exit=1 left=checks.txt  gltf signature in model.json
+PASS  gzip     exit=1 left=checks.txt  gzip signature in pack.json
+PASS  ext      exit=1 left=checks.txt  extension not allowed arrays.npy
+PASS  big      exit=1 left=checks.txt  file of 2 MB or more big.txt (2048 KB)
+PASS  subdir   exit=1 left=checks.txt  subdirectory sub
+PASS  stl_late exit=1 left=checks.txt  stl-ascii signature in late.txt
+PASS  stl_upper exit=1 left=checks.txt  stl-ascii signature in upper.txt
+PASS  gltf_late exit=1 left=checks.txt  gltf signature in late.json
+PASS  obj_units exit=1 left=checks.txt  obj-vertices signature in units.txt
+PASS  logword  exit=1 left=checks.txt  header word in role.log line 2
+PASS  srow     exit=1 left=checks.txt  header word in srow.txt line 1
+PASS  quatern  exit=1 left=checks.txt  header word in quat.txt line 1
+PASS  numbers  exit=1 left=checks.txt  line of 40 numbers in row.txt line 1
+PASS  printed  exit=1 left=checks.txt  header word in run.log, 3 line(s) withheld
+21 cases, 0 failed
+LOG selftest exit=0
+selftest LOG
+PASS  pt 12.345678mm 45.678912mm 78.912345mm -> withheld: numeric
+PASS  [1.2345mm, 2.3456mm, 3.4567mm] -> withheld: array
+PASS  point at x 1.23 y 2.34 z 3.45 mm -> withheld: coordinate
+PASS  x: 12.345 y: 45.678 z: 78.912 -> withheld: coordinate
+PASS  0.000mm 0.370mm 0.740mm 1.110mm 1.480mm 1.850mm 2.220mm 2.59 -> withheld: numeric
+PASS  note: the scan had 7 slices -> withheld: free text
+PASS  centre 12.345678 45.678912 mm -> withheld: free text
+PASS  counts n_points=11800 verdict=PASS seconds=12.3456789 -> counts n_points=11800 verdict=PASS seconds=12.35
+PASS  gate g3=pass bone=talus t_register=1.98765 -> gate g3=pass bone=talus t_register=1.988
+PASS  seconds=12.345678mm -> seconds=12.35mm
+PASS  withheld 11 lines (array,description,free text,header,key,numeric), no header word, affine, coordinate, description or free text in the output
+12 cases, 0 failed
+A16 selftest exit=0
+selftest A16
+PASS  child holding 600 MB for 6 s, median of 3 quiet holds rise_mb=570 (rises 568/577/570; drift/rise 81/568 39/577 95/570), limit 480 to 720
+1 cases, 0 failed
+avg_checks A17,A2 exit=0
+A17 PASS avg_job: 21 of 21 stale-check and logger cases as expected; dev/avg_dispatch: 6 of 6 name cases as expected
+A2 PASS 21 of 21 result-scan cases as expected
