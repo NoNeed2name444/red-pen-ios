@@ -1,0 +1,52 @@
+{
+ "verdicts": [
+  {
+   "id": "spine-generic-multi-subject",
+   "admitted": true,
+   "licence_read": "Two statements, both admitted: dataset_description.json \"License\": \"CC0\"; LICENSE file is the full text headed \"Attribution 4.0 International\" (CC BY 4.0); Zenodo record 4299140 metadata license {'id': 'cc-by-4.0'}. Treat as CC BY 4.0 (the stricter of the two): attribution to the listed authors required.",
+   "evidence_url": "https://raw.githubusercontent.com/spine-generic/data-multi-subject/master/dataset_description.json ; https://raw.githubusercontent.com/spine-generic/data-multi-subject/master/LICENSE ; https://zenodo.org/api/records/4299140",
+   "evidence_quote": "\"License\": \"CC0\" (dataset_description.json); \"Attribution 4.0 International\" (LICENSE); \"license\": {\"id\": \"cc-by-4.0\"} (Zenodo API)",
+   "download_answers": true,
+   "size": "Zenodo zip is only the git tree, 3,483,003 bytes (no images). Images are git-annex objects on the public remote computecanada-public (https://object-arbutus.alliancecan.ca/4f21233170e74c7d8653d790029d4ce2:def-jcohen-data-multi-subject/<key>); sample sub-amu01 T2w object 8,880,618 bytes answered 200/206; whole set ~26 GB as claimed (not verified). The older amazon S3 bucket returns 403.",
+   "credit": "J. Cohen-Adad et al., Spine Generic Public Database (Multi-Subject), r20201130, doi:10.5281/zenodo.4299140, CC BY 4.0",
+   "useful_for_shape": "Healthy adult cervical spine MRI with mm scale: T1w 3D 1 mm isotropic (192x260x320 mm FOV, full C1-C7 in 3D but weak cortical-bone contrast, no vertebra segmentation); T2w is a 0.8 mm sagittal slab only 51 mm wide (midline profile only).",
+   "problems": "The download_url in the claim (Zenodo) holds no images; the images come from the git-annex public remote. Two different licence statements in the repo (CC0 vs CC BY 4.0); safe reading is CC BY 4.0. No bone labels: vertebral shape must be segmented by hand or tool from MRI with poor bone contrast. Did not verify every site's sub-data carries no separate terms; none stated in README."
+  },
+  {
+   "id": "openneuro-ds004507-spinal-cord-head-positions",
+   "admitted": true,
+   "licence_read": "CC0 (GraphQL latestSnapshot 1.1.3 description.License = \"CC0\"; also \"License\": \"CC0\" in the snapshot's dataset_description.json on S3). README states no other terms.",
+   "evidence_url": "https://openneuro.org/crn/graphql (dataset ds004507, latestSnapshot tag 1.1.3) ; https://s3.amazonaws.com/openneuro.org/ds004507/dataset_description.json",
+   "evidence_quote": "\"License\": \"CC0\"",
+   "download_answers": true,
+   "size": "Snapshot 1.1.3: 388,606,059 bytes, 65 files, 10 subjects; sample sub-002 ses-headNormal T2w 11,643,998 bytes (HEAD 200)",
+   "credit": "S. Bedard, J. Cohen-Adad, Spinal Cord Head Positions, OpenNeuro ds004507, doi:10.18112/openneuro.ds004507 (CC0)",
+   "useful_for_shape": "10 healthy adults, T2w sagittal 0.6 mm slab only 38 mm wide (64x384x384): midsagittal profile of C1-C7 bodies, discs and spinous processes with mm scale, in flexion/neutral/extension; lateral masses and transverse processes are cut off; no bone labels (only disc labels, cord segmentation).",
+   "problems": "Only the neutral session (ses-headNormal) should enter an average shape; flexion/extension change posture. Slab too narrow for full 3D vertebrae. Latest snapshot 1.1.3 dated 2026-10-14 while DatasetDOI field still names v1.1.2."
+  },
+  {
+   "id": "openneuro-ds004386-spinalcord-fc-reliability",
+   "admitted": true,
+   "licence_read": "CC0: description.License = \"CC0\" (snapshot 1.1.2) and README: \"This data set is made available under the Creative Commons CC0 license.\" HowToAcknowledge asks (not requires) citation of Kaptan et al. 2023.",
+   "evidence_url": "https://openneuro.org/crn/graphql (dataset ds004386, latestSnapshot tag 1.1.2, description and readme) ; https://s3.amazonaws.com/openneuro.org/ds004386/dataset_description.json",
+   "evidence_quote": "\"This data set is made available under the Creative Commons CC0 license. For more information, see https://creativecommons.org/share-your-work/public-domain/cc0/\"",
+   "download_answers": true,
+   "size": "Snapshot 1.1.2: 7,861,372,741 bytes, 294 files, 48 subjects (mostly fMRI); sample sub-ZS001 T2w 6,784,529 bytes (HEAD 200)",
+   "credit": "M. Kaptan, F. Eippert et al., fc-reliability-spinalcord, OpenNeuro ds004386; Kaptan et al. 2023 NeuroImage doi:10.1016/j.neuroimage.2023.120152 (CC0)",
+   "useful_for_shape": "48 healthy adults, one T2w sagittal 0.8 mm slab 51 mm wide (64x320x320): midsagittal cervical vertebral body/disc/spinous-process profile with mm scale; not full 3D vertebrae; README mentions segmental labels in derivatives, not bone segmentations.",
+   "problems": "README says the same 48 participants were already shared in ds004068 (also CC0); do not count both datasets' T2w images as independent subjects in the average. Bulk is fMRI, irrelevant to shape. Coverage of C1-C7 per subject not checked."
+  },
+  {
+   "id": "openneuro-ds004906-rf-shimming-cervical-7t",
+   "admitted": true,
+   "licence_read": "CC0: description.License = \"CC0\" (snapshot 2.4.0) and \"License\": \"CC0\" in dataset_description.json on S3; README states no other terms.",
+   "evidence_url": "https://openneuro.org/crn/graphql (dataset ds004906, latestSnapshot tag 2.4.0) ; https://s3.amazonaws.com/openneuro.org/ds004906/dataset_description.json",
+   "evidence_quote": "\"License\": \"CC0\"",
+   "download_answers": true,
+   "size": "Snapshot 2.4.0: 523,710,003 bytes, 235 files, 5 subjects; sample sub-01 acq-CP T1w 9,451,833 bytes (HEAD 200)",
+   "credit": "D. Papp, K. M. Gilbert, ... J. Cohen-Adad, RF shimming in the cervical spinal cord at 7T, OpenNeuro ds004906, doi:10.18112/openneuro.ds004906.v2.4.0 (CC0)",
+   "useful_for_shape": "5 healthy adults at 7 T: 3D T1w 1 mm isotropic (192x224x256 mm FOV) covering the cervical spine in 3D with mm scale, plus T2*w; no bone labels, and 7 T c-spine-coil intensity falloff may blur the lower levels.",
+   "problems": "Only 5 subjects; the many T1w/T2*w variants per subject are the same anatomy under different RF shims, so count one image per subject. Craniocaudal coverage of C1-C7 not checked visually."
+  }
+ ]
+}

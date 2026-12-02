@@ -1,0 +1,100 @@
+{
+ "verdicts": [
+  {
+   "id": "vhp-nlm-mri",
+   "admitted": true,
+   "licence_read": "U.S. government work (NLM), described as public domain; the download is governed by the NLM Terms and Conditions: attribution, no implied endorsement, and redistributors must keep the data current or say it is not. No NC, ND or share-alike.",
+   "evidence_url": "https://www.nlm.nih.gov/research/visible/visible_human.html ; https://www.nlm.nih.gov/databases/download/terms_and_conditions.html ; https://data.lhncbc.nlm.nih.gov/public/Visible-Human/Male-Images/README",
+   "evidence_quote": "VHP page: \"the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images\" ... \"As of 2019, a license is no longer required to access the VHP datasets.\" Terms page: \"Users of the data agree to: acknowledge NLM as the source of the data by including the phrase \\\"Courtesy of the U.S. National Library of Medicine\\\" ... not indicate or imply that NLM has endorsed its products\" and \"Users who republish or redistribute the data ... agree to: maintain the most current version of all distributed data, or make known in a clear and conspicuous manner that the products/services/applications do not reflect the most current/accurate data\". README: \"Image data usage is approved in accordance with the conditions as stated in the NLM Terms and Conditions\".",
+   "download_answers": true,
+   "size": "Male-Images index.html 1900 B; radiological/mri/ lists about 1030 files of roughly 40 KB each (m_vm1005.t1.Z: 38709 B, ranged GET 206)",
+   "credit": "Courtesy of the U.S. National Library of Medicine (Visible Human Project)",
+   "useful_for_shape": "Raw, unlabelled MRI of one adult male (and one female) cadaver: axial head/neck and longitudinal body slices at 4 mm, 256x256, physical scale available; whole-body bones, muscles and cervical spine are visible but must be segmented by us; one subject only.",
+   "problems": "Not a licence badge but U.S.-government public domain plus NLM click-through terms (attribution, no endorsement, 'keep current or say so'); these limit nothing that may be made, so admitted, but carry the credit line and the currency notice. MRI is coarse (4 mm, 256x256) and is a cadaver; no labels. The listed structures are what is in the field, not segmentations. Header files (mriHeaders) were not opened; patient fields must not be used."
+  },
+  {
+   "id": "csxa-sciencedb-v3",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (the dataset's own licence field in the Science Data Bank page's Croissant metadata)",
+   "evidence_url": "https://www.scidb.cn/detail?dataSetId=8e3b3d5e60a348ba961e19d48b881c90 (reached via https://doi.org/10.57760/sciencedb.15391)",
+   "evidence_quote": "\"name\":\"Cervical Spine X-ray Atlas (CSXA) V3.0\" ... \"license\":\"https://creativecommons.org/licenses/by/4.0/\" ... \"conditionsOfAccess\":\"PUBLIC\"",
+   "download_answers": true,
+   "size": "datasets-PNG.zip 1,394,632,623 B (ranged GET 206); datasets-JSON.zip 1,466,370,159 B; datasets.xlsx 8,637,658 B; total about 2.87 GB",
+   "credit": "Ran Y. et al. (2024), Cervical Spine X-ray Atlas (CSXA) V3.0, Science Data Bank, doi:10.57760/sciencedb.15391, CC BY 4.0",
+   "useful_for_shape": "About 4,963 lateral cervical radiographs (2D, one view) with JSON keypoint annotations of C2-C7 bodies; gives lateral outlines and proportions of the cervical vertebrae but no stated physical scale (pixel spacing not confirmed) and no 3D.",
+   "problems": "The site's generic page text also carries CC BY-SA and CC BY-NC explanations (site-wide template strings), but this item's own licence field is CC BY 4.0. The data paper itself was not opened here. Subjects are clinical patients (age range and pathology not checked); filter abnormal cases before averaging. Pixel scale not confirmed."
+  },
+  {
+   "id": "cervspinenet-csxa500",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo record licence field cc-by-4.0, and the record's LICENSE.txt, which also says the original radiographs are redistributed under CSXA's CC BY 4.0)",
+   "evidence_url": "https://zenodo.org/api/records/23538718 ; https://zenodo.org/api/records/23538718/files/LICENSE.txt/content",
+   "evidence_quote": "LICENSE.txt: \"This dataset is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.\" ... \"Original Radiographs: The cervical spine X-ray images originate from the CSXA dataset (Ran et al., 2024) ... and are redistributed under their original CC BY 4.0 license.\" \"Segmentation Annotations: ... released under CC BY 4.0.\" Record metadata: license {'id': 'cc-by-4.0'}, access_right 'open', related identifier 10.57760/sciencedb.15391 'isDerivedFrom'.",
+   "download_answers": true,
+   "size": "masks_levels.zip 1,325,160 B (ranged GET 206); images.zip 138,783,197 B; COCO JSONs about 7.8 and 9.1 MB",
+   "credit": "Nair A.A., Sawant J.S., Mitchell C.S. (2026), CervSpineNet-CSXA-500, Zenodo record 23538718, CC BY 4.0; derived from Ran et al. 2024 CSXA (CC BY 4.0)",
+   "useful_for_shape": "2D pixel masks, on 500 lateral radiographs, of the C1 posterior tubercle and the C2-C7 spinous processes only (level-labelled); lateral view, no physical scale, no vertebral bodies.",
+   "problems": "Upstream CSXA verified as CC BY 4.0, so no stricter inheritance found. Only posterior elements are masked, so it gives partial shape. Not independent of csxa-sciencedb-v3 (same images): averaging both double-counts those 500 subjects."
+  },
+  {
+   "id": "commons-cspine-20m",
+   "admitted": false,
+   "licence_read": "Commons tag {{PD-US-Medical imaging}} via {{Bonepit collection}}, with a permission ticket (id 2018030210000886) I cannot read. The tag is Commons' legal view, not a licence grant: 'public domain because it is a work of medical imaging created in the United States and does not contain additional copyrightable graphics'.",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_lateral.jpg&action=raw ; https://commons.wikimedia.org/w/index.php?title=Template:Bonepit_collection&action=raw ; https://commons.wikimedia.org/w/index.php?title=Template:PD-US-Medical_imaging/en&action=raw",
+   "evidence_quote": "File page: \"{{Bonepit collection|bodypart=cervical spine|age=20|sex=male|view=lateral}}\". Template: \"|source=[http://bonepit.com/Normal%20for%20age/Normal%20for%20age%20index.htm bonepit.com] |author=Staff at the Department of Radiology, UC San Diego Health. ... {{PD-US-Medical imaging}} {{PermissionTicket|id=2018030210000886|user=Mikael Häggström}}\". Tag text: \"This file is in the public domain because it is a work of medical imaging created in the United States and does not contain additional copyrightable graphics. See Meta:Wikilegal/Copyright of Medical Imaging\".",
+   "download_answers": false,
+   "size": "not stated (upload.wikimedia.org answered HTTP 429 to the ranged GET; the redirect chain from Special:FilePath worked)",
+   "credit": "Staff at the Department of Radiology, UC San Diego Health (via bonepit.com, Wikimedia Commons)",
+   "useful_for_shape": "Single lateral (and AP) plain radiographs of one adult cervical spine: a 2D C1-C7 outline in one or two views, with no physical scale. No odontoid view was found among the claimed files.",
+   "problems": "Public-domain status rests on a legal theory (U.S. medical imaging not copyrightable) plus an unreadable permission ticket, not an explicit dedication. The original source bonepit.com now serves unrelated spam, so the provider's own terms cannot be checked. Refused on doubt. The claimed 'atlas and axis (odontoid view)' is not in the listed files. The image download was rate-limited (429)."
+  },
+  {
+   "id": "commons-haggstrom-chest",
+   "admitted": true,
+   "licence_read": "CC0 1.0 ({{self|cc-zero}}) on both file pages; author Mikael Häggström, source {{own}}",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg&action=raw ; https://commons.wikimedia.org/w/index.php?title=File:Normal_lateral_chest_radiograph_(X-ray).jpg&action=raw",
+   "evidence_quote": "\"|date=2017-06-28 |source={{own}} |author=[[User:Mikael Häggström|Mikael Häggström]]\" ... \"=={{int:license-header}}== {{self|cc-zero}}\" (both files); description: \"It shows a normal chest without any signs of injury.\"",
+   "download_answers": true,
+   "size": "PA 906,335 B; lateral 1,114,909 B (ranged GETs 206 via upload.wikimedia.org)",
+   "credit": "Mikael Häggström, Wikimedia Commons, CC0 1.0",
+   "useful_for_shape": "One adult female's normal PA and lateral chest radiographs: 2D projection outlines of the ribs, clavicles, thoracic spine, sternum (lateral) and part of the scapulae and humeri; two orthogonal views, no physical scale.",
+   "problems": "The CC0 rests on the uploader's 'own work' claim for a clinical radiograph; whether a physician (rather than the hospital or radiographer) held the rights is not shown, though nothing contradicts it. One subject, 2D only, no scale, so low weight in an average."
+  },
+  {
+   "id": "figshare-fracatlas",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 (Figshare licence field, and stated in the description)",
+   "evidence_url": "https://api.figshare.com/v2/articles/22363012",
+   "evidence_quote": "license: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}; description: \"FracAtlas is a musculoskeletal bone fracture dataset with annotations for deep learning tasks like classification, localization, and segmentation. ... This dataset is made freely available for any purpose. ... The dataset is licensed under a CC-BY 4.0 license.\"",
+   "download_answers": true,
+   "size": "FracAtlas.zip 338,436,460 B (ndownloader.figshare.com/files/65518038, ranged GET 206); the article-level download_url (versions/7) answered 202 with an empty body",
+   "credit": "Abedeen I., Rahman M.A., Prottyasha F.Z., Ahmed T., Chowdhury T.M., Shatabda S., FracAtlas, Figshare 22363012 v7, CC BY 4.0",
+   "useful_for_shape": "No usable labelled shape: about 4,073 2D radiographs of various limbs with annotations of fractures (classification, boxes, fracture segmentation), not of bone outlines; mixed views and body parts, many pathological, no physical scale.",
+   "problems": "The licence is admissible, but the claimed 'bone segmentation' is not supported by the record: the description names fracture annotations only. The archive was not opened to confirm. The images are pathological or mixed clinical cases with no pixel scale. Refused for lack of usable shape."
+  },
+  {
+   "id": "figshare-mimic-muscles-donors",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Figshare licence field, article version 2)",
+   "evidence_url": "https://api.figshare.com/v2/articles/32324658",
+   "evidence_quote": "license: {'name': 'CC BY 4.0', 'url': 'https://creativecommons.org/licenses/by/4.0/'}; description: \"Analysed datasets on body donors (#01–#14) ... including MRI- and CT-derived segmentation masks, anatomical markers, and quantitative measurements. The original data can be requested for scientific purposes but are not freely accessible due to data protection and ethical requirements\"",
+   "download_answers": true,
+   "size": "05.zip 10,141,195 B (ranged GET 206); 14 per-donor zips of 10-25 MB each",
+   "credit": "Stark H., Jandausch K., Roth A., Biedermann U., Krämer M., Reichenbach J.R., Aschenbach R., Volk G.F., Fischer M.S., Guntinas-Lichius O., Body donor dataset for mimic muscles, Figshare 32324658 v2, CC BY 4.0",
+   "useful_for_shape": "3D NIfTI masks from 14 adult body donors: MRI masks of the facial (mimic) muscles and MRI and CT masks of the skull and facial bones, with physical voxel scale; head only, not the whole muscle set.",
+   "problems": "Only the published masks are CC BY. The raw images are restricted ('can be requested for scientific purposes') and are not part of this item, so admission covers the masks only. Covers facial muscles, not the skeletal muscles as a whole. Donor ages and the exact structure label list were not checked (the archives were not opened)."
+  },
+  {
+   "id": "totalseg-mri-v3",
+   "admitted": false,
+   "licence_read": "Zenodo record licence field cc-by-4.0, but the description says some images come from IDC (Imaging Data Commons), whose collections carry their own per-collection licences; the per-case source column (meta.csv) is inside the 15 GB zip and could not be read.",
+   "evidence_url": "https://zenodo.org/api/records/22688334",
+   "evidence_quote": "license {'id': 'cc-by-4.0'}; description: \"it contains some images from IDC for further data diversity (see column \\\"source\\\" in meta.csv)\" ... \"We added 246 whole body MR images, 249 pediatric MR images, and 170 MR images where the model failed before.\" \"The dataset contains a wide range of different pathologies\".",
+   "download_answers": true,
+   "size": "TotalsegmentatorMRI_dataset_v300.zip 15,201,570,846 B (ranged GET 206)",
+   "credit": "Wasserthal J., Akinci D'Antonoli T., University Hospital Basel, TotalSegmentator MRI dataset v3, Zenodo 22688334",
+   "useful_for_shape": "3D MRI label maps with voxel scale for the sacrum, merged vertebrae, discs, humerus, scapula, clavicle, femur, hip bone, gluteal muscles, autochthon and iliopsoas, across 1,296 scans; but they include children and pathological cases.",
+   "problems": "Upstream IDC-sourced images can carry stricter terms (some IDC/TCIA collections are CC BY-NC), and which cases they are cannot be checked without the 15 GB archive; the claim itself admits 'one part unresolved'. Refused on doubt. It also contains 249 paediatric scans and many pathologies, which would need excluding."
+  }
+ ]
+}

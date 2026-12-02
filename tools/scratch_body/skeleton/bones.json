@@ -1,0 +1,1856 @@
+{
+ "note": "The 206 bones of the adult skeleton as Gray 1918 counts them (200 and the six ossicles of the ear). \"shape\" is the unit that is averaged: a paired bone has one shape, built as the left and mirrored for the right. Ids are the contract between every task of the all-sources average; see CONSENSUS-SKELETON.md.",
+ "count": 206,
+ "shape_count": 120,
+ "per_region": {
+  "cranium": 8,
+  "ear": 6,
+  "face": 15,
+  "spine": 26,
+  "thorax": 25,
+  "arm": 10,
+  "hand": 54,
+  "leg": 10,
+  "foot": 52
+ },
+ "shapes": [
+  {
+   "shape": "frontal",
+   "region": "cranium",
+   "paired": false
+  },
+  {
+   "shape": "occipital",
+   "region": "cranium",
+   "paired": false
+  },
+  {
+   "shape": "sphenoid",
+   "region": "cranium",
+   "paired": false
+  },
+  {
+   "shape": "ethmoid",
+   "region": "cranium",
+   "paired": false
+  },
+  {
+   "shape": "parietal",
+   "region": "cranium",
+   "paired": true
+  },
+  {
+   "shape": "temporal",
+   "region": "cranium",
+   "paired": true
+  },
+  {
+   "shape": "malleus",
+   "region": "ear",
+   "paired": true
+  },
+  {
+   "shape": "incus",
+   "region": "ear",
+   "paired": true
+  },
+  {
+   "shape": "stapes",
+   "region": "ear",
+   "paired": true
+  },
+  {
+   "shape": "mandible",
+   "region": "face",
+   "paired": false
+  },
+  {
+   "shape": "vomer",
+   "region": "face",
+   "paired": false
+  },
+  {
+   "shape": "hyoid",
+   "region": "face",
+   "paired": false
+  },
+  {
+   "shape": "maxilla",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "zygomatic",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "nasal",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "lacrimal",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "palatine",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "inferior_concha",
+   "region": "face",
+   "paired": true
+  },
+  {
+   "shape": "c1",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c2",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c3",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c4",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c5",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c6",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "c7",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t1",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t2",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t3",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t4",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t5",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t6",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t7",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t8",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t9",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t10",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t11",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "t12",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "l1",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "l2",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "l3",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "l4",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "l5",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "sacrum",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "coccyx",
+   "region": "spine",
+   "paired": false
+  },
+  {
+   "shape": "sternum",
+   "region": "thorax",
+   "paired": false
+  },
+  {
+   "shape": "rib1",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib2",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib3",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib4",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib5",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib6",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib7",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib8",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib9",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib10",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib11",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "rib12",
+   "region": "thorax",
+   "paired": true
+  },
+  {
+   "shape": "clavicle",
+   "region": "arm",
+   "paired": true
+  },
+  {
+   "shape": "scapula",
+   "region": "arm",
+   "paired": true
+  },
+  {
+   "shape": "humerus",
+   "region": "arm",
+   "paired": true
+  },
+  {
+   "shape": "radius",
+   "region": "arm",
+   "paired": true
+  },
+  {
+   "shape": "ulna",
+   "region": "arm",
+   "paired": true
+  },
+  {
+   "shape": "scaphoid",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "lunate",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "triquetral",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "pisiform",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "trapezium",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "trapezoid",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "capitate",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hamate",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "mc1",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "mc2",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "mc3",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "mc4",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "mc5",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_pp1",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_pp2",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_pp3",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_pp4",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_pp5",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_mp2",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_mp3",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_mp4",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_mp5",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_dp1",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_dp2",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_dp3",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_dp4",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hand_dp5",
+   "region": "hand",
+   "paired": true
+  },
+  {
+   "shape": "hip_bone",
+   "region": "leg",
+   "paired": true
+  },
+  {
+   "shape": "femur",
+   "region": "leg",
+   "paired": true
+  },
+  {
+   "shape": "patella",
+   "region": "leg",
+   "paired": true
+  },
+  {
+   "shape": "tibia",
+   "region": "leg",
+   "paired": true
+  },
+  {
+   "shape": "fibula",
+   "region": "leg",
+   "paired": true
+  },
+  {
+   "shape": "calcaneus",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "talus",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "navicular",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "cuboid",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "cuneiform_medial",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "cuneiform_intermediate",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "cuneiform_lateral",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "mt1",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "mt2",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "mt3",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "mt4",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "mt5",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_pp1",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_pp2",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_pp3",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_pp4",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_pp5",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_mp2",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_mp3",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_mp4",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_mp5",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_dp1",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_dp2",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_dp3",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_dp4",
+   "region": "foot",
+   "paired": true
+  },
+  {
+   "shape": "foot_dp5",
+   "region": "foot",
+   "paired": true
+  }
+ ],
+ "bones": [
+  {
+   "id": "frontal",
+   "shape": "frontal",
+   "side": "m",
+   "region": "cranium"
+  },
+  {
+   "id": "occipital",
+   "shape": "occipital",
+   "side": "m",
+   "region": "cranium"
+  },
+  {
+   "id": "sphenoid",
+   "shape": "sphenoid",
+   "side": "m",
+   "region": "cranium"
+  },
+  {
+   "id": "ethmoid",
+   "shape": "ethmoid",
+   "side": "m",
+   "region": "cranium"
+  },
+  {
+   "id": "parietal_l",
+   "shape": "parietal",
+   "side": "l",
+   "region": "cranium"
+  },
+  {
+   "id": "parietal_r",
+   "shape": "parietal",
+   "side": "r",
+   "region": "cranium"
+  },
+  {
+   "id": "temporal_l",
+   "shape": "temporal",
+   "side": "l",
+   "region": "cranium"
+  },
+  {
+   "id": "temporal_r",
+   "shape": "temporal",
+   "side": "r",
+   "region": "cranium"
+  },
+  {
+   "id": "malleus_l",
+   "shape": "malleus",
+   "side": "l",
+   "region": "ear"
+  },
+  {
+   "id": "malleus_r",
+   "shape": "malleus",
+   "side": "r",
+   "region": "ear"
+  },
+  {
+   "id": "incus_l",
+   "shape": "incus",
+   "side": "l",
+   "region": "ear"
+  },
+  {
+   "id": "incus_r",
+   "shape": "incus",
+   "side": "r",
+   "region": "ear"
+  },
+  {
+   "id": "stapes_l",
+   "shape": "stapes",
+   "side": "l",
+   "region": "ear"
+  },
+  {
+   "id": "stapes_r",
+   "shape": "stapes",
+   "side": "r",
+   "region": "ear"
+  },
+  {
+   "id": "mandible",
+   "shape": "mandible",
+   "side": "m",
+   "region": "face"
+  },
+  {
+   "id": "vomer",
+   "shape": "vomer",
+   "side": "m",
+   "region": "face"
+  },
+  {
+   "id": "hyoid",
+   "shape": "hyoid",
+   "side": "m",
+   "region": "face"
+  },
+  {
+   "id": "maxilla_l",
+   "shape": "maxilla",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "maxilla_r",
+   "shape": "maxilla",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "zygomatic_l",
+   "shape": "zygomatic",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "zygomatic_r",
+   "shape": "zygomatic",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "nasal_l",
+   "shape": "nasal",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "nasal_r",
+   "shape": "nasal",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "lacrimal_l",
+   "shape": "lacrimal",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "lacrimal_r",
+   "shape": "lacrimal",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "palatine_l",
+   "shape": "palatine",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "palatine_r",
+   "shape": "palatine",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "inferior_concha_l",
+   "shape": "inferior_concha",
+   "side": "l",
+   "region": "face"
+  },
+  {
+   "id": "inferior_concha_r",
+   "shape": "inferior_concha",
+   "side": "r",
+   "region": "face"
+  },
+  {
+   "id": "c1",
+   "shape": "c1",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c2",
+   "shape": "c2",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c3",
+   "shape": "c3",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c4",
+   "shape": "c4",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c5",
+   "shape": "c5",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c6",
+   "shape": "c6",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "c7",
+   "shape": "c7",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t1",
+   "shape": "t1",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t2",
+   "shape": "t2",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t3",
+   "shape": "t3",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t4",
+   "shape": "t4",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t5",
+   "shape": "t5",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t6",
+   "shape": "t6",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t7",
+   "shape": "t7",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t8",
+   "shape": "t8",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t9",
+   "shape": "t9",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t10",
+   "shape": "t10",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t11",
+   "shape": "t11",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "t12",
+   "shape": "t12",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "l1",
+   "shape": "l1",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "l2",
+   "shape": "l2",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "l3",
+   "shape": "l3",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "l4",
+   "shape": "l4",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "l5",
+   "shape": "l5",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "sacrum",
+   "shape": "sacrum",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "coccyx",
+   "shape": "coccyx",
+   "side": "m",
+   "region": "spine"
+  },
+  {
+   "id": "sternum",
+   "shape": "sternum",
+   "side": "m",
+   "region": "thorax"
+  },
+  {
+   "id": "rib1_l",
+   "shape": "rib1",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib1_r",
+   "shape": "rib1",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib2_l",
+   "shape": "rib2",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib2_r",
+   "shape": "rib2",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib3_l",
+   "shape": "rib3",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib3_r",
+   "shape": "rib3",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib4_l",
+   "shape": "rib4",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib4_r",
+   "shape": "rib4",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib5_l",
+   "shape": "rib5",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib5_r",
+   "shape": "rib5",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib6_l",
+   "shape": "rib6",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib6_r",
+   "shape": "rib6",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib7_l",
+   "shape": "rib7",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib7_r",
+   "shape": "rib7",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib8_l",
+   "shape": "rib8",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib8_r",
+   "shape": "rib8",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib9_l",
+   "shape": "rib9",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib9_r",
+   "shape": "rib9",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib10_l",
+   "shape": "rib10",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib10_r",
+   "shape": "rib10",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib11_l",
+   "shape": "rib11",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib11_r",
+   "shape": "rib11",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "rib12_l",
+   "shape": "rib12",
+   "side": "l",
+   "region": "thorax"
+  },
+  {
+   "id": "rib12_r",
+   "shape": "rib12",
+   "side": "r",
+   "region": "thorax"
+  },
+  {
+   "id": "clavicle_l",
+   "shape": "clavicle",
+   "side": "l",
+   "region": "arm"
+  },
+  {
+   "id": "clavicle_r",
+   "shape": "clavicle",
+   "side": "r",
+   "region": "arm"
+  },
+  {
+   "id": "scapula_l",
+   "shape": "scapula",
+   "side": "l",
+   "region": "arm"
+  },
+  {
+   "id": "scapula_r",
+   "shape": "scapula",
+   "side": "r",
+   "region": "arm"
+  },
+  {
+   "id": "humerus_l",
+   "shape": "humerus",
+   "side": "l",
+   "region": "arm"
+  },
+  {
+   "id": "humerus_r",
+   "shape": "humerus",
+   "side": "r",
+   "region": "arm"
+  },
+  {
+   "id": "radius_l",
+   "shape": "radius",
+   "side": "l",
+   "region": "arm"
+  },
+  {
+   "id": "radius_r",
+   "shape": "radius",
+   "side": "r",
+   "region": "arm"
+  },
+  {
+   "id": "ulna_l",
+   "shape": "ulna",
+   "side": "l",
+   "region": "arm"
+  },
+  {
+   "id": "ulna_r",
+   "shape": "ulna",
+   "side": "r",
+   "region": "arm"
+  },
+  {
+   "id": "scaphoid_l",
+   "shape": "scaphoid",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "scaphoid_r",
+   "shape": "scaphoid",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "lunate_l",
+   "shape": "lunate",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "lunate_r",
+   "shape": "lunate",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "triquetral_l",
+   "shape": "triquetral",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "triquetral_r",
+   "shape": "triquetral",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "pisiform_l",
+   "shape": "pisiform",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "pisiform_r",
+   "shape": "pisiform",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "trapezium_l",
+   "shape": "trapezium",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "trapezium_r",
+   "shape": "trapezium",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "trapezoid_l",
+   "shape": "trapezoid",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "trapezoid_r",
+   "shape": "trapezoid",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "capitate_l",
+   "shape": "capitate",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "capitate_r",
+   "shape": "capitate",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hamate_l",
+   "shape": "hamate",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hamate_r",
+   "shape": "hamate",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "mc1_l",
+   "shape": "mc1",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "mc1_r",
+   "shape": "mc1",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "mc2_l",
+   "shape": "mc2",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "mc2_r",
+   "shape": "mc2",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "mc3_l",
+   "shape": "mc3",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "mc3_r",
+   "shape": "mc3",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "mc4_l",
+   "shape": "mc4",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "mc4_r",
+   "shape": "mc4",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "mc5_l",
+   "shape": "mc5",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "mc5_r",
+   "shape": "mc5",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp1_l",
+   "shape": "hand_pp1",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp1_r",
+   "shape": "hand_pp1",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp2_l",
+   "shape": "hand_pp2",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp2_r",
+   "shape": "hand_pp2",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp3_l",
+   "shape": "hand_pp3",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp3_r",
+   "shape": "hand_pp3",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp4_l",
+   "shape": "hand_pp4",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp4_r",
+   "shape": "hand_pp4",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp5_l",
+   "shape": "hand_pp5",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_pp5_r",
+   "shape": "hand_pp5",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp2_l",
+   "shape": "hand_mp2",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp2_r",
+   "shape": "hand_mp2",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp3_l",
+   "shape": "hand_mp3",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp3_r",
+   "shape": "hand_mp3",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp4_l",
+   "shape": "hand_mp4",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp4_r",
+   "shape": "hand_mp4",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp5_l",
+   "shape": "hand_mp5",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_mp5_r",
+   "shape": "hand_mp5",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp1_l",
+   "shape": "hand_dp1",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp1_r",
+   "shape": "hand_dp1",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp2_l",
+   "shape": "hand_dp2",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp2_r",
+   "shape": "hand_dp2",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp3_l",
+   "shape": "hand_dp3",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp3_r",
+   "shape": "hand_dp3",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp4_l",
+   "shape": "hand_dp4",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp4_r",
+   "shape": "hand_dp4",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp5_l",
+   "shape": "hand_dp5",
+   "side": "l",
+   "region": "hand"
+  },
+  {
+   "id": "hand_dp5_r",
+   "shape": "hand_dp5",
+   "side": "r",
+   "region": "hand"
+  },
+  {
+   "id": "hip_bone_l",
+   "shape": "hip_bone",
+   "side": "l",
+   "region": "leg"
+  },
+  {
+   "id": "hip_bone_r",
+   "shape": "hip_bone",
+   "side": "r",
+   "region": "leg"
+  },
+  {
+   "id": "femur_l",
+   "shape": "femur",
+   "side": "l",
+   "region": "leg"
+  },
+  {
+   "id": "femur_r",
+   "shape": "femur",
+   "side": "r",
+   "region": "leg"
+  },
+  {
+   "id": "patella_l",
+   "shape": "patella",
+   "side": "l",
+   "region": "leg"
+  },
+  {
+   "id": "patella_r",
+   "shape": "patella",
+   "side": "r",
+   "region": "leg"
+  },
+  {
+   "id": "tibia_l",
+   "shape": "tibia",
+   "side": "l",
+   "region": "leg"
+  },
+  {
+   "id": "tibia_r",
+   "shape": "tibia",
+   "side": "r",
+   "region": "leg"
+  },
+  {
+   "id": "fibula_l",
+   "shape": "fibula",
+   "side": "l",
+   "region": "leg"
+  },
+  {
+   "id": "fibula_r",
+   "shape": "fibula",
+   "side": "r",
+   "region": "leg"
+  },
+  {
+   "id": "calcaneus_l",
+   "shape": "calcaneus",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "calcaneus_r",
+   "shape": "calcaneus",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "talus_l",
+   "shape": "talus",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "talus_r",
+   "shape": "talus",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "navicular_l",
+   "shape": "navicular",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "navicular_r",
+   "shape": "navicular",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "cuboid_l",
+   "shape": "cuboid",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "cuboid_r",
+   "shape": "cuboid",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_medial_l",
+   "shape": "cuneiform_medial",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_medial_r",
+   "shape": "cuneiform_medial",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_intermediate_l",
+   "shape": "cuneiform_intermediate",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_intermediate_r",
+   "shape": "cuneiform_intermediate",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_lateral_l",
+   "shape": "cuneiform_lateral",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "cuneiform_lateral_r",
+   "shape": "cuneiform_lateral",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "mt1_l",
+   "shape": "mt1",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "mt1_r",
+   "shape": "mt1",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "mt2_l",
+   "shape": "mt2",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "mt2_r",
+   "shape": "mt2",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "mt3_l",
+   "shape": "mt3",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "mt3_r",
+   "shape": "mt3",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "mt4_l",
+   "shape": "mt4",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "mt4_r",
+   "shape": "mt4",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "mt5_l",
+   "shape": "mt5",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "mt5_r",
+   "shape": "mt5",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp1_l",
+   "shape": "foot_pp1",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp1_r",
+   "shape": "foot_pp1",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp2_l",
+   "shape": "foot_pp2",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp2_r",
+   "shape": "foot_pp2",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp3_l",
+   "shape": "foot_pp3",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp3_r",
+   "shape": "foot_pp3",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp4_l",
+   "shape": "foot_pp4",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp4_r",
+   "shape": "foot_pp4",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp5_l",
+   "shape": "foot_pp5",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_pp5_r",
+   "shape": "foot_pp5",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp2_l",
+   "shape": "foot_mp2",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp2_r",
+   "shape": "foot_mp2",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp3_l",
+   "shape": "foot_mp3",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp3_r",
+   "shape": "foot_mp3",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp4_l",
+   "shape": "foot_mp4",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp4_r",
+   "shape": "foot_mp4",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp5_l",
+   "shape": "foot_mp5",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_mp5_r",
+   "shape": "foot_mp5",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp1_l",
+   "shape": "foot_dp1",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp1_r",
+   "shape": "foot_dp1",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp2_l",
+   "shape": "foot_dp2",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp2_r",
+   "shape": "foot_dp2",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp3_l",
+   "shape": "foot_dp3",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp3_r",
+   "shape": "foot_dp3",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp4_l",
+   "shape": "foot_dp4",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp4_r",
+   "shape": "foot_dp4",
+   "side": "r",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp5_l",
+   "shape": "foot_dp5",
+   "side": "l",
+   "region": "foot"
+  },
+  {
+   "id": "foot_dp5_r",
+   "shape": "foot_dp5",
+   "side": "r",
+   "region": "foot"
+  }
+ ]
+}

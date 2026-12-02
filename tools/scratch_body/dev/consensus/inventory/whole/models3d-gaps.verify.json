@@ -1,0 +1,40 @@
+{
+ "verdicts": [
+  {
+   "id": "zenodo-5002822-hominoid-cervical-calipers",
+   "admitted": false,
+   "licence_read": "CC0 1.0 (Zenodo record metadata: \"license\": {\"id\": \"cc-zero\"})",
+   "evidence_url": "https://zenodo.org/api/records/5002822",
+   "evidence_quote": "metadata.license = {'id': 'cc-zero'}; README_for_hom_cb_cv.txt: \"cervical vertebrae variables were measured directly on the vertebrae with calipers. All measurements are in millimeters... Human data were collected at Makerere College, Wits University, and the British Museum.\"",
+   "download_answers": true,
+   "size": "67,341 bytes (Content-Range bytes 0-1023/67341)",
+   "credit": "Villamil, Catalina Isabel. Data from: Phenotypic integration of the cervical vertebrae in the Hominoidea (Primates). Zenodo 5002822 (CC0); paper doi:10.1111/evo.13433",
+   "useful_for_shape": "No mesh and no 3D shape: per-individual caliper lengths/breadths in mm for C1-C7 (plus cranial base); usable at most as size/proportion targets for scaling, not as a surface to average.",
+   "problems": "Wrong class: this is a table of linear measurements, not a ready-made 3D surface mesh, so it gives no shape to average. Licence itself (CC0) reads clean, but the human rows include Makerere (Galloway) and Wits (Dart) collection individuals; the same author's later deposit (Zenodo 10884609 README) says data from those two collections were \"excluded to align with those institution's policies\", which signals institutional restrictions on redistributing those human data that the CC0 badge may not override. Refused on no-usable-shape and, secondarily, upstream doubt."
+  },
+  {
+   "id": "zenodo-10884609-hominoid-column-homo",
+   "admitted": false,
+   "licence_read": "CC0 1.0 (Zenodo record metadata: \"license\": {\"id\": \"cc-zero\"})",
+   "evidence_url": "https://zenodo.org/api/records/10884609",
+   "evidence_quote": "metadata.license = {'id': 'cc-zero'}; README.md: \"Human data from the British Museum are anonymized. Human data from the Galloway Collection (Makerere University, College of Health Sciences) and Dart Collection (University of Witwatersrand), which were included in the associated manuscript, are excluded to align with those institution's policies.\"",
+   "download_answers": true,
+   "size": "29,297 bytes (Content-Range bytes 0-1023/29297)",
+   "credit": "Villamil, Catalina I.; Middleton, Emily R. Conserved patterns and locomotor-related evolutionary constraints in the hominoid vertebral column. Zenodo 10884609 (CC0)",
+   "useful_for_shape": "No mesh and no 3D shape: caliper measurements in mm (spine length, zygapophyseal breadths, interzygous height, body height/breadth/width, sacral breadths) per vertebra C1-C7, T, L, S for British Museum humans; a size reference only.",
+   "problems": "Licence is clean (CC0, and the README shows restricted collections were removed), but the item is a measurement table, not a ready-made 3D surface mesh, so it gives no shape for a mesh average. Refused for this class; could be reconsidered as a scale/proportion reference under a measurements class. Claim lists C3-C7, README says cervical columns run C1-C7."
+  },
+  {
+   "id": "mit-nako-ribcage-ssm",
+   "admitted": false,
+   "licence_read": "MIT on the release (Zenodo metadata \"license\": {\"id\": \"mit-license\"}; GitHub LICENSE at tag v1.1.0: \"MIT License Copyright (c) 2026 Anatol Aicher\"; README: \"Code and model are released under the MIT License\"). Upstream NAKO data are behind registration and an application under the NAKO Nutzungsordnung.",
+   "evidence_url": "https://raw.githubusercontent.com/AnatolAicher/NAKO-Ribcage-SSM/v1.1.0/README.md",
+   "evidence_quote": "README: \"Code and model are released under the [MIT License](LICENSE).\" ... \"NAKO participant-level data cannot be redistributed; access is granted via <https://www.nako.de/transferhub>.\" nako.de/transferhub: \"können Anträge in Übereinstimmung mit der Nutzungsordnung stellen. Forschende müssen sich zur Nutzung des TransferHub registrieren.\"",
+   "download_answers": true,
+   "size": "4,944,938 bytes (Content-Range bytes 0-1023/4944938)",
+   "credit": "Aicher A et al., NAKO Human Ribcage Statistical Shape Model v1.1.0, Zenodo 22237859 (concept DOI 10.5281/zenodo.22230693), MIT",
+   "useful_for_shape": "Real 3D: mean surface of all 24 ribs (12,047 vertices, binary STL) plus 28 PCA modes, in mm with scale retained, from 26,275 adult whole-body MRIs; good rib shape, but ribs only (not cervical, muscles or whole skeleton).",
+   "problems": "The model is derived from NAKO cohort data that are released only after registration and an application under NAKO's use regulation (Nutzungsordnung), a data-use agreement I could not read in full; under the owner's rule a set derived from data behind a restricting agreement inherits that restriction, and the MIT badge from the derivative authors may not be theirs alone to grant. In doubt, refused. Also off-region for 'whole' (ribs are not cervical vertebrae, muscles, or a whole-skeleton set)."
+  }
+ ]
+}

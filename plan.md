@@ -4612,15 +4612,44 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     Put to the owner: the Visible Human scans stay in on this
     repository's standing decision, though the checker would refuse
     their custom terms.
-    [ ] Head and whole-body source searches (running).
-    [ ] T0 harness, T1 source ledger, T2 frame and named details,
-        T3 the B-spline, T5 fetch and a probe of every source from a
-        GitHub machine (together).
+    2 Dec, evening. The owner answered the two-bone pilot with "no
+    start the entire 206 bones at once". So there is no pilot first:
+    every bone is in work side by side. The rulings for that are in
+    tools/scratch_body/CONSENSUS-SKELETON.md (it wins over the other
+    two); the 206 bones and their ids are in skeleton/bones.json (120
+    shapes: a paired bone is one shape, the right its mirror). Most
+    bones have no Gray-built model, so they start from a borrowed
+    shape (one CT subject's whole skeleton) that must wash out: a
+    shape is accepted only when a second start from another subject
+    ends on the same mean. The large CT archive speaks for the spine,
+    ribs, sternum, shoulder girdle, humerus, femur and hip bone, and
+    is silent for the forearm, hand, lower leg and foot.
+    The same afternoon every worker was stopped at once by the
+    account's five-hour usage limit (reset 17:20 Cairo). Nothing
+    accepted was lost; the five core builders' half-written files are
+    on the machine and their successors carry on from them.
+    [x] Head and whole-body source searches (verdicts in
+        dev/consensus/inventory/head and whole; one picture-gap
+        check of the whole-body search still to rerun).
+    [ ] S: six more source searches (hand; arm and forearm; spine;
+        thorax; pelvis and leg; ossicles), each licence read twice.
+    [ ] G: Gray's name, pages, figures and every named part for all
+        206 bones, checked against the scan (skeleton/gray_*.json).
+    [ ] C: T0 harness, T1 source ledger (every region), T2 frame and
+        named details, T3 the B-spline, T5 fetch and a probe of the
+        foot's sources from a GitHub machine (together).
+    [ ] P: T9 a GitHub machine reads the whole-skeleton sources and
+        reports what each holds, in numbers only.
+    [ ] D: the method stretched to the whole skeleton (starts, frames,
+        grid steps, CT masks, matching rib and vertebra levels,
+        assembly), attacked, then added to CONSENSUS-SKELETON.md.
+    [ ] BodyParts3D 4.0: a third reading of its licence before use.
     [ ] T4 combine, warp and split on phantoms (after T2, T3).
     [ ] T6 registration (after T2, T3, T5).
-    [ ] T7 first real rounds, talus and calcaneus (progress picture).
-    [ ] T8 Gray's plates and the other pictures vote; pilot judged.
-    [ ] Then the skull and lower jaw by the same method.
+    [ ] The rounds for every region as side-by-side GitHub jobs; the
+        first whole-skeleton picture (progress, not accepted).
+    [ ] Gray's plates and the other pictures vote; each region judged.
+    [ ] Start-bias check (A20) for every borrowed start.
     Task C, repair 1 (head and neck accepted; task closed): the ring is
     gone. Each section under the head is solved to silhouette targets
     from Fig. 176 and 177: the hind edge runs straight into the head,

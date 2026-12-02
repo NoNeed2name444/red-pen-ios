@@ -1,0 +1,76 @@
+{
+ "verdicts": [
+  {
+   "id": "ct-totalseg-v3",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo record metadata license id 'cc-by-4.0', access_right 'open')",
+   "evidence_url": "https://zenodo.org/api/records/22688904",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; description: \"Info: This is version 3 of the TotalSegmentator dataset. In 1939 CT images we segmented 117 anatomical structures ... Please cite this paper if you use the dataset.\"",
+   "download_answers": true,
+   "size": "37,415,622,057 bytes (content-length from HEAD)",
+   "credit": "Wasserthal J. et al., University Hospital Basel; TotalSegmentator dataset v3.0.0, Zenodo 10.5281/zenodo.22688904 (CC BY 4.0); cite Radiology: AI doi 10.1148/ryai.230024",
+   "problems": "Record found no site-wide or per-file override; only one file, licence applies to it. CT images are clinical-routine scans 'with a wide range of different pathologies' so individual cases may be abnormal; labels partly model-assisted. Paper describes v1 only. 37 GB download.",
+   "useful_for_shape": "3D labelled CT segmentations with voxel spacing in mm: vertebrae C1-C7 and the rest of the spine, ribs, sternum, clavicles, scapulae, humeri, femurs, hips, sacrum, gluteal muscles, iliopsoas, autochthon; many subjects, real scale"
+  },
+  {
+   "id": "ct-vhp-male-female",
+   "admitted": true,
+   "licence_read": "Public domain (U.S. government, NLM); access under NLM Terms and Conditions: credit 'Courtesy of the U.S. National Library of Medicine', no implied endorsement, redistributors keep data current or say it is not current; no licence or registration required since 2019",
+   "evidence_url": "https://www.nlm.nih.gov/research/visible/visible_human.html ; https://www.nlm.nih.gov/databases/download/terms_and_conditions.html ; https://datadiscovery.nlm.nih.gov/api/views/ux2j-9i9a.json",
+   "evidence_quote": "\"the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images obtained from one male cadaver and one female cadaver\" ... \"As of 2019, a license is no longer required to access the VHP datasets.\" Terms: \"acknowledge NLM as the source of the data by including the phrase 'Courtesy of the U.S. National Library of Medicine' ... not indicate or imply that NLM has endorsed its products\"",
+   "download_answers": true,
+   "size": "about_data page answers (302 then 200 HTML); Data Discovery metadata states male set ~15 GB, female ~40 GB (whole sets incl. cryosection); file hosts data.lhncbc.nlm.nih.gov/public/Visible-Human/Male-Images/ and Female-Images/ answer 200",
+   "credit": "Courtesy of the U.S. National Library of Medicine (Visible Human Project)",
+   "problems": "The NLM Terms add attribution, no-endorsement and a currency notice for redistributed data; none restricts commercial use or derivatives. The download_url is a catalogue page, not a file; actual CT files are under data.lhncbc.nlm.nih.gov. No bone or muscle labels: every structure has to be segmented from the CT. Only two individuals (male cadaver, female cadaver). The CT headers hold patient fields: do not store or quote them.",
+   "useful_for_shape": "Whole-body axial CT of two adult cadavers, 512x512 at 1 mm slice spacing with physical scale: every bone incl. C1-C7 in 3D, muscles only as unlabelled soft-tissue density"
+  },
+  {
+   "id": "ct-tcia-healthy-total-body-seg",
+   "admitted": false,
+   "licence_read": "Segmentations and clinical XLSX: CC BY 4.0; the CT images they were made from: NIH Controlled Data Access Policy (Limited); whole collection also under the TCIA Data Usage Policy and Restrictions",
+   "evidence_url": "https://www.cancerimagingarchive.net/collection/healthy-total-body-cts/",
+   "evidence_quote": "\"Images CT DICOM Download (58.95gb) ... NIH Controlled Data Access Policy ... Limited, Complete\"; \"Segmentations & Segmentation Organ Values spreadsheet Segmentation NIfTI, XLSX, and ZIP Download (108.7mb) 30 30 CC BY 4.0 ... Public\"; \"Users must abide by the TCIA Data Usage Policy and Restrictions.\"",
+   "download_answers": true,
+   "size": "Healthy-Total-Body-Cts_20260923.zip: 85,445,051 bytes (HEAD); no download_url was given in the claim",
+   "credit": "Selfridge A., Spencer B., Shiyam Sundar L., Abdelhafez Y., Nardo L., Cherry S., et al.; TCIA doi 10.7937/NC7Z-4F76",
+   "problems": "The segmentations are CC BY 4.0, but they are derived from CT images held under the NIH Controlled Data Access Policy, and the TCIA data usage policy applies site-wide. The rule is that a set derived from a restricted one inherits the restriction, so refused. The masks are automatic MOOSE output, not checked by hand, and 'may need to be re-oriented'. Which 20 bones are labelled was not verified.",
+   "useful_for_shape": "3D NIfTI label maps (mm spacing) for 30 healthy adults: 20 bones, skeletal muscle and psoas as tissue classes, not individual muscles; refused on licence lineage"
+  },
+  {
+   "id": "ct-bonedat-lumbopelvic",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 (Zenodo metadata 'cc-by-4.0' on record 15189761 and on all seven part records 15188359, 15189451, 15189455, 15189459, 15189469, 15189474, 15189605)",
+   "evidence_url": "https://zenodo.org/api/records/15189761",
+   "evidence_quote": "\"license\": {\"id\": \"cc-by-4.0\"}; \"BoneDat is a comprehensive standardized human bone morphology dataset derived from 278 clinical lumbopelvic Computed Tomography (CT) scans ... The folder \\\"additional_data\\\" provides results and metadata of the examples in the associated article\"",
+   "download_answers": true,
+   "size": "additional_data.zip: 3,735,101,444 bytes (HEAD); full data are in seven .rar parts of 27-48 GB each (~317 GB)",
+   "credit": "Henyš P., Kuchař M. et al., BoneDat, Zenodo 10.5281/zenodo.15189761 (CC BY 4.0)",
+   "problems": "Not a whole-region source: it covers only the pelvis, sacrum and L4/L5, with no cervical vertebrae and no muscles, so it belongs in the pelvis or lumbar region. The claimed download_url (additional_data.zip) holds only the article's example results and metadata. The segmentations and templates are in the seven multi-part RARs (~317 GB). It comes from clinical CTs, ages 16-91. No upstream restriction was found.",
+   "useful_for_shape": "3D segmentations, meshes and a cohort-average template in mm for the hip bones, sacrum and L4/L5 vertebrae (278 adults); nothing for the cervical spine or the muscles"
+  },
+  {
+   "id": "mesh-nih3d-3dpx-002307-c1c4",
+   "admitted": true,
+   "licence_read": "CC-BY (per-entry metadata field 'license': 'CC-BY' in all three submission versions; version not stated)",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-002307",
+   "evidence_quote": "\"title\": \"Cervical vertebrae 1-4\", \"license\": \"CC-BY\", \"description\": \"<p>Cervical vertebra 1-4 from CT.</p>\"",
+   "download_answers": false,
+   "size": "input STL c1-c4_combined-2_0.stl fileSize 16,055,380 bytes (API metadata); 29,192 vertices, watertight",
+   "credit": "NIH 3D entry 3DPX-002307, uploader 'nevitdilmen' (CC BY)",
+   "problems": "The claimed download_url (https://3d.nih.gov/entries/download/2307/2) returns the site's HTML app, not a file. The S3 file address in the API (nih3d-v2-data-cln-media-prod.s3.amazonaws.com/856716/...) returned 403 AccessDenied to both a HEAD and a ranged GET through the proxy. The upload was made by an individual (not a U.S. government work). Whose CT it came from, and whether it is normal and adult, is not stated. Scale units are unverified. The API holds the uploader's e-mail address: it is not reproduced here.",
+   "useful_for_shape": "One 3D surface mesh of atlas, axis, C3 and C4 from a single CT; units probably mm but not confirmed"
+  },
+  {
+   "id": "mesh-nih3d-3dpx-000905-vertebral-column",
+   "admitted": false,
+   "licence_read": "CC-BY (per-entry metadata field), but the description says 'This model is for educational purposes or 3D printing projects'",
+   "evidence_url": "https://3d.nih.gov/api/entries/3DPX-000905",
+   "evidence_quote": "\"license\": \"CC-BY\"; \"This model is for educational purposes or 3D printing projects. It is derived from CT of the vertebral region with dynamic topology resurfacing of the cervical vertebral bones ... Dummy nerve roots were added\"",
+   "download_answers": false,
+   "size": "",
+   "credit": "NIH 3D entry 3DPX-000905 (uploader printhuman.org)",
+   "problems": "The description contradicts the CC-BY field with an educational-use framing, so the terms are unclear and the entry is refused. The bones were resurfaced by sculpting ('dynamic topology resurfacing') and had invented nerve roots added, so the shape is not faithful to the CT. No download_url was given and none was tested.",
+   "useful_for_shape": "A sculpted, resurfaced hybrid of the cervical vertebrae with dummy nerve roots: an artist's model, not reliable measured shape"
+  }
+ ]
+}

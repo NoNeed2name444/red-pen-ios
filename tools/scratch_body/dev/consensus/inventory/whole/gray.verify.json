@@ -1,0 +1,64 @@
+{
+ "verdicts": [
+  {
+   "id": "gray1918-cervical-plates",
+   "admitted": true,
+   "licence_read": "Public domain (US, published before 1 Jan 1931) + PD-scan; Commons wikitext on each of Gray84, 85, 86, 87, 88, 89, 104, 105 reads {{PD-scan|PD-old-100-1923}} (the list claimed 'PD-old-100-expired'; the actual tag is PD-old-100-1923, same effect)",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray84.png",
+   "evidence_quote": "This file is in the public domain because it is a mere mechanical scan or photocopy of a public domain original ... This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931. ... Creative Commons Public Domain Mark 1.0",
+   "download_answers": true,
+   "size": "Gray84.png 16,496 bytes (500 x 252 px); HEAD via Special:FilePath -> upload.wikimedia.org 200 image/png",
+   "useful_for_shape": "2D line drawings, one view each: typical cervical vertebra from above (84) and side (85), atlas (86), axis from above (87) and side (88), C7 (89); no scale bar, small images (about 500 px). Gray104/105 are ossification-centre diagrams (developmental), not adult shape: use them for nothing but labels.",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed. (Lea & Febiger, Philadelphia, 1918), plates via Wikimedia Commons (scans from Bartleby.com); public domain.",
+   "problems": "Commons credits every plate to Henry Vandyke Carter and dates it 'before 1858', which is not accurate for all 1918-edition figures; the US status rests on 1918 publication, not on the credit. Author death years (Gray 1861, Carter 1897) are from memory, not read on a page; the 1918 editor W. H. Lewis is shown by archive.org only as '1870-' (death year unknown from what I read), so life+70 status outside the US for any figure new to the 1918 edition is unconfirmed; US public domain by 1918 publication is confirmed by the tag. Gray104/105 give no adult shape. No physical scale."
+  },
+  {
+   "id": "gray1918-thorax-spalteholz-112-114",
+   "admitted": true,
+   "licence_read": "Public domain (US, published before 1 Jan 1931) + PD-scan; wikitext of Gray112 and Gray114 reads {{PD-scan|PD-old-100-1923}}",
+   "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Gray112.png&action=raw",
+   "evidence_quote": "|description = The thorax from in front. (Spalteholz.) ... == {{int:license-header}} == {{PD-scan|PD-old-100-1923}}  (Gray114: 'The thorax from the right. (Spalteholz.)' same tag; rendered tag text read on File:Gray84.png: 'public domain in the United States because it was published ... before January 1, 1931')",
+   "download_answers": true,
+   "size": "Gray112.png 73,595 bytes; HEAD 200 image/png via upload.wikimedia.org",
+   "useful_for_shape": "2D drawings of the whole thoracic cage (ribs, sternum, costal cartilages, thoracic vertebrae) in anterior (112) and right lateral (114) views; proportions only, no scale bar.",
+   "credit": "Gray's Anatomy 1918, Figs 112 and 114 (after Spalteholz), via Wikimedia Commons; public domain.",
+   "problems": "Figures are after Werner Spalteholz, but Commons credits Carter (wrong). Spalteholz's death year (1940, from memory, not read) would put him >70 years dead; US status rests on 1918 publication regardless. First raw fetch hit a Wikimedia error page; a retry returned the wikitext. No physical scale."
+  },
+  {
+   "id": "gray1918-myology-plates",
+   "admitted": true,
+   "licence_read": "Public domain (US, published before 1 Jan 1931) + PD-scan; I read the wikitext of every file Gray376.png through Gray440.png (65 items; Gray406 redirects to File:Muscles_of_the_male_perineum-Gray406.png, read too): each carries {{PD-scan|PD-old-100-1923}}, no other licence tag",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Gray409.png",
+   "evidence_quote": "Gray409 wikitext: '|description = Muscles connecting the upper extremity to the vertebral column. ... {{PD-scan|PD-old-100-1923}}'; rendered tag text (File:Gray84.png): 'This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.'",
+   "download_answers": true,
+   "size": "Gray409.png 176,092 bytes; HEAD 200 image/png via upload.wikimedia.org",
+   "useful_for_shape": "2D drawings of surface and deep muscles of head, neck, trunk, back, perineum and limbs in single views (anterior/posterior/lateral), no scale bar; not a 3D or measured source. Several items in the range give no muscle shape and must be dropped: 376 (sarcomere diagram, after Schafer), 377 (subcutaneous tissue of a young rabbit, animal, microscopic), 384 and 440 (cross-section diagrams), 398 (inguinal ligaments), 408 (structure of vagina), 431 (fossa ovalis).",
+   "credit": "Gray's Anatomy 1918, Section IV Myology, Figs 376-440, via Wikimedia Commons; public domain.",
+   "problems": "The claimed 'about 376-440' range is mixed: the non-shape items listed above (one an animal histology figure) must be excluded per plate. Some figures are 'after' other anatomists (e.g. Schafer); Commons credits all to Carter. Several raw fetches were rate-limited (Wikimedia error/429) and succeeded on retry. Death years of the 1918 editor and of uncredited 1918 illustrators are unknown from what I read; US status rests on 1918 publication."
+  },
+  {
+   "id": "gray1918-archive-scan",
+   "admitted": false,
+   "licence_read": "could not read: the item metadata has no licenseurl or rights field and the details page states no licence; only 'date: 1918', 'publisher: Philadelphia : Lea & Febiger', creators 'Gray, Henry, 1825-1861' and 'Lewis, Warren Harmon, 1870-'",
+   "evidence_url": "https://archive.org/metadata/anatomyofhumanbo1918gray/metadata",
+   "evidence_quote": "\"creator\":[\"Gray, Henry, 1825-1861\",\"Lewis, Warren Harmon, 1870-\"], ... \"publisher\":\"Philadelphia : Lea & Febiger\",\"date\":\"1918\" (no licence field present)",
+   "download_answers": true,
+   "size": "139,273,607 bytes (PDF; HEAD 302 to dn760101.eu.archive.org then 200 application/pdf); over the 20 MB fetch limit, body not downloaded",
+   "useful_for_shape": "Same 1918 plates as the Commons sets (2D, no scale) plus the text's stated measures; duplicates the Commons plates, so admitting it would double-weight the same drawings in the average.",
+   "credit": "",
+   "problems": "No licence words on the item to quote; public domain is only inferred from the 1918 US publication date. Editor W. H. Lewis's death year is not given ('1870-'). It also duplicates the admitted Commons plates. Refused under 'when in doubt, refuse'; the text measures could be revisited if the owner accepts US-publication-date public domain without a stated licence."
+  },
+  {
+   "id": "gray1918-bartleby-107",
+   "admitted": false,
+   "licence_read": "could not read",
+   "evidence_url": "https://www.bartleby.com/107/",
+   "evidence_quote": "",
+   "download_answers": false,
+   "size": "",
+   "useful_for_shape": "None obtainable: the site no longer serves the book.",
+   "credit": "",
+   "problems": "https://www.bartleby.com/107/ answers 301 to support.bartleby.com '...Important-Update-Bartleby-is-Retiring-Everything-You-Need-to-Know', which returns 403. No licence, no download address, and the content duplicates the Commons plates (which were scanned from Bartleby)."
+  }
+ ]
+}

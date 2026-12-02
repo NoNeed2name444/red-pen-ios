@@ -1,0 +1,160 @@
+{
+ "verdicts": [
+  {
+   "id": "nlm-visible-human",
+   "admitted": true,
+   "licence_read": "Public domain as declared by NLM, with NLM download Terms and Conditions (attribution 'Courtesy of the U.S. National Library of Medicine', no implied endorsement; redistributors keep data current or say it is not current). No NC, no SA, no restriction on derivatives.",
+   "evidence_url": "https://www.nlm.nih.gov/research/visible/visible_human.html",
+   "evidence_quote": "\"the VHP provides a public-domain library of cross-sectional cryosection, CT, and MRI images obtained from one male cadaver and one female cadaver\" ... \"As of 2019, a license is no longer required to access the VHP datasets.\" Male-Images/README: \"Image data usage is approved in accordance with the conditions as stated in the NLM Terms and Conditions at https://www.nlm.nih.gov/databases/download/terms_and_conditions.html\"; that page: \"Users of the data agree to: acknowledge NLM as the source of the data by including the phrase \\\"Courtesy of the U.S. National Library of Medicine\\\" ... not indicate or imply that NLM has endorsed its products\"",
+   "download_answers": true,
+   "size": "Male set about 15 GB stated in the datadiscovery metadata (Male-Images index page 1,900 bytes); not downloaded",
+   "credit": "Courtesy of the U.S. National Library of Medicine (Visible Human Project)",
+   "problems": "Licence words are 'public-domain library' plus custom NLM download terms (attribution and no-endorsement only); the Socrata datadiscovery record has license=null. The data were produced under contract (not strictly an NLM employee work), so 'U.S. government work' is NLM's public-domain declaration rather than 17 USC 105 on its face. download_url about_data redirects (302) to /Diagnostic-Imaging/Visible-Human-Project/ux2j-9i9a, which answers 200; actual files are at data.lhncbc.nlm.nih.gov/public/Visible-Human/. Only the cryosection photographs belong to this (non-radiology) class; the CT/MRI parts are radiology. Two individuals only.",
+   "useful_for_shape": "Real 3D: full-body axial cryosection colour photographs at 1 mm spacing, 0.33 mm pixels (stated), so every bone incl. C1-C7 and the skeletal muscles can be segmented at physical scale; one adult male, one adult female."
+  },
+  {
+   "id": "commons-charles-univ-anthro-cc0",
+   "admitted": true,
+   "licence_read": "Per item: 170 of 186 files CC0; 16 files CC BY-SA 4.0 (all 'Cranium - ...' files). All atlas, axis and cervical files read are CC0.",
+   "evidence_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category:Anthropological_collections_of_the_Department_of_Biology_and_Environmental_Studies_(Charles_University)&prop=imageinfo&iiprop=extmetadata",
+   "evidence_quote": "File:Vertebra - atlas, axis (superior).jpg: LicenseShortName \"CC0\", UsageTerms \"Creative Commons Zero, Public Domain Dedication\", Artist MAKY.OREL, Credit \"Own work\". Category scan: Counter({'CC0': 170, 'CC BY-SA 4.0': 16}); e.g. \"CC BY-SA 4.0 | File:Cranium - inferior view with atlas.jpg\"",
+   "download_answers": false,
+   "size": "atlas-axis photo 3,264,500 bytes (API imageinfo); 186 files in category",
+   "credit": "MAKY.OREL, Wikimedia Commons, CC0 (Charles University anthropological collections)",
+   "problems": "Claim 'CC0' for the whole category is false: 16 files are CC BY-SA 4.0 and must be excluded (Cranium - basis cranii interna x3, concha nasalis detail, foramen magnum detail, inferior view with atlas, inferior view, lateral view 2, orbita x2, os ethmoidale lamina cribrosa, os parietale inner side, sinus frontalis detail, splanchnocranium anterior x2, sutura detail). Admission covers only CC0 files. Also exclude baby crania (child), 'Femur - malformed', damaged items and the 'Scapula, clavicula - posterior (model)' file (a model, not a bone). upload.wikimedia.org returned HTTP 429 (rate limit) to HEAD, so the download address was not confirmed. Photographs: no scale bar checked; mixed individuals.",
+   "useful_for_shape": "2D photographs of dry adult bones in several views: atlas, axis (superior, lateral, posterior), articulated cervical set (anterior, posterior, from below), thoracic, lumbar, ribs, pelvis, limb bones; no physical scale verified."
+  },
+  {
+   "id": "commons-elon-3d-bones-cc-by",
+   "admitted": true,
+   "licence_read": "CC BY 4.0 on the Commons file page for Human atlas bone.stl; upstream Sketchfab gallery (ebauer4) is mixed: Human Atlas C1, Human Axis C2, Human Cervical Vertebra (C3 or C4) are 'CC Attribution', but Human Thoracic Vertebra, Human Lumbar Vertebra, one Human Scapula, Human Humerus (one version), Human Sphenoid, Human Fetal Skull are 'CC Attribution-NonCommercial-NoDerivs' or no licence.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Human_atlas_bone.stl ; https://api.sketchfab.com/v3/models?user=ebauer4",
+   "evidence_quote": "Commons: LicenseShortName \"CC BY 4.0\"; Artist \"Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University.\"; Credit \"From the gallery of Eric Bauer, released under the Attribution 4.0 International (CC BY 4.0) license, also with written permission.\" Sketchfab: \"Human Atlas C1 vertebra | CC Attribution\", \"Human Axis C2 vertebra | CC Attribution\", \"Human Cervical Vertebra (C3 or C4) | CC Attribution\", \"Human Lumbar Vertebra | CC Attribution-NonCommercial-NoDerivs\", \"Human Thoracic Vertebra | CC Attribution-NonCommercial-NoDerivs\"",
+   "download_answers": false,
+   "size": "Human_atlas_bone.stl 4,137,034 bytes (API imageinfo)",
+   "credit": "Eric Bauer and the donor-based undergraduate human anatomy lab at Elon University, CC BY 4.0",
+   "problems": "Admit ONLY atlas (Commons file read), axis and the C3-or-C4 vertebra (Sketchfab says CC Attribution) and other bones only after each file's own licence is read. Refuse the thoracic and lumbar vertebra and any model whose Sketchfab licence is NC-ND, despite Commons' 'written permission' note (permission not seen). Commons category listing and upload.wikimedia.org HEAD were refused with HTTP 429 (rate limit), so the other Commons files and the download address were not confirmed. Cervical level is 'C3 or C4' only.",
+   "useful_for_shape": "3D photogrammetry meshes of single real adult donor bones (atlas, axis, one C3/C4); physical scale not verified."
+  },
+  {
+   "id": "bodyparts3d-2025-cc-by",
+   "admitted": true,
+   "licence_read": "Creative Commons Attribution 4.0 International (license page last updated 2025/02/27); NBDC archive Terms of Service defer to the per-database Creative Commons licence.",
+   "evidence_url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "evidence_quote": "\"The license for this database is specified in the Creative Commons Attribution 4.0 International. If you use data from this database, please be sure attribute this database as follows: \\\"BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International\\\".\" NBDC Terms Art. 3(3): \"individual data deposited in the Service's databases are subject to Creative Commons license conditions (displayed in the metadata of each data item)\"",
+   "download_answers": true,
+   "size": "partof_BP3D_4.0_obj_99.zip 64,785,437 bytes (Content-Length); isa_BP3D_4.0_obj_99.zip 136 MB stated on page",
+   "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "problems": "download_url is a page; the files are https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip and isa_BP3D_4.0_obj_99.zip. Older releases of BodyParts3D carried different terms; use only the archive release under this licence. One modelled adult male only; mesh units not checked.",
+   "useful_for_shape": "3D polygon meshes of one whole-body adult male model segmented into FMA parts: whole skeleton incl. C1-C7 and individual skeletal muscles; scale not verified."
+  },
+  {
+   "id": "totalsegmentator-ct-v3",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 (Zenodo record metadata license id 'cc-by-4.0', access_right open) for record 22688904 (v3.0.0).",
+   "evidence_url": "https://zenodo.org/api/records/22688904",
+   "evidence_quote": "license {'id': 'cc-by-4.0'}, access_right 'open', version '3.0.0', title 'Dataset with segmentations of 117 important anatomical structures in 1939 CT images'; description: \"We added 291 pediatric CT images\" and \"The dataset contains a wide range of different pathologies\"",
+   "download_answers": true,
+   "size": "37,415,622,057 bytes (Content-Length)",
+   "credit": "TotalSegmentator dataset v3, Research and Analysis, University Hospital Basel, CC BY 4.0",
+   "problems": "Out of this class: it is CT (radiology), not a photograph or drawing; it should be judged in the radiology class so it is not counted twice. The v2 (1228 CT) record named in the title was not checked. Contains 291 paediatric scans and pathological cases that would have to be filtered out before averaging.",
+   "useful_for_shape": "Real 3D labelled CT volumes with physical voxel scale: vertebrae C1-C7, ribs, limb bones, some muscles; but it belongs to the radiology class, and children and pathologies must be filtered."
+  },
+  {
+   "id": "wellcome-albinus-1747-plates",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (per-item licence field on the IIIF image location).",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/p5y4txwa?include=items,production,contributors",
+   "evidence_quote": "\"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}; title \"An écorché figure, front view, with left arm extended, showing the second order of the muscles. Engraving by L.P. Boitard after B.S. Albinus, 1747.\"; contributors \"Albinus, Bernhard Siegfried,1697-1770\", \"Boitard, Louis-Pierre, active 1733-1763.\"; production \"Londini [London] : Impensis J. & P. Knapton, 1747.\"",
+   "download_answers": true,
+   "size": "not stated by server (image/jpeg, HTTP 200)",
+   "credit": "Wellcome Collection, Public Domain Mark (L.P. Boitard after B.S. Albinus, 1747)",
+   "problems": "This work is ONE plate (Tab. II, muscles second order, front view), not skeleton or cervical plates as claimed. 1747 London edition. Albinus d.1770; Boitard active to 1763 (death year not given in record, but printed 1747).",
+   "useful_for_shape": "One 2D front-view engraving of the whole-body musculature (second layer); proportions drawn carefully but no physical scale; no skeleton or cervical detail in this item."
+  },
+  {
+   "id": "wellcome-albinus-tabulae-book",
+   "admitted": true,
+   "licence_read": "Public Domain Mark on the digital (IIIF presentation) item and in the IIIF manifest.",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/a43g5vnz?include=items,production,contributors",
+   "evidence_quote": "\"url\":\"https://iiif.wellcomecollection.org/presentation/v2/b33543963\",\"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}; production \"Lugduni Batavorum : Prostant apud Joannem & Hermannum Verbeek, 1747.\"; contributor \"Albinus, Bernhard Siegfried, 1697-1770\". Manifest: license \"http://creativecommons.org/publicdomain/mark/1.0/\"",
+   "download_answers": true,
+   "size": "manifest 536,056 bytes (HEAD gives 405; ranged GET 200), 186 canvases",
+   "credit": "Wellcome Collection, Public Domain Mark (Albinus, Tabulae sceleti et musculorum, Leiden 1747)",
+   "problems": "Engraver (Jan Wandelaar for the Leiden edition) is not named in the record I read; printed 1747 so long out of copyright. Manifest canvases are unlabelled, so specific skeleton/cervical plates must be located by viewing.",
+   "useful_for_shape": "2D engraved plates of the whole skeleton (front, back, side) and muscle layers; carefully proportioned, no physical scale; cervical vertebrae only as part of whole-skeleton views unless a separate plate is found."
+  },
+  {
+   "id": "wellcome-cheselden-osteographia",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (per-item licence field) for work b8hkt6th.",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/b8hkt6th?include=items,production,contributors",
+   "evidence_quote": "title \"W. Cheselden, \\\"Osteographia\\\", 1733: skeleton\"; description \"Grinning skeleton (unlettered impression).\"; \"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}",
+   "download_answers": true,
+   "size": "info.json 1,293 bytes (image L0013639)",
+   "credit": "Wellcome Collection, Public Domain Mark (W. Cheselden, Osteographia, 1733)",
+   "problems": "download_url was empty in the claim; the image is https://iiif.wellcomecollection.org/image/L0013639/. The record has no contributors or production date; 1733 only in the title; author and engraver death years not stated in the record (printed 1733). This item is one whole-skeleton plate, not individual bones or cervical vertebrae as claimed.",
+   "useful_for_shape": "One 2D engraving of a whole articulated skeleton in a single view; no physical scale; no separate cervical detail."
+  },
+  {
+   "id": "wellcome-whishaw-c1-c2",
+   "admitted": true,
+   "licence_read": "Public Domain Mark (per-item licence field on the IIIF image).",
+   "evidence_url": "https://api.wellcomecollection.org/catalogue/v2/works/cbdzqwds?include=items,production,contributors",
+   "evidence_quote": "\"license\":{\"id\":\"pdm\",\"label\":\"Public Domain Mark\"}; lettering \"The first and second cervical vertebra (atlas & axis) ... Drawn from nature. J.C. Whishaw ; Nov. 1st 1852\"; contributor \"Whishaw, J. C., 1833-1895.\"",
+   "download_answers": true,
+   "size": "info.json 1,283 bytes",
+   "credit": "J.C. Whishaw, 1852, Wellcome Collection, Public Domain Mark",
+   "problems": "Unpublished watercolour; artist died 1895 (more than 70 years). Physical item temporarily unavailable, digital image open.",
+   "useful_for_shape": "2D watercolour drawings from nature of the atlas and axis in several numbered views; no physical scale."
+  },
+  {
+   "id": "commons-sobotta-1906-1911",
+   "admitted": true,
+   "licence_read": "Public domain (Commons licence field 'pd', Copyrighted False; tags PD-old-80-expired, PD-scan) for File:Sobo 1909 182.png only.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_182.png",
+   "evidence_quote": "LicenseShortName \"Public domain\"; Artist \"Dr. Johannes Sobotta\"; Credit \"Sobotta's Atlas and Text-book of Human Anatomy 1909\"; ImageDescription \"An anatomical illustration from the 1909 edition of Sobotta's Atlas and Text-book of Human Anatomy with English terminology.\"; categories \"PD-old-80-expired\", \"Atlanto-axial joint\"",
+   "download_answers": false,
+   "size": "3,875,937 bytes (API imageinfo)",
+   "credit": "Sobotta, Atlas and Text-book of Human Anatomy (1909), public domain, via Wikimedia Commons",
+   "problems": "Only this one file was read; other Sobotta figures are not covered. Printed 1909 (before 1929). Sobotta's death year and the illustrators' names and death years are not stated on the file page (unknown from what I read). upload.wikimedia.org returned HTTP 429 to HEAD.",
+   "useful_for_shape": "2D drawing of the cervical vertebrae / atlanto-axial joint in one view; no physical scale."
+  },
+  {
+   "id": "commons-braus-1921",
+   "admitted": true,
+   "licence_read": "Public domain (Commons licence field 'pd', Copyrighted False; tags PD-old-100-expired, PD-Art) for File:Braus 1921 47.png only.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Braus_1921_47.png",
+   "evidence_quote": "LicenseShortName \"Public domain\"; Artist \"Braus, Hermann\"; ImageDescription \"An anatomical illustration from the 1921 German edition of Anatomie des Menschen\"; categories \"PD-old-100-expired\", \"Human cervical vertebrae with bony landmarks labeled\"",
+   "download_answers": false,
+   "size": "7,959,237 bytes (API imageinfo)",
+   "credit": "Hermann Braus, Anatomie des Menschen (1921), public domain, via Wikimedia Commons",
+   "problems": "Printed 1921 (before 1929). Braus's death year and the illustrator's name and death year are not stated on the file page (unknown); if the illustrator died after 1956 the plate could still be protected outside the U.S. upload.wikimedia.org returned HTTP 429 to HEAD. Only this one file read.",
+   "useful_for_shape": "2D labelled drawing of cervical vertebrae with landmarks; no physical scale."
+  },
+  {
+   "id": "commons-holden-osteology",
+   "admitted": true,
+   "licence_read": "Public domain (Commons licence field 'pd', Copyrighted False; tag PD-old-70-expired) for Plt45 only.",
+   "evidence_url": "https://commons.wikimedia.org/wiki/File:Holden%27s_human_osteology_(1899)_-_Plt45.png",
+   "evidence_quote": "LicenseShortName \"Public domain\"; Artist \"Luther Holden (1815–1905)\"; Credit \"Plate 45, Holden's human osteology (1887)\"; DateTimeOriginal \"1887\"; ImageDescription \"Muscles of the back of the neck.\"",
+   "download_answers": false,
+   "size": "698,421 bytes (API imageinfo)",
+   "credit": "Luther Holden, Human Osteology (1887), plate 45, public domain, via Wikimedia Commons",
+   "problems": "File name says 1899 but credit says 1887 edition; both before 1929; Holden died 1905. Lithographer not named (unknown). Only Plt45 read; Dixon, Quain, Cunningham, Gerrish and other Holden plates are NOT covered by this verdict. upload.wikimedia.org returned HTTP 429 to HEAD.",
+   "useful_for_shape": "2D drawing of the occipital bone, atlas and axis with the attachments of the back-of-neck muscles, one posterior view; no physical scale."
+  },
+  {
+   "id": "servier-medical-art",
+   "admitted": false,
+   "licence_read": "CC BY 4.0 for the medical images (site content and logos excluded).",
+   "evidence_url": "https://smart.servier.com/terms-of-use/",
+   "evidence_quote": "\"The medical images provided in the Servier Medical Art library are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) . Under this license, Users are free to: Share — Copy and redistribute the images in any medium or format, including for commercial purposes.\"",
+   "download_answers": true,
+   "size": "home page only (no item URL given)",
+   "credit": "Servier Medical Art (https://smart.servier.com/), CC BY 4.0",
+   "problems": "The claimed licence URL /frequently-asked-questions/ returns 404; terms read at /terms-of-use/. No specific item or download address was given. Section 6 of the terms says site content 'cannot be used ... for commercial purposes unless stated otherwise in the Creative Commons licence' (the CC BY licence does state otherwise for images). Refused for shape, not licence.",
+   "useful_for_shape": "None: schematic pictograms and cartoon-style illustrations, not measured anatomy."
+  }
+ ]
+}
