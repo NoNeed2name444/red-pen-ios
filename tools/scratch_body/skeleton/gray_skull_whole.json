@@ -233,14 +233,6 @@
      "words": "traversed by a crucial suture formed by the junction of the four bones of which it is composed"
     },
     {
-     "name": "suture of the os incisivum",
-     "latin": "os incisivum",
-     "kind": "curve",
-     "on": "hard palate",
-     "page": 180,
-     "words": "marking off the os incisivum or premaxillary bone"
-    },
-    {
      "name": "greater palatine foramen",
      "kind": "ring",
      "on": "hard palate",
@@ -545,7 +537,7 @@
     },
     {
      "name": "jugular process",
-     "kind": "sheet",
+     "kind": "point",
      "on": "occipital bone",
      "page": 181,
      "words": "Lateral to each condyle is the jugular process which gives attachment to the Rectus capitis lateralis muscle"
@@ -1035,6 +1027,13 @@
      "on": "cranium",
      "page": 182,
      "words": "Entering into its formation are the frontal, the parietal, the occipital, the temporal, and the great wing of the"
+    },
+    {
+     "name": "temporal process of the zygomatic",
+     "kind": "point",
+     "on": "zygomatic bone",
+     "page": 183,
+     "words": "the temporal process of the zygomatic, the two being united by an oblique suture"
     }
    ],
    "articulations": [
@@ -1042,6 +1041,11 @@
      "with": "mandible",
      "page": 184,
      "words": "The anterior and larger part of the fossa articulates with the condyle of the mandible and is limited behind by the external acoustic meatus"
+    },
+    {
+     "with": "temporal squama (frontal, where the sphenoparietal suture is absent)",
+     "page": 182,
+     "words": "is absent in those cases where the frontal articulates with the temporal squama"
     }
    ],
    "attachments": [
@@ -1108,13 +1112,6 @@
      "on": "norma occipitalis",
      "page": 185,
      "words": "extending downward and lateralward from the hinder end of the sagittal suture is the deeply serrated lambdoidal suture joining the parietals to the occipital"
-    },
-    {
-     "name": "sutural bones",
-     "kind": "region",
-     "on": "lambdoidal suture",
-     "page": 185,
-     "words": "it frequently contains one or more sutural bones"
     },
     {
      "name": "external occipital protuberance (inion)",
@@ -1201,7 +1198,15 @@
     }
    ],
    "measures": [],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "sutural bones",
+     "why": "variant",
+     "page": 185,
+     "words": "it frequently contains one or more sutural bones"
+    }
+   ]
   },
   {
    "id": "skull_from_in_front",
@@ -1724,7 +1729,7 @@
     },
     {
      "name": "crista galli",
-     "kind": "sheet",
+     "kind": "curve",
      "on": "ethmoid",
      "page": 190,
      "words": "the crista galli, the free margin of which affords attachment to the falx cerebri"
@@ -2079,11 +2084,11 @@
      "words": "the depression for the semilunar ganglion and the orifice of the carotid canal"
     },
     {
-     "name": "groove leading to the hiatus of the facial canal",
-     "kind": "curve",
-     "on": "anterior surface of the petrous part",
+     "name": "sphenoidal angle of the parietal",
+     "kind": "point",
+     "on": "parietal bone",
      "page": 192,
-     "words": "the groove leading to the hiatus of the facial canal, for the transmission of the greater superficial petrosal nerve"
+     "words": "the anterior runs forward and upward to the sphenoidal angle of the parietal"
     }
    ],
    "articulations": [
@@ -2183,13 +2188,6 @@
      "words": "is grooved for the superior petrosal sinus, and presents at its medial end a notch upon which the trigeminal nerve rests"
     },
     {
-     "name": "grooves for the transverse sinuses",
-     "kind": "curve",
-     "on": "posterior fossa",
-     "page": 192,
-     "words": "The fossa is limited behind by the grooves for the transverse sinuses"
-    },
-    {
      "name": "foramen magnum",
      "kind": "ring",
      "on": "occipital bone",
@@ -2274,7 +2272,7 @@
      "words": "separated from one another by the internal occipital crest, which serves for the attachment of the falx cerebelli, and lodges the occipital sinus"
     },
     {
-     "name": "deep grooves for the transverse sinuses",
+     "name": "transverse sinus groove",
      "kind": "curve",
      "on": "occipital, parietal and temporal bones",
      "page": 193,
@@ -2293,6 +2291,13 @@
      "on": "occipital bone",
      "page": 193,
      "words": "the orifice of the mastoid foramen may be seen; and, just previous to its termination, the condyloid canal opens into it"
+    },
+    {
+     "name": "mastoid angle of the parietal",
+     "kind": "point",
+     "on": "parietal bone",
+     "page": 193,
+     "words": "grooves the occipital, the mastoid angle of the parietal, the mastoid portion of the temporal"
     }
    ],
    "articulations": [
@@ -2632,6 +2637,20 @@
      "on": "lateral wall",
      "page": 189,
      "words": "formed by the orbital process of the zygomatic and the orbital surface of the great wing"
+    },
+    {
+     "name": "frontal process of the maxilla",
+     "kind": "sheet",
+     "on": "medial wall",
+     "page": 189,
+     "words": "formed from before backward by the frontal process of the maxilla, the lacrimal, the lamina papyracea"
+    },
+    {
+     "name": "orbital plate of the frontal",
+     "kind": "sheet",
+     "on": "roof of the orbit",
+     "page": 188,
+     "words": "formed in front by the orbital plate of the frontal"
     }
    ],
    "articulations": [
@@ -3424,6 +3443,11 @@
      "with": "temporal",
      "page": 184,
      "words": "behind, by the articular tubercle of the temporal and the spina angularis of the sphenoid"
+    },
+    {
+     "with": "sphenoid (occasionally, with the maxilla, at the anterior end of the inferior orbital fissure)",
+     "page": 185,
+     "words": "Occasionally the maxilla and the sphenoid articulate with each other at the anterior extremity of this fissure"
     }
    ],
    "attachments": [
@@ -3702,13 +3726,6 @@
      "words": "traversed by a crucial suture formed by the junction of the four bones of which it is composed"
     },
     {
-     "name": "suture of the os incisivum",
-     "kind": "curve",
-     "on": "skull",
-     "page": 180,
-     "words": "marking off the os incisivum or premaxillary bone"
-    },
-    {
      "name": "lacrimomaxillary, lacrimoethmoidal, sphenoethmoidal sutures",
      "kind": "curve",
      "on": "skull",
@@ -3716,7 +3733,7 @@
      "words": "It exhibits three vertical sutures, viz., the lacrimomaxillary, lacrimoethmoidal, and sphenoethmoidal"
     },
     {
-     "name": "frontomaxillary, frontolacrimal, frontoethmoidal, sphenofrontal sutures",
+     "name": "frontomaxillary, frontolacrimal, frontoethmoidal sutures",
      "kind": "curve",
      "on": "skull",
      "page": 189,
@@ -3728,13 +3745,6 @@
      "on": "skull",
      "page": 189,
      "words": "below by the zygomatic bone and maxilla, united by the zygomaticomaxillary suture"
-    },
-    {
-     "name": "sutural bones",
-     "kind": "curve",
-     "on": "skull",
-     "page": 185,
-     "words": "it frequently contains one or more sutural bones"
     },
     {
      "name": "bregma",
@@ -3870,20 +3880,6 @@
      "words": "The center of the orifice of the external acoustic meatus"
     },
     {
-     "name": "dacryon (craniometric definition)",
-     "kind": "point",
-     "on": "skull",
-     "page": 198,
-     "words": "The point of union of the antero-superior angle of the lacrimal with the frontal bone and the frontal process of the maxilla"
-    },
-    {
-     "name": "pterion (craniometric definition)",
-     "kind": "point",
-     "on": "skull",
-     "page": 198,
-     "words": "The point where the great wing of the sphenoid joins the sphenoidal angle of the parietal"
-    },
-    {
      "name": "buttress (ridge between anterior and middle fossae)",
      "kind": "curve",
      "on": "base of the skull",
@@ -3903,28 +3899,6 @@
      "on": "sella turcica",
      "page": 199,
      "words": "This part has been termed the center of resistance"
-    },
-    {
-     "name": "endognathion",
-     "kind": "region",
-     "on": "premaxilla",
-     "page": 199,
-     "words": "is called an endognathion; the lateral segment, bearing the lateral incisor, is called a mesognathion"
-    },
-    {
-     "name": "mesognathion",
-     "kind": "region",
-     "on": "premaxilla",
-     "page": 199,
-     "words": "the lateral segment, bearing the lateral incisor, is called a mesognathion"
-    },
-    {
-     "name": "os incisivum (premaxillary bone)",
-     "latin": "os incisivum",
-     "kind": "region",
-     "on": "maxilla",
-     "page": 180,
-     "words": "marking off the os incisivum or premaxillary bone"
     }
    ],
    "articulations": [],
@@ -4027,7 +4001,27 @@
      "words": "while its width is represented by the distance between the zygomatic arches"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "sutural bones",
+     "why": "variant",
+     "page": 185,
+     "words": "it frequently contains one or more sutural bones"
+    },
+    {
+     "name": "endognathion",
+     "why": "deformity",
+     "page": 199,
+     "words": "is called an endognathion; the lateral segment, bearing the lateral incisor, is called a mesognathion"
+    },
+    {
+     "name": "mesognathion",
+     "why": "deformity",
+     "page": 199,
+     "words": "the lateral segment, bearing the lateral incisor, is called a mesognathion"
+    }
+   ]
   },
   {
    "id": "skull_sex_differences",
@@ -4042,7 +4036,7 @@
    "gray_name": "Sexual differences in the skull",
    "pages": [
     197,
-    197
+    198
    ],
    "figures": [],
    "parts": [
@@ -4104,6 +4098,24 @@
      "value": "about 10 per cent. less in the female",
      "page": 197,
      "words": "and its cranial capacity about 10 per cent. less, than that of the male"
+    },
+    {
+     "what": "cranial capacity class microcephalic",
+     "value": "less than 1350 c.cm.",
+     "page": 197,
+     "words": "Microcephalic, with a capacity of less than 1350 c.cm."
+    },
+    {
+     "what": "cranial capacity class mesocephalic",
+     "value": "1350 to 1450 c.cm.",
+     "page": 197,
+     "words": "Mesocephalic, with a capacity of from 1350 c.cm. to 1450 c.cm."
+    },
+    {
+     "what": "cranial capacity class megacephalic",
+     "value": "over 1450 c.cm.",
+     "page": 197,
+     "words": "Megacephalic, with a capacity of over 1450 c.cm."
     }
    ],
    "sex": [
@@ -4148,19 +4160,9 @@
      "words": "in some cases the respective characteristics are so indistinct that the determination of the sex may be difficult or impossible"
     },
     {
-     "what": "cranial capacity classes: microcephalic, mesocephalic (and megacephalic) by capacity in c.cm.",
-     "page": 197,
-     "words": "Microcephalic, with a capacity of less than 1350 c.cm."
-    },
-    {
-     "what": "cranial capacity class mesocephalic, 1350 to 1450 c.cm.",
-     "page": 197,
-     "words": "Mesocephalic, with a capacity of from 1350 c.cm. to 1450 c.cm."
-    },
-    {
-     "what": "cranial capacity class megacephalic, over 1450 c.cm.",
-     "page": 197,
-     "words": "Megacephalic, with a capacity of over 1450 c.cm."
+     "what": "horizontal circumference of the cranium, female about 50 cm against male 52.5 cm",
+     "page": 198,
+     "words": "it averages about 50 cm. in the female and 52.5 cm. in the male"
     }
    ]
   }

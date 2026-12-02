@@ -356,6 +356,20 @@
      "page": 202,
      "words": "In the female, the clavicle is generally shorter, thinner, less curved, and smoother than in the male."
     }
+   ],
+   "other": [
+    {
+     "name": "brachial plexus of nerves and subclavian vessels",
+     "why": "relation",
+     "page": 202,
+     "words": "is also in relation with the brachial plexus of nerves and the subclavian vessels"
+    },
+    {
+     "name": "transverse scapular vessels",
+     "why": "relation",
+     "page": 202,
+     "words": "is in relation, by its lower part, with the transverse scapular vessels"
+    }
    ]
   },
   {
@@ -717,25 +731,11 @@
      "words": "the glenoid cavity, which is directed lateralward and forward and articulates with the head of the humerus"
     },
     {
-     "name": "infraglenoid tubercle",
+     "name": "supraglenoid tubercle",
      "kind": "point",
-     "on": "lateral angle",
-     "page": 207,
-     "words": "At its apex is a slight elevation, the lenoid tubercle"
-    },
-    {
-     "name": "glenoidal labrum",
-     "kind": "region",
      "on": "glenoid cavity",
      "page": 207,
-     "words": "a fibrocartilaginous structure, the glenoidal labrum, which deepens the cavity."
-    },
-    {
-     "name": "supraglenoid tuberosity",
-     "kind": "region",
-     "on": "glenoid cavity",
-     "page": 207,
-     "words": "SUpraglenoid tuberosity, to which Suprag Coracoid the long head of the Biceps"
+     "words": "At its apex is a slight elevation, the"
     },
     {
      "name": "neck",
@@ -760,11 +760,25 @@
      "words": "The ascending portion, flattened from before backward, presents in front a smooth concave surface"
     },
     {
+     "name": "anterior concave surface of the ascending portion of the coracoid process",
+     "kind": "region",
+     "on": "ascending portion of the coracoid process",
+     "page": 207,
+     "words": "The ascending portion, flattened from before backward, presents in front a smooth concave surface"
+    },
+    {
      "name": "horizontal portion of the coracoid process",
      "kind": "region",
      "on": "coracoid process",
      "page": 207,
      "words": "upper surface is convex and irregular, and gives attachment to the Pectoralis minor"
+    },
+    {
+     "name": "upper surface of the horizontal portion of the coracoid process",
+     "kind": "region",
+     "on": "coracoid process",
+     "page": 207,
+     "words": "its upper surface is convex and irregular, and gives attachment to the Pectoralis minor"
     },
     {
      "name": "apex of the coracoid process",
@@ -802,13 +816,6 @@
      "words": "This border presents an anterior and a posterior lip, and an intermediate narrow area."
     },
     {
-     "name": "head of the scapula",
-     "kind": "region",
-     "on": "lateral angle",
-     "page": 207,
-     "words": "The lateral angle is the thickest part of the bone, and is sometimes called the head of the scapula."
-    },
-    {
      "name": "rough tubercle on the spine",
      "kind": "point",
      "on": "spine",
@@ -844,25 +851,25 @@
      "words": "formed partly by the base of the coracoid process. This notch is converted into"
     },
     {
-     "name": "root of the coracoid process",
+     "name": "under surface of the horizontal portion of the coracoid process",
      "kind": "region",
-     "on": "coracoid process",
+     "on": "horizontal portion of the coracoid process",
      "page": 207,
-     "words": "coracoid process is a rough impression for the attachment of the conoid ligament"
+     "words": "its under surface is smooth; its medial and lateral borders are rough"
     },
     {
-     "name": "anterior concave surface of the ascending portion of the coracoid process",
-     "kind": "region",
-     "on": "coracoid process",
+     "name": "medial border of the horizontal portion of the coracoid process",
+     "kind": "curve",
+     "on": "horizontal portion of the coracoid process",
      "page": 207,
-     "words": "The ascending portion, flattened from before backward, presents in front a smooth concave surface, across which the Subscapularis passes."
+     "words": "its under surface is smooth; its medial and lateral borders are rough"
     },
     {
-     "name": "upper surface, under surface, medial and lateral borders of the horizontal portion of the coracoid process",
-     "kind": "region",
-     "on": "coracoid process",
+     "name": "lateral border of the horizontal portion of the coracoid process",
+     "kind": "curve",
+     "on": "horizontal portion of the coracoid process",
      "page": 207,
-     "words": "upper surface is convex and irregular, and gives attachment to the Pectoralis minor; its under surface is smooth; its medial and lateral borders are rough"
+     "words": "its under surface is smooth; its medial and lateral borders are rough"
     },
     {
      "name": "broader triangular surface in lower third of the dorsal surface (Teres major origin)",
@@ -872,39 +879,11 @@
      "words": "Its lower third presents a broader, somewhat triangular surface, which gives origin to the Teres major"
     },
     {
-     "name": "subcoracoid center / separate ossification of upper third of glenoid cavity (epiphysial plate for lower part)",
-     "kind": "region",
-     "on": "glenoid cavity",
-     "page": 208,
-     "words": "of the glenoid cavity is ossified from a separate center (subcoracoid), which makes its appearance between the tenth and eleventh years"
-    },
-    {
      "name": "prominent convexity at the center and shallow concavity near the vertebral margin of the infraspinatous fossa",
      "kind": "region",
      "on": "infraspinatous fossa",
      "page": 203,
      "words": "toward its vertebral margin a shallow concavity is seen at its upper part; its center presents a prominent convexity"
-    },
-    {
-     "name": "epiphysial plate for the lower part of the glenoid cavity",
-     "kind": "region",
-     "on": "glenoid cavity",
-     "page": 208,
-     "words": "an epiphysial plate appears for the lower part of the glenoid cavity"
-    },
-    {
-     "name": "separate nucleus of the tip of the coracoid process",
-     "kind": "point",
-     "on": "coracoid process",
-     "page": 208,
-     "words": "the tip of the coracoid process frequently presents a separate nucleus"
-    },
-    {
-     "name": "base of the acromion (extension from the spine)",
-     "kind": "region",
-     "on": "acromion",
-     "page": 208,
-     "words": "The base of the acromion is formed by an extension from the spine"
     }
    ],
    "articulations": [
@@ -1007,7 +986,7 @@
     },
     {
      "what": "long head of the Biceps brachii",
-     "where": "supraglenoid tuberosity",
+     "where": "supraglenoid tubercle",
      "page": 207
     },
     {
@@ -1022,7 +1001,7 @@
     },
     {
      "what": "conoid ligament",
-     "where": "root of coracoid process",
+     "where": "impression for the conoid ligament",
      "page": 207
     },
     {
@@ -1054,6 +1033,16 @@
      "what": "fibrous arch (for Rhomboideus major)",
      "where": "vertebral border, from the triangular surface at the base of the spine to the lower border",
      "page": 206
+    },
+    {
+     "what": "fibrous septum",
+     "where": "elevated ridge of the dorsal surface",
+     "page": 203
+    },
+    {
+     "what": "fibrous septum",
+     "where": "oblique line between the broad and narrow portions",
+     "page": 203
     }
    ],
    "measures": [
@@ -1148,7 +1137,15 @@
      "words": "From the fifteenth to the eighteenth month after birth, ossification takes place in the middle of the coracoid process"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "glenoidal labrum",
+     "why": "soft tissue",
+     "page": 207,
+     "words": "a fibrocartilaginous structure, the glenoidal labrum, which deepens the cavity."
+    }
+   ]
   },
   {
    "id": "humerus",
@@ -1382,13 +1379,6 @@
      "words": "The posterior surface appears somewhat twisted, so that its upper part is directed a httle medialward"
     },
     {
-     "name": "supracondylar process",
-     "kind": "point",
-     "on": "antero-medial surface",
-     "page": 212,
-     "words": "A small, hook-shaped process of bone, the supracondylar process, varying from 2 to 20 mm. in length"
-    },
-    {
      "name": "lower extremity",
      "kind": "region",
      "on": "humerus",
@@ -1494,18 +1484,32 @@
      "words": "the ulnar nerve runs in a groove on the back of this epicondyle."
     },
     {
-     "name": "articular surface of the lower extremity divided into two parts by a slight ridge",
-     "kind": "region",
-     "on": "lower extremity",
-     "page": 212,
-     "words": "it ends below in a broad, articular surface, which is divided into two parts by a slight ridge"
+     "name": "posterior lip of the medial supracondylar ridge",
+     "kind": "curve",
+     "on": "medial supracondylar ridge",
+     "page": 211,
+     "words": "a posterior lip for the medial head of the Triceps brachii"
     },
     {
-     "name": "anterior lip, posterior lip and intermediate ridge of the supracondylar ridges",
+     "name": "anterior lip of the medial supracondylar ridge",
      "kind": "curve",
-     "on": "supracondylar ridges",
+     "on": "medial supracondylar ridge",
      "page": 211,
-     "words": "presents an anterior lip for the origins of the Brachialis and Pronator teres, a posterior lip for the medial head of the Triceps brachii"
+     "words": "presents an anterior lip for the origins of the Brachialis and Pronator teres"
+    },
+    {
+     "name": "anterior lip of the lateral supracondylar ridge",
+     "kind": "curve",
+     "on": "lateral supracondylar ridge",
+     "page": 211,
+     "words": "presents an anterior lip for the origin of the Brachioradialis above, and Extensor carpi radialis longus below"
+    },
+    {
+     "name": "posterior lip of the lateral supracondylar ridge",
+     "kind": "curve",
+     "on": "lateral supracondylar ridge",
+     "page": 211,
+     "words": "a posterior lip for the Triceps brachii"
     },
     {
      "name": "impression for the Coracobrachialis on the medial border",
@@ -1534,20 +1538,6 @@
      "on": "anatomical neck",
      "page": 209,
      "words": "It affords attachment to the articular capsule of the shoulderjoint, and is perforated by numerous vascular foramina."
-    },
-    {
-     "name": "medullary canal of the humerus",
-     "kind": "region",
-     "on": "body",
-     "page": 212,
-     "words": "the body is composed of a cylinder of compact tissue, thicker at the center than toward the extremities, and contains a large medullary canal"
-    },
-    {
-     "name": "groove behind the supracondylar process",
-     "kind": "curve",
-     "on": "supracondylar process",
-     "page": 212,
-     "words": "A well-marked groove is usually found behind the process, in which the nerve and artery are lodged."
     },
     {
      "name": "intermediate ridge of the lateral supracondylar ridge (lateral intermuscular septum)",
@@ -1766,7 +1756,27 @@
      "words": "At the end of the second year ossification begins in the capitulum"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "supracondylar process",
+     "why": "variant",
+     "page": 212,
+     "words": "A small, hook-shaped process of bone, the supracondylar process, varying from 2 to 20 mm. in length"
+    },
+    {
+     "name": "medullary canal of the humerus",
+     "why": "inner structure",
+     "page": 212,
+     "words": "the body is composed of a cylinder of compact tissue, thicker at the center than toward the extremities, and contains a large medullary canal"
+    },
+    {
+     "name": "groove behind the supracondylar process",
+     "why": "variant",
+     "page": 212,
+     "words": "A well-marked groove is usually found behind the process, in which the nerve and artery are lodged."
+    }
+   ]
   },
   {
    "id": "ulna",
@@ -2673,13 +2683,6 @@
      "on": "volar surface",
      "page": 220,
      "words": "and between this and the inferior border is a triangular rough surface for the attachment of the volar radiocarpal ligament."
-    },
-    {
-     "name": "additional ossification centre in the radial tuberosity",
-     "kind": "region",
-     "on": "radial tuberosity",
-     "page": 221,
-     "words": "An additional center sometimes found in the radial tuberosity, appears about the fourteenth or fifteenth year"
     }
    ],
    "articulations": [

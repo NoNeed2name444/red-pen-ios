@@ -251,13 +251,6 @@
      "words": "extend inward above the anterior part of the body, and, meeting with each other in the middle hne, form an elevated smooth surface"
     },
     {
-     "name": "canalis pharyngeus",
-     "kind": "ring",
-     "on": "body, between pre- and postsphenoid",
-     "page": 153,
-     "words": "the remains of a canal, the canalis pharyngeus, through which, in early fetal life, the hypophyseal diverticulum"
-    },
-    {
      "name": "great wings",
      "latin": "alae magnae",
      "kind": "sheet",
@@ -514,7 +507,7 @@
     },
     {
      "name": "roots of the small wing",
-     "kind": "sheet",
+     "kind": "region",
      "on": "small wing",
      "page": 151,
      "words": "The small wing is connected to the body by two roots, the upper thin and flat, the lower thick and triangular"
@@ -728,13 +721,6 @@
      "words": "The lateral surface of this plate forms part of the pterygoid fossa, the medial surface constitutes the lateral boundary of the choana"
     },
     {
-     "name": "upper root and lower root of the small wing",
-     "kind": "region",
-     "on": "small wing",
-     "page": 151,
-     "words": "connected to the body by two roots, the upper thin and flat, the lower thick and triangular"
-    },
-    {
      "name": "presphenoid",
      "kind": "region",
      "on": "body",
@@ -747,6 +733,14 @@
      "on": "body",
      "page": 152,
      "words": "comprising the sella turcica and dorsum sellae, the postsphenoid, with which are associated the great wings, and pterygoid processes"
+    },
+    {
+     "name": "canalis pharyngeus",
+     "latin": "canalis pharyngeus",
+     "kind": "ring",
+     "on": "body, between the presphenoid and postsphenoid",
+     "page": 153,
+     "words": "occasionally seen the remains of a canal, the canalis pharyngeus, through which"
     },
     {
      "name": "foramen lacerum",
@@ -796,13 +790,6 @@
      "on": "great wing",
      "page": 150,
      "words": "forms part of the middle fossa of the skull"
-    },
-    {
-     "name": "pterygoid canal",
-     "kind": "ring",
-     "on": "pterygoid process",
-     "page": 150,
-     "words": "presents the posterior aperture of the pterygoid canal for the passage of the corresponding nerve and artery"
     },
     {
      "name": "choana",
@@ -1081,7 +1068,8 @@
      "words": "about the fourth year they fuse with the labyrinths of the ethmoid, and between the ninth and twelfth years they unite with the sphenoid."
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": []
   },
   {
    "id": "ethmoid",
@@ -1192,6 +1180,13 @@
      "words": "presents two small projecting alae, which are received into corresponding depressions in the frontal bone and complete the foramen cecum"
     },
     {
+     "name": "small air sinus in the crista galli",
+     "kind": "region",
+     "on": "crista galli",
+     "page": 153,
+     "words": "from the presence of a small air sinus in the interior."
+    },
+    {
      "name": "foramen cecum",
      "kind": "ring",
      "on": "between ethmoid and frontal bone",
@@ -1287,13 +1282,6 @@
      "kind": "ring",
      "on": "upper surface of the labyrinth",
      "page": 154,
-     "words": "they are the anterior and posterior ethmoidal canals, and open on the inner wall of the orbit"
-    },
-    {
-     "name": "anterior and posterior ethmoidal grooves",
-     "kind": "curve",
-     "on": "upper surface of the labyrinth",
-     "page": 154,
      "words": "Crossing this surface are two grooves, converted into canals by articulation with the frontal"
     },
     {
@@ -1302,13 +1290,6 @@
      "on": "labyrinth",
      "page": 154,
      "words": "The posterior surface presents large irregular cellular cavities"
-    },
-    {
-     "name": "lateral surface of the labyrinth",
-     "kind": "region",
-     "on": "labyrinth",
-     "page": 155,
-     "words": "The lateral surface (Fig. 152) is formed of a thin, smooth, oblong plate, the lamina papyracea"
     },
     {
      "name": "lamina papyracea",
@@ -1377,13 +1358,6 @@
      "words": "in about 50 per cent, of skulls is continued upward as the frontonasal duct into the frontal sinus"
     },
     {
-     "name": "anterior, middle and posterior groups of ethmoidal cells",
-     "kind": "region",
-     "on": "labyrinth",
-     "page": 154,
-     "words": "the ethmoidal cells, arranged in three groups, anterior, middle, and posterior, and interposed between two vertical plates of bone"
-    },
-    {
      "name": "lateral plate and medial plate of the labyrinth",
      "kind": "sheet",
      "on": "labyrinth",
@@ -1410,13 +1384,6 @@
      "on": "medial surface of the labyrinth",
      "page": 156,
      "words": "marked above by numerous grooves, directed nearly vertically downward from the cribriform plate; they lodge branches of the olfactory nerves"
-    },
-    {
-     "name": "small air sinus in the crista galli (sides of the cribriform process bulging)",
-     "kind": "region",
-     "on": "crista galli",
-     "page": 153,
-     "words": "Its sides are smooth, and sometimes bulging Cribriform plain from the presence of a small air sinus in the interior."
     }
    ],
    "articulations": [
@@ -1484,6 +1451,11 @@
      "with": "fifteen bones",
      "page": 156,
      "words": "The ethmoid articulates with fifteen bones: four of the cranium"
+    },
+    {
+     "with": "frontal",
+     "page": 154,
+     "words": "The anterior border articulates with the spine of the frontal bone and the crest of the nasal bones."
     }
    ],
    "attachments": [
@@ -1547,7 +1519,8 @@
      "words": "The ethmoid is ossified in the cartilage of the nasal capsule by three centers: one for the perpendicular plate, and one for each labyrinth."
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": []
   },
   {
    "id": "auditory_ossicles",
@@ -1574,60 +1547,7 @@
      ]
     }
    ],
-   "parts": [
-    {
-     "name": "chain of auditory ossicles",
-     "latin": "ossicula auditus",
-     "kind": "region",
-     "on": "tympanic cavity",
-     "page": 1044,
-     "words": "The tympanic cavity contains a chain of three movable ossicles, the malleus, incus, and stapes."
-    },
-    {
-     "name": "incudomalleolar joint",
-     "latin": "articulatio incudomallearis",
-     "kind": "region",
-     "on": "between malleus and incus",
-     "page": 1045,
-     "words": "The incudomalleolar joint is a saddle-shaped diarthrosis; it is surrounded by an articular capsule"
-    },
-    {
-     "name": "incudostapedial joint",
-     "latin": "articulatio incudostapedia",
-     "kind": "region",
-     "on": "between incus and stapes",
-     "page": 1045,
-     "words": "The incudostapedial joint is an enarthrosis, surrounded by an articular capsule"
-    },
-    {
-     "name": "articular disk or meniscus of the incudomalleolar joint",
-     "kind": "sheet",
-     "on": "incudomalleolar joint",
-     "page": 1045,
-     "words": "the joint cavity is incompletely divided into two by a wedgeshaped articular disk or meniscus"
-    },
-    {
-     "name": "pouch of Prussak",
-     "kind": "region",
-     "on": "tympanic cavity",
-     "page": 1046,
-     "words": "One of these pouches, the pouch of Prussak"
-    },
-    {
-     "name": "membrana flaccida",
-     "kind": "sheet",
-     "on": "tympanic membrane (far boundary of the pouch of Prussak)",
-     "page": 1046,
-     "words": "lies between the neck of the malleus and the membrana"
-    },
-    {
-     "name": "anterior and posterior recesses of Troltsch",
-     "kind": "region",
-     "on": "tympanic cavity",
-     "page": 1046,
-     "words": "they are named the anterior and posterior recesses of Troltsch"
-    }
-   ],
+   "parts": [],
    "articulations": [
     {
      "with": "tympanic membrane",
@@ -1647,9 +1567,59 @@
      "value": "three for the malleus, and one each for the incus and stapes",
      "page": 1045,
      "words": "three for the malleus, and one each for the incus and stapes"
+    },
+    {
+     "what": "number of movable ossicles",
+     "value": "three: malleus, incus, stapes",
+     "page": 1044,
+     "words": "The tympanic cavity contains a chain of three movable ossicles, the malleus, incus, and stapes."
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "chain of auditory ossicles",
+     "why": "relation",
+     "page": 1044,
+     "words": "The tympanic cavity contains a chain of three movable ossicles, the malleus, incus, and stapes."
+    },
+    {
+     "name": "incudomalleolar joint",
+     "why": "soft tissue",
+     "page": 1045,
+     "words": "The incudomalleolar joint is a saddle-shaped diarthrosis; it is surrounded by an articular capsule"
+    },
+    {
+     "name": "incudostapedial joint",
+     "why": "soft tissue",
+     "page": 1045,
+     "words": "The incudostapedial joint is an enarthrosis, surrounded by an articular capsule"
+    },
+    {
+     "name": "articular disk or meniscus of the incudomalleolar joint",
+     "why": "soft tissue",
+     "page": 1045,
+     "words": "the joint cavity is incompletely divided into two by a wedgeshaped articular disk or meniscus"
+    },
+    {
+     "name": "pouch of Prussak",
+     "why": "soft tissue",
+     "page": 1046,
+     "words": "One of these pouches, the pouch of Prussak"
+    },
+    {
+     "name": "membrana flaccida",
+     "why": "soft tissue",
+     "page": 1046,
+     "words": "lies between the neck of the malleus and the membrana"
+    },
+    {
+     "name": "anterior and posterior recesses of Troltsch",
+     "why": "soft tissue",
+     "page": 1046,
+     "words": "they are named the anterior and posterior recesses of Troltsch"
+    }
+   ]
   },
   {
    "id": "malleus",
@@ -1762,13 +1732,6 @@
      "on": "root of the manubrium",
      "page": 1044,
      "words": "The lateral process (processus lateralis; processjis brevis) is a slight conical projection, which springs from the root of the manubrium"
-    },
-    {
-     "name": "upper larger part and lower smaller part of the facet on the head",
-     "kind": "region",
-     "on": "head",
-     "page": 1044,
-     "words": "consists of an upper larger and lower smaller part, which form nearly a right angle with each other"
     }
    ],
    "articulations": [

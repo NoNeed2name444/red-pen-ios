@@ -81,6 +81,24 @@ decides them alone.
 - One donor is counted once however many archives carry them. The Visible Human appears in four classes of the
   search; it votes once per bone, in its most direct class.
 
+### Rulings on single sources (2 Dec, evening)
+
+- **The Visible Human.** The male and female appear in eight ledger rows: the CT, the MRI, the cryosection
+  photographs and five sets of surfaces others cut from them. Only the CT row (`vhp-nlm-ct-male-female`) may vote.
+  The seven others are `held` with "8.3 one donor one vote". A held row may later stand in for the CT row for a named
+  bone by a written ruling (where its surface is finer, say), never beside it. Like every row not yet fetched and
+  hashed on a runner, the CT row is `probe`, and its `status_reason` keeps the doubt that ruling 2 of the pilot records.
+- **BodyParts3D 4.0.** The archive's licence page (dbarchive.biosciencedbc.jp, "Last updated : 2025/02/27") says:
+  "The license for this database is specified in the Creative Commons Attribution 4.0 International", with the credit
+  "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International". The older
+  page on lifesciencedb.jp gives CC BY-SA 2.1 Japan for that site's content and sends the reader to the archive's
+  page for details. So the two 4.0 OBJ archives as served by the archive
+  (`https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip` and
+  `.../partof_BP3D_4.0_obj_99.zip`) are `probe`, class `mesh`, one donor; a copy from any other host or an earlier
+  version stays refused. The older page's share-alike wording is written in `status_reason`, and the owner is told.
+- **A licence named without its version** ("CC-BY" alone) is `held` with reason "licence version unread", not
+  refused: not knowing is not a failure. A later reading of the source's own page can admit it.
+
 ---
 
 ## 4. What the owner is told plainly
@@ -105,6 +123,32 @@ decides them alone.
 
 After C, P and D: T4 (combine), T6 (registration), then the rounds for every region as side-by-side GitHub jobs, the
 pictures' vote, and the assembly into one skeleton. The first whole-skeleton picture comes from there.
+
+### What a Gray table holds (ruling, after the first pass of track G)
+
+The tables exist so that "every structure Gray names" can be looked for on the averaged adult bone (A6), and so that
+his sizes and sex differences can be compared with the average. So:
+
+- **`parts` holds only structures of the adult bone**: a surface, border, process, tubercle, ridge, line, groove,
+  notch, fossa, facet, foramen, canal, angle. One entry per structure, at the place Gray gives it. A groove or foramen
+  made by a nerve or vessel is a bone part; the nerve or vessel is named in its words, and gets no entry of its own.
+- **`measures`** holds what Gray says of the adult bone's form, size, proportion, direction and count. **`sex`** holds
+  every difference he states. **`attachments`** holds each muscle, ligament and membrane with where on the bone.
+- **`other`** (name, page, words, and `why`: `variant`, `deformity`, `soft tissue`, `relation` or `inner structure`)
+  holds what Gray names that is not a part of the adult bone's surface: an accessory or occasional bone (os centrale,
+  a cervical rib, the thumb's sesamoids), a deformity (pigeon breast), soft tissue that is not attached to the bone (a
+  pouch of mucous membrane), a nerve or vessel that merely lies against it, a system of trabeculae. Nothing here is
+  looked for by A6.
+- **Not required**: an attachment Gray gives only in his chapter on the joints and not in his description of the
+  bone. Those are gathered when the ligaments are built.
+- **Left out on purpose**: ossification (centres, dates, when epiphyses join, the fetal and newborn bone) and the
+  bone's inner structure (cancellous and compact tissue). They say nothing of the adult surface. A table is not
+  incomplete for lacking them; where a transcriber has already written some under `measures` they may stay.
+- A figure of a typical member of a series (a "central rib", a typical thoracic vertebra) `shows` the shapes its
+  entry applies to. A typical entry `applies_to` only the members Gray does not set apart as peculiar in a way that
+  contradicts it.
+- A page number is the page the quoted words are printed on. The quote test allows a neighbouring page, so a checker
+  reads for this.
 
 ---
 

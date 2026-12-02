@@ -362,9 +362,12 @@ def zip_directory(src):
 
 def zip_read(src, m):
     """The bytes of one member, read by range. Refused before reading if it would exceed the budget."""
+    # Both claimed sizes are checked before any read: a made-up directory cannot make us allocate its block.
     check_budget(m['usize'], 'member ' + m['name'])
+    check_budget(m['csize'], 'member ' + m['name'] + ' (compressed block)')
     # one ranged read: the local header with room for its name and extra field, then the data
     want = min(30 + 1024 + m['csize'], src.size - m['lho'])
+    check_budget(want, 'member ' + m['name'] + ' (read block)')
     block = src.read(m['lho'], want)
     if block[:4] != b'PK\x03\x04':
         raise ProbeError('local header missing for a member: truncated or malformed zip')
@@ -440,6 +443,21 @@ def label_stats(gz):
             break
     if len(data) < need:
         raise ProbeError('label file truncated: %d of %d bytes' % (len(data), need))
+    # The volume can be complete before the gzip stream is: read on to the end of the stream (its
+    # eight-byte trailer included), so a file cut inside the trailer is refused, not read as whole.
+    # Output past the volume is dropped in small pieces and never kept.
+    for _ in range(100000):
+        if d.eof or not feed:
+            break
+        try:
+            part = d.decompress(feed, 1 << 16)
+        except zlib.error:
+            raise ProbeError('label file is malformed (gzip)')
+        feed = d.unconsumed_tail
+        if not part and not feed:
+            break
+    if not d.eof:
+        raise ProbeError('label gzip stream does not reach its end: the file is cut short (inside its trailer or before)')
     vol = np.frombuffer(bytes(data[h['vox_offset']:need]), dtype=h['dtype']).reshape(h['dims'], order='F')
     mask = vol > 0
     count = int(np.count_nonzero(mask))
@@ -649,7 +667,8 @@ RULE_TEXT = (
     'THORACIC VERT-n, LUMBAR VERT-n, C1..L5) give c, t and l; RIB n gives rib n. A name of several bones '
     '(EXTREMITY, WRIST BONES, FOOTS, SPINE, RIBCAGE, RIBS, PELVIC, SKULL, SKELETON) is "combined": the '
     'bones it implies by region and side are counted as given only through that combined surface. '
-    'A paired bone with no side in its name is "side unknown" and gives neither id.')
+    'A paired bone with no side in its name is "side unknown" and gives neither id, unless its one surface '
+    'holds both sides (points on both halves of its x-range, measured by x_halves): then it gives both ids.')
 
 
 def unq(name):
@@ -713,8 +732,10 @@ def _combined(n, side):
     return []
 
 
-def classify(raw, hint=None):
-    """(kind, ids, note). kind: bone | combined | unmatched. hint: 'hand', 'foot' or None (entry region)."""
+def classify(raw, hint=None, both_sides=False):
+    """(kind, ids, note). kind: bone | combined | unmatched. hint: 'hand', 'foot' or None (entry region).
+    both_sides: the caller has measured that the one surface holds both sides of a paired bone (x_halves),
+    so a paired bone with no side in its name gives both of its ids, and the note says how that was decided."""
     n = norm_name(raw)
     side = side_of(n)
     if re.search(r'EXTREMITY|WRIST BONES|FOOTS|\bSPINE\b|RIBCAGE|RIBS|PELVIC|SKULL|SKELETON', n):
@@ -752,6 +773,9 @@ def classify(raw, hint=None):
             break
     if shape:
         ids, note = ids_for(shape, side)
+        if both_sides and note == 'side unknown' and SHAPE_PAIRED.get(shape):
+            ids = ['%s_l' % shape, '%s_r' % shape]
+            note = 'no side in the name; both sides in one surface by position (x_halves)'
         return 'bone', ids, note
     m = re.search(r'METACARPALS?\s*(\d)', n)
     if m:
@@ -788,6 +812,27 @@ def entry_hint(entry):
 
 # ---------------------------------------------------------------- measuring one file
 
+def x_halves(tris):
+    """Whether the points fill both halves of the file's own x-range, with a thin central band between them.
+    Used only for a paired bone whose name has no side: a file that holds both sides of the body is then
+    given both ids. The shares are printed so the decision can be checked."""
+    x = tris.reshape(-1, 3)[:, 0].astype(np.float64)
+    lo, hi = float(x.min()), float(x.max())
+    w = hi - lo
+    if w <= 0:
+        return {'two_sided': False, 'left_share': 0.0, 'right_share': 0.0, 'central_share': 1.0}
+    mid = (lo + hi) / 2.0
+    central = np.abs(x - mid) <= 0.05 * w
+    left = (x < mid) & ~central
+    right = (x > mid) & ~central
+    ls, rs, cs = float(left.mean()), float(right.mean()), float(central.mean())
+    # two mirror-image bones: both halves hold a similar share of the points, and the middle is nearly empty
+    two = ls >= 0.2 and rs >= 0.2 and cs < 0.01 and abs(ls - rs) < 0.2
+    return {'two_sided': bool(two), 'left_share': round(ls, 3), 'right_share': round(rs, 3),
+            'central_share': round(cs, 3),
+            'rule': 'x-range split at its middle; central band 5 percent of the width; halves balanced within 0.2'}
+
+
 def measure(fmt, name, data):
     """Parse one surface file, measure it, and return the numbers and the format used."""
     t0 = time.time()
@@ -796,6 +841,7 @@ def measure(fmt, name, data):
     else:
         kind, tris = fmt.lower(), read_mesh(fmt, data)
     st = surface_stats(tris)
+    st['x_halves'] = x_halves(tris)
     st.update({'format': kind, 'seconds': round(time.time() - t0, 1), 'bytes': len(data)})
     return st
 
@@ -923,7 +969,9 @@ def job_nih(work, out):
         def use(path, size, sha, f=f):
             with open(path, 'rb') as fh:
                 data = fh.read()
-            return measure(f['fmt'], f['name'], data)
+            r = measure(f['fmt'], f['name'], data)
+            r['sha256'] = sha          # the digest _stream computed over the downloaded bytes
+            return r
         try:
             m = T.run('read ' + f['name'][:30], with_download, url, work, READ_CAP, use)
         except ProbeError as e:
@@ -934,8 +982,11 @@ def job_nih(work, out):
             say('size differs from the listing:', f['name'], m.get('bytes'), f['listed_bytes'])
         hint = entry_hint(f['entry'])
         kind, ids, note = classify(f['name'], hint)
+        # an unsided paired bone whose one surface holds both sides (measured, see x_halves) gives both ids
+        if kind == 'bone' and note == 'side unknown' and (m.get('x_halves') or {}).get('two_sided'):
+            kind, ids, note = classify(f['name'], hint, both_sides=True)
         rec = {'entry': f['entry'], 'file': f['name'], 'file_type': f['file_type'], 'format': m['format'],
-               'bytes': m['bytes'], 'points': m['points'], 'faces': m['faces'],
+               'bytes': m['bytes'], 'sha256': m['sha256'], 'x_halves': m['x_halves'], 'points': m['points'], 'faces': m['faces'],
                'degenerate_faces': m['degenerate_faces'], 'extent_mm': m['extent_mm'],
                'median_edge_mm': m['median_edge_mm'], 'closed': m['closed'],
                'boundary_edges': m['boundary_edges'], 'nonmanifold_edges': m['nonmanifold_edges'],
@@ -955,15 +1006,16 @@ def job_nih(work, out):
     none_ids = [t['id'] for t in table if t['via'] == 'none']
     combined_list = [{'file': r['file'], 'entry': r['entry'], 'implies_bones': len(r['bone_ids'])}
                      for r in read_ok if r['kind'] == 'combined']
-    pieces_list = []
+    # one bone in several pieces: every bone-kind file with more than one piece, found per file (a bone
+    # that no other file shares is still listed); the ids shared by two or more files come separately
+    pieces_list = [{'file': r['file'], 'entry': r['entry'], 'pieces': r['pieces'], 'bone_ids': r['bone_ids']}
+                   for r in read_ok if r['kind'] == 'bone' and (r['pieces'] or 0) > 1]
     cnt = {}
     for r in read_ok:
         if r['kind'] == 'bone':
             for i in r['bone_ids']:
                 cnt.setdefault(i, []).append(r['file'])
-    for i, fl in sorted(cnt.items()):
-        if len(fl) > 1:
-            pieces_list.append({'id': i, 'files': fl})
+    shared_ids = [{'id': i, 'files': fl} for i, fl in sorted(cnt.items()) if len(fl) > 1]
     side_unknown = [{'file': r['file'], 'entry': r['entry'], 'note': r['note']} for r in read_ok
                     if 'side unknown' in (r['note'] or '')]
     unmatched = [{'file': r['file'], 'entry': r['entry']} for r in read_ok if r['kind'] == 'unmatched']
@@ -976,6 +1028,7 @@ def job_nih(work, out):
     res = {'source': 'NIH 3D 3DPX-016799..016838 (CC BY 4.0, per entry)', 'rule': RULE_TEXT,
            'entries': entries, 'files': per_file, 'not_read': not_read, 'table': table,
            'ids_with_no_file': none_ids, 'combined_surfaces': combined_list, 'one_bone_in_several_pieces': pieces_list,
+           'ids_in_two_or_more_files': shared_ids,
            'side_unknown': side_unknown, 'unmatched': unmatched, 'one_subject_entry_16838': one_subject,
            'units_seen': units_seen, 'http': http_summary(), 'steps': T.steps}
     write_json(out, 'nih.json', res)
@@ -996,7 +1049,7 @@ def job_nih(work, out):
 # ---------------------------------------------------------------- job: archive
 
 BONE_LABEL_RE = re.compile(
-    r'^(vertebrae_[CTL]\d{1,2}|sacrum|rib_(left|right)_\d{1,2}|sternum|costal_cartilages|clavicula_(left|right)|'
+    r'^(vertebrae_[CTLS]\d{1,2}|sacrum|rib_(left|right)_\d{1,2}|sternum|costal_cartilages|clavicula_(left|right)|'
     r'scapula_(left|right)|humerus_(left|right)|femur_(left|right)|hip_(left|right)|skull)$')
 
 
@@ -1021,9 +1074,17 @@ def _isnum(v):
         return False
 
 
+COUNTS_CAP = 60   # a column with more distinct values than this is an identifier, not a category: no counts
+
+
 def meta_summary(text):
-    rows = list(csv.reader(io.StringIO(text)))
-    head = [h.strip() for h in rows[0]]
+    # The file starts with a byte-order mark, and its fields are split by ';' (not ','), so both are
+    # handled here; the delimiter is taken from the header line, which names the columns.
+    text = text.lstrip('﻿')
+    first = text.split('\n', 1)[0]
+    delim = ';' if first.count(';') > first.count(',') else ','
+    rows = list(csv.reader(io.StringIO(text), delimiter=delim))
+    head = [h.strip().lstrip('﻿') for h in rows[0]]
     body = [r for r in rows[1:] if any(c.strip() for c in r)]
     cols = {}
     for j, col in enumerate(head):
@@ -1033,19 +1094,19 @@ def meta_summary(text):
             distinct[v] = distinct.get(v, 0) + 1
         info = {'distinct': len(distinct), 'empty': sum(1 for v in vals if v == '')}
         nonempty = [v for v in vals if v != '']
-        if nonempty and all(_isnum(v) for v in nonempty):
-            if re.search(r'(?i)^age', col):
-                dec = {}
-                for v in nonempty:
-                    k = int(float(v) // 10 * 10)
-                    dec[str(k)] = dec.get(str(k), 0) + 1
-                info['counts_by_decade'] = dict(sorted(dec.items(), key=lambda kv: int(kv[0])))
-                info['under_18'] = sum(1 for v in nonempty if float(v) < 18)
-        elif len(distinct) <= 40:
+        if nonempty and all(_isnum(v) for v in nonempty) and re.search(r'(?i)^age', col):
+            dec = {}
+            for v in nonempty:
+                k = int(float(v) // 10 * 10)
+                dec[str(k)] = dec.get(str(k), 0) + 1
+            info['counts_by_decade'] = dict(sorted(dec.items(), key=lambda kv: int(kv[0])))
+            info['under_18'] = sum(1 for v in nonempty if float(v) < 18)
+        # counts of each value for every category column, numeric codes included (a pathology flag is often 0/1)
+        if len(distinct) <= COUNTS_CAP:
             info['counts'] = {(k[:40] if k else '(empty)'): c for k, c in
                               sorted(distinct.items(), key=lambda kv: (-kv[1], kv[0]))}
         cols[col] = info
-    return {'columns': head, 'rows': len(body), 'by_column': cols}
+    return {'columns': head, 'delimiter': delim, 'rows': len(body), 'by_column': cols}
 
 
 def job_archive(work, out):
@@ -1205,15 +1266,22 @@ def job_others(work, out):
                         surf.append({'key': f['key'], 'url': f['url'], 'bytes': f['bytes'], 'zip_members': sm})
                 except ProbeError as e:
                     info['zip_members_surface'][f['key']] = {'error': str(e)[:160]}
-        info['holds_surfaces'] = bool(surf)
+        # archives this job does not open (RAR and the like) are listed with the reason, never called empty
+        info['not_opened'] = [{'key': f['key'], 'bytes': f['bytes'],
+                               'reason': 'archive of a kind this job does not open (no reader here); listed, not read'}
+                              for f in rec.get('files', [])
+                              if (f['key'] or '').lower().endswith(('.rar', '.7z', '.tar', '.gz'))]
+        info['holds_surfaces'] = True if surf else ('not opened' if info['not_opened'] else False)
         part_out.append(info)
-        if rec['id'] in BONEDAT_PARTS and surf and (best is None or info['total_bytes'] < best[0]['total_bytes']):
+        # the smallest record holding surfaces, the main record (15189761) included
+        if surf and (best is None or info['total_bytes'] < best[0]['total_bytes']):
             best = (info, rec, surf)
     res = {'bonedat': {'record': BONEDAT_RECORD, 'parts': part_out}}
     chosen = None
     if best is not None:
         info, rec, surf = best
-        chosen = {'record': info['id'], 'title': info.get('title'), 'units_words': info['units_words'], 'surfaces': []}
+        chosen = {'record': info['id'], 'title': info.get('title'), 'units_words': info['units_words'],
+                  'units': ', '.join(info['units_words']) or 'not stated', 'surfaces': []}
         for f in surf:
             if f.get('zip_members'):
                 src = HttpRange(f['url'])
@@ -1289,8 +1357,9 @@ def job_others(work, out):
     res['http'] = http_summary()
     res['steps'] = T.steps
     write_json(out, 'others.json', res)
-    lines.append('OTHERS: BoneDat parts listed %d; surface-holding parts %d; smallest with surfaces: %s'
-                 % (len(part_out), sum(1 for p in part_out if p['holds_surfaces']),
+    lines.append('OTHERS: BoneDat records listed %d; surface-holding %d; archives not opened %d; smallest with surfaces: %s'
+                 % (len(part_out), sum(1 for p in part_out if p['holds_surfaces'] is True),
+                    sum(len(p['not_opened']) for p in part_out),
                     chosen['record'] if chosen else 'none'))
     lines.append('OTHERS: figshare KA25 files %d, total bytes %s, surfaces read %d'
                  % (len(fs.get('files', [])), fs.get('total_bytes'), len(fs.get('surfaces', []))))
@@ -1372,6 +1441,31 @@ def selftest(work, out):
         if zip_read(src, ms[0]) != payload:
             raise ProbeError('member bytes differ from the original')
     case('zip directory and one member by range', zip_ok, 'pass')
+    # 9b. a zip member whose directory claims 1.2 GB compressed for 10 bytes of output: refused before any read
+    #     (the file is sparse, so no disk is used)
+    big = os.path.join(work, 'selftest_big.bin')
+    with open(big, 'wb') as f:
+        f.truncate(1258291200 + 4096)
+    claimed = {'name': 's0002/segmentations/claimed.nii.gz', 'method': 8, 'csize': 1258291200, 'usize': 10, 'lho': 0}
+    case('zip member claims 1.2 GB compressed', lambda: zip_read(LocalRange(big), claimed), 'error')
+    os.remove(big)
+    # 9c. a label gzip cut inside its eight-byte trailer: the volume is whole, the stream is not
+    hdr4 = bytearray(348)
+    struct.pack_into('<i', hdr4, 0, 348)
+    struct.pack_into('<h', hdr4, 40, 3)
+    struct.pack_into('<7h', hdr4, 42, 4, 4, 4, 1, 1, 1, 1)
+    struct.pack_into('<h', hdr4, 70, 2)
+    struct.pack_into('<f', hdr4, 108, 352.0)
+    label_body = bytes(hdr4) + b'\x00' * 4 + bytes(1 if i % 3 == 0 else 0 for i in range(64))
+    label_gz = gzip.compress(label_body)
+    case('label gzip cut inside its trailer', lambda: label_stats(label_gz[:-5]), 'error')
+
+    # the intact label passes the new check: it must read as 22 voxels (every third of 64) with no error
+    def label_pass():
+        st = label_stats(label_gz)
+        if st['voxels'] != 22:
+            raise ProbeError('intact label read as %d voxels, expected 22' % st['voxels'])
+    case('label gzip whole (control)', label_pass, 'pass')
     # 10. redirect to plain http is refused
     req = urllib.request.Request('https://example.invalid/a')
     case('redirect to http refused',

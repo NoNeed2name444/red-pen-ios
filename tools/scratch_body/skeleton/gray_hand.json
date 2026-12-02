@@ -8,7 +8,6 @@
     "scaphoid",
     "lunate",
     "triquetral",
-    "pisiform",
     "trapezium",
     "trapezoid",
     "capitate",
@@ -128,28 +127,6 @@
    ],
    "parts": [
     {
-     "name": "carpus",
-     "latin": "ossa carpi",
-     "kind": "region",
-     "on": "hand",
-     "page": 221,
-     "words": "the carpus or wrist bones; the metacarpus or bones of the palm; and the phalanges or bones of the digits"
-    },
-    {
-     "name": "proximal row",
-     "kind": "region",
-     "on": "carpus",
-     "page": 221,
-     "words": "Those of the proximal row, from the radial to the ulnar side, are named the navicular, lunate, triangular, and pisiform"
-    },
-    {
-     "name": "distal row",
-     "kind": "region",
-     "on": "carpus",
-     "page": 221,
-     "words": "those of the distal row, in the same order, are named the greater multangular, lesser multangular, capitate, and hamate"
-    },
-    {
      "name": "volar surface",
      "kind": "region",
      "on": "carpal bone",
@@ -183,13 +160,6 @@
      "on": "carpal bone",
      "page": 221,
      "words": "the medial and lateral surfaces are also articular where they are in contact with contiguous bones, otherwise they are rough and tuberculated"
-    },
-    {
-     "name": "four eminences on the front of the carpus",
-     "kind": "point",
-     "on": "carpus",
-     "page": 227,
-     "words": "one of the four eminences on the front of the carpus to which the transverse carpal ligament of the wrist is attached"
     }
    ],
    "articulations": [],
@@ -270,7 +240,7 @@
     {
      "what": "ossification of the carpus, a single center for each bone",
      "value": "one center for each carpal bone",
-     "page": 231,
+     "page": 230,
      "words": "The carpal bones are each ossified from a single center, and ossification proceeds in the following order"
     },
     {
@@ -316,14 +286,22 @@
      "words": "Sometimes the styloid process of the third metacarpal is detached and forms an additional"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "os centrale",
+     "why": "variant",
+     "page": 231,
+     "words": "Occasionally an additional bone, the os centrale, is found on the back of the carpus, lying between the navicular, lesser multangular, and capitate"
+    }
+   ]
   },
   {
    "id": "scaphoid",
    "gray_name": "The Navicular Bone (os naviculare manus; scaphoid bone)",
    "pages": [
     221,
-    224
+    231
    ],
    "figures": [
     {
@@ -502,7 +480,7 @@
    "gray_name": "The Lunate Bone (os lunatum; semilunar bone)",
    "pages": [
     224,
-    224
+    231
    ],
    "figures": [
     {
@@ -566,6 +544,13 @@
      "words": "The medial surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
     },
     {
+     "name": "facet on the inferior surface for the head of the capitate",
+     "kind": "region",
+     "on": "inferior surface",
+     "page": 224,
+     "words": "it articulates with the head of the capitate, and, by a long, narrow facet"
+    },
+    {
      "name": "facet for the navicular",
      "kind": "region",
      "on": "lateral surface",
@@ -577,14 +562,7 @@
      "kind": "region",
      "on": "medial surface",
      "page": 224,
-     "words": "surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
-    },
-    {
-     "name": "facet on the inferior surface for the head of the capitate",
-     "kind": "region",
-     "on": "inferior surface",
-     "page": 224,
-     "words": "it articulates with the head of the capitate, and, by a long, narrow facet"
+     "words": "The medial surface is marked by a smooth, quadrilateral facet, for articulation with the triangular"
     }
    ],
    "articulations": [
@@ -639,6 +617,12 @@
      "value": "fifth year, before the greater multangular",
      "page": 231,
      "words": "in the lunate and greater multangular, during the fifth year, the former preceding the latter"
+    },
+    {
+     "what": "inferior surface extent",
+     "value": "greater from before backward than transversely",
+     "page": 224,
+     "words": "The inferior surface is deeply concave, and of greater extent from before backward"
     }
    ],
    "sex": []
@@ -648,7 +632,7 @@
    "gray_name": "The Triangular Bone (os triquetum; cuneiform bone)",
    "pages": [
     224,
-    225
+    231
    ],
    "figures": [
     {
@@ -698,6 +682,13 @@
      "words": "an oval facet, for articulation with the pisiform; its lateral part is rough for ligamentous attachment"
     },
     {
+     "name": "rough lateral part of the volar surface",
+     "kind": "region",
+     "on": "volar surface",
+     "page": 225,
+     "words": "an oval facet, for articulation with the pisiform; its lateral part is rough for ligamentous attachment"
+    },
+    {
      "name": "lateral surface",
      "kind": "region",
      "on": "triangular bone",
@@ -714,23 +705,23 @@
     {
      "name": "facet for the lunate",
      "kind": "region",
-     "on": "lateral surface (base of the pyramid)",
+     "on": "lateral surface",
      "page": 225,
-     "words": "is marked by a flat, quadrilateral facet, for articulation with the lunate"
+     "words": "The lateral surface, the base of the pyramid, is marked by a flat, quadrilateral facet"
     },
     {
-     "name": "portions of the superior surface",
+     "name": "articular portion of the superior surface",
      "kind": "region",
      "on": "superior surface",
      "page": 224,
-     "words": "The superior surface presents a medial, rough, non-articular portion, and a lateral convex articular portion"
+     "words": "a lateral convex articular portion which articulates with the triangular articular disk of the wrist"
     },
     {
-     "name": "lateral part of the oval facet for the pisiform, rough for ligamentous attachment",
+     "name": "non-articular portion of the superior surface",
      "kind": "region",
-     "on": "volar surface",
-     "page": 225,
-     "words": "its lateral part is rough for ligamentous attachment"
+     "on": "superior surface",
+     "page": 224,
+     "words": "The superior surface presents a medial, rough, non-articular portion"
     }
    ],
    "articulations": [
@@ -788,7 +779,7 @@
    "gray_name": "The Pisiform Bone (os pisiforme)",
    "pages": [
     225,
-    225
+    231
    ],
    "figures": [
     {
@@ -833,7 +824,7 @@
     {
      "name": "oval facet for the triangular on the dorsal surface",
      "kind": "region",
-     "on": "pisiform bone",
+     "on": "dorsal surface",
      "page": 225,
      "words": "Its dorsal surface presents a smooth, oval facet, for articulation with the triangular"
     }
@@ -895,7 +886,7 @@
    "gray_name": "The Greater Multangular Bone (os multangulum majus; trapezium)",
    "pages": [
     225,
-    225
+    231
    ],
    "figures": [
     {
@@ -1055,7 +1046,7 @@
    "gray_name": "The Lesser Multangular Bone (os multangulum minus; trapezoid bone)",
    "pages": [
     225,
-    226
+    231
    ],
    "figures": [
     {
@@ -1201,7 +1192,7 @@
    "gray_name": "The Capitate Bone (os capitatum; os magnum)",
    "pages": [
     226,
-    227
+    231
    ],
    "figures": [
     {
@@ -1300,18 +1291,18 @@
      "words": "The inferior surface is divided by two ridges into three facets"
     },
     {
-     "name": "facet for the lesser multangular",
-     "kind": "region",
-     "on": "lateral surface",
-     "page": 226,
-     "words": "articulates with the lesser multangular by a small facet at its anterior inferior angle"
-    },
-    {
      "name": "facets for the navicular and hamate",
      "kind": "region",
      "on": "lateral and medial surfaces",
      "page": 226,
      "words": "it is bounded superiorly by a smooth, convex surface, for articulation with the navicular"
+    },
+    {
+     "name": "facet for the lesser multangular",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 226,
+     "words": "The lateral surface articulates with the lesser multangular by a small facet at its anterior inferior angle"
     }
    ],
    "articulations": [
@@ -1395,7 +1386,7 @@
    "gray_name": "The Hamate Bone (os hamatum; unciform bone)",
    "pages": [
     227,
-    227
+    231
    ],
    "figures": [
     {
@@ -1477,7 +1468,7 @@
      "kind": "region",
      "on": "medial surface",
      "page": 227,
-     "words": "The medial surface articulates with the triangular bone by an oblong facet, cut obliquely from above"
+     "words": "The medial surface articulates with the triangular bone by an oblong facet, cut obliquely from above, downward"
     }
    ],
    "articulations": [
@@ -1559,7 +1550,6 @@
   {
    "id": "metacarpal_common",
    "applies_to": [
-    "mc1",
     "mc2",
     "mc3",
     "mc4",
@@ -1568,7 +1558,7 @@
    "gray_name": "The Metacarpus; Common Characteristics of the Metacarpal Bones (ossa metacarpalia I-V)",
    "pages": [
     227,
-    229
+    231
    ],
    "figures": [
     {
@@ -1613,14 +1603,6 @@
    ],
    "parts": [
     {
-     "name": "metacarpus",
-     "latin": "ossa metacarpalia I-V",
-     "kind": "region",
-     "on": "hand",
-     "page": 227,
-     "words": "The metacarpus consists of five cylindrical bones which are numbered from the lateral side"
-    },
-    {
      "name": "body",
      "latin": "corpus",
      "kind": "region",
@@ -1655,13 +1637,6 @@
      "on": "dorsal surface (second to fifth metacarpals only; the first lacks it)",
      "page": 227,
      "words": "converge and meet some distance above the center of the bone and form a ridge which runs along the rest of the dorsal surface"
-    },
-    {
-     "name": "tubercles on the digital extremity",
-     "kind": "point",
-     "on": "head",
-     "page": 227,
-     "words": "commence in small tubercles situated on either side of the digital extremity"
     },
     {
      "name": "base",
@@ -1977,7 +1952,15 @@
      "words": "there is a separate nucleus for the distal end, forming a distinct epiphysis visible at the age of seven or eight years"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "sesamoid bones",
+     "why": "variant",
+     "page": 228,
+     "words": "the two sesamoid bones in the tendons of the Flexor pollicis brevis"
+    }
+   ]
   },
   {
    "id": "mc2",
@@ -2220,7 +2203,14 @@
      "words": "on the ulnar side a single concave facet, for the fifth metacarpal"
     },
     {
-     "name": "large facet on the superior surface of the base for the hamate, and small facet for the capitate",
+     "name": "facet for the hamate",
+     "kind": "region",
+     "on": "base",
+     "page": 228,
+     "words": "its superior surface presents two facets, a large one medially for articulation with the hamate, and a small one laterally for the capitate"
+    },
+    {
+     "name": "facet for the capitate",
      "kind": "region",
      "on": "base",
      "page": 228,
@@ -2256,6 +2246,12 @@
      "value": "shorter and smaller than the third",
      "page": 228,
      "words": "is shorter and smaller than the third. The base is small and quadrilateral"
+    },
+    {
+     "what": "base of fourth metacarpal",
+     "value": "small and quadrilateral",
+     "page": 228,
+     "words": "The base is small and quadrilateral; its superior surface presents two facets"
     }
    ],
    "sex": []
@@ -2370,7 +2366,7 @@
    "gray_name": "The Phalanges of the Hand (Phalanges Digitorum Manus)",
    "pages": [
     230,
-    230
+    231
    ],
    "figures": [
     {
@@ -2543,6 +2539,12 @@
      "value": "about the eighth week of fetal life",
      "page": 231,
      "words": "Ossification begins in the body, about the eighth week of fetal life"
+    },
+    {
+     "what": "distal extremity size",
+     "value": "smaller than the proximal",
+     "page": 230,
+     "words": "The distal extremities are smaller than the proximal, and each ends in two condyles"
     }
    ],
    "sex": []

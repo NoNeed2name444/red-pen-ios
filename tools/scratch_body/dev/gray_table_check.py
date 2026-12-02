@@ -21,6 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 BONES = os.path.join(HERE, "..", "skeleton", "bones.json")
 KINDS = {"point", "curve", "ring", "region", "sheet"}
+WHY = {"variant", "deformity", "soft tissue", "relation", "inner structure"}
 FUZZY = 0.88          # share of matching characters that still counts as the same sentence
 
 
@@ -109,6 +110,11 @@ def main():
                 bad.append("%s / %s: kind %r is not one of %s" % (e.get("id"), p.get("name"), p.get("kind"), sorted(KINDS)))
             if not p.get("page") or not p.get("words"):
                 bad.append("%s / %s: a part needs a page and words" % (e.get("id"), p.get("name")))
+        for o in e.get("other", []):       # named by Gray, but not a part of the adult bone (CONSENSUS-SKELETON.md 5)
+            if o.get("why") not in WHY:
+                bad.append("%s / other / %s: why %r is not one of %s" % (e.get("id"), o.get("name"), o.get("why"), sorted(WHY)))
+            if not o.get("name") or not o.get("page") or not o.get("words"):
+                bad.append("%s / other / %s: needs a name, a page and words" % (e.get("id"), o.get("name")))
     if a.expect:
         for sid in a.expect.split(","):
             if sid and sid not in covered:
@@ -137,8 +143,9 @@ def main():
 
     n_parts = sum(len(e.get("parts", [])) for e in entries)
     n_figs = sum(len(e.get("figures", [])) for e in entries)
-    print("entries %d  shapes covered %d  parts %d  figures %d  quotes found exactly %d, allowing for scan errors %d, failed %d"
-          % (len(entries), len(covered), n_parts, n_figs, n_ok, n_fuzzy,
+    n_other = sum(len(e.get("other", [])) for e in entries)
+    print("entries %d  shapes covered %d  parts %d  other %d  figures %d  quotes found exactly %d, allowing for scan errors %d, failed %d"
+          % (len(entries), len(covered), n_parts, n_other, n_figs, n_ok, n_fuzzy,
              sum(1 for b in bad if "not found" in b)))
     for b in bad:
         print("FAIL", b)

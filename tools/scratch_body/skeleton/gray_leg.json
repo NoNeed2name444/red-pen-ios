@@ -80,12 +80,26 @@
      "words": "The obturator foramen is a large aperture, situated between the ischium and pubis."
     },
     {
+     "name": "margin of the obturator foramen (thin uneven margin, membrane attached)",
+     "kind": "curve",
+     "on": "obturator foramen",
+     "page": 237,
+     "words": "It is bounded by a thin, uneven margin, to which a strong membrane is attached"
+    },
+    {
      "name": "body of the ilium",
      "latin": "corpus oss. ilii",
      "kind": "region",
      "on": "ilium",
      "page": 231,
      "words": "The body enters into the formation of the acetabulum, of which it forms rather less than two-fifths."
+    },
+    {
+     "name": "external surface of the body of the ilium",
+     "kind": "region",
+     "on": "body of the ilium",
+     "page": 231,
+     "words": "Its external surface is partly articular, partly non-articular"
     },
     {
      "name": "ala of the ilium",
@@ -109,6 +123,13 @@
      "on": "ala of the ilium",
      "page": 232,
      "words": "The external surface (Fig. 235), known as the dorsum ilii, is directed backward and lateralward behind"
+    },
+    {
+     "name": "upper border of the acetabulum",
+     "kind": "curve",
+     "on": "external surface of the ala",
+     "page": 232,
+     "words": "bounded above by the crest, below by the upper border of the acetabulum"
     },
     {
      "name": "posterior gluteal line",
@@ -189,6 +210,13 @@
      "on": "ala of the ilium",
      "page": 234,
      "words": "The crest of the ilium is convex in its general outline but is sinuously curved, being concave inward in front, concave outward behind."
+    },
+    {
+     "name": "surface of the crest of the ilium",
+     "kind": "region",
+     "on": "crest of the ilium",
+     "page": 234,
+     "words": "The surface of the crest is broad, and divided into external and internal lips, and an intermediate line."
     },
     {
      "name": "external lip of the crest",
@@ -290,6 +318,13 @@
      "words": "The body enters into and constitutes a little more than two-fifths of the acetabulum."
     },
     {
+     "name": "posterior border of the body of the ischium",
+     "kind": "curve",
+     "on": "body of the ischium",
+     "page": 235,
+     "words": "from its posterior border there extends backward a thin and pointed triangular"
+    },
+    {
      "name": "posterior obturator tubercle",
      "kind": "point",
      "on": "body of the ischium",
@@ -359,6 +394,13 @@
      "on": "superior ramus of the ischium",
      "page": 235,
      "words": "behind, a prominent margin separates it from the posterior surface."
+    },
+    {
+     "name": "posterior margin of the obturator foramen",
+     "kind": "curve",
+     "on": "superior ramus of the ischium",
+     "page": 235,
+     "words": "In front it is limited by the posterior margin of the obturator foramen"
     },
     {
      "name": "sharp ridge below the internal surface of the superior ramus",
@@ -540,13 +582,6 @@
      "words": "The inferior surface forms the upper boundary of the obturator"
     },
     {
-     "name": "obturator crest",
-     "kind": "curve",
-     "on": "inferior surface of the lateral portion of the pubis",
-     "page": 236,
-     "words": "a sharp margin, the obturator crest, forming part of the circumference of the obturator foramen"
-    },
-    {
      "name": "posterior surface of the lateral portion of the pubis",
      "kind": "region",
      "on": "lateral portion of the superior ramus of the pubis",
@@ -613,7 +648,7 @@
     {
      "name": "anterior obturator tubercle",
      "kind": "point",
-     "on": "obturator crest of the superior ramus of the pubis",
+     "on": "lateral border of the medial portion of the pubis (obturator crest)",
      "page": 237,
      "words": "the other, the anterior obturator tubercle, on the obturator crest of the superior ramus of the pubis"
     },
@@ -644,13 +679,6 @@
      "on": "posterior border of the ala",
      "page": 234,
      "words": "also presents two projections separated by a notch, the posterior superior iliac spine and the posterior inferior iliac spine"
-    },
-    {
-     "name": "os acetabuli (pubic part of the acetabulum, in the Y-shaped cartilage)",
-     "kind": "region",
-     "on": "acetabulum",
-     "page": 238,
-     "words": "One of these, the os acetabuli, appears about the age of twelve, between the ilium and pubis"
     },
     {
      "name": "internal surface of the body of the ilium",
@@ -700,55 +728,6 @@
      "on": "inferior ramus of the pubis",
      "page": 237,
      "words": "The posterior surface is smooth, and gives origin to the Obturator internus"
-    },
-    {
-     "name": "attachment: Obturator externus origin on anterior surface of medial portion of pubis",
-     "kind": "region",
-     "on": "medial portion of the pubis",
-     "page": 236,
-     "words": "lower down, the Obturator externus, the Adductor brevis, and the upper part of the Gracilis take origin"
-    },
-    {
-     "name": "attachment: Obturator internus origin on posterior surface of medial portion of pubis",
-     "kind": "region",
-     "on": "medial portion of the pubis",
-     "page": 236,
-     "words": "It gives origin to the Levator ani and Obturator internus"
-    },
-    {
-     "name": "attachment: puboprostatic ligaments on posterior surface of pubis",
-     "kind": "region",
-     "on": "pubis",
-     "page": 236,
-     "words": "attachment to the puboprostatic ligaments and to a few muscular fibers prolonged from the bladder"
-    },
-    {
-     "name": "attachment: Adductor magnus and Obturator externus origins on anterior surface of inferior ramus of pubis",
-     "kind": "region",
-     "on": "inferior ramus of the pubis",
-     "page": 237,
-     "words": "between these two, the Adductores brevis and magnus, the former being the more medial"
-    },
-    {
-     "name": "attachment: Constrictor urethrae on posterior surface of inferior ramus of pubis",
-     "kind": "region",
-     "on": "inferior ramus of the pubis",
-     "page": 237,
-     "words": "and, close to the medial margin, to the Constrictor urethrae"
-    },
-    {
-     "name": "attachment: fascia of Colles and inferior fascia of the urogenital diaphragm on medial borders of the inferior rami",
-     "kind": "curve",
-     "on": "inferior rami of the pubis and ischium",
-     "page": 237,
-     "words": "to the external is attached the fascia of Colles, and to the internal the inferior fascia of the urogenital diaphragm"
-    },
-    {
-     "name": "attachment: fascia iliaca on internal lip of the crest",
-     "kind": "curve",
-     "on": "crest of the ilium",
-     "page": 234,
-     "words": "to the internal lip, the fascia iliaca, the Transversus abdominis"
     },
     {
      "name": "ridges of the lesser sciatic notch (for the subdivisions of the Obturator internus tendon)",
@@ -1080,6 +1059,56 @@
      "what": "Multifidus",
      "where": "posterior superior iliac spine",
      "page": 234
+    },
+    {
+     "what": "Obturator externus",
+     "where": "anterior surface of the medial portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Obturator internus",
+     "where": "posterior surface of the medial portion of the pubis",
+     "page": 236
+    },
+    {
+     "what": "puboprostatic ligaments",
+     "where": "posterior surface of the pubis",
+     "page": 236
+    },
+    {
+     "what": "Obturator externus",
+     "where": "anterior surface of the inferior ramus of the pubis",
+     "page": 237
+    },
+    {
+     "what": "Adductor brevis and Adductor magnus",
+     "where": "anterior surface of the inferior ramus of the pubis",
+     "page": 237
+    },
+    {
+     "what": "Constrictor urethrae",
+     "where": "posterior surface of the inferior ramus of the pubis",
+     "page": 237
+    },
+    {
+     "what": "fascia of Colles",
+     "where": "medial borders of the inferior rami of the pubis and ischium",
+     "page": 237
+    },
+    {
+     "what": "inferior fascia of the urogenital diaphragm",
+     "where": "medial borders of the inferior rami of the pubis and ischium",
+     "page": 237
+    },
+    {
+     "what": "fascia iliaca",
+     "where": "internal lip of the crest",
+     "page": 234
+    },
+    {
+     "what": "obturator membrane",
+     "where": "lateral border of the inferior ramus of the pubis",
+     "page": 237
     }
    ],
    "measures": [
@@ -1130,6 +1159,18 @@
      "value": "eight or nine transverse ridges",
      "page": 236,
      "words": "marked by eight or nine transverse ridges"
+    },
+    {
+     "what": "ridges of the lesser sciatic notch",
+     "value": "two or three",
+     "page": 235,
+     "words": "presents two or three ridges corresponding to the subdivisions of the tendon"
+    },
+    {
+     "what": "tubercles to which the obturator canal is attached",
+     "value": "two: posterior and anterior obturator tubercles",
+     "page": 237,
+     "words": "attached to two tubercles: one, the posterior obturator tubercle, on the medial border of the ischium"
     }
    ],
    "sex": [
@@ -1162,6 +1203,14 @@
      "what": "center for the pubic symphysis more frequent in the female",
      "page": 237,
      "words": "the pubic symphysis (more frequent in the female than in the male)"
+    }
+   ],
+   "other": [
+    {
+     "name": "os acetabuli (pubic part of the acetabulum, in the Y-shaped cartilage)",
+     "why": "variant",
+     "page": 238,
+     "words": "One of these, the OS acetabuli, appears about the age of twelve, between the ilium and pubis"
     }
    ]
   },
@@ -1238,7 +1287,7 @@
     {
      "name": "pelvis",
      "kind": "ring",
-     "on": "trunk",
+     "on": "movable vertebrae of the vertebral column and the lower limbs",
      "page": 238,
      "words": "The pelvis, so called from its resemblance to a basin, is a bony ring, interposed between the movable vertebrae of the vertebral column"
     },
@@ -1251,35 +1300,18 @@
      "words": "The circumference of this plane is termed the linea terminalis or pelvic brim."
     },
     {
-     "name": "greater or false pelvis",
-     "latin": "pelvis major",
-     "kind": "region",
-     "on": "pelvis",
-     "page": 238,
-     "words": "The greater pelvis is the expanded portion of the cavity situated above and in front of the pelvic brim."
-    },
-    {
-     "name": "lesser or true pelvis",
-     "latin": "pelvis minor",
-     "kind": "region",
-     "on": "pelvis",
-     "page": 239,
-     "words": "The lesser pelvis is that part of the pelvic cavity which is situated below and behind the pelvic brim."
-    },
-    {
      "name": "superior circumference of the lesser pelvis",
      "kind": "curve",
-     "on": "lesser pelvis",
+     "on": "pelvis",
      "page": 239,
      "words": "The superior circumference forms the brim of the pelvis, the included space being called the superior aperture or inlet"
     },
     {
-     "name": "superior aperture (inlet)",
-     "latin": "apertura pelvis [minoris] superior",
-     "kind": "ring",
-     "on": "lesser pelvis",
+     "name": "anterior margin of the base of the sacrum (boundary of the superior circumference)",
+     "kind": "curve",
+     "on": "superior circumference of the lesser pelvis",
      "page": 239,
-     "words": "The superior aperture is somewhat heart-shaped, obtusely pointed in front, diverging on either side"
+     "words": "behind by the anterior margin of the base of the sacrum and sacrovertebral angle"
     },
     {
      "name": "sacrovertebral angle",
@@ -1291,121 +1323,56 @@
     {
      "name": "promontory of the sacrum",
      "kind": "point",
-     "on": "superior aperture",
+     "on": "superior circumference of the lesser pelvis",
      "page": 239,
      "words": "encroached upon behind by the projection forward of the promontory of the sacrum"
     },
     {
-     "name": "conjugate diameter (antero-posterior diameter of the superior aperture)",
-     "kind": "curve",
-     "on": "superior aperture",
+     "name": "pelvic surfaces of the sacrum and coccyx",
+     "kind": "sheet",
+     "on": "pelvis",
      "page": 239,
-     "words": "The anteroposterior or conjugate diameter extends from the sacrovertebral angle to the sym-"
-    },
-    {
-     "name": "transverse diameter of the superior aperture",
-     "kind": "curve",
-     "on": "superior aperture",
-     "page": 239,
-     "words": "The transverse diameter extends across the greatest width of the superior aperture"
-    },
-    {
-     "name": "oblique diameter of the superior aperture",
-     "kind": "curve",
-     "on": "superior aperture",
-     "page": 239,
-     "words": "The oblique diameter extends from the iliopectineal eminence of one side to the sacroiliac articulation of the opposite side"
-    },
-    {
-     "name": "cavity of the lesser pelvis",
-     "kind": "region",
-     "on": "lesser pelvis",
-     "page": 239,
-     "words": "is bounded in front and below by the pubic symphysis and the superior rami of the pubes"
+     "words": "above and behind, by the pelvic surfaces of the sacrum and coccyx"
     },
     {
      "name": "inferior circumference of the lesser pelvis",
      "kind": "curve",
-     "on": "lesser pelvis",
+     "on": "pelvis",
      "page": 240,
      "words": "The lower circumference of the pelvis is very irregular; the space enclosed by it is named the inferior aperture or outlet"
     },
     {
-     "name": "inferior aperture (outlet)",
-     "latin": "apertura pelvis [minoris] inferior",
-     "kind": "ring",
-     "on": "lesser pelvis",
-     "page": 240,
-     "words": "the space enclosed by it is named the inferior aperture or outlet"
-    },
-    {
      "name": "pubic arch",
-     "kind": "curve",
-     "on": "inferior aperture",
+     "kind": "ring",
+     "on": "inferior circumference of the lesser pelvis",
      "page": 240,
      "words": "one in front, the pubic arch, formed by the convergence of the inferior"
     },
     {
      "name": "sciatic notches",
      "kind": "ring",
-     "on": "inferior aperture",
+     "on": "inferior circumference of the lesser pelvis",
      "page": 240,
      "words": "they are called the sciatic notches; in the natural state they are converted into foramina by the sacrotuberous and sacrospinous ligaments."
     },
     {
-     "name": "antero-posterior diameter of the outlet",
-     "kind": "curve",
-     "on": "inferior aperture",
+     "name": "point of the coccyx",
+     "kind": "point",
+     "on": "coccyx",
      "page": 240,
-     "words": "The antero-posterior diameter extends from the tip of the coccyx to the lower part of the pubic symphysis"
-    },
-    {
-     "name": "transverse diameter of the outlet",
-     "kind": "curve",
-     "on": "inferior aperture",
-     "page": 240,
-     "words": "The transverse diameter, measured between the posterior parts of the ischial tuberosities"
-    },
-    {
-     "name": "axis of the superior aperture",
-     "kind": "curve",
-     "on": "pelvis",
-     "page": 240,
-     "words": "the axis of the superior aperture is therefore directed downward and backward"
-    },
-    {
-     "name": "axis of the inferior aperture",
-     "kind": "curve",
-     "on": "pelvis",
-     "page": 240,
-     "words": "The axis of the inferior aperture, produced upward, would touch the base of the sacrum"
-    },
-    {
-     "name": "axis of the cavity",
-     "kind": "curve",
-     "on": "pelvis",
-     "page": 240,
-     "words": "The axis of the cavity i. e., an axis at right angles to a series of planes between those of the superior and inferior apertures"
-    },
-    {
-     "name": "symphysis pubis",
-     "latin": "pubic symphysis",
-     "kind": "region",
-     "on": "pelvis",
-     "page": 238,
-     "words": "the arcuate and pectineal lines, and the upper margin of the symphysis pubis"
+     "words": "is bounded behind by the point of the coccyx, and laterally by the ischial tuberosities"
     },
     {
      "name": "deep notch on either side between the ilium and the base of the sacrum (behind the greater pelvis)",
      "kind": "ring",
-     "on": "greater or false pelvis",
+     "on": "pelvis",
      "page": 239,
      "words": "behind is a deep notch on either side between the ilium and the base of the sacrum"
     },
     {
      "name": "lateral wall of the lesser pelvis (broad smooth quadrangular area of bone below the arcuate line)",
      "kind": "region",
-     "on": "lesser pelvis",
+     "on": "pelvis",
      "page": 239,
      "words": "laterally, by a broad, smooth, quadrangular area of bone, corresponding to the inner surfaces"
     }
@@ -1425,6 +1392,16 @@
      "with": "coccyx",
      "page": 238,
      "words": "composed of four bones: the two hip bones laterally and in front and the sacrum and coccyx behind."
+    },
+    {
+     "with": "sacrum (sacroiliac articulation, end of the oblique diameter)",
+     "page": 239,
+     "words": "from the iliopectineal eminence of one side to the sacroiliac articulation of the opposite side"
+    },
+    {
+     "with": "pubis of the opposite side (symphysis pubis)",
+     "page": 238,
+     "words": "the arcuate and pectineal lines, and the upper margin of the symphysis pubis"
     }
    ],
    "attachments": [
@@ -1522,6 +1499,18 @@
      "value": "passes through the umbilicus above and the middle of the coccyx below",
      "page": 240,
      "words": "pass through the umbilicus above and the middle of the coccyx below"
+    },
+    {
+     "what": "axis of the inferior aperture",
+     "value": "directed downward and slightly backward; produced upward it would touch the base of the sacrum",
+     "page": 240,
+     "words": "The axis of the inferior aperture, produced upward, would touch the base of the sacrum"
+    },
+    {
+     "what": "axis of the cavity",
+     "value": "at right angles to a series of planes between those of the superior and inferior apertures",
+     "page": 240,
+     "words": "an axis at right angles to a series of planes between those of the superior and inferior apertures"
     }
    ],
    "sex": [
@@ -1594,6 +1583,14 @@
      "what": "sex differences indicated as early as the fourth month of fetal life",
      "page": 242,
      "words": "The characteristic differences between the male and female pelvis are distinctly indicated as early as the fourth month of fetal life."
+    }
+   ],
+   "other": [
+    {
+     "name": "pubic bones separated in extroversion of the bladder",
+     "why": "deformity",
+     "page": 242,
+     "words": "The pubic bones are separated to the extent of from two to four inches"
     }
    ]
   },
@@ -1775,6 +1772,13 @@
      "words": "The superior border is short and thick, and ends laterally at the greater trochanter"
     },
     {
+     "name": "large foramina of the superior border of the neck",
+     "kind": "ring",
+     "on": "superior border of the neck",
+     "page": 244,
+     "words": "its surface is perforated by large foramina"
+    },
+    {
      "name": "inferior border of the neck",
      "kind": "curve",
      "on": "neck",
@@ -1927,13 +1931,6 @@
      "words": "It is termed the gluteal tuberosity, and gives attachment to part of the Gluteus maximus"
     },
     {
-     "name": "third trochanter",
-     "kind": "point",
-     "on": "gluteal tuberosity",
-     "page": 246,
-     "words": "a more or less well-marked, rounded tubercle, the third trochanter, is occasionally developed."
-    },
-    {
      "name": "pectineal line",
      "kind": "curve",
      "on": "intermediate ridge above the linea aspera",
@@ -2066,13 +2063,6 @@
      "on": "intercondyloid fossa",
      "page": 247,
      "words": "This fossa is limited above by a ridge, the intercondyloid line, and below by the central part of the posterior margin of the patellar surface."
-    },
-    {
-     "name": "epicondyle",
-     "kind": "point",
-     "on": "condyle",
-     "page": 247,
-     "words": "Each condyle is surmounted by an elevation, the epicondyle."
     },
     {
      "name": "medial epicondyle",
@@ -2213,62 +2203,6 @@
      "on": "anterior surface of the neck",
      "page": 243,
      "words": "The anterior surface of the neck is perforated by numerous vascular foramina"
-    },
-    {
-     "name": "secondary compressive group of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 249,
-     "words": "This group of trabecular leaves the inner border of the shaft beginning at about the level of the lesser trochanter"
-    },
-    {
-     "name": "principal compressive group of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 250,
-     "words": "springs from the medial portion of the shaft just above the group above-described"
-    },
-    {
-     "name": "greater trochanter group of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 250,
-     "words": "rise from the outer part of the shaft just below the greater trochanter"
-    },
-    {
-     "name": "principal tensile group of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 252,
-     "words": "This group springs from the outer part of the shaft immediately below group c"
-    },
-    {
-     "name": "secondary tensile group of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 252,
-     "words": "This group consists of the trabecular which spring from the outer side of the shaft"
-    },
-    {
-     "name": "longitudinal and transverse trabecular systems of the distal femur (femur architecture)",
-     "kind": "region",
-     "on": "lower extremity",
-     "page": 253,
-     "words": "there are to be seen two main systems of trabecular, a longitudinal and a transverse system"
-    },
-    {
-     "name": "lateral (tensile) system of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 252,
-     "words": "This group is the most important of the lateral system (tensile)"
-    },
-    {
-     "name": "compressive system of trabeculae (femur architecture)",
-     "kind": "region",
-     "on": "femur",
-     "page": 253,
-     "words": "the compressive system of trabecular which rises on the medial portion of the shaft"
     }
    ],
    "articulations": [
@@ -2604,6 +2538,24 @@
      "value": "tensile 771 and compressive 954 pounds per square inch at section 8",
      "page": 252,
      "words": "the maximum tensile stress at section 8 (Fig. 251) in the outermost fiber is 771 pounds per square inch"
+    },
+    {
+     "what": "muscles meeting at the tubercle of the femur",
+     "value": "five",
+     "page": 245,
+     "words": "the point of meeting of five muscles"
+    },
+    {
+     "what": "ridges prolonging the linea aspera above",
+     "value": "three",
+     "page": 246,
+     "words": "Above, the linea aspera is prolonged by three ridges"
+    },
+    {
+     "what": "ridges prolonging the linea aspera below",
+     "value": "two",
+     "page": 246,
+     "words": "Below, the linea aspera is prolonged into two ridges, enclosing"
     }
    ],
    "sex": [
@@ -2616,6 +2568,14 @@
      "what": "neck of the femur forms more nearly a right angle with the body in the female",
      "page": 243,
      "words": "the neck of the femur forms more nearly a right angle with the body than it does in the male."
+    }
+   ],
+   "other": [
+    {
+     "name": "third trochanter",
+     "why": "variant",
+     "page": 246,
+     "words": "a more or less well-marked, rounded tubercle, the third trochanter, is occasionally developed."
     }
    ]
   },

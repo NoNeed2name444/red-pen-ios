@@ -125,13 +125,6 @@
      "words": "The lateral surfaces are convex; they are formed by the ribs, separated from each other by the intercostal spaces"
     },
     {
-     "name": "intercostal spaces",
-     "kind": "region",
-     "on": "lateral surfaces",
-     "page": 117,
-     "words": "separated from each other by the intercostal spaces, eleven in number, which are occupied by the Intercostal muscles and membranes."
-    },
-    {
      "name": "upper opening of the thorax",
      "kind": "ring",
      "on": "thorax",
@@ -151,69 +144,6 @@
      "on": "lower opening",
      "page": 118,
      "words": "which ascend on either side and form an angle, the subcostal angle, into the apex of which the"
-    },
-    {
-     "name": "diaphragm (floor of the thorax)",
-     "kind": "sheet",
-     "on": "lower opening",
-     "page": 118,
-     "words": "it is closed by the diaphragm which forms the floor of the thorax."
-    },
-    {
-     "name": "cervical rib (clinical, derived from the seventh cervical vertebra; head, neck, tubercle)",
-     "kind": "region",
-     "on": "cervical region (clinical)",
-     "page": 128,
-     "words": "Cervical ribs derived from the seventh cervical vertebra (page 83) are of not infrequent occurrence, and are important clinically"
-    },
-    {
-     "name": "rickety rosary",
-     "kind": "region",
-     "on": "thorax (clinical)",
-     "page": 128,
-     "words": "the ends of the ribs, where they join the costal cartilages, become enlarged, giving rise to the so-called rickety rosary"
-    },
-    {
-     "name": "Harrison's sulcus",
-     "kind": "curve",
-     "on": "lower ribs",
-     "page": 128,
-     "words": "the lower ribs may be pushed outward, causing a transverse groove (Harrison's sulcus) just above the costal arch"
-    },
-    {
-     "name": "pigeon breast",
-     "kind": "region",
-     "on": "sternum",
-     "page": 128,
-     "words": "forward projection of the sternum, often asymmetrical, is known as pigeon breast"
-    },
-    {
-     "name": "funnel breast",
-     "kind": "region",
-     "on": "sternum",
-     "page": 128,
-     "words": "producing an oval hollow in the lower sternal and upper epigastric regions. This is known as funnel breast"
-    },
-    {
-     "name": "barrel-shaped chest",
-     "kind": "region",
-     "on": "thorax (clinical)",
-     "page": 128,
-     "words": "It has received the name of the barrel-shaped chest"
-    },
-    {
-     "name": "phthisical chest",
-     "kind": "region",
-     "on": "thorax (clinical)",
-     "page": 128,
-     "words": "The phthisical chest is often long and narrow, and with great obliquity of the ribs"
-    },
-    {
-     "name": "body (cervical rib)",
-     "kind": "region",
-     "on": "cervical rib",
-     "page": 128,
-     "words": "it consists of a defined head, neck, and tubercle, with or without a body"
     }
    ],
    "articulations": [
@@ -344,6 +274,86 @@
      "what": "upper ribs",
      "page": 118,
      "words": "The upper ribs are more movable, and so allow a greater enlargement of the upper part of the thorax."
+    }
+   ],
+   "other": [
+    {
+     "name": "brachial plexus, subclavian artery and vein (crossing the cervical rib)",
+     "why": "relation",
+     "page": 128,
+     "words": "part of the brachial plexus and the subclavian artery and vein cross over it"
+    },
+    {
+     "name": "cervical rib (clinical, derived from the seventh cervical vertebra; head, neck, tubercle)",
+     "why": "variant",
+     "page": 128,
+     "words": "Cervical ribs derived from the seventh cervical vertebra (page 83) are of not infrequent occurrence, and are important clinically"
+    },
+    {
+     "name": "body (cervical rib)",
+     "why": "variant",
+     "page": 128,
+     "words": "it consists of a defined head, neck, and tubercle, with or without a body"
+    },
+    {
+     "name": "rickety rosary",
+     "why": "deformity",
+     "page": 128,
+     "words": "the ends of the ribs, where they join the costal cartilages, become enlarged, giving rise to the so-called rickety rosary"
+    },
+    {
+     "name": "Harrison's sulcus",
+     "why": "deformity",
+     "page": 128,
+     "words": "the lower ribs may be pushed outward, causing a transverse groove (Harrison's sulcus) just above the costal arch"
+    },
+    {
+     "name": "pigeon breast",
+     "why": "deformity",
+     "page": 128,
+     "words": "forward projection of the sternum, often asymmetrical, is known as pigeon breast"
+    },
+    {
+     "name": "funnel breast",
+     "why": "deformity",
+     "page": 128,
+     "words": "producing an oval hollow in the lower sternal and upper epigastric regions. This is known as funnel breast"
+    },
+    {
+     "name": "barrel-shaped chest",
+     "why": "deformity",
+     "page": 128,
+     "words": "It has received the name of the barrel-shaped chest"
+    },
+    {
+     "name": "phthisical chest",
+     "why": "deformity",
+     "page": 128,
+     "words": "The phthisical chest is often long and narrow, and with great obliquity of the ribs"
+    },
+    {
+     "name": "diaphragm (floor of the thorax)",
+     "why": "soft tissue",
+     "page": 118,
+     "words": "it is closed by the diaphragm which forms the floor of the thorax."
+    },
+    {
+     "name": "intercostal spaces",
+     "why": "soft tissue",
+     "page": 117,
+     "words": "separated from each other by the intercostal spaces, eleven in number, which are occupied by the Intercostal muscles and membranes."
+    },
+    {
+     "name": "eighth cervical and first thoracic nerves",
+     "why": "relation",
+     "page": 128,
+     "words": "Pressure on the nerves is commoner, and affects the eighth cervical and first thoracic nerves"
+    },
+    {
+     "name": "posterior triangle of the neck (the cervical rib extends into it)",
+     "why": "relation",
+     "page": 128,
+     "words": "It extends lateralward, or forward and lateralward, into the"
     }
    ]
   },
@@ -505,13 +515,6 @@
      "latin": "processus xiphoideus"
     },
     {
-     "name": "sternebrae",
-     "kind": "region",
-     "on": "body",
-     "page": 119,
-     "words": "in early life the body consists of four segments or sternebrae."
-    },
-    {
      "name": "anterior surface of the manubrium",
      "kind": "region",
      "on": "manubrium",
@@ -601,13 +604,6 @@
      "on": "anterior surface of the body",
      "page": 120,
      "words": "marked by three transverse ridges which cross the bone opposite the third,"
-    },
-    {
-     "name": "sternal foramen",
-     "kind": "ring",
-     "on": "body",
-     "page": 121,
-     "words": "At the junction of the third and fourth pieces of the body is occasionally seen an orifice, the sternal foramen"
     },
     {
      "name": "posterior surface of the body",
@@ -714,21 +710,6 @@
      "on": "xiphoid process",
      "page": 121,
      "words": "below, by its pointed extremity, it gives attachment to the linea alba."
-    },
-    {
-     "name": "episternal centers",
-     "kind": "point",
-     "on": "sternum (near the jugular notch)",
-     "page": 121,
-     "words": "two small episternal centers, which make their appearance one on either side of the jugular notch"
-    },
-    {
-     "name": "sternal fissure",
-     "latin": "fissura sterni",
-     "kind": "region",
-     "on": "body of the sternum",
-     "page": 123,
-     "words": "the vertical fissure which occasionally intersects this part of the bone constituting the malformation known as fissura sterni"
     }
    ],
    "articulations": [
@@ -818,11 +799,6 @@
      "what": "linea alba",
      "where": "pointed extremity of the xiphoid process",
      "page": 121
-    },
-    {
-     "what": "Subclavius",
-     "where": "(figure label) anterior surface, costal cartilage of the first rib",
-     "page": 119
     },
     {
      "what": "Sternocleidomastoideus",
@@ -964,23 +940,32 @@
      "page": 120,
      "words": "Its average length in the adult is about 17 cm., and is rather greater in the male than in the female."
     }
+   ],
+   "other": [
+    {
+     "name": "sternal foramen",
+     "why": "deformity",
+     "page": 121,
+     "words": "At the junction of the third and fourth pieces of the body is occasionally seen an orifice, the sternal foramen"
+    },
+    {
+     "name": "sternal fissure",
+     "why": "deformity",
+     "page": 123,
+     "words": "the vertical fissure which occasionally intersects this part of the bone constituting the malformation known as fissura sterni"
+    }
    ]
   },
   {
    "id": "rib_common",
    "applies_to": [
-    "rib1",
-    "rib2",
     "rib3",
     "rib4",
     "rib5",
     "rib6",
     "rib7",
     "rib8",
-    "rib9",
-    "rib10",
-    "rib11",
-    "rib12"
+    "rib9"
    ],
    "gray_name": "The Ribs (Costae): common characteristics",
    "pages": [
@@ -993,14 +978,30 @@
      "page": 124,
      "caption": "A central rib of the left side. Inferior aspect.",
      "view": "inferior",
-     "shows": []
+     "shows": [
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9"
+     ]
     },
     {
      "fig": 123,
      "page": 125,
      "caption": "A central rib of the left side, viewed from behind.",
      "view": "posterior",
-     "shows": []
+     "shows": [
+      "rib3",
+      "rib4",
+      "rib5",
+      "rib6",
+      "rib7",
+      "rib8",
+      "rib9"
+     ]
     },
     {
      "fig": 115,
@@ -1032,34 +1033,6 @@
      "latin": "costae"
     },
     {
-     "name": "true or vertebro-sternal ribs",
-     "kind": "region",
-     "on": "ribs",
-     "page": 123,
-     "words": "they are called true or vertebro-sternal ribs."
-    },
-    {
-     "name": "false ribs",
-     "kind": "region",
-     "on": "ribs",
-     "page": 123,
-     "words": "The remaining five are false ribs; of these, the first three have their cartilages attached to the cartilage of the rib above (vertebro-chondral)"
-    },
-    {
-     "name": "floating or vertebral ribs",
-     "kind": "region",
-     "on": "false ribs",
-     "page": 123,
-     "words": "the last two are free at their anterior extremities and are termed floating or vertebral ribs."
-    },
-    {
-     "name": "intercostal spaces",
-     "kind": "region",
-     "on": "between the ribs",
-     "page": 123,
-     "words": "spaces called intercostal spaces are left between them."
-    },
-    {
      "name": "posterior or vertebral extremity",
      "kind": "region",
      "on": "rib",
@@ -1072,13 +1045,6 @@
      "on": "rib",
      "page": 123,
      "words": "Each rib has two extremities, a posterior or vertebral, and an anterior or sternal, and an intervening portion"
-    },
-    {
-     "name": "body or shaft",
-     "kind": "region",
-     "on": "rib",
-     "page": 123,
-     "words": "and an intervening portion — the body or shaft."
     },
     {
      "name": "head",
@@ -1128,13 +1094,6 @@
      "on": "neck",
      "page": 123,
      "words": "its posterior rough for the attachment of the ligament of the neck, and perforated by numerous foramina."
-    },
-    {
-     "name": "superior border of the neck",
-     "kind": "curve",
-     "on": "neck",
-     "page": 123,
-     "words": "Of its two borders the superior presents a rough crest (crista colli costae) for the attachment of the anterior costotransverse ligament"
     },
     {
      "name": "crest of the neck",
@@ -1276,13 +1235,6 @@
      "on": "posterior surface of the neck",
      "page": 123,
      "words": "its posterior rough for the attachment of the ligament of the neck, and perforated by numerous foramina."
-    },
-    {
-     "name": "vertebro-chondral ribs (first three false ribs, cartilages attached to the cartilage above)",
-     "kind": "region",
-     "on": "false ribs",
-     "page": 123,
-     "words": "of these, the first three have their cartilages attached to the cartilage of the rib above (vertebro-chondral)"
     }
    ],
    "articulations": [
@@ -1433,6 +1385,12 @@
      "words": "the external surface, behind the angle, looks downward, and in front of the angle, slightly upward."
     },
     {
+     "what": "direction of the internal surface behind and in front of the angle",
+     "value": "directed a little upward behind the angle, a little downward in front of it",
+     "page": 124,
+     "words": "directed a little upward behind the angle, a little downward in front of it"
+    },
+    {
      "what": "ridge of internal surface lost at junction of anterior and middle thirds; costal groove deepest and broadest just in front of the angle",
      "value": "groove deepest and broadest just in front of the angle, on the internal surface",
      "page": 125,
@@ -1482,7 +1440,15 @@
     }
    ],
    "sex": [],
-   "figure_note": "Figs. 122 and 123 are captioned 'A central rib of the left side'; shows is empty because they illustrate one central rib, not a named peculiar rib (the first, second, tenth, eleventh and twelfth are on pages 125-127)."
+   "figure_note": "Figs. 122 and 123 are captioned 'A central rib of the left side'; shows is empty because they illustrate one central rib, not a named peculiar rib (the first, second, tenth, eleventh and twelfth are on pages 125-127).",
+   "other": [
+    {
+     "name": "intercostal spaces",
+     "why": "soft tissue",
+     "page": 123,
+     "words": "spaces called intercostal spaces are left between them."
+    }
+   ]
   },
   {
    "id": "rib1",
@@ -1546,13 +1512,6 @@
      "words": "The upper surface of the body is marked by two shallow grooves"
     },
     {
-     "name": "grooves of the upper surface",
-     "kind": "curve",
-     "on": "upper surface",
-     "page": 125,
-     "words": "marked by two shallow grooves, separated from each other by a slight ridge prolonged internally into a tubercle"
-    },
-    {
      "name": "scalene tubercle",
      "kind": "point",
      "on": "inner border",
@@ -1607,13 +1566,6 @@
      "on": "first rib",
      "page": 125,
      "words": "The anterior extremity is larger and thicker than that of any of the other ribs."
-    },
-    {
-     "name": "lowest trunk of the brachial plexus (carried by the posterior groove)",
-     "kind": "region",
-     "on": "groove for the subclavian artery (posterior)",
-     "page": 125,
-     "words": "the posterior the subclavian artery and the lowest trunk of the brachial plexus."
     },
     {
      "name": "slight ridge separating the two grooves of the upper surface",
@@ -1691,7 +1643,15 @@
      "words": "The head is small, rounded, and possesses only a single articular facet, for articulation with the body of the first thoracic vertebra."
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "lowest trunk of the brachial plexus (carried by the posterior groove)",
+     "why": "relation",
+     "page": 125,
+     "words": "the posterior the subclavian artery and the lowest trunk of the brachial plexus."
+    }
+   ]
   },
   {
    "id": "rib2",
@@ -1767,13 +1727,6 @@
      "on": "internal surface",
      "page": 126,
      "words": "on its posterior part there is a short costal groove."
-    },
-    {
-     "name": "tubercle",
-     "kind": "point",
-     "on": "second rib",
-     "page": 125,
-     "words": "The non-articular portion of the tubercle is occasionally"
     }
    ],
    "articulations": [],
@@ -1971,13 +1924,6 @@
      "on": "twelfth rib",
      "page": 127,
      "words": "have no necks or tubercles, and are pointed at their anterior ends."
-    },
-    {
-     "name": "head inclined slightly downward",
-     "kind": "region",
-     "on": "twelfth rib",
-     "page": 127,
-     "words": "it is much shorter than the eleventh, and its head is inclined slightly downward."
     }
    ],
    "articulations": [
@@ -2018,6 +1964,12 @@
      "value": "two centers; tubercle centers wanting",
      "page": 127,
      "words": "The eleventh and twelfth ribs have each only two centers, those for the tubercles being wanting."
+    },
+    {
+     "what": "direction of the head",
+     "value": "inclined slightly downward",
+     "page": 127,
+     "words": "it is much shorter than the eleventh, and its head is inclined slightly downward."
     }
    ],
    "sex": []
@@ -2085,100 +2037,7 @@
      ]
     }
    ],
-   "parts": [
-    {
-     "name": "costal cartilages",
-     "kind": "region",
-     "on": "ribs",
-     "page": 127,
-     "words": "The costal cartilages (Fig. 115) are bars of hyaline cartilage which serve to prolong the ribs forward",
-     "latin": "cartilagines costales"
-    },
-    {
-     "name": "anterior surface",
-     "kind": "region",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "The anterior surface is convex, and looks forward and upward"
-    },
-    {
-     "name": "posterior surface",
-     "kind": "region",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "The posterior surface is concave, and directed backward and downward"
-    },
-    {
-     "name": "superior border",
-     "kind": "curve",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "Of the two borders the superior is concave, the inferior convex"
-    },
-    {
-     "name": "inferior border",
-     "kind": "curve",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "Of the two borders the superior is concave, the inferior convex"
-    },
-    {
-     "name": "heel-like projections of the inferior borders",
-     "kind": "point",
-     "on": "inferior borders of sixth to ninth cartilages",
-     "page": 127,
-     "words": "present heel-like projections at the points of greatest convexity."
-    },
-    {
-     "name": "oblong facets on the projections",
-     "kind": "region",
-     "on": "heel-like projections",
-     "page": 127,
-     "words": "These projections carry smooth oblong facets which articulate respectively with facets on slight projections from the upper borders"
-    },
-    {
-     "name": "lateral end",
-     "kind": "region",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "The lateral end of each cartilage is continuous with the osseous tissue of the rib to which it belongs."
-    },
-    {
-     "name": "medial end",
-     "kind": "region",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "The medial end of the first is continuous with the sternum; the medial ends of the six succeeding ones are rounded"
-    },
-    {
-     "name": "shallow concavities on the lateral margins of the sternum",
-     "kind": "region",
-     "on": "sternum",
-     "page": 127,
-     "words": "are received into shallow concavities on the lateral margins of the sternum."
-    },
-    {
-     "name": "pointed medial ends of the eighth, ninth and tenth",
-     "kind": "point",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "The medial ends of the eighth, ninth, and tenth costal cartilages are pointed, and are connected each with the cartilage immediately above."
-    },
-    {
-     "name": "free pointed ends of the eleventh and twelfth",
-     "kind": "point",
-     "on": "costal cartilage",
-     "page": 127,
-     "words": "Those of the eleventh and twelfth are pointed and free."
-    },
-    {
-     "name": "slight projections from the upper borders of the seventh to tenth cartilages bearing facets",
-     "kind": "point",
-     "on": "upper borders of the seventh to tenth cartilages",
-     "page": 127,
-     "words": "smooth oblong facets which articulate respectively with facets on slight projections from the upper borders of the seventh, eighth, ninth, and tenth cartilages."
-    }
-   ],
+   "parts": [],
    "articulations": [
     {
      "with": "sternum",
@@ -2292,7 +2151,87 @@
      "words": "are bars of hyaline cartilage which serve to prolong the ribs forward and contribute very materially to the elasticity of the walls"
     }
    ],
-   "sex": []
+   "sex": [],
+   "other": [
+    {
+     "name": "costal cartilages",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The costal cartilages (Fig. 115) are bars of hyaline cartilage which serve to prolong the ribs forward"
+    },
+    {
+     "name": "anterior surface",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The anterior surface is convex, and looks forward and upward"
+    },
+    {
+     "name": "posterior surface",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The posterior surface is concave, and directed backward and downward"
+    },
+    {
+     "name": "superior border",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "Of the two borders the superior is concave, the inferior convex"
+    },
+    {
+     "name": "inferior border",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "Of the two borders the superior is concave, the inferior convex"
+    },
+    {
+     "name": "heel-like projections of the inferior borders",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "present heel-like projections at the points of greatest convexity."
+    },
+    {
+     "name": "oblong facets on the projections",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "These projections carry smooth oblong facets which articulate respectively with facets on slight projections from the upper borders"
+    },
+    {
+     "name": "lateral end",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The lateral end of each cartilage is continuous with the osseous tissue of the rib to which it belongs."
+    },
+    {
+     "name": "medial end",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The medial end of the first is continuous with the sternum; the medial ends of the six succeeding ones are rounded"
+    },
+    {
+     "name": "shallow concavities on the lateral margins of the sternum",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "are received into shallow concavities on the lateral margins of the sternum."
+    },
+    {
+     "name": "pointed medial ends of the eighth, ninth and tenth",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "The medial ends of the eighth, ninth, and tenth costal cartilages are pointed, and are connected each with the cartilage immediately above."
+    },
+    {
+     "name": "free pointed ends of the eleventh and twelfth",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "Those of the eleventh and twelfth are pointed and free."
+    },
+    {
+     "name": "slight projections from the upper borders of the seventh to tenth cartilages bearing facets",
+     "why": "soft tissue",
+     "page": 127,
+     "words": "smooth oblong facets which articulate respectively with facets on slight projections from the upper borders of the seventh, eighth, ninth, and tenth cartilages."
+    }
+   ]
   }
  ]
 }

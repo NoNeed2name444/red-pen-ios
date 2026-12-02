@@ -52,6 +52,18 @@
       "inferior_concha",
       "mandible"
      ]
+    },
+    {
+     "fig": 191,
+     "page": 187,
+     "caption": "Horizontal section of nasal and orbital cavities.",
+     "view": "section",
+     "shows": [
+      "nasal",
+      "zygomatic",
+      "maxilla",
+      "palatine"
+     ]
     }
    ],
    "parts": [
@@ -124,6 +136,13 @@
      "on": "medial border",
      "page": 157,
      "words": "this crest articulates, from above downward, with the spine of the frontal, the perpendicular plate of the ethmoid, and the septal cartilage of the nose"
+    },
+    {
+     "name": "anterior aperture of the nose",
+     "kind": "ring",
+     "on": "inferior border",
+     "page": 187,
+     "words": "is the anterior aperture of the nose, pyriform in shape"
     }
    ],
    "articulations": [
@@ -227,7 +246,8 @@
      "shows": [
       "maxilla",
       "inferior_concha",
-      "palatine"
+      "palatine",
+      "nasal"
      ]
     },
     {
@@ -314,6 +334,26 @@
      ]
     },
     {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "zygomatic",
+      "maxilla",
+      "mandible"
+     ]
+    },
+    {
+     "fig": 189,
+     "page": 184,
+     "caption": "Left infratemporal fossa.",
+     "view": "lateral",
+     "shows": [
+      "maxilla"
+     ]
+    },
+    {
      "fig": 190,
      "page": 186,
      "caption": "The skull from the front.",
@@ -325,6 +365,18 @@
       "maxilla",
       "inferior_concha",
       "mandible"
+     ]
+    },
+    {
+     "fig": 191,
+     "page": 187,
+     "caption": "Horizontal section of nasal and orbital cavities.",
+     "view": "section",
+     "shows": [
+      "nasal",
+      "zygomatic",
+      "maxilla",
+      "palatine"
      ]
     }
    ],
@@ -483,14 +535,14 @@
     {
      "name": "canal for the anterior superior alveolar vessels",
      "kind": "ring",
-     "on": "orbital surface",
+     "on": "body",
      "page": 159,
      "words": "runs downward in the substance of the anterior wall of the maxillary sinus, and transmits the anterior superior alveolar vessels and nerve"
     },
     {
      "name": "canal for the middle alveolar nerve",
      "kind": "ring",
-     "on": "orbital surface",
+     "on": "body",
      "page": 159,
      "words": "a second small canal is sometimes given off; it runs downward in the lateral wall of the sinus"
     },
@@ -524,7 +576,7 @@
      "words": "Below the aperture is a smooth concavity which forms part of the inferior meatus of the nasal cavity"
     },
     {
-     "name": "pterygopalatine groove and canal",
+     "name": "pterygopalatine groove of the maxilla",
      "kind": "curve",
      "on": "nasal surface",
      "page": 160,
@@ -1074,10 +1126,22 @@
      "words": "In the adult the vertical diameter is the greatest, owing to the development of the alveolar process and the increase in size of the sinus."
     },
     {
+     "what": "form in old age",
+     "value": "reverts in some measure to the infantile condition",
+     "page": 163,
+     "words": "In old age the bone reverts in some measure to the infantile condition"
+    },
+    {
      "what": "centers of ossification",
      "value": "two in the modern account (Mall and Fawcett): maxilla proper and premaxilla",
      "page": 163,
      "words": "Mall and Fawcett maintain that it is ossified from tiro centers only, one for the maxilla proper and one for the premaxilla."
+    },
+    {
+     "what": "share of the hard palate",
+     "value": "anterior three-fourths, with the palatine process of the opposite bone",
+     "page": 162,
+     "words": "forms, with the palatine process of the opposite bone, the anterior three-fourths of the hard plate"
     }
    ],
    "sex": []
@@ -1140,7 +1204,7 @@
    "parts": [
     {
      "name": "bone",
-     "kind": "sheet",
+     "kind": "region",
      "on": "face",
      "page": 163,
      "words": "The lacrimal bone, the smallest and most fragile bone of the face, is situated at the front part of the medial wall of the orbit"
@@ -1189,11 +1253,11 @@
      "words": "ends below in a small, hook-like projection, the lacrimal hamulus, which articulates with the lacrimal tubercle of the maxilla"
     },
     {
-     "name": "lesser lacrimal bone",
-     "kind": "region",
+     "name": "upper orifice of the lacrimal canal",
+     "kind": "ring",
      "on": "lacrimal hamulus",
      "page": 164,
-     "words": "separate piece, and is then called the lesser lacrimal bone"
+     "words": "which articulates with the lacrimal tubercle of the maxilla, and completes"
     },
     {
      "name": "medial or nasal surface",
@@ -1271,6 +1335,14 @@
      "on": "medial or nasal surface",
      "page": 164,
      "words": "that behind it articulates with the ethmoid, and completes some of the anterior ethmoidal cells"
+    }
+   ],
+   "other": [
+    {
+     "name": "lesser lacrimal bone",
+     "why": "variant",
+     "page": 164,
+     "words": "separate piece, and is then called the lesser lacrimal bone"
     }
    ],
    "articulations": [
@@ -1360,6 +1432,17 @@
      ]
     },
     {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "zygomatic",
+      "maxilla",
+      "mandible"
+     ]
+    },
+    {
      "fig": 190,
      "page": 186,
      "caption": "The skull from the front.",
@@ -1371,6 +1454,18 @@
       "maxilla",
       "inferior_concha",
       "mandible"
+     ]
+    },
+    {
+     "fig": 191,
+     "page": 187,
+     "caption": "Horizontal section of nasal and orbital cavities.",
+     "view": "section",
+     "shows": [
+      "nasal",
+      "zygomatic",
+      "maxilla",
+      "palatine"
      ]
     }
    ],
@@ -1514,6 +1609,13 @@
      "on": "zygomatic bone",
      "page": 166,
      "words": "The temporal process, long, narrow, and serrated, articulates with the zygomatic process of the temporal"
+    },
+    {
+     "name": "zygomatic arch",
+     "kind": "curve",
+     "on": "temporal process",
+     "page": 183,
+     "words": "the temporal process of the zygomatic, the two being united by an oblique suture"
     },
     {
      "name": "antero-superior or orbital border",
@@ -1752,16 +1854,21 @@
       "maxilla",
       "palatine"
      ]
+    },
+    {
+     "fig": 191,
+     "page": 187,
+     "caption": "Horizontal section of nasal and orbital cavities.",
+     "view": "section",
+     "shows": [
+      "nasal",
+      "zygomatic",
+      "maxilla",
+      "palatine"
+     ]
     }
    ],
    "parts": [
-    {
-     "name": "L shape: horizontal and vertical parts",
-     "kind": "region",
-     "on": "palatine bone",
-     "page": 166,
-     "words": "The palatine bone somewhat resembles the letter L, and consists of a horizontal and a vertical part"
-    },
     {
      "name": "horizontal part",
      "latin": "pars horizontalis; horizontal plate",
@@ -1898,7 +2005,7 @@
      "words": "it is also smooth in front, where it forms the posterior part of the medial wall of the maxillary sinus"
     },
     {
-     "name": "pterygopalatine groove and canal",
+     "name": "pterygopalatine groove of the palatine bone",
      "kind": "curve",
      "on": "maxillary surface",
      "page": 168,
@@ -2523,9 +2630,16 @@
      "words": "The surfaces (Fig. 174) are marked by small furrows for bloodvessels"
     },
     {
+     "name": "small furrows for bloodvessels on the surfaces",
+     "kind": "curve",
+     "on": "surfaces",
+     "page": 170,
+     "words": "are marked by small furrows for bloodvessels"
+    },
+    {
      "name": "nasopalatine groove",
      "kind": "curve",
-     "on": "surface",
+     "on": "surfaces",
      "page": 170,
      "words": "on each is the nasopalatine groove, which runs obliquely downward and forward, and lodges the nasopalatine nerve and vessels"
     },
@@ -2579,11 +2693,11 @@
      "words": "The posterior border is free, concave, and separates the choanse. It is thick and bifid above, thin below"
     },
     {
-     "name": "small furrows for bloodvessels on the surfaces",
-     "kind": "curve",
-     "on": "surfaces",
-     "page": 170,
-     "words": "are marked by small furrows for bloodvessels"
+     "name": "choanae",
+     "kind": "ring",
+     "on": "posterior border",
+     "page": 171,
+     "words": "The posterior border is free, concave, and separates the choanse"
     }
    ],
    "articulations": [
@@ -2741,6 +2855,17 @@
      ]
     },
     {
+     "fig": 188,
+     "page": 182,
+     "caption": "Side view of the skull.",
+     "view": "lateral",
+     "shows": [
+      "zygomatic",
+      "maxilla",
+      "mandible"
+     ]
+    },
+    {
      "fig": 190,
      "page": 186,
      "caption": "The skull from the front.",
@@ -2879,7 +3004,7 @@
     {
      "name": "sockets for the teeth",
      "kind": "region",
-     "on": "alveolar border",
+     "on": "superior or alveolar border",
      "page": 173,
      "words": "these cavities are sixteen in number, and vary in depth and size according to the teeth which they contain"
     },
@@ -3049,6 +3174,13 @@
      "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
     },
     {
+     "name": "articular surface",
+     "kind": "region",
+     "on": "condyle",
+     "page": 174,
+     "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
+    },
+    {
      "name": "tubercle for the temporomandibular ligament",
      "kind": "point",
      "on": "condyle",
@@ -3077,13 +3209,6 @@
      "words": "The mandibular notch, separating the two processes, is a deep semilunar depression, and is crossed by the masseteric vessels and nerve"
     },
     {
-     "name": "articular surface",
-     "kind": "region",
-     "on": "condyle",
-     "page": 174,
-     "words": "The condyle presents an articular surface for articulation with the articular disk of the temporomandibular joint"
-    },
-    {
      "name": "notch at the lower and back part of the mandibular foramen margin",
      "kind": "ring",
      "on": "mandibular foramen",
@@ -3110,13 +3235,20 @@
      "on": "condyloid process",
      "page": 174,
      "words": "Its posterior surface is convex; its anterior presents a depression for the attachment of the Pterygoideus externus."
-    },
+    }
+   ],
+   "other": [
     {
      "name": "masseteric vessels and nerve crossing the mandibular notch",
-     "kind": "ring",
-     "on": "ramus",
+     "why": "relation",
      "page": 174,
      "words": "is crossed by the masseteric vessels and nerve"
+    },
+    {
+     "name": "canals to the incisor teeth",
+     "why": "inner structure",
+     "page": 173,
+     "words": "giving off two small canals which run to the cavities containing the incisor teeth"
     }
    ],
    "articulations": [
@@ -3334,6 +3466,12 @@
      "words": "The angle is obtuse (175°), and the condyloid portion is nearly in line with the body."
     },
     {
+     "what": "mandibular canal in the adult",
+     "value": "runs nearly parallel with the mylohyoid line",
+     "page": 177,
+     "words": "the mandibular canal runs nearly paraUel with the mylohyoid line"
+    },
+    {
      "what": "mandibular canal after the second dentition",
      "value": "just above the level of the mylohyoid line",
      "page": 177,
@@ -3344,6 +3482,12 @@
      "value": "midway between the upper and lower borders of the bone",
      "page": 177,
      "words": "The mental foramen opens midway between the upper and lower borders of the bone"
+    },
+    {
+     "what": "ramus in the adult",
+     "value": "almost vertical in direction",
+     "page": 177,
+     "words": "vertical in direction, the angle measuring from 110° to 120°"
     }
    ],
    "sex": []
@@ -3488,11 +3632,12 @@
      "on": "lesser cornua",
      "page": 178,
      "words": "attached by their bases to the angles of junction between the body and greater cornua"
-    },
+    }
+   ],
+   "other": [
     {
      "name": "bursa between the posterior surface of the body and the hyothyroid membrane",
-     "kind": "region",
-     "on": "body",
+     "why": "soft tissue",
      "page": 177,
      "words": "a bursa intervenes between it and the hyothyroid membrane"
     }

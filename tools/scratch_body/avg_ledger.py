@@ -161,6 +161,14 @@ def validate(rows, bones_path=None):
             for i in ids:
                 errs.append((i, "donor %s in classes %s for shape %s (rows %s)" % (
                     dk, ",".join(sorted(by_class)), s, ",".join(ids))))
+    # the same donor twice in one class for one shape: a donor votes once per class per shape, so two rows
+    # that carry one donor in one class (two searches' copies of one radiograph or plate) are one row
+    for (dk, s), by_class in sorted(seen.items()):
+        for c, ids in sorted(by_class.items()):
+            if len(ids) > 1:
+                for i in sorted(ids):
+                    errs.append((i, "donor %s twice in class %s for shape %s (rows %s)" % (
+                        dk, c, s, ",".join(sorted(ids)))))
     return errs
 
 
@@ -185,6 +193,8 @@ def _synthetic(base):
         mk("bad-member-of-held", member_of="synthetic-held-archive"),
         mk("bad-donor-twice-a", donor="synthetic:twice", shapes=["talus"], **{"class": "ct"}),
         mk("bad-donor-twice-b", donor="synthetic:twice", shapes=["talus"], **{"class": "mesh"}),
+        mk("bad-donor-twice-same-class-a", donor="synthetic:same", shapes=["navicular"], **{"class": "radiology"}),
+        mk("bad-donor-twice-same-class-b", donor="synthetic:same", shapes=["navicular"], **{"class": "radiology"}),
         mk("bad-shape-unknown", shapes=["not_a_bone"]),
     ]
 
@@ -350,6 +360,17 @@ def add_verdicts(dirpath, path=None):
     for fname, v in _verdicts_in(dirpath):
         vid = v["id"]
         lic = read_licence(v.get("licence_read", ""))
+        target = (dec.get(vid) or {}).get("merge_into")
+        if target and vid not in idx:
+            # the same source found by another search: one row, the merge named in it (13.2)
+            if target not in idx:
+                raise SystemExit("add-verdicts: %s says merge_into %s, which is not in the ledger" % (vid, target))
+            r = idx[target]
+            r.setdefault("merged", []).append(vid)
+            idx[vid] = r
+            merged.append((vid, r["id"]))
+            print("  merged  %s into %s" % (vid, r["id"]))
+            continue
         if vid in idx:
             r = idx[vid]
             if vid != r["id"] and vid not in r.setdefault("merged", []):
@@ -403,11 +424,32 @@ def add_verdicts(dirpath, path=None):
 
 
 # ---------------------------------------------------------------------------------------------------------- merge-probe
+SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+
+
+def probe_entry_faults(res):
+    """Why a successful probe entry may not be written into the ledger (empty list when it may)."""
+    faults = []
+    if not isinstance(res.get("sha256"), str) or not SHA_RE.match(res["sha256"]):
+        faults.append("sha256 is not 64 lowercase hex characters")
+    b = res.get("bytes")
+    if not isinstance(b, int) or isinstance(b, bool) or b < 0:
+        faults.append("bytes is not a non-negative integer")
+    a = res.get("address")
+    if not isinstance(a, str) or not a.startswith("https://"):
+        faults.append("address does not start with https://")
+    return faults
+
+
 def merge_probe(probe_path, path=None):
     """Move probed rows to admitted. A probe result is {"results": [{"id", "ok", "sha256", "bytes", "address"} ...]}
-    (or a plain list). A held or refused row is never moved; a failed probe leaves the row as probe with its reason."""
+    (or a plain list). A held or refused row is never moved; a failed probe leaves the row as probe with its reason.
+    A successful entry with a malformed sha256, bytes or address is refused and printed, and changes nothing."""
     doc = load(path)
     idx = _index(doc)
+    for r in doc["rows"]:
+        for m in r.get("merged", []):
+            idx.setdefault(m, r)
     with open(probe_path, "r", encoding="utf-8") as f:
         pd = json.load(f)
     results = pd["results"] if isinstance(pd, dict) else pd
@@ -418,6 +460,9 @@ def merge_probe(probe_path, path=None):
         if r is None:
             print("  not moved %s: not in the ledger" % rid)
             continue
+        if r["id"] != rid:
+            print("  not moved %s: it is merged into row %s; probe the row id" % (rid, r["id"]))
+            continue
         if r["status"] in ("held", "refused"):
             print("  not moved %s: the row is %s (held or refused rows are never fetched or admitted)" % (rid, r["status"]))
             continue
@@ -425,6 +470,10 @@ def merge_probe(probe_path, path=None):
             print("  already admitted %s" % rid)
             continue
         if res.get("ok") and res.get("sha256"):
+            faults = probe_entry_faults(res)
+            if faults:
+                print("  refused probe entry %s: %s" % (rid, "; ".join(faults)))
+                continue
             r["status"] = "admitted"
             r["sha256"] = res["sha256"]
             r["bytes"] = res.get("bytes")
@@ -462,6 +511,8 @@ def credits(group, used_path, path=None):
             r = idx.get(i)
             if r is None:
                 raise SystemExit("credits: %s is not in the ledger" % i)
+            if r["status"] != "admitted":
+                raise SystemExit("credits: refused, %s is %s, not admitted (only an admitted row is credited)" % (i, r["status"]))
             lines.append("- %s (`%s`), licence %s. %s Change made: averaged into the consensus shape." % (
                 r.get("title") or i, i, r.get("licence"), r.get("credit") or "Credit as in the licence record."))
     text = "\n".join(lines) + "\n"
@@ -493,6 +544,10 @@ def check_A1(ctx):
             continue
         if r.get("licence") not in ALLOW or not r.get("licence_evidence") or not r.get("licence_read"):
             bad.append("%s licence evidence incomplete" % i)
+            continue
+        kind = (r.get("fetch") or {}).get("kind")
+        if not r.get("sha256") and kind != "trace" and r.get("kind") != "reference":
+            bad.append("%s is admitted but has no sha256" % i)
             continue
         if (r.get("upstream") or {}).get("status") not in ("stated", "none"):
             bad.append("%s upstream not stated" % i)

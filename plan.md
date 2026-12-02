@@ -4653,6 +4653,75 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         the refusal tolerance is read from the file it guards, so pin
         it in code; the template task must use this module's
         fingerprint packing, not its own.
+    [x] T3 accepted (avg_bspline.py, dev/avg_synth.py): the smooth
+        warp. Rerun by the supervisor: the whole check in 110 s, peak
+        258 MB. Five made-up donors of one bone: the mean B-spline
+        lands 0.046 mm (p95) from the true mean where averaging the
+        distance fields lands 0.095; a 5 mm canal keeps 98.5% of its
+        depth. The warp never folds (volume change 0.87 to 1.06) and
+        inverts to 1e-8 mm. Holds at femur size (460 mm box, steps
+        16/8/4) and ossicle size (5 mm box, steps 1/0.5/0.25).
+        To settle in the design, not defects: the stiffness at steps
+        other than 8/4/2 mm is the builder's interpolation; next to a
+        touching bone one fit recovers 1.65 of a 3 mm shrink (the
+        stiffness limits it), so the rounds must close the rest.
+    [x] T2a accepted (avg_frame.py): the frame, the hook other groups
+        plug into, shape ids. Checker's own runs plus the supervisor's
+        reruns of the hook and near-pair tests: a toy group registers
+        as a dict or an object, sample spacing scales with the grid
+        step, a 0.02 mm change of a field reads as 0.0200 mm, a step
+        mismatch and a duplicate group are refused, the cuneiforms map
+        to their modern ids; the tarsus has three near pairs that do
+        not articulate (1.4 to 3.4 mm apart) and no CT in its build.
+        Fixed with it: requirements.txt now lists fast-simplification
+        0.2.0 (MIT), which sdf.simplify has imported since the skull
+        was first built. Follow-up done and accepted: a mask that
+        covers every vertex made surface_metrics throw, as an ossicle
+        could; it now gives None with a note, and every other number
+        of the earlier tests is unchanged (the checker's diff of the
+        supervisor's logs).
+    Gray tables: seven of ten finished a first pass (arm, hand, spine,
+    thorax, leg, foot, sphenoid/ethmoid/ossicles); every quote is on
+    its page. What a table holds is now ruled in
+    CONSENSUS-SKELETON.md section 5 (adult surface structures in
+    parts; variants, deformities, soft tissue, relations and inner
+    structure in other; ossification left out). A last correction
+    pass under that ruling is running on all ten; where its checker
+    leaves items open, the supervisor rules on each and one more
+    pass applies only those (diffed against the table as it then
+    stands).
+    [x] gray_hand.json accepted: quote test passes (296 exact, 24
+        allowing for scan errors, 0 failed); the full diff read by the
+        supervisor (group names out of parts, merges explained, the os
+        centrale and the thumb's sesamoids in other, two triquetral
+        areas restored by ruling).
+    The probe of the whole-skeleton sources (T9), three of four jobs
+    back, numbers only: the one-subject skeleton has 145 closed
+    surfaces in mm, a file of its own for 127 of the 206 bones and
+    only combined surfaces for the other 79; the CT archive has 1,228
+    people with 117 labels each, about 0.76 MB of labels per person
+    on the wire, so the bone labels can be read by range without the
+    23 GB download. Open: the people table was read with the wrong
+    separator, so the age, sex and disease counts are still to come.
+    The fourth job (the CT masks of 20 people spread through the
+    archive): every label is a 1.5 mm voxel grid, 62 bone labels per
+    person, about 0.3 MB of labels each, all 1,228 people readable in
+    about 3 hours with 4 reads in flight (0.37 GB). How often a bone is
+    whole, not cut by the scan's edge (of the 20): ribs 5 to 10,
+    thoracic and lumbar vertebrae 5 to 10, hip bones 10, sacrum 8,
+    sternum 7; cervical vertebrae 2 or 3; femur, humerus, scapula and
+    clavicle 1 or 2; the skull 1. So the archive speaks mostly for the
+    trunk, and long bones and the skull rest on partial views.
+    2 Dec, after 18:00 Cairo: the account's five-hour limit stopped
+    every worker a second time (reset 22:20 Cairo). Nothing was lost;
+    at 22:33 every stopped run was resumed from where it was cut off,
+    finished steps replayed from their records.
+    Rulings (CONSENSUS-SKELETON.md section 3, "Rulings on single
+    sources"): of the eight Visible Human rows only the CT votes, the
+    seven others are held (one donor, one vote); BodyParts3D 4.0 as
+    served by its archive is admitted for the probe under CC BY 4.0,
+    its older page's share-alike wording recorded as a doubt; a
+    licence named without its version is held, not refused.
     [x] Head and whole-body source searches (verdicts in
         dev/consensus/inventory/head and whole; one picture-gap
         check of the whole-body search still to rerun).
@@ -4660,17 +4729,22 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         thorax; pelvis and leg; ossicles), each licence read twice.
     [ ] G: Gray's name, pages, figures and every named part for all
         206 bones, checked against the scan (skeleton/gray_*.json).
-    [ ] C, running: T0 harness, T1 source ledger (every region), T2a
-        frame, T2b encode, T3 the B-spline, T5a fetch.
-    [ ] C, after those: T2c named details (talus, calcaneus), T2d
-        template role, T5b probe role (the foot's sources read from a
-        GitHub machine).
+    [ ] C, running: T0 harness, T1 source ledger (every region; the
+        last open item was the Visible Human ruling, now written), T5a
+        fetch.
+    [ ] C, next: T2c named details (talus, calcaneus), written once the
+        foot's Gray table is accepted (its names and pages come from
+        there); cut in two (the table, tags and masks; then the
+        detectors and A6's baseline).
+    [ ] C, after those: T2d template role, T5b probe role (the foot's
+        sources read from a GitHub machine).
     [ ] P: T9 a GitHub machine reads the whole-skeleton sources and
         reports what each holds, in numbers only.
     [ ] D: the method stretched to the whole skeleton (starts, frames,
         grid steps, CT masks, matching rib and vertebra levels,
         assembly), attacked, then added to CONSENSUS-SKELETON.md.
-    [ ] BodyParts3D 4.0: a third reading of its licence before use.
+    [x] BodyParts3D 4.0: third reading done (CC BY 4.0 on the
+        archive's licence page; see the ruling). The owner is told.
     [ ] T4 combine, warp and split on phantoms (after T2, T3).
     [ ] T6 registration (after T2, T3, T5).
     [ ] The rounds for every region as side-by-side GitHub jobs; the

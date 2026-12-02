@@ -667,18 +667,34 @@ def surface_metrics(verts, faces, mask=None, h=0.4, rounds=8):
     roughness_p99: the 99th percentile of each vertex's offset from its Taubin-smoothed self (mm);
     roughness_p50: the median of the same offsets (printed beside p99: it shows noise that p99 hides);
     dihedral30_share: the share of edges whose two faces meet at more than 30 degrees (both ends outside the masks);
-    stair_energy: stair_energy() times 1000, so the printed numbers are of a convenient size."""
+    stair_energy: stair_energy() times 1000, so the printed numbers are of a convenient size.
+    A mask that leaves no vertex outside it (a small bone whose whole surface is named features) has no roughness to
+    measure: roughness_p99 and roughness_p50 are None. When no edge has both ends outside the masks, dihedral30_share
+    is None. Either case adds a 'note' saying why, instead of numpy raising on an empty selection."""
     v = np.asarray(verts, float); f = np.asarray(faces, np.int64)
     keep = np.ones(len(v), bool) if mask is None else ~np.asarray(mask, bool)
     vs = sdf.taubin(v, f, rounds)
     off = np.linalg.norm(v - vs, axis=1)
     e, ang = dihedral_deg(v, f)
     ek = keep[e[:, 0]] & keep[e[:, 1]]
-    return {"roughness_p99": float(np.percentile(off[keep], 99)),
-            "roughness_p50": float(np.percentile(off[keep], 50)),   # the median: p99 is set by a few tail vertices
-            "dihedral30_share": float(np.mean(ang[ek] > 30.0)),
-            "stair_energy": float(1e3 * stair_energy(v, f, h)),
-            "n_vertices": int(len(v)), "n_faces": int(len(f))}
+    notes = []
+    if keep.any():
+        p99 = float(np.percentile(off[keep], 99))
+        p50 = float(np.percentile(off[keep], 50))   # the median: p99 is set by a few tail vertices
+    else:
+        p99 = p50 = None
+        notes.append("no vertex lies outside the masks")
+    if ek.any():
+        dih = float(np.mean(ang[ek] > 30.0))
+    else:
+        dih = None
+        notes.append("no edge has both ends outside the masks")
+    out = {"roughness_p99": p99, "roughness_p50": p50, "dihedral30_share": dih,
+           "stair_energy": float(1e3 * stair_energy(v, f, h)),
+           "n_vertices": int(len(v)), "n_faces": int(len(f))}
+    if notes:
+        out["note"] = "; ".join(notes)
+    return out
 
 
 def near_mask(v, fine_v, fine_mask, h):
@@ -706,8 +722,15 @@ def surface_baseline(code, fields, masks=None, log=print):
                 mask = near_mask(v, fv, np.logical_or.reduce(mine), G.h)
         m = surface_metrics(v, f, mask=mask, h=G.h)
         out["bones"][b] = m
-        log("  A7 %-22s roughness p99 %.4f mm  dihedral30 %.4f  stair %.3f  (%d vertices, %d faces)"
-            % (b, m["roughness_p99"], m["dihedral30_share"], m["stair_energy"], m["n_vertices"], m["n_faces"]))
+        if m["roughness_p99"] is None:
+            # nothing outside the features: the note stands in for the numbers, and the next bone follows
+            log("  A7 %-22s no measure: %s  (%d vertices, %d faces)"
+                % (b, m["note"], m["n_vertices"], m["n_faces"]))
+            continue
+        dih = "n/a" if m["dihedral30_share"] is None else "%.4f" % m["dihedral30_share"]
+        log("  A7 %-22s roughness p99 %.4f mm  dihedral30 %s  stair %.3f  (%d vertices, %d faces)%s"
+            % (b, m["roughness_p99"], dih, m["stair_energy"], m["n_vertices"], m["n_faces"],
+               "  note: " + m["note"] if "note" in m else ""))
     return out
 
 

@@ -13,7 +13,7 @@ tools/scratch_ci.py from a private snapshot of the base commit plus the named fi
 dispatch command. With --send it dispatches, waits for the run and fetches its results. `plan` prints the
 jobs of a whole build in order, without touching the network. Standard library only.
 """
-import argparse, base64, io, json, os, re, shutil, subprocess, sys, tarfile, tempfile
+import argparse, base64, io, json, os, re, shutil, subprocess, sys, tarfile, tempfile, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
@@ -163,11 +163,28 @@ def send(name, req_text, scratch):
     if r.returncode:
         raise SystemExit("dispatch failed (gh exit %d): %s" % (r.returncode, r.stderr.strip()[-300:]))
     print("dispatched %s" % name)
-    wait = subprocess.run([sys.executable, os.path.join(REPO, "tools", "ci_status.py"), BRANCH, "--wait"])
-    print("ci_status exit %d (0 green, 1 failed, 2 running)" % wait.returncode)
+    # ci_status --wait follows the branch's latest run, which can be an earlier job's, so it is not used here:
+    # this waits for the job's own result branch (the workflow pushes it when the job ends), then fetches it.
+    deadline = time.time() + (MINUTES + 10) * 60
+    while not result_branch(name):
+        if time.time() > deadline:
+            raise SystemExit("no result branch shots/scratch-%s after %d minutes" % (name, MINUTES + 10))
+        time.sleep(30)
     dest = os.path.join(scratch, "results", name)
     fetch = subprocess.run([sys.executable, os.path.join(REPO, "tools", "scratch_ci.py"), "fetch", name, "--to", dest])
-    return wait.returncode, fetch.returncode, dest
+    try:
+        with open(os.path.join(dest, "meta.json")) as f:
+            code = 0 if json.load(f).get("exit_code") == 0 else 1
+    except (OSError, ValueError, AttributeError):
+        code = 1                                   # no readable meta.json: the job did not finish cleanly
+    return code, fetch.returncode, dest
+
+
+def result_branch(name):
+    """True when the job's result branch (shots/scratch-<name>) is on origin."""
+    r = subprocess.run(["git", "-C", REPO, "ls-remote", "origin", "refs/heads/shots/scratch-" + name],
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=120)
+    return r.returncode == 0 and ("refs/heads/shots/scratch-%s" % name) in r.stdout
 
 
 def job(a):

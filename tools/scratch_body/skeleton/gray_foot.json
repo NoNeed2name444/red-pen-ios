@@ -264,13 +264,6 @@
      "words": "while the highest is smooth, and is covered by a bursa which intervenes between it and the tendo calcaneus"
     },
     {
-     "name": "epiphysis for the posterior extremity",
-     "kind": "region",
-     "on": "calcaneus",
-     "page": 276,
-     "words": "The epiphysis for the posterior extremity of the calcaneus appears at the tenth year, and unites with the rest of the bone soon after puberty."
-    },
-    {
      "name": "upper surface",
      "kind": "region",
      "on": "calcaneus",
@@ -611,13 +604,6 @@
      "words": "Lateral to the groove is a prominent tubercle, the posterior process, to which the posterior talofibular ligament is attached"
     },
     {
-     "name": "os trigonum",
-     "kind": "point",
-     "on": "posterior process",
-     "page": 269,
-     "words": "this process is sometimes separated from the rest of the talus, and is then known as the os trigonum"
-    },
-    {
      "name": "second smaller tubercle",
      "kind": "point",
      "on": "posterior surface",
@@ -676,13 +662,6 @@
      "words": "The medial surface presents at its upper part a pear-shaped articular facet for the medial malleolus, continuous above with the trochlea"
     },
     {
-     "name": "small triangular facet (Sewell)",
-     "kind": "region",
-     "on": "lateral surface of the body",
-     "page": 268,
-     "words": "a small triangular facet, continuous with the posterior calcaneal facet, is present at the junction of the lateral surface of the body"
-    },
-    {
      "name": "superior surface of the body",
      "kind": "region",
      "on": "body",
@@ -702,6 +681,13 @@
      "on": "neck",
      "page": 269,
      "words": "its lateral surface is concave and is continuous below with the deep groove"
+    },
+    {
+     "name": "small triangular facet (Sewell)",
+     "kind": "region",
+     "on": "lateral surface of the body",
+     "page": 268,
+     "words": "a small triangular facet, continuous with the posterior calcaneal facet, is present at the junction of the lateral surface of the body"
     }
    ],
    "articulations": [
@@ -815,6 +801,14 @@
      "value": "forward and medialward; the constricted portion between body and head",
      "page": 269,
      "words": "The neck is directed forward and medialward, and comprises the constricted portion of the bone"
+    }
+   ],
+   "other": [
+    {
+     "name": "os trigonum",
+     "why": "variant",
+     "page": 269,
+     "words": "this process is sometimes separated from the rest of the talus, and is then known as the os trigonum"
     }
    ]
   },
@@ -970,18 +964,18 @@
      "words": "a smooth oval facet, for articulation with the third"
     },
     {
-     "name": "occasional facet for the navicular",
-     "kind": "region",
-     "on": "medial surface",
-     "page": 270,
-     "words": "and behind this (occasionally) a smaller facet, for articulation with the navicular"
-    },
-    {
      "name": "vertical ridge of the anterior surface",
      "kind": "curve",
      "on": "anterior surface",
      "page": 269,
      "words": "is divided by a vertical ridge into two facets: the medial, quadrilateral in form, articulates with the fourth metatarsal"
+    },
+    {
+     "name": "occasional facet for the navicular",
+     "kind": "region",
+     "on": "medial surface",
+     "page": 270,
+     "words": "and behind this (occasionally) a smaller facet, for articulation with the navicular"
     }
    ],
    "articulations": [
@@ -1166,18 +1160,18 @@
      "words": "The lateral surface is rough and irregular for the attachment of ligaments"
     },
     {
-     "name": "occasional facet for the cuboid",
-     "kind": "region",
-     "on": "lateral surface",
-     "page": 270,
-     "words": "occasionally presents a small facet for articulation with the cuboid bone"
-    },
-    {
      "name": "facets of the anterior surface for the three cuneiforms",
      "kind": "region",
      "on": "anterior surface",
      "page": 270,
      "words": "subdivided by two ridges into three facets, for articulation with the three cuneiform bones"
+    },
+    {
+     "name": "occasional facet for the cuboid",
+     "kind": "region",
+     "on": "lateral surface",
+     "page": 270,
+     "words": "occasionally presents a small facet for articulation with the cuboid bone"
     }
    ],
    "articulations": [
@@ -1851,14 +1845,6 @@
    ],
    "parts": [
     {
-     "name": "metatarsus",
-     "latin": "ossa metatarsalia I.-V.",
-     "kind": "region",
-     "on": "foot",
-     "page": 272,
-     "words": "The metatarsus consists of five bones which are numbered from the medial side"
-    },
-    {
      "name": "body",
      "kind": "region",
      "on": "metatarsal bone",
@@ -1899,13 +1885,6 @@
      "on": "head",
      "page": 272,
      "words": "marked on either side by an articular eminence continuous with the terminal articular surface"
-    },
-    {
-     "name": "posterior tubercle on the side of the head",
-     "kind": "point",
-     "on": "head",
-     "page": 359,
-     "words": "attached, by one end, to the posterior tubercle on the side of the head of the metatarsal bone"
     },
     {
      "name": "terminal articular surface of the head",
@@ -2069,13 +2048,6 @@
      "words": "The base presents, as a rule, no articular facets on its sides"
     },
     {
-     "name": "occasional oval facet on the lateral side of the base",
-     "kind": "region",
-     "on": "base",
-     "page": 272,
-     "words": "on the lateral side there is an oval facet, by which it articulates with the second metatarsal"
-    },
-    {
      "name": "proximal articular surface",
      "kind": "region",
      "on": "base",
@@ -2116,6 +2088,13 @@
      "on": "head",
      "page": 272,
      "words": "the facets are separated by a smooth elevation"
+    },
+    {
+     "name": "occasional oval facet on the lateral side of the base",
+     "kind": "region",
+     "on": "base",
+     "page": 272,
+     "words": "on the lateral side there is an oval facet, by which it articulates with the second metatarsal"
     }
    ],
    "articulations": [
@@ -2243,18 +2222,18 @@
      "words": "the two posterior (sometimes continuous) with the third cuneiform"
     },
     {
-     "name": "occasional fifth facet near the base",
-     "kind": "region",
-     "on": "body",
-     "page": 274,
-     "words": "A fifth facet is occasionally present for articulation with the first metatarsal"
-    },
-    {
      "name": "rough non-articular interval between the upper and lower lateral articular surfaces of the base",
      "kind": "region",
      "on": "base",
      "page": 274,
      "words": "two on its lateral surface, an upper and lower, separated by a rough non-articular interval."
+    },
+    {
+     "name": "occasional fifth facet near the base",
+     "kind": "region",
+     "on": "body",
+     "page": 274,
+     "words": "A fifth facet is occasionally present for articulation with the first metatarsal"
     }
    ],
    "articulations": [
@@ -2842,18 +2821,7 @@
      "words": "The phalanges of the second row are remarkably small and short"
     }
    ],
-   "articulations": [
-    {
-     "with": "foot_first_row",
-     "page": 275,
-     "words": "articulate with the first and third: the ungual phalange"
-    },
-    {
-     "with": "foot_ungual",
-     "page": 275,
-     "words": "articulate with the first and third: the ungual phalange"
-    }
-   ],
+   "articulations": [],
    "attachments": [],
    "measures": [
     {
@@ -3191,6 +3159,25 @@
      ]
     },
     {
+     "fig": 356,
+     "page": 351,
+     "caption": "Capsule of left talocrural articulation (distended).",
+     "view": "lateral",
+     "shows": [
+      "talus"
+     ]
+    },
+    {
+     "fig": 357,
+     "page": 353,
+     "caption": "Coronal section through right talocrural and talocalcaneal joints.",
+     "view": "section",
+     "shows": [
+      "talus",
+      "calcaneus"
+     ]
+    },
+    {
      "fig": 358,
      "page": 355,
      "caption": "Ligaments of the sole of the foot, anterior",
@@ -3216,7 +3203,6 @@
      "view": "superior",
      "shows": [
       "calcaneus",
-      "talus",
       "navicular"
      ]
     },
@@ -3238,162 +3224,7 @@
      ]
     }
    ],
-   "parts": [
-    {
-     "name": "tarsus",
-     "kind": "region",
-     "on": "foot",
-     "page": 263,
-     "words": "The tarsal bones are seven in number"
-    },
-    {
-     "name": "metatarsus",
-     "kind": "region",
-     "on": "foot",
-     "page": 272,
-     "words": "The metatarsus consists of five bones which are numbered from the medial side"
-    },
-    {
-     "name": "tarsus placed at right angles to the leg",
-     "kind": "region",
-     "on": "foot",
-     "page": 277,
-     "words": "The tarsus forms a considerable part of the foot, and is placed at right angles to the leg"
-    },
-    {
-     "name": "arches of the foot",
-     "kind": "region",
-     "on": "foot",
-     "page": 360,
-     "words": "the foot is constructed of a series of arches formed by the tarsal and metatarsal bones"
-    },
-    {
-     "name": "antero-posterior arches",
-     "kind": "region",
-     "on": "arches of the foot",
-     "page": 360,
-     "words": "The main arches are the antero-posterior arches, which may, for descriptive purposes, be regarded as divisible into two types"
-    },
-    {
-     "name": "medial arch",
-     "kind": "region",
-     "on": "antero-posterior arches",
-     "page": 360,
-     "words": "The medial arch (see Fig. 290, page 276) is made up by the calcaneus, the talus, the navicular, the three cuneiforms"
-    },
-    {
-     "name": "summit of the medial arch",
-     "kind": "point",
-     "on": "medial arch",
-     "page": 360,
-     "words": "Its summit is at the superior articular surface of the talus"
-    },
-    {
-     "name": "piers of the medial arch",
-     "kind": "point",
-     "on": "medial arch",
-     "page": 360,
-     "words": "the tuberosity on the plantar surface of the calcaneus posteriorly and the heads of the first, second, and third metatarsal bones anteriorly"
-    },
-    {
-     "name": "lateral arch",
-     "kind": "region",
-     "on": "antero-posterior arches",
-     "page": 360,
-     "words": "The lateral arch (see Fig. 291, page 277) is composed of the calcaneus, the cuboid, and the fourth and fifth metatarsals."
-    },
-    {
-     "name": "summit of the lateral arch",
-     "kind": "point",
-     "on": "lateral arch",
-     "page": 360,
-     "words": "Its summit is at the talocalcaneal articulation, and its chief joint is the calcaneocuboid"
-    },
-    {
-     "name": "fundamental longitudinal arch",
-     "kind": "region",
-     "on": "arches of the foot",
-     "page": 360,
-     "words": "the fundamental longitudinal arch is contributed to by both, and consists of the calcaneus, cuboid, third cuneiform, and third metatarsal"
-    },
-    {
-     "name": "transverse arches",
-     "kind": "region",
-     "on": "arches of the foot",
-     "page": 360,
-     "words": "In addition to the longitudinal arches the foot presents a series of transverse arches."
-    },
-    {
-     "name": "tarsal dome",
-     "kind": "region",
-     "on": "transverse arches",
-     "page": 360,
-     "words": "so that when the medial borders of the feet are placed in apposition a complete tarsal dome is formed"
-    },
-    {
-     "name": "sesamoid bones of the foot",
-     "kind": "region",
-     "on": "foot",
-     "page": 277,
-     "words": "On the plantar aspect of the foot, two, of which the medial is the larger, are always present"
-    },
-    {
-     "name": "sesamoid in the tendon of the Peronaeus longus",
-     "kind": "region",
-     "on": "cuboid",
-     "page": 278,
-     "words": "one in the tendon of the Peronaeus longus, where it glides on the cuboid"
-    },
-    {
-     "name": "sesamoid in the tendon of the Tibialis anterior",
-     "kind": "region",
-     "on": "first cuneiform",
-     "page": 278,
-     "words": "one, appearing late in life, in the tendon of the Tibialis anterior, opposite the smooth facet of the first cuneiform bone"
-    },
-    {
-     "name": "sesamoid in the tendon of the Tibialis posterior",
-     "kind": "region",
-     "on": "talus",
-     "page": 278,
-     "words": "one in the tendon of the Tibialis posterior, opposite the medial side of the head of the talus"
-    },
-    {
-     "name": "sesamoid bones of the toes",
-     "kind": "region",
-     "on": "foot",
-     "page": 278,
-     "words": "one sometimes at the metatarsophalangeal joints of the second and fifth toes, one occasionally at the corresponding joint of the third and fourth toes"
-    },
-    {
-     "name": "sesamoid at the interphalangeal joint of the great toe",
-     "kind": "region",
-     "on": "foot",
-     "page": 278,
-     "words": "one occasionally at the corresponding joint of the third and fourth toes, and one at the interphalangeal joint of the great toe."
-    },
-    {
-     "name": "complete transverse arches at the posterior metatarsus and anterior tarsus, half-domes in the middle of the tarsus",
-     "kind": "region",
-     "on": "foot",
-     "page": 360,
-     "words": "At the posterior part of the metatarsus and the anterior part of the tarsus the arches are complete, but in the middle of the tarsus"
-    },
-    {
-     "name": "phalanges (third of the three parts of the foot)",
-     "kind": "region",
-     "on": "foot",
-     "page": 262,
-     "words": "The skeleton of the foot (Figs. 268 and 269) consists of three parts: the tarsus, metatarsus, and phalanges"
-    },
-    {
-     "name": "sesamoid bones in tendons around the malleoli",
-     "kind": "region",
-     "on": "lower limb",
-     "page": 278,
-     "words": "in the tendons which wind around the medial and lateral malleoli"
-    }
-   ],
+   "parts": [],
    "articulations": [
     {
      "with": "tarsus and metatarsus",
@@ -3512,14 +3343,112 @@
     {
      "what": "order and time of appearance of the tarsal ossification centers",
      "value": "calcaneus 6th fetal month, talus 7th, cuboid 9th, third cuneiform 1st year, first cuneiform 3rd year, second cuneiform and navicular 4th year",
-     "page": 276,
-     "words": "third cuneiform, during the first year; first cuneiform, in the third year; second cuneiform and navicular, in the fourth year."
+     "page": 275,
+     "words": "centers make their appearance in the following order: calcaneus at the sixth"
     },
     {
      "what": "single ossification centre for each tarsal bone except the calcaneus",
      "value": "one centre for each tarsal bone, except the calcaneus (which has an epiphysis for its posterior extremity)",
      "page": 275,
      "words": "excepting the calcaneus, which has an epiphysis for its posterior"
+    },
+    {
+     "what": "direction of the tarsus",
+     "value": "placed at right angles to the leg",
+     "page": 277,
+     "words": "The tarsus forms a considerable part of the foot, and is placed at right angles to the leg"
+    },
+    {
+     "what": "arrangement of the foot",
+     "value": "a series of arches formed by the tarsal and metatarsal bones",
+     "page": 360,
+     "words": "the foot is constructed of a series of arches formed by the tarsal and metatarsal bones"
+    },
+    {
+     "what": "summit of the medial arch",
+     "value": "at the superior articular surface of the talus",
+     "page": 360,
+     "words": "Its summit is at the superior articular surface of the talus"
+    },
+    {
+     "what": "piers of the medial arch",
+     "value": "tuberosity of the calcaneus posteriorly; heads of the first, second and third metatarsals anteriorly",
+     "page": 360,
+     "words": "the tuberosity on the plantar surface of the calcaneus posteriorly and the heads of the first, second, and third metatarsal bones anteriorly"
+    },
+    {
+     "what": "summit of the lateral arch",
+     "value": "at the talocalcaneal articulation",
+     "page": 360,
+     "words": "Its summit is at the talocalcaneal articulation"
+    },
+    {
+     "what": "fundamental longitudinal arch",
+     "value": "calcaneus, cuboid, third cuneiform and third metatarsal",
+     "page": 360,
+     "words": "the fundamental longitudinal arch is contributed to by both, and consists of the calcaneus, cuboid, third cuneiform, and third metatarsal"
+    },
+    {
+     "what": "transverse arches",
+     "value": "a series of transverse arches in addition to the longitudinal arches",
+     "page": 360,
+     "words": "In addition to the longitudinal arches the foot presents a series of transverse arches."
+    },
+    {
+     "what": "transverse arches of the tarsus and metatarsus",
+     "value": "complete at the posterior metatarsus and anterior tarsus; half-domes in the middle of the tarsus",
+     "page": 360,
+     "words": "At the posterior part of the metatarsus and the anterior part of the tarsus the arches are complete"
+    },
+    {
+     "what": "tarsal dome",
+     "value": "formed when the medial borders of the feet are placed in apposition",
+     "page": 360,
+     "words": "so that when the medial borders of the feet are placed in apposition a complete tarsal dome is formed"
+    }
+   ],
+   "other": [
+    {
+     "name": "sesamoid bones of the foot",
+     "why": "variant",
+     "page": 277,
+     "words": "On the plantar aspect of the foot, two, of which the medial is the larger, are always present"
+    },
+    {
+     "name": "sesamoid in the tendon of the Peronaeus longus",
+     "why": "variant",
+     "page": 278,
+     "words": "one in the tendon of the Peronaeus longus, where it glides on the cuboid"
+    },
+    {
+     "name": "sesamoid in the tendon of the Tibialis anterior",
+     "why": "variant",
+     "page": 278,
+     "words": "one, appearing late in life, in the tendon of the Tibialis anterior, opposite the smooth facet of the first cuneiform bone"
+    },
+    {
+     "name": "sesamoid in the tendon of the Tibialis posterior",
+     "why": "variant",
+     "page": 278,
+     "words": "one in the tendon of the Tibialis posterior, opposite the medial side of the head of the talus"
+    },
+    {
+     "name": "sesamoid bones of the toes",
+     "why": "variant",
+     "page": 278,
+     "words": "one sometimes at the metatarsophalangeal joints of the second and fifth toes, one occasionally at the corresponding joint of the third and fourth toes"
+    },
+    {
+     "name": "sesamoid at the interphalangeal joint of the great toe",
+     "why": "variant",
+     "page": 278,
+     "words": "one occasionally at the corresponding joint of the third and fourth toes, and one at the interphalangeal joint of the great toe."
+    },
+    {
+     "name": "sesamoid bones in tendons around the malleoli",
+     "why": "variant",
+     "page": 278,
+     "words": "in the tendons which wind around the medial and lateral malleoli"
     }
    ]
   }

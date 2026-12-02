@@ -509,6 +509,20 @@ def _budget_check(file_size, out_bytes):
                         % ((file_size + out_bytes) >> 20))
 
 
+# Text readers build Python objects per number, so their peak grows with the file. The factors are the
+# peak allocation over the file size, measured with tracemalloc on synthetic files of 19 MB to 157 MB
+# (ascii STL 5.5, OBJ 10.4 to 11.1, Inventor 13.2 to 13.9), with a margin. A text file whose estimated
+# peak is above the budget is refused before it is read, so no text reader can pass the 1 GB limit.
+TEXT_PEAK_FACTOR = {"stl": 6.0, "obj": 12.0, "iv": 15.0}
+
+
+def _text_check(file_size, kind):
+    est = file_size * TEXT_PEAK_FACTOR[kind]
+    if est > BUDGET:
+        raise ReadError("the %s text file is %d MB; its estimated peak is %d MB and the limit is 1024 MB"
+                        % (kind, file_size >> 20, int(est) >> 20))
+
+
 def _unique_mesh(tri):
     """(n,3,3) triangle corners -> (points float32, faces int32) with shared corners merged."""
     pts, inv = np.unique(tri.reshape(-1, 3).astype(np.float32), axis=0, return_inverse=True)
@@ -519,6 +533,7 @@ _STL_DT = np.dtype([("normal", "<f4", (3,)), ("v", "<f4", (3, 3)), ("attr", "<u2
 
 
 def _read_stl_ascii(path, size):
+    _text_check(size, "stl")
     with open(path, "rb") as f:
         data = f.read()
     vs = re.findall(rb"vertex[ \t]+(\S+)[ \t]+(\S+)[ \t]+(\S+)", data)
@@ -561,6 +576,7 @@ def _read_stl(path, size):
 
 
 def _read_obj(path, size):
+    _text_check(size, "obj")
     with open(path, "rb") as f:
         text = f.read().decode("latin-1")
     verts, groups = [], []
@@ -745,6 +761,7 @@ _IV_NODE = re.compile(r"\bCoordinate3\s*\{(.*?)\}|\bIndexedFaceSet\s*\{(.*?)\}",
 
 
 def _read_iv(path, size):
+    _text_check(size, "iv")
     with open(path, "rb") as f:
         raw = f.read()
     text = raw.decode("latin-1")
@@ -855,16 +872,25 @@ def _read_mat(path, size):
         if b"\x89HDF\r\n\x1a\n" in head:
             import h5py
             with h5py.File(path, "r") as hf:
+                # The sizes come from the dataset's shape and item size, before any element is read:
+                # a header that claims 2^30 rows must not allocate them.
+                picked = []
                 def visit(name, obj):
                     if isinstance(obj, h5py.Dataset) and obj.dtype.kind in "fiu" and obj.ndim == 2:
-                        arrays.append((name, obj[()]))
+                        picked.append((name, obj))
                 hf.visititems(visit)
+                claimed = sum(int(d.shape[0]) * int(d.shape[1]) * int(d.dtype.itemsize) for _, d in picked)
+                _budget_check(size, claimed)
+                for name, d in picked:
+                    arrays.append((name, d[()]))
         else:
             import scipy.io
             m = scipy.io.loadmat(path, squeeze_me=True, chars_as_strings=True)
             for key, v in m.items():
                 if not key.startswith("__"):
                     _mat_walk(v, key, arrays)
+    except ReadError:
+        raise
     except ImportError:
         raise ReadError("scipy or h5py is not installed")
     except (OSError, ValueError, TypeError, KeyError, EOFError, RuntimeError, NotImplementedError):

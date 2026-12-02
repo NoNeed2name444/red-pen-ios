@@ -40,6 +40,8 @@
      "caption": "A typical thoracic vertebra, viewed from above.",
      "view": "superior",
      "shows": [
+      "t2",
+      "t3",
       "t4",
       "t5",
       "t6",
@@ -184,13 +186,6 @@
      "words": "The spinous process is directed backward and downward from the junction of the laminae"
     },
     {
-     "name": "articular processes",
-     "kind": "point",
-     "on": "vertebral arch",
-     "page": 97,
-     "words": "The articular processes, two superior and two inferior, spring from the junctions of the pedicles and laminae"
-    },
-    {
      "name": "superior articular process",
      "kind": "point",
      "on": "vertebral arch",
@@ -211,11 +206,12 @@
      "on": "vertebral arch",
      "page": 97,
      "words": "The transverse processes, two in number, project one at either side from the point where the lamina joins the pedicle"
-    },
+    }
+   ],
+   "other": [
     {
      "name": "canals for the veins (interior of the body)",
-     "kind": "region",
-     "on": "body",
+     "why": "inner structure",
      "page": 97,
      "words": "the interior of the bone is traversed by one or two large canals, for the"
     }
@@ -344,6 +340,13 @@
      "words": "The anterior and posterior surfaces are flattened and of equal depth"
     },
     {
+     "name": "posterior surface of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 97,
+     "words": "The anterior and posterior surfaces are flattened and of equal depth"
+    },
+    {
      "name": "inferior border of the body",
      "kind": "curve",
      "on": "body",
@@ -456,14 +459,14 @@
      "words": "a bar of bone which exhibits a deep sulcus on its upper surface for the passage of the corresponding spinal nerve"
     },
     {
-     "name": "projecting lip on either side of the upper surface (and shallow concavities of the lower surface)",
+     "name": "projecting lip on either side of the upper surface",
      "kind": "curve",
      "on": "body",
      "page": 98,
      "words": "The upper surface is concave transversely, and presents a projecting lip on either side"
     },
     {
-     "name": "true transverse process (posterior part) and bar of bone joining the two parts",
+     "name": "true transverse process (posterior part)",
      "kind": "point",
      "on": "vertebral arch",
      "page": 98,
@@ -475,13 +478,14 @@
      "on": "pedicle",
      "page": 98,
      "words": "the superior vertebral notch is as deep as the inferior, but it is"
-    },
+    }
+   ],
+   "other": [
     {
-     "name": "superior and inferior articular processes",
-     "kind": "point",
-     "on": "vertebral arch",
+     "name": "vertebral artery and vein and plexus of sympathetic nerves",
+     "why": "relation",
      "page": 98,
-     "words": "The superior and inferior articular processes on either side are fused to form an articular pillar"
+     "words": "gives passage to the vertebral artery and vein and a plexus of sympathetic nerves"
     }
    ],
    "articulations": [
@@ -500,16 +504,34 @@
      "words": "The cervical vertebrae (Fig. 84) are the smallest of the true"
     },
     {
-     "what": "foramen transversarium transmits",
-     "value": "vertebral artery and vein and a plexus of sympathetic nerves in the upper six",
-     "page": 98,
-     "words": "gives passage to the vertebral artery and vein and a plexus of sympathetic nerves"
-    },
-    {
      "what": "separate ossific centres in the costal processes",
      "value": "fourth, fifth and sixth cervical vertebrae",
      "page": 113,
      "words": "Separate ossific centers have also been found in the costal processes of the fourth, fifth, and sixth cervical vertebrae"
+    },
+    {
+     "what": "body",
+     "value": "small; broader from side to side than from before backward",
+     "page": 97,
+     "words": "The body is small, and broader from side to side than from before backward"
+    },
+    {
+     "what": "laminae",
+     "value": "narrow; thinner above than below",
+     "page": 98,
+     "words": "The laminae are narrow, and thinner above than below"
+    },
+    {
+     "what": "spinous process",
+     "value": "short and bifid, the two divisions often of unequal size",
+     "page": 98,
+     "words": "The spinous process is short and bifid, the two divisions being often of unequal size"
+    },
+    {
+     "what": "vertebral foramen",
+     "value": "large and triangular",
+     "page": 98,
+     "words": "the vertebral foramen is large, and of a triangular form"
     }
    ],
    "sex": []
@@ -542,13 +564,6 @@
     }
    ],
    "parts": [
-    {
-     "name": "atlas",
-     "kind": "region",
-     "on": "cervical vertebrae",
-     "page": 99,
-     "words": "The first cervical vertebra (Fig. 86) is named the atlas because it supports the globe of the head"
-    },
     {
      "name": "anterior arch",
      "kind": "curve",
@@ -650,13 +665,6 @@
      "words": "the foramen transversarium is directed from below, upward and backward"
     },
     {
-     "name": "anterior (smaller) and posterior compartments of the vertebral foramen of the atlas",
-     "kind": "region",
-     "on": "vertebral foramen",
-     "page": 100,
-     "words": "divides the vertebral foramen into two unequal parts — the anterior or smaller receiving the odontoid process of the axis, the posterior transmitting the medulla spinalis"
-    },
-    {
      "name": "rounded edge of the posterior arch",
      "kind": "curve",
      "on": "posterior arch",
@@ -664,25 +672,19 @@
      "words": "The posterior part of the arch presents above and behind a rounded edge for"
     },
     {
-     "name": "bony spiculum converting the groove into a foramen",
-     "kind": "point",
-     "on": "groove for the vertebral artery",
-     "page": 99,
-     "words": "sometimes converted into a foramen by a delicate bony spiculum which arches backward from the posterior end of the superior articular process"
-    },
-    {
      "name": "anterior and posterior tubercles of the transverse process (fused into one mass)",
      "kind": "point",
      "on": "transverse process",
      "page": 100,
      "words": "their anterior and posterior tubercles are fused into one mass"
-    },
+    }
+   ],
+   "other": [
     {
-     "name": "superior vertebral notch",
-     "kind": "ring",
-     "on": "posterior arch",
+     "name": "bony spiculum converting the groove into a foramen",
+     "why": "variant",
      "page": 99,
-     "words": "This groove represents the superior vertebral notch, and serves for the transmission of the vertebral artery"
+     "words": "sometimes converted into a foramen by a delicate bony spiculum which arches backward from the posterior end of the superior articular process"
     }
    ],
    "articulations": [
@@ -805,13 +807,6 @@
    ],
    "parts": [
     {
-     "name": "axis",
-     "kind": "region",
-     "on": "cervical vertebrae",
-     "page": 100,
-     "words": "is named the epistropheus or axis because it forms the pivot upon which the first vertebra"
-    },
-    {
      "name": "odontoid process",
      "latin": "dens",
      "kind": "point",
@@ -918,6 +913,13 @@
      "words": "The spinous process is large, very strong, deeply channelled on its under surface, and presents a bifid, tuberculated extremity"
     },
     {
+     "name": "bifid, tuberculated extremity of the spinous process",
+     "kind": "point",
+     "on": "spinous process",
+     "page": 101,
+     "words": "The spinous process is large, very strong, deeply channelled on its under surface, and presents a bifid, tuberculated extremity"
+    },
+    {
      "name": "body of the axis",
      "kind": "region",
      "on": "axis",
@@ -925,11 +927,11 @@
      "words": "The body is deeper in front than behind, and prolonged downward anteriorly so as to overlap the upper and fore part of the third vertebra"
     },
     {
-     "name": "neck of the dens (constriction where it joins the body)",
-     "kind": "curve",
-     "on": "dens",
+     "name": "under surface of the body of the axis",
+     "kind": "region",
+     "on": "body of the axis",
      "page": 100,
-     "words": "The dens or odontoid process exhibits a slight constriction or neck, where it joins the body"
+     "words": "Its under surface is concave from before backward"
     },
     {
      "name": "two lateral depressions on the front of the body",
@@ -1005,6 +1007,12 @@
      "value": "separate centre; appears in the second and joins about the twelfth year",
      "page": 113,
      "words": "The apex of the odontoid process has a separate center which appears in the second and joins about the twelfth year"
+    },
+    {
+     "what": "neck of the dens",
+     "value": "slight constriction where it joins the body",
+     "page": 100,
+     "words": "exhibits a slight constriction or neck, where it joins the body"
     }
    ],
    "sex": []
@@ -1064,18 +1072,25 @@
      "words": "may be as large as that in the other cervical vertebrae, but is generally smaller on one or both sides"
     },
     {
-     "name": "cervical rib",
-     "kind": "point",
-     "on": "transverse process",
-     "page": 102,
-     "words": "which is known as a cervical rib"
-    },
-    {
      "name": "posterior and anterior roots of the transverse process",
      "kind": "point",
      "on": "transverse process",
      "page": 101,
      "words": "their posterior roots are large and prominent, while the anterior are small and faintly marked"
+    }
+   ],
+   "other": [
+    {
+     "name": "cervical rib",
+     "why": "variant",
+     "page": 102,
+     "words": "Sometimes the anterior root of the transverse process attains a large size and exists as a separate bone, which is known as a cervical rib"
+    },
+    {
+     "name": "vertebral artery and vein passing in front of the transverse process",
+     "why": "relation",
+     "page": 102,
+     "words": "the usual arrangement is for both artery and vein to pass in front of the transverse process"
     }
    ],
    "articulations": [],
@@ -1098,12 +1113,6 @@
      "value": "sometimes from a separate centre; may persist as a cervical rib",
      "page": 113,
      "words": "The anterior or costal part of the transverse process of this vertebra is sometimes ossified from a separate center"
-    },
-    {
-     "what": "vertebral artery and vein relative to the transverse foramen",
-     "value": "usual arrangement: both pass in front of the transverse process, not through the foramen",
-     "page": 102,
-     "words": "the usual arrangement is for both artery and vein to pass in front of the transverse process"
     }
    ],
    "sex": []
@@ -1111,18 +1120,13 @@
   {
    "id": "typical_thoracic",
    "applies_to": [
-    "t1",
     "t2",
     "t3",
     "t4",
     "t5",
     "t6",
     "t7",
-    "t8",
-    "t9",
-    "t10",
-    "t11",
-    "t12"
+    "t8"
    ],
    "gray_name": "The thoracic vertebrae (vertebrae thoracales)",
    "pages": [
@@ -1136,6 +1140,8 @@
      "caption": "A typical thoracic vertebra, viewed from above.",
      "view": "superior",
      "shows": [
+      "t2",
+      "t3",
       "t4",
       "t5",
       "t6",
@@ -1149,6 +1155,8 @@
      "caption": "A thoracic vertebra.",
      "view": "lateral",
      "shows": [
+      "t2",
+      "t3",
       "t4",
       "t5",
       "t6",
@@ -1248,6 +1256,24 @@
      "value": "practically flat, directed backward and a little lateralward and upward",
      "page": 103,
      "words": "their articular facets are practically flat, and are directed backward and a little lateralward and upward"
+    },
+    {
+     "what": "vertebral foramen",
+     "value": "small and of a circular form",
+     "page": 102,
+     "words": "The vertebral foramen is small, and of a circular form"
+    },
+    {
+     "what": "inferior vertebral notches",
+     "value": "of large size; deeper than in any other region of the vertebral column",
+     "page": 102,
+     "words": "the inferior vertebral notches are of large size, and deeper than in any other region of the vertebral column"
+    },
+    {
+     "what": "body",
+     "value": "as broad antero-posteriorly as transversely",
+     "page": 102,
+     "words": "as broad in the antero-posterior as in the transverse direction"
     }
    ],
    "sex": []
@@ -1261,8 +1287,7 @@
     "t5",
     "t6",
     "t7",
-    "t8",
-    "t9"
+    "t8"
    ],
    "gray_name": "The facets on the sides of the bodies of the thoracic vertebrae (typical)",
    "pages": [
@@ -1509,7 +1534,7 @@
     {
      "name": "entire articular facet",
      "kind": "region",
-     "on": "body",
+     "on": "body and pedicle",
      "page": 104,
      "words": "an entire articular facet on either side, which is placed partly on the lateral surface of the pedicle"
     },
@@ -1589,13 +1614,6 @@
      "on": "transverse process",
      "page": 104,
      "words": "The transverse processes are very short, tuberculated at their extremities"
-    },
-    {
-     "name": "elevations on the transverse processes",
-     "kind": "point",
-     "on": "transverse process",
-     "page": 104,
-     "words": "similar elevations are found on the transverse processes of the tenth and eleventh"
     }
    ],
    "articulations": [
@@ -1692,8 +1710,7 @@
     "l1",
     "l2",
     "l3",
-    "l4",
-    "l5"
+    "l4"
    ],
    "gray_name": "The lumbar vertebrae (vertebrae lumbales)",
    "pages": [
@@ -1748,6 +1765,13 @@
      "words": "The body is large, wider from side to side than from before backward, and a little thicker in front than behind"
     },
     {
+     "name": "upper and lower surfaces of the body",
+     "kind": "region",
+     "on": "body",
+     "page": 104,
+     "words": "It is flattened or slightly concave above and"
+    },
+    {
      "name": "pedicle",
      "kind": "point",
      "on": "vertebral arch",
@@ -1788,6 +1812,13 @@
      "on": "spinous process",
      "page": 106,
      "words": "a rough, uneven border, thickest below where it is occasionally notched"
+    },
+    {
+     "name": "notch of the spinous process (lower border, occasionally)",
+     "kind": "ring",
+     "on": "border of the spinous process",
+     "page": 106,
+     "words": "thickest below where it is occasionally notched"
     },
     {
      "name": "superior articular process",
@@ -1878,6 +1909,12 @@
      "value": "two additional for each lumbar vertebra",
      "page": 113,
      "words": "have each two additional centers, for the mammillary processes"
+    },
+    {
+     "what": "vertebral foramen",
+     "value": "triangular; larger than in the thoracic, smaller than in the cervical region",
+     "page": 105,
+     "words": "than in the thoracic, but smaller than in the cervical region"
     }
    ],
    "sex": []
@@ -1890,11 +1927,11 @@
     113
    ],
    "figures": [],
-   "parts": [
+   "parts": [],
+   "other": [
     {
      "name": "lumbar rib (transverse process of the first lumbar as a separate piece)",
-     "kind": "point",
-     "on": "transverse process of the first lumbar vertebra",
+     "why": "variant",
      "page": 113,
      "words": "The transverse process of the first lumbar is sometimes developed as a separate piece, which may remain permanently ununited with the rest"
     }
@@ -1938,13 +1975,6 @@
      "words": "by the smaller size of its spinous process"
     },
     {
-     "name": "interval between inferior articular processes",
-     "kind": "region",
-     "on": "vertebral arch",
-     "page": 106,
-     "words": "by the wide interval between the inferior articular processes"
-    },
-    {
      "name": "transverse process",
      "kind": "point",
      "on": "vertebral arch",
@@ -1966,6 +1996,12 @@
      "value": "body much deeper in front than behind; smaller spinous process; transverse processes spring from body and pedicles",
      "page": 106,
      "words": "characterized by its body being much deeper in front than behind, which accords with the prominence of the sacrovertebral articulation"
+    },
+    {
+     "what": "interval between inferior articular processes",
+     "value": "wide",
+     "page": 106,
+     "words": "by the wide interval between the inferior articular processes"
     }
    ],
    "sex": []
@@ -2044,14 +2080,6 @@
     }
    ],
    "parts": [
-    {
-     "name": "sacrum",
-     "latin": "os sacrum",
-     "kind": "region",
-     "on": "vertebral column",
-     "page": 106,
-     "words": "The sacrum is a large, triangular bone, situated in the lower part of the vertebral column"
-    },
     {
      "name": "base",
      "latin": "basis ossis sacri",
@@ -2159,13 +2187,6 @@
      "on": "dorsal surface",
      "page": 107,
      "words": "which together form the indistinct sacral articular crests"
-    },
-    {
-     "name": "articular processes of the first sacral vertebra",
-     "kind": "point",
-     "on": "dorsal surface",
-     "page": 107,
-     "words": "The articular processes of the first sacral vertebra are large and oval in shape"
     },
     {
      "name": "sacral cornua",
@@ -2289,18 +2310,18 @@
      "words": "The vertebral canal (Fig. 99) runs throughout the greater part of the bone"
     },
     {
-     "name": "laminae and spinous process of the first sacral vertebra (complete the sacral canal orifice); united laminae floor of sacral groove",
+     "name": "laminae of the first sacral vertebra",
      "kind": "sheet",
      "on": "sacral canal",
      "page": 110,
      "words": "large triangular orifice of the sacral canal, which is completed by the laminae and spinous process of the first sacral vertebra"
     },
     {
-     "name": "promontory",
-     "kind": "curve",
-     "on": "base",
-     "page": 107,
-     "words": "Promontory \\ I Fig. 95. — Sacrum, pelvic surface."
+     "name": "spinous process of the first sacral vertebra",
+     "kind": "point",
+     "on": "sacral canal",
+     "page": 110,
+     "words": "large triangular orifice of the sacral canal, which is completed by the laminae and spinous process of the first sacral vertebra"
     },
     {
      "name": "transverse process of the first sacral vertebra",
@@ -2315,13 +2336,6 @@
      "on": "ala",
      "page": 110,
      "words": "The posterior fourth of the ala represents the transverse process, and its anterior three-fourths the costal process of the first sacral segment"
-    },
-    {
-     "name": "lower half of the lateral surface",
-     "kind": "region",
-     "on": "lateral surface",
-     "page": 108,
-     "words": "The lower half is thin, and ends in a projection called the inferior lateral angle"
     }
    ],
    "articulations": [
@@ -2533,14 +2547,6 @@
    ],
    "parts": [
     {
-     "name": "coccyx",
-     "latin": "os coccygis",
-     "kind": "region",
-     "on": "vertebral column",
-     "page": 111,
-     "words": "The coccyx (Fig. 100) is usually formed of four rudimentary vertebrae"
-    },
-    {
      "name": "rudimentary segments",
      "kind": "region",
      "on": "coccyx",
@@ -2609,13 +2615,6 @@
      "on": "coccyx",
      "page": 111,
      "words": "The anterior surface is slightly concave, and marked with three transverse grooves which indicate the junctions of the different segments"
-    },
-    {
-     "name": "rudimentary body of each of the first three segments; last piece a mere nodule of bone",
-     "kind": "region",
-     "on": "coccyx",
-     "page": 111,
-     "words": "In each of the first three segments may be traced a rudimentary body and articular and transverse processes; the last piece"
     },
     {
      "name": "foramen for the posterior division of the fifth sacral nerve (completed by the coccygeal cornua)",
@@ -2794,76 +2793,6 @@
    ],
    "parts": [
     {
-     "name": "vertebral column",
-     "kind": "region",
-     "on": "trunk",
-     "page": 96,
-     "words": "The vertebral column is a flexuous and flexible column, formed of a series of bones called vertebrae"
-    },
-    {
-     "name": "true or movable vertebrae",
-     "kind": "region",
-     "on": "vertebral column",
-     "page": 96,
-     "words": "remain distinct throughout life, and are known as true or movable vertebrae"
-    },
-    {
-     "name": "false or fixed vertebrae",
-     "kind": "region",
-     "on": "vertebral column",
-     "page": 96,
-     "words": "those of the sacral and coccygeal regions, on the other hand, are termed false or fixed vertebrae"
-    },
-    {
-     "name": "cervical curve",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The cervical curve, convex forward, begins at the apex of the odontoid process, and ends at the middle of the second thoracic vertebra"
-    },
-    {
-     "name": "thoracic curve",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The thoracic curve, concave forward, begins at the middle of the second and ends at the middle of the twelfth"
-    },
-    {
-     "name": "lumbar curve",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "it begins at the middle of the last thoracic vertebra, and ends at the sacrovertebral angle"
-    },
-    {
-     "name": "pelvic curve",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The pelvic curve begins at the sacrovertebral articulation, and ends at the point of the coccyx"
-    },
-    {
-     "name": "primary curves",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The thoracic and pelvic curves are termed primary curves, because they alone are present during fetal life"
-    },
-    {
-     "name": "secondary curves",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The cervical and lumbar curves are compensatory or secondary, and are developed after birth"
-    },
-    {
-     "name": "lateral curvature",
-     "kind": "curve",
-     "on": "vertebral column",
-     "page": 114,
-     "words": "The vertebral column has also a slight lateral curvature, the convexity of which is directed toward the right side"
-    },
-    {
      "name": "anterior surface",
      "kind": "region",
      "on": "vertebral column",
@@ -2892,39 +2821,11 @@
      "words": "The lateral surfaces are separated from the posterior surface by the articular processes in the cervical and lumbar regions"
     },
     {
-     "name": "intervertebral foramina",
-     "kind": "ring",
-     "on": "lateral surfaces",
-     "page": 115,
-     "words": "More posteriorly are the intervertebral foramina, formed by the juxtaposition of the vertebral notches"
-    },
-    {
      "name": "vertebral canal",
      "kind": "region",
      "on": "vertebral column",
      "page": 116,
      "words": "The vertebral canal follows the different curves of the column"
-    },
-    {
-     "name": "spinous processes",
-     "kind": "point",
-     "on": "posterior surface",
-     "page": 115,
-     "words": "The posterior surface of the vertebral column presents in the median line the spinous processes"
-    },
-    {
-     "name": "articular processes",
-     "kind": "point",
-     "on": "posterior surface",
-     "page": 115,
-     "words": "Lateral to the vertebral grooves are the articular processes, and still more laterally the transverse processes"
-    },
-    {
-     "name": "transverse processes",
-     "kind": "point",
-     "on": "lateral surfaces",
-     "page": 115,
-     "words": "Lateral to the vertebral grooves are the articular processes, and still more laterally the transverse processes"
     }
    ],
    "articulations": [],

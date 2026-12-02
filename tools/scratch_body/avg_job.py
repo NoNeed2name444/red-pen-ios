@@ -244,24 +244,36 @@ def partial_fetch(gd, ref, names):
     for n in names:
         try:
             got[n] = git(["show", commit + ":" + n], cwd=gd)     # fetches this one file only
+            FETCHED.append(n)
         except Refuse:
             got[n] = None
     return got
 
 
+FETCHED = []   # the names partial_fetch has downloaded, for the log of a refusal
+
+
 def small_files(work, ref, kind, names=()):
     """Checks a result (kind 'prev' or 'template') before any other file of it is fetched: the commit's
-    meta.json must say exit_code 0. Returns (its partial clone, {name: text}); nothing is unpacked yet."""
+    meta.json must say exit_code 0. Returns (its partial clone, {name: text}); nothing is unpacked yet.
+    A refusal leaves no partial clone behind, and logs the names it had fetched (for A17's evidence)."""
     gd = os.path.join(work, kind + ".git")
-    got = partial_fetch(gd, ref, ["meta.json"] + list(names))
+    del FETCHED[:]
     try:
-        meta = json.loads(got["meta.json"] or "")
-    except ValueError:
-        raise Refuse("%s %s has no readable meta.json" % (kind, ref["branch"]))
-    if not isinstance(meta, dict):
-        raise Refuse("%s %s has no readable meta.json" % (kind, ref["branch"]))
-    if meta.get("exit_code") != 0:
-        raise Refuse("%s %s meta.json exit_code=%s" % (kind, ref["branch"], meta.get("exit_code")))
+        got = partial_fetch(gd, ref, ["meta.json"] + list(names))
+        try:
+            meta = json.loads(got["meta.json"] or "")
+        except ValueError:
+            raise Refuse("%s %s has no readable meta.json" % (kind, ref["branch"]))
+        if not isinstance(meta, dict):
+            raise Refuse("%s %s has no readable meta.json" % (kind, ref["branch"]))
+        if meta.get("exit_code") != 0:
+            raise Refuse("%s %s meta.json exit_code=%s" % (kind, ref["branch"], meta.get("exit_code")))
+    except Exception:
+        for n in FETCHED:
+            log("fetched", kind=kind, file=n)
+        shutil.rmtree(gd, ignore_errors=True)
+        raise
     return gd, got
 
 
@@ -354,6 +366,7 @@ def stale_checks(spec, work, out):
             fields = frame.template(spec["group"], log=log)
         diff = float(frame.fingerprint_diff(tpl.get("fingerprint", tpl), fields))
         if not diff <= TPL_TOL_MM:
+            shutil.rmtree(gd, ignore_errors=True)     # a refused template keeps no partial clone either
             raise Refuse("template fingerprint differs from template_ref's by %.4f mm (limit %.2f)" % (diff, TPL_TOL_MM))
         unpack(gd, ref, os.path.join(work, "template"))
         TEMPLATE.update(fields=fields, diff_mm=diff)
@@ -681,33 +694,24 @@ def selftest_a17(tmp):
             os.rename(os.path.join(tmp, "dropped.py"), os.path.join(os.path.dirname(jobpy), env_over["_drop"]))
         reason = ([l for l in r.stdout.splitlines() if l.startswith("refused:")] or ["(ran)"])[0]
         prev_dir = os.path.join(work, "prev"); prev_git = os.path.join(work, "prev.git")
-        tpl_dir = os.path.join(work, "template")
+        tpl_dir = os.path.join(work, "template"); tpl_git = os.path.join(work, "template.git")
+        # The names a prev's partial fetch downloaded, as the job logged them (fetched kind=prev file=<name>).
+        fetched_names = re.findall(r"^fetched kind=prev file=(\S+)$", r.stdout, re.M)
         if want_rc == 0:
             fetched = "prev unpacked, template unpacked"
             ok = r.returncode == 0 and os.path.isdir(prev_dir) and os.path.isdir(tpl_dir)
         else:
-            # A refused job unpacks nothing from a prev, and where a prev was fetched only its meta.json is there.
-            blobs = present_blobs(prev_git) if os.path.isdir(prev_git) else []
-            fetched = "prev none" if not os.path.isdir(prev_git) else "prev meta-only %s" % ",".join(blobs)
-            ok = r.returncode == want_rc and not os.path.exists(prev_dir) \
-                and (not os.path.isdir(prev_git) or blobs == ["meta.json"])
+            # A refused job unpacks nothing and keeps no partial clone; a refused prev fetched only meta.json.
+            want_files = ["meta.json"] if want and "exit_code" in want else []
+            fetched = "fetched %s" % (",".join(fetched_names) or "nothing")
+            # A template that passed keeps its clone (the prev checks came after it); one that failed keeps none.
+            tpl_refused = want is not None and "fingerprint" in want
+            ok = r.returncode == want_rc and not os.path.exists(prev_dir) and not os.path.exists(prev_git) \
+                and not (tpl_refused and os.path.exists(tpl_git)) and fetched_names == want_files
         ok = ok and (want is None or want in reason)
         bad += not ok
         print("%s  %-48s exit=%d %s  %s" % ("PASS" if ok else "FAIL", label, r.returncode, fetched, reason[:110]))
     return len(cases), bad
-
-
-def present_blobs(gd):
-    """The names of the files whose contents a partial clone holds (its commit's objects, not missing ones)."""
-    missing = {l[1:].split()[0] for l in run(["git", "-C", gd, "rev-list", "--objects", "--missing=print", "FETCH_HEAD"]).stdout.splitlines()
-               if l.startswith("?")}
-    names = []
-    for line in run(["git", "-C", gd, "ls-tree", "-r", "FETCH_HEAD"]).stdout.splitlines():
-        meta, path = line.split("\t", 1)
-        mode, kind, sha = meta.split()
-        if kind == "blob" and sha not in missing:
-            names.append(path)
-    return sorted(names)
 
 
 def selftest_a2(tmp):
@@ -756,23 +760,29 @@ def selftest_a16(tmp):
     jobpy, env, spec, _ = sandbox(tmp)
     spec = dict(spec, ledger_sha256=None, template_ref=None, prev=[], dummy={"hold_mb": HOLD_MB, "hold_s": 6})
     BUSY["flag"] = False
-    drifts, rises, bad = [], [], 0
-    for i in range(3):
-        drifts.append(idle_drift())
+    quiet, seen, bad = [], [], 0
+    # Holds are taken only in quiet windows: a hold counts when the host moved at most IDLE_BUSY_MB in
+    # the 6 s before it. Up to six holds are tried; three quiet ones are needed to judge.
+    for i in range(6):
+        if len(quiet) == 3:
+            break
+        drift = idle_drift()
         r, work, out = run_job(tmp, jobpy, env, spec, "a16-%d" % i)
         with open(os.path.join(out, "timing.json")) as f:
             t = json.load(f)
-        rises.append(t["rise_mb"])
-        bad += r.returncode != 0 or "hold" not in t["steps_s"]
-    drift, med = statistics.median(drifts), statistics.median(rises)
-    if drift > IDLE_BUSY_MB:
+        seen.append("%d/%d" % (drift, t["rise_mb"]))
+        if drift <= IDLE_BUSY_MB:
+            quiet.append(t["rise_mb"])
+            bad += r.returncode != 0 or "hold" not in t["steps_s"]
+    if len(quiet) < 3:
         BUSY["flag"] = True
-        print("BUSY  host memory moved %d MB in 6 s with no child (rises %s MB): too busy to judge A16 here; "
-              "rerun in a quiet window" % (drift, "/".join(str(x) for x in rises)))
+        print("BUSY  only %d of %d holds in a quiet window (drift/rise MB: %s): too busy to judge A16 here; "
+              "rerun in a quiet window" % (len(quiet), len(seen), " ".join(seen)))
         return 1, 0
+    med = statistics.median(quiet)
     ok = bad == 0 and abs(med - HOLD_MB) <= TOL_MB
-    print("%s  child holding %d MB for 6 s, median of 3 rise_mb=%d (rises %s, host drift %d MB), limit %d to %d" % (
-        "PASS" if ok else "FAIL", HOLD_MB, med, "/".join(str(x) for x in rises), drift,
+    print("%s  child holding %d MB for 6 s, median of 3 quiet holds rise_mb=%d (rises %s; drift/rise %s), limit %d to %d" % (
+        "PASS" if ok else "FAIL", HOLD_MB, med, "/".join(str(x) for x in quiet), " ".join(seen),
         HOLD_MB - TOL_MB, HOLD_MB + TOL_MB))
     return 1, 0 if ok else 1
 
