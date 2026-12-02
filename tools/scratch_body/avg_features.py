@@ -2,13 +2,18 @@
 
 This file, first half: the feature table (FEATURES), each entry tied to the part of Gray's accepted table it rests on
 (skeleton/gray_foot.json, page read from that table); tags(code, fields, meshes), which finds every feature's tag on the
-template itself; feature_masks(), the masks avg_frame.sample_points takes; and the printouts --table and --tags.
+template itself; feature_masks(), the masks avg_frame.sample_points takes; and the printouts --table, --tags, --masks
+and --spacing.
 
 Tags are measured, never typed: each one is taken from the build (the constants and the curves that talus.py and
 foot.py name, such as the head's ellipsoid, the calcaneal facet outlines and the sulcus calcanei line) and from a
 measurement on the template's surface (an extremum of a directional height, a curvature valley, the contact of two
 bones). The numbers below are parameters of those measurements (a fraction of a bone's length, an angle between a
 normal and an axis), not coordinates of anatomy.
+
+Two different parts never share a vertex of their tags unless Gray allows it (the same part, or one lies on the other):
+a tag that would share one gives that vertex up (_release), and the count is printed by --masks. Masks may overlap
+along a shared border; those overlaps are printed and cost nothing (CONSENSUS.md 3.3).
 
 The detectors on a source's surface, the joint assignment, the parameter measures, the residual edits and check_A6
 are the next half of this file. Nothing here searches a source.
@@ -53,8 +58,6 @@ FEATURES = [
          rule="talus_trochlea_lateral_edge", param="ridge height"),
     dict(bone="talus", name="head", kind="region", gray=("talus", "head"), rule="talus_head",
          param="area (checked only)"),
-    dict(bone="talus", name="neck", kind="region", gray=("talus", "neck"), rule="talus_neck",
-         param="area (checked only)"),
     dict(bone="talus", name="lateral process", kind="point", gray=None, rule="talus_lateral_process",
          gray_missing="Gray's talus entry names no lateral process (his 'posterior process' is the lateral tubercle); "
                       "the build (talus.py) names one, so it is not tagged here"),
@@ -73,6 +76,10 @@ FEATURES = [
          param="groove depth"),
     dict(bone="talus", name="anterior calcaneal facet", kind="region",
          gray=("talus", "anterior calcaneal articular surface"), rule="talus_facet_anterior",
+         param="area (checked only)"),
+    # the neck comes after the three calcaneal facets: the anterior facet lies under the neck, and the facet keeps
+    # its whole outline (a claimed vertex is taken out of the later tag, see _release)
+    dict(bone="talus", name="neck", kind="region", gray=("talus", "neck"), rule="talus_neck",
          param="area (checked only)"),
     dict(bone="talus", name="medial malleolar facet", kind="region",
          gray=("talus", "articular facet for the medial malleolus"), rule="talus_malleolar_medial",
@@ -383,12 +390,19 @@ def rule_talus_head(g, done):
 NECK_BAND_MM = 4.0         # the neck is the surface within this many mm either side of the seam between trochlea and head
 
 
+def _neck_start(g, done):
+    """The back edge of the neck band: NECK_BAND_MM behind the front of the trochlea. The malleolar facets stop here,
+    so that they do not run forward over the neck (their forward reach is the neck's back edge)."""
+    tro = _need(done, "talus/trochlea")["vertices"]
+    return g.vb[tro, 2].max() - NECK_BAND_MM
+
+
 def rule_talus_neck(g, done):
     # the neck is short in this bone: the trochlea's top and the head's back meet at one seam, and the neck is the
     # surface in a band either side of that seam that is neither trochlea nor head (its sides and under-surface)
     tro = _need(done, "talus/trochlea")["vertices"]
     hd = _need(done, "talus/head")["vertices"]
-    z_seam_lo = g.vb[tro, 2].max() - NECK_BAND_MM
+    z_seam_lo = _neck_start(g, done)
     z_seam_hi = g.vb[hd, 2].min() + NECK_BAND_MM
     m = np.zeros(len(g.v), bool)
     m[tro] = True
@@ -519,12 +533,14 @@ def rule_talus_facet_anterior(g, done):
 
 
 def rule_talus_malleolar_medial(g, done):
-    cand = (g.nb[:, 0] > CONVEX_NORMAL) & (g.vb[:, 1] > np.median(g.vb[:, 1]))
+    # the medial side of the body (normal pointing medially, upper half), behind the neck band: the facet does not
+    # reach forward over the head and the neck
+    cand = (g.nb[:, 0] > CONVEX_NORMAL) & (g.vb[:, 1] > np.median(g.vb[:, 1])) & (g.vb[:, 2] < _neck_start(g, done))
     return _tag_region(g, g.comp(cand))
 
 
 def rule_talus_malleolar_lateral(g, done):
-    cand = (g.nb[:, 0] < -CONVEX_NORMAL) & (g.vb[:, 1] > np.median(g.vb[:, 1]))
+    cand = (g.nb[:, 0] < -CONVEX_NORMAL) & (g.vb[:, 1] > np.median(g.vb[:, 1])) & (g.vb[:, 2] < _neck_start(g, done))
     return _tag_region(g, g.comp(cand))
 
 
@@ -663,16 +679,55 @@ def _bones(code, meshes):
     return out
 
 
+def _release(g, tag, feat, claimed, feats):
+    """Takes out of a tag the vertices an earlier tag of the same bone already holds, unless Gray's relations allow the
+    two parts to share them (_overlap_reason: the same part, or one lies on the other). The later tag gives way: a
+    region or curve is rebuilt without them (a region keeps its largest piece), a point cannot give way and is
+    missing. tag['released'] counts what was given away, by the tag it went to."""
+    V = np.asarray(tag["vertices"], int)
+    hit = np.zeros(len(V), bool)
+    released = {}
+    for i, v in enumerate(V):
+        for other in claimed.get(int(v), ()):
+            if _overlap_reason(feat, feats[other]) is None:
+                hit[i] = True
+                released[other] = released.get(other, 0) + 1
+                break
+    if not hit.any():
+        tag["released"] = {}
+        return tag
+    keep = V[~hit]
+    if tag["kind"] == "point":
+        raise Missing("its vertex is held by %s" % ", ".join(sorted(released)))
+    if tag["kind"] == "region":
+        m = np.zeros(len(g.v), bool)
+        m[keep] = True
+        keep = g.comp(m)
+        if len(keep) < 3:
+            raise Missing("after giving way to %s it holds %d vertices" % (", ".join(sorted(released)), len(keep)))
+        new = _tag_region(g, keep)
+    else:
+        if len(keep) < 3:
+            raise Missing("after giving way to %s it holds %d vertices" % (", ".join(sorted(released)), len(keep)))
+        new = _tag_curve(g, keep)
+    new["released"] = released
+    return new
+
+
 def tags(code, fields, meshes):
     """The tag of every feature on the template: {feature key: tag dict}. A feature the template does not show has
     a tag {'missing': reason}. meshes: {bone: (v, f)} the fine meshes (avg_frame.fine_mesh), in the group's frame.
-    No source is read here."""
+    No source is read here. Tags are taken in FEATURES order; a tag gives up the vertices of earlier tags of its bone
+    that its Gray relation does not allow it to share (_release), so that two different parts never share a vertex
+    unless the exception allows it."""
     avg_frame.group(code)  # raises for an unknown group
     bones = _bones(code, meshes)
     out = {}
     done = {"__bones__": bones}   # the tags found so far, by key; the rules read the ones they build on
     done["__calc_facets__"] = _calc_polygon_facets(bones) if "calcaneus" in bones else []
     done["__contact_mm__"] = _contact_mm(bones) if {"talus", "calcaneus"} <= set(bones) else 1.0
+    feats = {feature_key(f): f for f in FEATURES}
+    claimed = {b: {} for b in bones}   # bone -> {vertex: [keys of the tags that hold it]}
     for feat in FEATURES:
         key = feature_key(feat)
         if feat["gray"] is None:
@@ -687,12 +742,16 @@ def tags(code, fields, meshes):
             tag = RULES[feat["rule"]](g, done) if feat["rule"] in RULES else None
             if tag is None:
                 raise Missing("no measurement named %r" % feat["rule"])
+            tag = _release(g, tag, feat, claimed[feat["bone"]], feats)
         except Missing as e:
             tag = {"missing": str(e), "bone": feat["bone"], "kind": feat["kind"]}
         if "missing" not in tag and tag["kind"] != feat["kind"]:
             raise AssertionError("%s: the measurement gives a %s, the table says %s" % (key, tag["kind"], feat["kind"]))
         out[key] = tag
         done[key] = tag
+        if "missing" not in tag:
+            for v in tag["vertices"]:
+                claimed[feat["bone"]].setdefault(int(v), []).append(key)
     return out
 
 
@@ -870,6 +929,34 @@ def print_masks(code="tar", fields=None, meshes=None, log=print):
         log("mask sample %-22s inside %6d (median nearest spacing %.2f mm)  outside %6d (%.2f mm)"
             % (b, n_in, med_in, n_out, med_out))
     feats = {feature_key(f): f for f in FEATURES}
+    # the tags first (DISJOINT): every pair of tags of one bone that share vertices, with the exception that allows it
+    tg = tags(code, fields, meshes)
+    tkeys = [k for k, t in tg.items() if "missing" not in t]
+    for k in tkeys:
+        if tg[k].get("released"):
+            for other, n in sorted(tg[k]["released"].items()):
+                log("released %s  gave %d vertices to %s (not allowed to share)" % (k, n, other))
+    n_pairs, n_bad = 0, 0
+    for i, a in enumerate(tkeys):
+        for b in tkeys[i + 1:]:
+            if tg[a]["bone"] != tg[b]["bone"]:
+                continue
+            both = int(len(np.intersect1d(tg[a]["vertices"], tg[b]["vertices"])))
+            if not both:
+                continue
+            reason = _overlap_reason(feats[a], feats[b])
+            if reason is None:
+                n_bad += 1
+                reason = "NOT ALLOWED"
+            n_pairs += 1
+            log("tag share %s  x  %s : %d vertices  (%s)" % (a, b, both, reason))
+    if n_bad:
+        log("tags of different parts: %d pairs share vertices without an exception (DISJOINT FAILS)" % n_bad)
+    elif n_pairs:
+        log("tags of different parts: 0 shared vertices without an exception (%d pairs shared, all allowed above)"
+            % n_pairs)
+    else:
+        log("tags of different parts: 0 shared vertices")
     keys = list(masks)
     n_over = 0
     for i in range(len(keys)):
@@ -885,6 +972,65 @@ def print_masks(code="tar", fields=None, meshes=None, log=print):
             log("overlap %s  x  %s : %d vertices  (%s)" % (a, b, both, reason))
     log("masks: %d features with a mask; %d overlapping pairs" % (len(keys), n_over))
     return pts, masks
+
+
+def check_spacing(code="tar", fields=None, meshes=None, log=print):
+    """--spacing (CONSENSUS 'Sample points'): the sample points from avg_frame.sample_points with these masks. Inside
+    the masks every fine-mesh vertex lies within FEATURE_SPACING x the spacing (x1.01) of a point, and no two inside
+    points lie closer than that (x0.99); outside the masks the same with the group's spacing. The median nearest-point
+    distance is printed and is not the test. Returns (ok, numbers)."""
+    from scipy.spatial import cKDTree as _KD
+    if fields is None:
+        fields = avg_frame.template(code, log=lambda *a: None)
+    if meshes is None:
+        meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(code)["bones"]}
+    masks = feature_masks(code, fields, meshes)
+    pts = avg_frame.sample_points(code, fields, masks=masks, meshes=meshes, log=lambda *a: None)
+    sp0 = avg_frame.spacing_mm(code)
+    r_in, r_out = avg_frame.FEATURE_SPACING * sp0, sp0
+    ok = True
+    numbers = {}
+    for k, b in enumerate(avg_frame.group(code)["bones"]):
+        v = np.asarray(meshes[b][0], float)
+        inside_v = np.zeros(len(v), bool)
+        for key, (bb, m) in masks.items():
+            if bb == b:
+                inside_v |= m
+        sel = np.flatnonzero(pts["bone"] == k)
+        P = pts["p"][sel]
+        if not len(P):
+            continue
+        # each sample point is a fine-mesh vertex: its index is the vertex at distance zero
+        _, vi = _KD(v).query(P, k=1)
+        inside_p = inside_v[vi]
+        # every fine-mesh vertex within its own radius of some sample point
+        d_v, _ = _KD(P).query(v, k=1)
+        cov_in = float(d_v[inside_v].max()) if inside_v.any() else 0.0
+        cov_out = float(d_v[~inside_v].max()) if (~inside_v).any() else 0.0
+        # no two points of one zone closer than its radius
+        def _min_sep(Q):
+            if len(Q) < 2:
+                return float("inf")
+            dd, _ = _KD(Q).query(Q, k=2)
+            return float(dd[:, 1].min())
+        sep_in = _min_sep(P[inside_p])
+        sep_out = _min_sep(P[~inside_p])
+        dd, _ = _KD(P).query(P, k=2)
+        med = float(np.median(dd[:, 1]))
+        pass_in = cov_in <= r_in * 1.01 and sep_in >= r_in * 0.99
+        pass_out = cov_out <= r_out * 1.01 and sep_out >= r_out * 0.99
+        ok = ok and pass_in and pass_out
+        numbers[b] = dict(inside_max_cover=cov_in, inside_min_sep=sep_in, outside_max_cover=cov_out,
+                          outside_min_sep=sep_out, median_nn=med, n_points=int(len(P)),
+                          n_inside=int(inside_p.sum()))
+        log("SPACING %-10s inside: max cover %.3f mm (limit %.3f), min separation %.3f mm (limit %.3f), points %d "
+            "(%d inside): %s" % (b, cov_in, r_in * 1.01, sep_in, r_in * 0.99, len(P), int(inside_p.sum()),
+                                 "PASS" if pass_in else "FAIL"))
+        log("SPACING %-10s outside: max cover %.3f mm (limit %.3f), min separation %.3f mm (limit %.3f): %s"
+            % (b, cov_out, r_out * 1.01, sep_out, r_out * 0.99, "PASS" if pass_out else "FAIL"))
+        log("SPACING %-10s median nearest-point distance %.3f mm (printed, not the test)" % (b, med))
+    log("SPACING overall: %s" % ("PASS" if ok else "FAIL"))
+    return ok, numbers
 
 
 # the views: three sides of each bone that show its features (each is a view of the bone in its own frame)
@@ -950,10 +1096,11 @@ if __name__ == "__main__":
     ap.add_argument("--table", action="store_true")
     ap.add_argument("--tags", action="store_true")
     ap.add_argument("--masks", action="store_true")
+    ap.add_argument("--spacing", action="store_true")
     ap.add_argument("--code", default="tar")
     a = ap.parse_args()
-    if not (a.table or a.tags or a.masks):
-        ap.error("give --table, --tags or --masks")
+    if not (a.table or a.tags or a.masks or a.spacing):
+        ap.error("give --table, --tags, --masks or --spacing")
     fields = avg_frame.template(a.code)
     meshes = {b: avg_frame.fine_mesh(fields[b]) for b in avg_frame.group(a.code)["bones"]}
     if a.table:
@@ -962,3 +1109,7 @@ if __name__ == "__main__":
         print_tags(a.code, fields, meshes)
     if a.masks:
         print_masks(a.code, fields, meshes)
+    if a.spacing:
+        ok, _ = check_spacing(a.code, fields, meshes)
+        if not ok:
+            sys.exit(1)

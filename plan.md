@@ -4818,7 +4818,15 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         3 missing with reasons); masks stopped on two questions, now
         ruled in CONSENSUS.md (a spacing is the sampling's radius; tags
         of different parts are disjoint, masks may share a border).
-        Second half next: detectors and A6's baseline.
+        First half accepted 23:52 (checked again here: 25 of 28 found,
+        tags of different parts share no vertex, spacing holds at 0.75
+        and 1.5 mm; pictures viewed). Second half next (T2c2):
+        detectors, joint assignment, A6's baseline and its sense test,
+        the residual edit. Seen in the pictures: the calcaneus's cuboid
+        surface is tagged by forward-facing normals and comes out about
+        five times the posterior talar facet; T2c2 tags joint surfaces
+        by contact with the partner bone, as the talar facets already
+        are.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
     [ ] P: T9 a GitHub machine reads the whole-skeleton sources and
