@@ -104,6 +104,14 @@ decides them alone.
   (Ruled 2 Dec, 23:12 Cairo, for three NIH 3D rows; they stay held for their other reasons.)
 - **The Gray class's members are its plates.** Each plate or figure is one view with its own donor key, so two
   views of one bone do not collide; the class still counts as one book (CONSENSUS-PILOT.md section 1).
+- **The 1918 Gray: whose death year counts.** The checkers' test for an old atlas (printed before 1929, its makers
+  dead more than 70 years) is applied to the maker of the thing used. For a plate that is its draughtsman: H. V.
+  Carter (died 1897) for most plates, or the artist a borrowed figure's credit names. The 1918 edition's editor, W. H.
+  Lewis (died 1964), drew none of them, so his death year does not decide a plate. A plate whose artist is not named
+  passes on its age (published 1918). From the text only facts are taken (names, pages, measures), and facts carry no
+  copyright. A host that answers 403 or 429 is a download problem, not a licence doubt: the plate is `held` until it
+  answers. (Ruled 2 Dec, 23:33 Cairo: the arm and spine checkers refused plates on Lewis's death year while the leg's
+  admitted the same kind of plate; this settles them alike.)
 
 ---
 

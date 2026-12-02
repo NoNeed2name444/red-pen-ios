@@ -280,7 +280,13 @@ def counts(silent=False, path=None):
     for c in CLASSES:
         n = {s: sum(1 for r in rows if r["class"] == c and r["status"] == s) for s in STATUSES}
         print("%-10s %s" % (c, "  ".join("%8d" % n[s] for s in STATUSES)))
-    print("rows with shapes null (wait for a probe, bones unknown): %d" % sum(1 for r in rows if r.get("shapes") is None))
+    # a row with shapes null lists no bone yet: its status says why (a probe must count its bones, or it is held
+    # or refused); the lines below add up to the total
+    nulls = [r for r in rows if r.get("shapes") is None]
+    print("rows with shapes null (no bone listed yet): %d" % len(nulls))
+    for st, label in (("admitted", "admitted"), ("probe", "waiting for a probe to count their bones"),
+                      ("held", "held"), ("refused", "refused")):
+        print("  %-60s %d" % (label + " (status %s)" % st, sum(1 for r in nulls if r["status"] == st)))
     regions = []
     for s, reg in shapes:
         if reg not in regions:
@@ -353,11 +359,21 @@ def _append_reason(old, new):
     return old + "; " + new
 
 
+def _refusal_end(sha_before, path=None):
+    """End a refused add-verdicts run. Nothing has been written (the rows are built on a copy), and the printed
+    sha256 before and after shows it: they are equal."""
+    sha_after = ledger_sha256(path)
+    print("add-verdicts: nothing written; ledger sha256 before %s, after %s (%s)" % (
+        sha_before, sha_after, "equal" if sha_before == sha_after else "CHANGED"))
+    return 1
+
+
 def add_verdicts(dirpath, path=None):
     """Take in a directory of *.verify.json verdicts by the rules of 13.2. decisions.json in the directory gives
     class, shapes, donor, donors, derived_from, region and merge_into for each new id; without a decision a new id is
     held. The rows are built on a copy and validate() runs on the whole result: when any rule breaks, nothing is
     written, each reason is printed and the exit code is 1 (a hostile shape or a donor collision is refused here)."""
+    sha_before = ledger_sha256(path)
     doc = load(path)
     before = json.dumps(doc, sort_keys=True)
     work = json.loads(before)
@@ -376,10 +392,19 @@ def add_verdicts(dirpath, path=None):
         lic = read_licence(v.get("licence_read") or "")
         target = (dec.get(vid) or {}).get("merge_into")
         if target and vid not in idx:
-            # the same source found by another search: one row, the merge named in it (13.2)
+            # the same source found by another search: one row, the merge named in it (13.2). A verdict given
+            # merge_into meets the same gates as a new row (checker admission, licence in the allow-set); a refusal
+            # stops the run with its reason printed and nothing written, so no refused copy ever joins a row.
             if target not in idx:
                 print("  REFUSED %s: merge_into %s is not in the ledger" % (vid, target))
-                return 1
+                return _refusal_end(sha_before, path)
+            if not v.get("admitted"):
+                print("  REFUSED %s (merge_into %s): the checker did not admit it (%s)" % (
+                    vid, target, (v.get("problems") or "refused")[:120]))
+                return _refusal_end(sha_before, path)
+            if lic not in ALLOW:
+                print("  REFUSED %s (merge_into %s): licence not read as an allowed licence (%s)" % (vid, target, lic))
+                return _refusal_end(sha_before, path)
             r = idx[target]
             r.setdefault("merged", []).append(vid)
             idx[vid] = r
@@ -433,8 +458,8 @@ def add_verdicts(dirpath, path=None):
     if errs:
         for rid, why in errs:
             print("  REFUSED %s: %s" % (rid, why))
-        print("add-verdicts: nothing written; %d rule(s) broken" % len(errs))
-        return 1
+        print("add-verdicts: %d rule(s) broken" % len(errs))
+        return _refusal_end(sha_before, path)
     after = json.dumps(work, sort_keys=True)
     if before != after:
         _write(work, path)

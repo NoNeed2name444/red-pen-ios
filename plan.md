@@ -4789,6 +4789,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         check of the whole-body search still to rerun).
     [ ] S: six more source searches (hand; arm and forearm; spine;
         thorax; pelvis and leg; ossicles), each licence read twice.
+        All six searched (2 Dec); their verdicts go into
+        dev/consensus/inventory/<region> and the ledger once T1c is
+        accepted, with the review queue's rulings (misfiled classes,
+        duplicate donors, holds). The arm and spine checkers refused
+        Gray plates on the 1918 editor's death year; ruled in
+        CONSENSUS-SKELETON.md section 3: the plate's draughtsman counts.
     [x] G: Gray's name, pages, figures and every named part for all
         206 bones, checked against the scan (skeleton/gray_*.json).
     [ ] C, running (2 Dec, 23:23 Cairo): T0, T1 and T5a each used
@@ -4796,7 +4802,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         became a smaller task. T1c: the merge path's licence gate, two
         vertebra levels over-claimed, one count's label, one row's
         condition (the NIH 3D version question was ruled; see
-        CONSENSUS-SKELETON.md section 3). T5a2: an empty or non-OBJ file
+        CONSENSUS-SKELETON.md section 3). T1c accepted 23:43 (checked
+        again here: 263 rows, 0 rule breaks, counts add up), so T1 is
+        done. Next for the ledger: T1d moves its build script and
+        decision table into the repo (it lives in a scratch folder
+        today) and joins status_reason parts with "; "; then T1e adds
+        the six regions. T5a2: an empty or non-OBJ file
         and NaN or infinite coordinates must be clear read errors. T0b:
         the logger kept on every way out of a role, its counts read
         after the pipe drains, free text withheld, harness refusals
@@ -4815,6 +4826,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     [ ] D: the method stretched to the whole skeleton (starts, frames,
         grid steps, CT masks, matching rib and vertebra levels,
         assembly), attacked, then added to CONSENSUS-SKELETON.md.
+        Drafted twice and attacked twice (2 Dec); not accepted. Two of
+        its defaults went against the owner's instruction and are
+        overturned: Gray and the pictures vote, and every class that
+        shows a shape weighs the same, a class of one included. All
+        397 tier-1 adults are used, not 240. Shard result branches are
+        kept unless the owner says otherwise. The revision waits for
+        the ledger to hold the six regions, since the CT class is every
+        admitted CT source, not one archive.
     [x] BodyParts3D 4.0: third reading done (CC BY 4.0 on the
         archive's licence page; see the ruling). The owner is told.
     [ ] T4 combine, warp and split on phantoms (after T2, T3).
