@@ -1,0 +1,10 @@
+{
+ "name": "foot-probe3",
+ "sha": "cd0661f81f8df2f4e03eae7745328f73d45cc75f",
+ "run_id": "47129678270",
+ "exit_code": 0,
+ "seconds": 363,
+ "patch_applied": false,
+ "cores": 4,
+ "memory_mb": 15983
+}

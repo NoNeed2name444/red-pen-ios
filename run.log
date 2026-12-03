@@ -1,0 +1,7 @@
+start role=probe build=probe3 group=foot
+probe id=mri-foot-ssm-grant-zenodo-3464747 ok=1 n_files=121 n_surfaces=121 seconds=361.5
+role exit_code=0
+logger withheld=0
+A2 PASS 2 files, 0 faults, 1 log lines scanned
+A16 PASS total_s=362 peak_mb=1069 rise_mb=36 largest_kb=64 budget_s=2700 budget_mb=12288 max_kb=2048
+job exit 0
