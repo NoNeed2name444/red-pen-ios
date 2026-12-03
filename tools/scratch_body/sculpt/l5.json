@@ -1,0 +1,655 @@
+{
+ "bone": "l5",
+ "side": "mid",
+ "grid_mm": 0.75,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      1015.9,
+      -24.36
+     ],
+     "half": [
+      26.0,
+      13.0,
+      17.75
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.0,
+     "round": 3.0,
+     "note": "body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -62.35,
+      995.9,
+      -5.15
+     ],
+     "b": [
+      -62.35,
+      1035.9,
+      -5.15
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true,
+     "note": "the outline of the body pared round"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -45.16,
+      995.9,
+      18.08
+     ],
+     "b": [
+      -45.16,
+      1035.9,
+      18.08
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -24.03,
+      995.9,
+      29.55
+     ],
+     "b": [
+      -24.03,
+      1035.9,
+      29.55
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -51.56,
+      995.9,
+      -60.77
+     ],
+     "b": [
+      -51.56,
+      1035.9,
+      -60.77
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -27.67,
+      995.9,
+      -76.95
+     ],
+     "b": [
+      -27.67,
+      1035.9,
+      -76.95
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      62.35,
+      995.9,
+      -5.15
+     ],
+     "b": [
+      62.35,
+      1035.9,
+      -5.15
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true,
+     "note": "the outline of the body pared round"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      45.16,
+      995.9,
+      18.08
+     ],
+     "b": [
+      45.16,
+      1035.9,
+      18.08
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      24.03,
+      995.9,
+      29.55
+     ],
+     "b": [
+      24.03,
+      1035.9,
+      29.55
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      51.56,
+      995.9,
+      -60.77
+     ],
+     "b": [
+      51.56,
+      1035.9,
+      -60.77
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      27.67,
+      995.9,
+      -76.95
+     ],
+     "b": [
+      27.67,
+      1035.9,
+      -76.95
+     ],
+     "ra": 40.0,
+     "rb": 40.0,
+     "k": 2.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      995.9,
+      -46.11
+     ],
+     "b": [
+      0.0,
+      1035.9,
+      -46.11
+     ],
+     "ra": 7.0,
+     "rb": 7.0,
+     "k": 2.0,
+     "press": true,
+     "note": "the back of the body hollowed"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      1056.71,
+      -27.72
+     ],
+     "half": [
+      31.0,
+      30.0,
+      18.75
+     ],
+     "turn": [
+      -6.43,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "press": true,
+     "note": "the upper face sloping down behind: deeper in front"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      973.95,
+      -26.05
+     ],
+     "half": [
+      31.0,
+      30.0,
+      18.75
+     ],
+     "turn": [
+      -176.78,
+      -0.0,
+      -0.0
+     ],
+     "k": 1.5,
+     "press": true,
+     "note": "the lower face rising behind"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -29.0,
+      1015.9,
+      -11.61
+     ],
+     "b": [
+      -29.0,
+      1015.9,
+      -35.11
+     ],
+     "ra": 4.0,
+     "rb": 4.0,
+     "k": 1.5,
+     "press": true,
+     "note": "the side waist"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      29.0,
+      1015.9,
+      -11.61
+     ],
+     "b": [
+      29.0,
+      1015.9,
+      -35.11
+     ],
+     "ra": 4.0,
+     "rb": 4.0,
+     "k": 1.5,
+     "press": true,
+     "note": "the side waist"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -12.0,
+      1017.9,
+      -47.11
+     ],
+     "half": [
+      4.5,
+      8.5,
+      7.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0,
+     "note": "pedicle, very strong"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      12.0,
+      1017.9,
+      -47.11
+     ],
+     "half": [
+      4.5,
+      8.5,
+      7.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0,
+     "note": "pedicle, very strong"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -6.0,
+      1015.9,
+      -58.11
+     ],
+     "half": [
+      9.81,
+      12.45,
+      4.0
+     ],
+     "turn": [
+      0.0,
+      39.81,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0,
+     "note": "lamina, broad, short and strong"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      6.0,
+      1015.9,
+      -58.11
+     ],
+     "half": [
+      9.81,
+      12.45,
+      4.0
+     ],
+     "turn": [
+      0.0,
+      140.19,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0,
+     "note": "lamina, broad, short and strong"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      1015.4,
+      -70.06
+     ],
+     "half": [
+      4.4,
+      7.45,
+      10.45
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 2.0,
+     "round": 3.5,
+     "note": "spinous process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1011.45,
+      -78.0
+     ],
+     "b": [
+      0.0,
+      1011.45,
+      -64.11
+     ],
+     "ra": 4.5,
+     "rb": 4.0,
+     "k": 2.0,
+     "note": "its rough border, thickest below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -13.0,
+      1022.36,
+      -43.11
+     ],
+     "b": [
+      -35.0,
+      1021.04,
+      -39.11
+     ],
+     "ra": 6.24,
+     "rb": 5.2,
+     "k": 1.5,
+     "note": "transverse process, a flat blade"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -13.0,
+      1011.44,
+      -43.11
+     ],
+     "b": [
+      -35.0,
+      1017.76,
+      -39.11
+     ],
+     "ra": 6.24,
+     "rb": 5.2,
+     "k": 1.5
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -15.0,
+      1013.9,
+      -46.11
+     ],
+     "r": 2.6,
+     "k": 1.0,
+     "note": "accessory process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      13.0,
+      1022.36,
+      -43.11
+     ],
+     "b": [
+      35.0,
+      1021.04,
+      -39.11
+     ],
+     "ra": 6.24,
+     "rb": 5.2,
+     "k": 1.5,
+     "note": "transverse process, a flat blade"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      13.0,
+      1011.44,
+      -43.11
+     ],
+     "b": [
+      35.0,
+      1017.76,
+      -39.11
+     ],
+     "ra": 6.24,
+     "rb": 5.2,
+     "k": 1.5
+    },
+    {
+     "kind": "ball",
+     "c": [
+      15.0,
+      1013.9,
+      -46.11
+     ],
+     "r": 2.6,
+     "k": 1.0,
+     "note": "accessory process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -17.0,
+      1017.9,
+      -54.11
+     ],
+     "b": [
+      -18.0,
+      1027.35,
+      -58.61
+     ],
+     "ra": 6.0,
+     "rb": 5.0,
+     "k": 1.5,
+     "note": "superior articular process"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -20.5,
+      1026.35,
+      -62.11
+     ],
+     "r": 3.0,
+     "k": 1.5,
+     "note": "mammillary process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -14.0,
+      1013.9,
+      -60.11
+     ],
+     "b": [
+      -14.5,
+      1004.45,
+      -63.11
+     ],
+     "ra": 5.5,
+     "rb": 5.0,
+     "k": 1.5,
+     "note": "inferior articular process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.0,
+      1017.9,
+      -54.11
+     ],
+     "b": [
+      18.0,
+      1027.35,
+      -58.61
+     ],
+     "ra": 6.0,
+     "rb": 5.0,
+     "k": 1.5,
+     "note": "superior articular process"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      20.5,
+      1026.35,
+      -62.11
+     ],
+     "r": 3.0,
+     "k": 1.5,
+     "note": "mammillary process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      14.0,
+      1013.9,
+      -60.11
+     ],
+     "b": [
+      14.5,
+      1004.45,
+      -63.11
+     ],
+     "ra": 5.5,
+     "rb": 5.0,
+     "k": 1.5,
+     "note": "inferior articular process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      990.9,
+      -48.61
+     ],
+     "b": [
+      0.0,
+      1040.9,
+      -48.61
+     ],
+     "ra": 6.5,
+     "rb": 6.5,
+     "k": 1.0,
+     "press": true,
+     "note": "vertebral foramen"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -5.0,
+      990.9,
+      -45.61
+     ],
+     "b": [
+      -5.0,
+      1040.9,
+      -45.61
+     ],
+     "ra": 3.5,
+     "rb": 3.5,
+     "k": 1.0,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      5.0,
+      990.9,
+      -45.61
+     ],
+     "b": [
+      5.0,
+      1040.9,
+      -45.61
+     ],
+     "ra": 3.5,
+     "rb": 3.5,
+     "k": 1.0,
+     "press": true
+    }
+   ],
+   "note": "Looked at Fig. 94 (fifth lumbar from above) and Gray p. 106: the largest body, 52 mm wide, much deeper in front than behind (its upper face sloping 4 mm down to the back, the lower 2 mm up); the thick conical transverse processes springing from the body as well as the pedicles, level with the back of the body as Fig. 94 draws them, lifted a little; the smaller spinous process; the inferior articular processes set wide apart (28 mm); the triangular foramen. Faces on the armature top and bottom points."
+  }
+ ]
+}

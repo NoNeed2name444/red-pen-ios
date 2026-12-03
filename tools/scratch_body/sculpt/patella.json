@@ -1,0 +1,411 @@
+{
+ "bone": "patella",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      53.19,
+      525.5,
+      32.17
+     ],
+     "b": [
+      57.4,
+      525.5,
+      32.17
+     ],
+     "ra": 6.1,
+     "rb": 6.1,
+     "k": 3.0,
+     "note": "the body laid row by row to the outline of Fig. 255"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      48.71,
+      523.43,
+      32.08
+     ],
+     "b": [
+      58.48,
+      523.43,
+      32.08
+     ],
+     "ra": 7.73,
+     "rb": 7.73,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      45.61,
+      521.37,
+      31.99
+     ],
+     "b": [
+      59.2,
+      521.37,
+      31.99
+     ],
+     "ra": 8.63,
+     "rb": 8.63,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      43.51,
+      519.3,
+      31.9
+     ],
+     "b": [
+      60.15,
+      519.3,
+      31.9
+     ],
+     "ra": 9.4,
+     "rb": 9.4,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      42.51,
+      517.23,
+      31.81
+     ],
+     "b": [
+      61.68,
+      517.23,
+      31.81
+     ],
+     "ra": 9.83,
+     "rb": 9.83,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.65,
+      515.17,
+      31.72
+     ],
+     "b": [
+      63.05,
+      515.17,
+      31.72
+     ],
+     "ra": 10.22,
+     "rb": 10.22,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.0,
+      513.1,
+      31.63
+     ],
+     "b": [
+      63.3,
+      513.1,
+      31.63
+     ],
+     "ra": 10.37,
+     "rb": 10.37,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      40.84,
+      511.03,
+      31.54
+     ],
+     "b": [
+      63.17,
+      511.03,
+      31.54
+     ],
+     "ra": 10.49,
+     "rb": 10.49,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      40.94,
+      508.96,
+      31.45
+     ],
+     "b": [
+      62.79,
+      508.96,
+      31.45
+     ],
+     "ra": 10.38,
+     "rb": 10.38,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.34,
+      506.9,
+      31.36
+     ],
+     "b": [
+      62.2,
+      506.9,
+      31.36
+     ],
+     "ra": 10.25,
+     "rb": 10.25,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.96,
+      504.83,
+      31.27
+     ],
+     "b": [
+      61.59,
+      504.83,
+      31.27
+     ],
+     "ra": 9.87,
+     "rb": 9.87,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      43.04,
+      502.76,
+      31.18
+     ],
+     "b": [
+      60.71,
+      502.76,
+      31.18
+     ],
+     "ra": 9.47,
+     "rb": 9.47,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      44.37,
+      500.7,
+      31.09
+     ],
+     "b": [
+      60.11,
+      500.7,
+      31.09
+     ],
+     "ra": 8.83,
+     "rb": 8.83,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      45.29,
+      498.63,
+      31.0
+     ],
+     "b": [
+      59.45,
+      498.63,
+      31.0
+     ],
+     "ra": 8.18,
+     "rb": 8.18,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      46.78,
+      496.56,
+      30.91
+     ],
+     "b": [
+      57.92,
+      496.56,
+      30.91
+     ],
+     "ra": 7.42,
+     "rb": 7.42,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      48.31,
+      494.5,
+      30.82
+     ],
+     "b": [
+      55.99,
+      494.5,
+      30.82
+     ],
+     "ra": 6.63,
+     "rb": 6.63,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      48.87,
+      492.43,
+      30.73
+     ],
+     "b": [
+      54.43,
+      492.43,
+      30.73
+     ],
+     "ra": 5.74,
+     "rb": 5.74,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.57,
+      490.36,
+      30.64
+     ],
+     "b": [
+      53.19,
+      490.36,
+      30.64
+     ],
+     "ra": 4.81,
+     "rb": 4.81,
+     "k": 3.0
+    },
+    {
+     "kind": "ball",
+     "c": [
+      52.44,
+      488.29,
+      30.55
+     ],
+     "r": 3.41,
+     "k": 3.0
+    },
+    {
+     "kind": "ball",
+     "c": [
+      52.0,
+      510.75,
+      34.73
+     ],
+     "r": 9.0,
+     "k": 3.0,
+     "note": "anterior surface, convex"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.0,
+      523.24,
+      35.27
+     ],
+     "b": [
+      63.0,
+      523.24,
+      35.27
+     ],
+     "ra": 4.0,
+     "rb": 4.0,
+     "k": 2.0,
+     "note": "the rough front of the base, for the quadriceps"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      52.0,
+      520.14,
+      26.13
+     ],
+     "b": [
+      52.0,
+      500.16,
+      25.26
+     ],
+     "ra": 5.0,
+     "rb": 3.5,
+     "k": 2.0,
+     "note": "vertical ridge of the articular surface"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      65.0,
+      520.83,
+      10.15
+     ],
+     "b": [
+      63.0,
+      500.85,
+      9.28
+     ],
+     "ra": 12.5,
+     "rb": 11.5,
+     "k": 3.0,
+     "press": true,
+     "note": "lateral facet, the larger, a shallow trough"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      40.0,
+      520.81,
+      10.64
+     ],
+     "b": [
+      42.0,
+      500.83,
+      9.78
+     ],
+     "ra": 11.0,
+     "rb": 10.0,
+     "k": 3.0,
+     "press": true,
+     "note": "medial facet"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      52.0,
+      491.95,
+      29.91
+     ],
+     "b": [
+      52.0,
+      487.45,
+      29.71
+     ],
+     "ra": 3.0,
+     "rb": 2.2,
+     "k": 2.0,
+     "note": "apex, pointing down, for the ligamentum patellae"
+    }
+   ],
+   "note": "Looked at Fig. 255 (right patella, anterior surface) and Fig. 256 (posterior surface), mirrored: the flat triangular sesamoid laid in rows across the bone, each as wide as Fig. 255 is at that height: the rounded base above for the quadriceps, the bone widest two fifths down, the borders converging on the blunt apex below; the convex anterior surface on the front point; behind, the articular surface split by a vertical ridge into the larger lateral and the smaller medial facet, on the armature point facing the femur."
+  }
+ ]
+}

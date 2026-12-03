@@ -1,0 +1,721 @@
+{
+ "bone": "sacrum",
+ "side": "mid",
+ "grid_mm": 1.0,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      985.67,
+      -34.43
+     ],
+     "half": [
+      8.0,
+      40.0,
+      16.08
+     ],
+     "turn": [
+      21.03,
+      21.03,
+      -88.2
+     ],
+     "k": 3.0,
+     "round": 7.0,
+     "note": "the first sacral segment, fused"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -25.81,
+      983.99,
+      -35.53
+     ],
+     "b": [
+      25.81,
+      983.99,
+      -35.53
+     ],
+     "ra": 15.75,
+     "rb": 15.75,
+     "k": 3.0,
+     "note": "a fused sacral segment, laid across as wide as Figs. 95, 96"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -26.61,
+      980.6,
+      -37.7
+     ],
+     "b": [
+      26.61,
+      980.6,
+      -37.7
+     ],
+     "ra": 15.13,
+     "rb": 15.13,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -27.11,
+      977.09,
+      -39.62
+     ],
+     "b": [
+      27.11,
+      977.09,
+      -39.62
+     ],
+     "ra": 14.38,
+     "rb": 14.38,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -27.13,
+      973.52,
+      -41.42
+     ],
+     "b": [
+      27.13,
+      973.52,
+      -41.42
+     ],
+     "ra": 13.64,
+     "rb": 13.64,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -26.23,
+      969.01,
+      -43.58
+     ],
+     "b": [
+      26.23,
+      969.01,
+      -43.58
+     ],
+     "ra": 12.81,
+     "rb": 12.81,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -25.34,
+      964.43,
+      -45.61
+     ],
+     "b": [
+      25.34,
+      964.43,
+      -45.61
+     ],
+     "ra": 12.04,
+     "rb": 12.04,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -25.3,
+      959.74,
+      -47.4
+     ],
+     "b": [
+      25.3,
+      959.74,
+      -47.4
+     ],
+     "ra": 11.24,
+     "rb": 11.24,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -23.99,
+      954.99,
+      -49.09
+     ],
+     "b": [
+      23.99,
+      954.99,
+      -49.09
+     ],
+     "ra": 10.54,
+     "rb": 10.54,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -22.89,
+      950.16,
+      -50.63
+     ],
+     "b": [
+      22.89,
+      950.16,
+      -50.63
+     ],
+     "ra": 9.88,
+     "rb": 9.88,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -22.66,
+      945.16,
+      -51.82
+     ],
+     "b": [
+      22.66,
+      945.16,
+      -51.82
+     ],
+     "ra": 9.07,
+     "rb": 9.07,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -22.38,
+      940.12,
+      -52.92
+     ],
+     "b": [
+      22.38,
+      940.12,
+      -52.92
+     ],
+     "ra": 8.36,
+     "rb": 8.36,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -20.9,
+      934.99,
+      -53.86
+     ],
+     "b": [
+      20.9,
+      934.99,
+      -53.86
+     ],
+     "ra": 7.7,
+     "rb": 7.7,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -18.04,
+      929.69,
+      -54.47
+     ],
+     "b": [
+      18.04,
+      929.69,
+      -54.47
+     ],
+     "ra": 6.89,
+     "rb": 6.89,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -15.81,
+      924.34,
+      -54.97
+     ],
+     "b": [
+      15.81,
+      924.34,
+      -54.97
+     ],
+     "ra": 6.18,
+     "rb": 6.18,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -15.06,
+      918.95,
+      -55.38
+     ],
+     "b": [
+      15.06,
+      918.95,
+      -55.38
+     ],
+     "ra": 5.58,
+     "rb": 5.58,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -13.79,
+      913.5,
+      -55.68
+     ],
+     "b": [
+      13.79,
+      913.5,
+      -55.68
+     ],
+     "ra": 5.08,
+     "rb": 5.08,
+     "k": 3.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -10.85,
+      909.1,
+      -55.85
+     ],
+     "b": [
+      10.85,
+      909.1,
+      -55.85
+     ],
+     "ra": 4.76,
+     "rb": 4.76,
+     "k": 3.0
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      906.7,
+      -55.54
+     ],
+     "half": [
+      3.0,
+      7.0,
+      5.0
+     ],
+     "turn": [
+      21.03,
+      21.03,
+      -88.2
+     ],
+     "k": 2.0,
+     "round": 2.0,
+     "note": "apex"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      980.73,
+      -19.89
+     ],
+     "half": [
+      23.0,
+      12.5,
+      14.0
+     ],
+     "turn": [
+      11.0,
+      0.0,
+      0.0
+     ],
+     "k": 2.0,
+     "round": 7.0,
+     "note": "body of the first sacral vertebra"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -18.0,
+      987.75,
+      -27.45
+     ],
+     "b": [
+      -38.0,
+      988.66,
+      -31.47
+     ],
+     "ra": 11.0,
+     "rb": 8.5,
+     "k": 3.0,
+     "note": "ala"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      18.0,
+      987.75,
+      -27.45
+     ],
+     "b": [
+      38.0,
+      988.66,
+      -31.47
+     ],
+     "ra": 11.0,
+     "rb": 8.5,
+     "k": 3.0,
+     "note": "ala"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -30.5,
+      973.49,
+      -39.14
+     ],
+     "half": [
+      14.0,
+      8.0,
+      11.0
+     ],
+     "turn": [
+      21.03,
+      21.03,
+      -88.2
+     ],
+     "k": 3.0,
+     "round": 6.0,
+     "note": "lateral part, auricular surface"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      30.5,
+      973.49,
+      -39.14
+     ],
+     "half": [
+      14.0,
+      8.0,
+      11.0
+     ],
+     "turn": [
+      21.03,
+      21.03,
+      -88.2
+     ],
+     "k": 3.0,
+     "round": 6.0,
+     "note": "lateral part, auricular surface"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -20.0,
+      984.0,
+      -44.0
+     ],
+     "b": [
+      -21.0,
+      992.5,
+      -50.0
+     ],
+     "ra": 5.0,
+     "rb": 3.5,
+     "k": 1.5,
+     "note": "superior articular process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      20.0,
+      984.0,
+      -44.0
+     ],
+     "b": [
+      21.0,
+      992.5,
+      -50.0
+     ],
+     "ra": 5.0,
+     "rb": 3.5,
+     "k": 1.5,
+     "note": "superior articular process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1011.46,
+      -30.03
+     ],
+     "b": [
+      0.0,
+      939.6,
+      -60.76
+     ],
+     "ra": 8.0,
+     "rb": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "sacral canal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      989.73,
+      -49.1
+     ],
+     "b": [
+      0.0,
+      936.65,
+      -59.37
+     ],
+     "ra": 4.0,
+     "rb": 3.0,
+     "k": 2.0,
+     "note": "median sacral crest"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -16.0,
+      968.32,
+      -26.7
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      16.0,
+      968.32,
+      -26.7
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -14.5,
+      952.23,
+      -36.99
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      14.5,
+      952.23,
+      -36.99
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -12.5,
+      935.67,
+      -44.12
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      12.5,
+      935.67,
+      -44.12
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -10.0,
+      919.86,
+      -48.32
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      10.0,
+      919.86,
+      -48.32
+     ],
+     "r": 4.0,
+     "k": 1.0,
+     "press": true,
+     "note": "anterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -16.0,
+      981.6,
+      -52.97
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      16.0,
+      981.6,
+      -52.97
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -14.5,
+      963.52,
+      -59.31
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      14.5,
+      963.52,
+      -59.31
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -12.5,
+      944.97,
+      -62.53
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      12.5,
+      944.97,
+      -62.53
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -10.0,
+      929.32,
+      -62.6
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      10.0,
+      929.32,
+      -62.6
+     ],
+     "r": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "posterior sacral foramen"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -5.0,
+      924.85,
+      -62.62
+     ],
+     "b": [
+      -5.0,
+      914.56,
+      -62.21
+     ],
+     "ra": 2.5,
+     "rb": 2.0,
+     "k": 1.0,
+     "note": "sacral cornu"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      5.0,
+      924.85,
+      -62.62
+     ],
+     "b": [
+      5.0,
+      914.56,
+      -62.21
+     ],
+     "ra": 2.5,
+     "rb": 2.0,
+     "k": 1.0,
+     "note": "sacral cornu"
+    }
+   ],
+   "note": "Looked at Fig. 95 (pelvic surface), Fig. 96 (dorsal surface), Fig. 97 (lateral) and Fig. 98 (base): blocked in the large triangular wedge of five fused segments, laid across row by row as wide as Figs. 95 and 96 are there (broad through the lateral parts, narrowing below the auricular surface to the apex), the pelvic surface concave and turned forward; the first sacral body with its oval upper face on the armature top point; the fan-shaped alae; the thick lateral parts carrying the auricular surface where the armature puts the sacro-iliac joint; superior articular processes; the sacral canal; the median crest; four pairs of anterior and posterior foramina pressed in; the cornua and the small apex for the coccyx."
+  }
+ ]
+}

@@ -5276,7 +5276,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           then re-cut the thorax with Gray's lone-rib plates (Figs.
           124 to 128) and a distinct note per rib (ribs 3 to 9 shared
           one copied note).
-        - [ ] Lumbar column and leg: running.
+        - [x] Lumbar column, sacrum, coccyx and leg: done on the third
+          attempt (the first was spoiled by a stray file of the
+          supervisor's in the checks folder). The checkers sent back a
+          lumbar series made from one recipe with shifted copies; each
+          level is now made from its own row of Gray pp. 105-106. Every
+          outline now beats a plain disc on its plate. For the fill
+          pass: the femur's shaft is too thin (about 1:25 length to
+          breadth, against about 1:16).
 
 ### Waiting on the owner
 

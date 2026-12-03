@@ -1,0 +1,173 @@
+{
+ "bone": "coccyx",
+ "side": "mid",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      894.17,
+      -53.13
+     ],
+     "half": [
+      3.6,
+      8.0,
+      6.0
+     ],
+     "turn": [
+      -20.04,
+      -20.04,
+      -88.37
+     ],
+     "k": 2.0,
+     "round": 3.5,
+     "note": "first coccygeal segment"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -6.0,
+      894.17,
+      -53.13
+     ],
+     "b": [
+      -12.5,
+      893.03,
+      -52.03
+     ],
+     "ra": 3.5,
+     "rb": 2.2,
+     "k": 1.5,
+     "note": "transverse process, rudimentary"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -4.5,
+      893.75,
+      -55.15
+     ],
+     "b": [
+      -5.8,
+      898.52,
+      -56.76
+     ],
+     "ra": 2.6,
+     "rb": 2.2,
+     "k": 1.0,
+     "note": "coccygeal cornu"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      6.0,
+      894.17,
+      -53.13
+     ],
+     "b": [
+      12.5,
+      893.03,
+      -52.03
+     ],
+     "ra": 3.5,
+     "rb": 2.2,
+     "k": 1.5,
+     "note": "transverse process, rudimentary"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      4.5,
+      893.75,
+      -55.15
+     ],
+     "b": [
+      5.8,
+      898.52,
+      -56.76
+     ],
+     "ra": 2.6,
+     "rb": 2.2,
+     "k": 1.0,
+     "note": "coccygeal cornu"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      887.16,
+      -49.22
+     ],
+     "half": [
+      3.2,
+      6.0,
+      5.0
+     ],
+     "turn": [
+      -20.04,
+      -20.04,
+      -88.37
+     ],
+     "k": 2.0,
+     "round": 3.1,
+     "note": "second segment"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      881.52,
+      -45.97
+     ],
+     "half": [
+      2.8,
+      4.5,
+      3.4
+     ],
+     "turn": [
+      -20.04,
+      -20.04,
+      -88.37
+     ],
+     "k": 2.0,
+     "round": 2.7,
+     "note": "third segment"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      0.0,
+      876.68,
+      -43.32
+     ],
+     "r": 2.8,
+     "k": 1.5,
+     "note": "fourth segment, a nodule"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      891.14,
+      -51.35
+     ],
+     "b": [
+      0.0,
+      878.9,
+      -44.49
+     ],
+     "ra": 4.0,
+     "rb": 2.5,
+     "k": 1.5,
+     "note": "the segments held together"
+    }
+   ],
+   "note": "Looked at Fig. 100 (coccyx) and Fig. 97 (lateral surfaces of sacrum and coccyx): blocked in four segments growing smaller downward, the first the largest with its upper oval facet under the sacral apex, its rudimentary transverse processes and its two cornua reaching up toward the sacral cornua; the lower segments little more than nodules, the whole curved forward."
+  }
+ ]
+}
