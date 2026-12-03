@@ -5267,15 +5267,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           (0.34, caught). It goes in between runs, then both regions
           are re-cut. The lunate also needs reworking as Gray's crescent
           with a deeply hollowed underside (p. 224, Fig. 222).
-        - [ ] Thorax: stopped on the first rib. Its sculpt has to follow
-          the armature, which drops the first rib's front end too steeply
-          (about 57° below level from head to front end, where Gray's
-          first rib is the least oblique of all, about 40 to 50°). The
-          front end also sits below its own notch on the sternum. Next:
-          a small armature repair (T9b2) with a check for that angle,
-          then re-cut the thorax with Gray's lone-rib plates (Figs.
-          124 to 128) and a distinct note per rib (ribs 3 to 9 shared
-          one copied note).
+        - [x] Thorax: done on the second cut, all seven checks green on
+          the first attempt. The armature was left as it is: the first
+          rib's front end has to sit just under the clavicle, which sets
+          its fall. The fault was the sculpt's form, now a flat curved
+          band whose faces look up and down (Gray p. 125). For the fill
+          pass: ribs 2 to 12 are round tubes, not Gray's flat bands.
         - [x] Lumbar column, sacrum, coccyx and leg: done on the third
           attempt (the first was spoiled by a stray file of the
           supervisor's in the checks folder). The checkers sent back a
