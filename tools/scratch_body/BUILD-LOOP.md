@@ -98,7 +98,19 @@ check for each line, the method to read, and details. More than seven lines is t
 The workflow holds the sha256 of each gate record and passes the chain to the next gate, so a record changed
 after it was written is seen. The stamp, gate and finish steps are relays: a worker copies the program's
 printed summary, and the workflow recomputes the summary's short checksum in code, so a mis-copied record is read
-again, not believed.
+again, not believed. A relay that copied some other line of a run that wrote its summary asks the program for the
+checksum line again (`loop.py fnv <summary>`, which only reads); this happened in the ledger task's fourth run.
+
+Each relay runs its command once, in the foreground, with a ten-minute limit, and waits for it to end. A gate
+takes minutes; the phantom task's first run ended blocked because its relay returned while the gate was still
+running and then started it a second time. So a task's whole gate (its checks run one after another) must fit
+in ten minutes, and a check's time bound is set so that a slow module that still passes leaves the gate inside
+that. A gate that needs longer has to run detached with a separate wait; the loop does not do that yet.
+
+The stamp fingerprints every file in the checks folder, so a running task's tamper check sees any check added or
+changed there, the supervisor's own included. He writes a later task's checks elsewhere and moves them in only
+while no task runs (on 3 Dec his edit to a waiting task's check turned the ledger task's final gate red until the
+stamped version was put back).
 
 ## When it stops
 

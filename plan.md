@@ -4847,7 +4847,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         linked); re-cut twice with those made program checks and the
         rows ruled one by one (held until fetched, merged where two
         rows are one record, one Gray plate kept on its age, refused
-        by a checker on its editor's death year).
+        by a checker on its editor's death year). Accepted 3 Dec
+        (8656b98, 382 rows) after five cuts: every row is checked by
+        program for one address per source and Sketchfab rows held,
+        and the UNCG and Charles University rows each carry one lab
+        donor key. Left for T1f: 64 older foot, head and whole rows
+        still live although their own verdict says the download
+        answered 429, and three older donor keys that differ from
+        their lab's.
     [ ] L: the build loop takes the two posts the owner sent (3 Dec):
         checks a program runs, written before the build; return blocks
         (UNIT, VERDICT, REASON, EVIDENCE, SCOPE) for the failed units
