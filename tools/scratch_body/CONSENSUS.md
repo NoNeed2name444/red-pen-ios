@@ -532,6 +532,13 @@ g2's two-way residual a template point counts where the nearest source point of 
 source does not show is not counted), and every source point counts; both are point-to-plane, the template side on the
 source's normal and the source side on the warped template's normal.
 
+**Ruled on T6b's stop (3 Dec).** The weight fades across a hole's rim and the field of view's edge by design: the
+cylinder, the erosion and the 3 mm Gaussian above leave weight at the rim (up to 0.93 in the pilot's fixture, a 6 mm
+hole) and none from about 2.6 mm inside it. So "the points in the hole" and "the points outside the field of view" that
+must have weight 0 are the points 4 mm or more inside the rim (within 2 mm of a 6 mm hole's centre) and those more than
+1 mm past the edge, which is what the check samples; a point nearer the border may keep a weight. The method and the
+check stay as they are; only the pass line is restated (lesson L13).
+
 **Ruled after T6a (3 Dec).** Every length R-a and R-b judge by is in the template's mm, not the source's: the fitted
 scale s carries a source in other units (2.3: where the units are not stated the scale is fitted), so g1's rms is the
 trimmed rms divided by s and its coverage counts a template point covered when the source's bone is within 2 s source

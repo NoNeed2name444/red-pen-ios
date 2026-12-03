@@ -4983,6 +4983,13 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         weights and gates; T6c the runner role. The feature terms of
         3.3 wait for T2c2r, which waits on question 14; T6 starts
         without them, and they come in as their own task.
+        T6b's first run (3 Dec) passed every machine check and
+        stopped on its own weight line, which said every point in a
+        hole has weight 0 while the method fades the weight across
+        the rim (0.93 at the rim, 0 from 2.6 mm inside it). The line
+        now names the points the check samples (4 mm inside the rim,
+        more than 1 mm past the field's edge; CONSENSUS, ruled on
+        T6b's stop; lesson L13), and T6b runs again from that work.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
@@ -5190,6 +5197,31 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
       leg; the thorax; the arm; the carpals and metacarpals; the hand's
       phalanges; the tarsals and metatarsals; and the foot's phalanges.
       After each pass, the whole skeleton's turn goes to the owner.
+      Each region's round is one task (T9d-<region>-<pass>) with seven
+      checks: the folder loads and only this pass was added; every joint
+      point lies on the surface (within 3 mm at clay, 2 at fill, 1.5
+      after) and the bone stays within 3 mm of its box; each bone is
+      closed, in one piece, and spans at least 75% of its box on every
+      axis; no two bones run into each other more than 0.5 mm (1.0 for
+      two that share a joint); enough strokes and a note naming the Gray
+      figure looked at; a likeness score; and two checkers who judge the
+      sculpt beside its plates by eye.
+      - The likeness score: the sculpt's outline from a plate's view
+        against the bone's outline in that plate (labels left out; the
+        best over turning, mirroring and scale), at least 0.60 at clay,
+        0.66 at fill and 0.72 after. The supervisor checked 82 plates'
+        outlines by eye and kept the 64 that come out whole and alone,
+        covering 46 shapes (the rest are judged by eye only). A bundle
+        of sticks scores about 0.5 on the heel bone, a plain ellipse
+        about 0.8, the plate's own blurred outline 0.95.
+      - The checks were proven on a crude sculpt of the foot's 12 shapes
+        (clay and first fill both pass) and caught 20 of 20 planted
+        mistakes, each by the check meant for it.
+      - A pass runs in two waves of five regions, so that neighbouring
+        regions never sculpt at the same time and each wave sees the
+        other's bones: head, thorax, the lumbar column and leg, the
+        carpus and the toes; then the face, the upper column, the arm,
+        the fingers and the tarsus.
 
 ### Waiting on the owner
 
