@@ -4932,6 +4932,25 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         archive's tail exemption could pass a request for a
         non-surface member placed last; a missing ledger stops the
         whole probe rather than one row.
+        T6a, the rigid half of registration (avg_register.py: area
+        sampling, the mirror, R-a the group's similarity with the side
+        test, R-b each bone's posture): accepted 3 Dec, built in one
+        attempt, all seven checks green and both checkers agreeing.
+        The solve uses an analytic Jacobian (checked against central
+        differences). Rotation off under 0.01 degree and centroid off
+        under 0.01 mm on the moved phantoms; a mirrored source is
+        caught by 1.7 to 2.4 mm; a bone 30% in view is held to the
+        group. The hostile checker found two things no check covers,
+        both now T6b's: a source collapsed to one point fits at scale
+        0 and passes g1 (g1 must bound the scale), and a one-point
+        bone or a non-finite coordinate raises a numpy error instead
+        of a named ValueError. Also seen: the 2 mm coverage of g1 is
+        counted in the source's own mm, so a source five times larger
+        reads 0.87 rather than 1.00; real sources are adult bones at
+        scale near 1, so it stands.
+        From 3 Dec the builder is the model the owner named that day;
+        checkers and relays are unchanged. T6a was the last task the
+        earlier builder built.
         Next: the real probe of the foot's rows on a runner, and
         T5c, which keeps a record's
         or an archive's list of measured files in its ledger row so
@@ -5089,6 +5108,30 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     (mandible2.py, mandible4.py) once the head-and-neck task ends.
 - [ ] F8. Mesh checks, the neck and down, the muscles, the woman, and where
   the from-scratch model goes in the app.
+- [ ] F12. 3 Dec, the owner: "do both : the sources and manual sculpting",
+  after a post showing a model sculpting a figure from clay (about 434 balls
+  dropped one by one, then fill, detail and paint passes, then a 360°
+  turn). Two tracks, kept apart:
+  - The sources' average (CONSENSUS.md, the T tasks) stays the measured
+    model. Its passes follow CONSENSUS 9.2 (clay at 8 mm, fill at 8 and
+    4 mm, detail at 2 mm, paint as review colours, a 24-view turn).
+  - The sculpt: the builder shapes each bone from clay by hand, using only
+    Gray's 1918 plates and text, as this section's rule has it (no mesh,
+    scan or source model is read). A sculpt is a list of clay strokes (a
+    ball, an egg, a coil; a press takes clay away with a soft edge) in
+    passes: clay, up to 3 fill, up to 4 detail, 2 paint, then the turn.
+    After every pass the sculptor renders the bone beside its plates,
+    looks and writes one line; a pass that makes it worse is undone. No
+    cut after the surface is made (the lesson of 26 Nov: cuts leave
+    slivers); every stroke blends. Measured against the plates'
+    outlines, and against the sources' average once a bone has one: the
+    difference is shown as colour on the turn, never mixed into the
+    average.
+  - S1, the clay kit (clay.py, built by the loop): strokes to field, mesh
+    and turn. S2, the first sculpts: talus and calcaneus, the two bones
+    the owner judged by eye before, shown to the owner pass by pass. S3,
+    the rest of the 206 (one side sculpted, its pair mirrored; about 121
+    distinct shapes), all at once once S2 shows the method holds.
 
 ### Waiting on the owner
 

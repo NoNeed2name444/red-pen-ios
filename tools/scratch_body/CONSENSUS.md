@@ -1002,6 +1002,23 @@ The numbers say it is the average; the pictures say whether it looks like a bone
 having looked at P1, P3, P6 and P7. Until then A9 prints `needs eyes: <list>`, and the list is signed off in the task's
 result packet.
 
+**The build is sculpted in passes (the owner, 3 Dec).** The averaged model is built and looked at pass by pass, never
+assembled in one run and looked at only at the end. Each pass is the method's own step, so every pass is still the
+average of all sources; the passes only fix the order, what is printed and when the builder looks.
+
+| Pass | What it is (the method's step) | Printed | Looked at |
+|---|---|---|---|
+| clay | round 0 at 8 mm only: every source registered (R-a, R-b, R-c at 8 mm) and combined at 8 mm (4.2) | sources and classes voting, sample points voting, unvoted area | P1 views and a turntable of each bone |
+| fill, at most 3 | groupwise rounds at 8 and 4 mm (3.1), each from the last | the combined update's p95 per level, unvoted area, frame drift | turntable; P4 coverage |
+| detail, at most 4 | the 2 mm level, then the named features (3.3, 4.3), then the fine normal layer's test (4.4) | features found and assigned, residual edits, capped ones | P6 features close up; turntable |
+| paint, 2 | review colours on the average, never a source's texture: disagreement (P3), then coverage by class (P4) | the 10 largest disagreement regions | P3, P4 |
+| turn | the finished group and each bone turned through 360 degrees, 24 views 15 degrees apart, in a contact sheet | closed surface, no self-intersection, joint gaps | the whole sheet |
+
+After each pass the builder renders the pictures named, looks at them and writes in one line per bone what it saw
+before the next pass starts; a pass that makes a bone look worse (a hole, a fold, a lump the numbers did not flag) is
+undone and its cause found. The stop rules stay the method's: a fill or detail pass that meets 3.1's residual rule
+ends that stage early, and "at most" never forces a pass.
+
 ### 9.3 Acceptance checks
 
 `avg_checks.py --check A<n>[,A<m>...]` prints one line per ID, `A<n> PASS|FAIL|NOT-BUILT <numbers>`, and exits 1 if any
