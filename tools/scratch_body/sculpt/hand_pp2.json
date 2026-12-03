@@ -1,0 +1,237 @@
+{
+ "bone": "hand_pp2",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      247.179,
+      727.041,
+      -3.971
+     ],
+     "half": [
+      4.2,
+      6.02,
+      4.3
+     ],
+     "turn": [
+      -1.331,
+      -1.293,
+      -88.317
+     ],
+     "round": 2.94,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      249.077,
+      723.092,
+      -4.006
+     ],
+     "b": [
+      248.53,
+      710.96,
+      -4.301
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      248.53,
+      710.96,
+      -4.301
+     ],
+     "b": [
+      249.663,
+      696.47,
+      -3.376
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      245.515,
+      722.988,
+      -4.002
+     ],
+     "b": [
+      246.77,
+      710.908,
+      -4.299
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      246.77,
+      710.908,
+      -4.299
+     ],
+     "b": [
+      246.487,
+      696.377,
+      -3.373
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      250.204,
+      722.157,
+      -2.873
+     ],
+     "b": [
+      251.503,
+      697.057,
+      -2.283
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      244.447,
+      721.989,
+      -2.868
+     ],
+     "b": [
+      244.619,
+      696.855,
+      -2.277
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      248.161,
+      693.504,
+      -3.039
+     ],
+     "half": [
+      2.73,
+      5.11,
+      3.7
+     ],
+     "turn": [
+      -1.331,
+      -1.293,
+      -88.317
+     ],
+     "round": 2.457,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      251.603,
+      692.82,
+      -2.819
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      244.766,
+      692.62,
+      -2.813
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      248.137,
+      694.401,
+      -0.364
+     ],
+     "r": 1.701,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      248.261,
+      690.094,
+      -2.339
+     ],
+     "r": 1.1,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      251.634,
+      726.012,
+      -0.489
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      242.798,
+      725.753,
+      -0.482
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      246.869,
+      737.636,
+      -4.131
+     ],
+     "r": 7.7,
+     "k": 0.6,
+     "note": "the oval concave facet for the metacarpal head",
+     "press": true
+    }
+   ],
+   "note": "Fig. 219 and Fig. 220: the index finger's first phalanx, a little shorter than the middle finger's, its body tapering from the broad oval base to a head of two condyles with a shallow groove; Gray p. 230: the proximal surface oval and concave, broader from side to side than from before backward. Blocked in the base as a rounded block, the body as two coils side by side so it is flat, the volar ridges for the flexor sheath, and the condyles."
+  }
+ ]
+}

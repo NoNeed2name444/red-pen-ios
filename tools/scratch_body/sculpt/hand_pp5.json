@@ -1,0 +1,237 @@
+{
+ "bone": "hand_pp5",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      205.701,
+      737.69,
+      -4.852
+     ],
+     "half": [
+      3.51,
+      6.02,
+      4.3
+     ],
+     "turn": [
+      -2.488,
+      -2.633,
+      -93.203
+     ],
+     "round": 2.457,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      207.294,
+      734.281,
+      -4.809
+     ],
+     "b": [
+      205.691,
+      724.353,
+      -4.899
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      205.691,
+      724.353,
+      -4.899
+     ],
+     "b": [
+      205.865,
+      712.432,
+      -3.724
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      203.735,
+      734.482,
+      -4.821
+     ],
+     "b": [
+      204.213,
+      724.436,
+      -4.904
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      204.213,
+      724.436,
+      -4.904
+     ],
+     "b": [
+      202.693,
+      712.61,
+      -3.734
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      208.194,
+      733.293,
+      -3.647
+     ],
+     "b": [
+      207.745,
+      712.888,
+      -2.638
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      202.723,
+      733.601,
+      -3.664
+     ],
+     "b": [
+      200.869,
+      713.276,
+      -2.66
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      204.139,
+      710.061,
+      -3.34
+     ],
+     "half": [
+      2.282,
+      5.11,
+      3.7
+     ],
+     "turn": [
+      -2.488,
+      -2.633,
+      -93.203
+     ],
+     "round": 2.053,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      207.535,
+      709.54,
+      -3.11
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      200.705,
+      709.925,
+      -3.132
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      204.178,
+      710.896,
+      -0.683
+     ],
+     "r": 1.701,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      203.971,
+      707.123,
+      -2.573
+     ],
+     "r": 1.1,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      210.055,
+      736.586,
+      -1.334
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      201.229,
+      737.083,
+      -1.362
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      206.26,
+      747.576,
+      -5.26
+     ],
+     "r": 7.7,
+     "k": 0.6,
+     "note": "the oval concave facet for the metacarpal head",
+     "press": true
+    }
+   ],
+   "note": "Fig. 219 and Fig. 220 (the little finger on the ulnar side, its rows labelled 1st, 2nd, 3rd Row): the little finger's first phalanx is the shortest and most slender of the four fingers' first row, yet keeps the broad base and the two-condyled head. Blocked in a narrower body, the cupped base for the fifth metacarpal, its volar tubercles, and a small trochlear head; Gray p. 230: distal extremity smaller than the proximal."
+  }
+ ]
+}

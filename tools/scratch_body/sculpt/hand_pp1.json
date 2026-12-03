@@ -1,0 +1,237 @@
+{
+ "bone": "hand_pp1",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      276.745,
+      761.884,
+      20.703
+     ],
+     "half": [
+      3.641,
+      6.75,
+      4.84
+     ],
+     "turn": [
+      -17.033,
+      -12.508,
+      -71.822
+     ],
+     "round": 2.549,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      279.629,
+      759.29,
+      21.475
+     ],
+     "b": [
+      281.387,
+      750.989,
+      23.766
+     ],
+     "ra": 3.795,
+     "rb": 3.3,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      281.387,
+      750.989,
+      23.766
+     ],
+     "b": [
+      285.071,
+      742.18,
+      27.462
+     ],
+     "ra": 3.3,
+     "rb": 3.135,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      275.922,
+      758.196,
+      21.868
+     ],
+     "b": [
+      279.383,
+      750.398,
+      23.979
+     ],
+     "ra": 3.795,
+     "rb": 3.3,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      279.383,
+      750.398,
+      23.979
+     ],
+     "b": [
+      281.808,
+      741.217,
+      27.808
+     ],
+     "ra": 3.3,
+     "rb": 3.135,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      281.366,
+      759.251,
+      22.855
+     ],
+     "b": [
+      287.054,
+      743.688,
+      28.27
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      274.783,
+      757.308,
+      23.553
+     ],
+     "b": [
+      279.526,
+      741.465,
+      29.068
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      284.292,
+      739.225,
+      28.789
+     ],
+     "half": [
+      2.648,
+      5.7,
+      4.07
+     ],
+     "turn": [
+      -17.033,
+      -12.508,
+      -71.822
+     ],
+     "round": 2.383,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      288.161,
+      739.87,
+      28.77
+     ],
+     "r": 2.025,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      280.767,
+      737.687,
+      29.554
+     ],
+     "r": 2.025,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      284.055,
+      740.953,
+      31.356
+     ],
+     "r": 1.823,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      285.295,
+      736.422,
+      30.433
+     ],
+     "r": 1.1,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      281.986,
+      763.648,
+      24.139
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      272.158,
+      760.747,
+      25.181
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      273.575,
+      771.445,
+      17.428
+     ],
+     "r": 8.25,
+     "k": 0.6,
+     "note": "the oval concave facet for the metacarpal head",
+     "press": true
+    }
+   ],
+   "note": "Fig. 219 (volar) and Fig. 220 (dorsal): the thumb's first phalanx is short and stout, broader than any finger's first phalanx, its base an oval cup for the first metacarpal's head, its head a pulley of two low condyles for the ungual phalanx; Gray p. 230: the body convex behind, concave in front, flat from side to side. Blocked in a broad base, a thick short body and a wide head, the volar face carried farther round the condyles."
+  }
+ ]
+}

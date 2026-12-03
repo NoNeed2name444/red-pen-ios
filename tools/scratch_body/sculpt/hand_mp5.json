@@ -1,0 +1,249 @@
+{
+ "bone": "hand_mp5",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      203.791,
+      703.984,
+      -2.942
+     ],
+     "half": [
+      2.321,
+      5.16,
+      3.44
+     ],
+     "turn": [
+      -2.486,
+      -2.631,
+      -93.201
+     ],
+     "round": 1.625,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      205.295,
+      701.77,
+      -2.967
+     ],
+     "b": [
+      204.328,
+      696.43,
+      -3.316
+     ],
+     "ra": 2.76,
+     "rb": 2.4,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      204.328,
+      696.43,
+      -3.316
+     ],
+     "b": [
+      204.403,
+      690.119,
+      -2.459
+     ],
+     "ra": 2.4,
+     "rb": 2.28,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      202.048,
+      701.953,
+      -2.977
+     ],
+     "b": [
+      202.412,
+      696.538,
+      -3.322
+     ],
+     "ra": 2.76,
+     "rb": 2.4,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      202.412,
+      696.538,
+      -3.322
+     ],
+     "b": [
+      201.623,
+      690.275,
+      -2.468
+     ],
+     "ra": 2.4,
+     "rb": 2.28,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      206.072,
+      700.776,
+      -2.029
+     ],
+     "b": [
+      205.809,
+      690.591,
+      -1.574
+     ],
+     "ra": 0.7,
+     "rb": 0.56,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      201.159,
+      701.053,
+      -2.045
+     ],
+     "b": [
+      200.274,
+      690.903,
+      -1.592
+     ],
+     "ra": 0.7,
+     "rb": 0.56,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      202.913,
+      688.434,
+      -2.113
+     ],
+     "half": [
+      1.583,
+      4.32,
+      2.96
+     ],
+     "turn": [
+      -2.486,
+      -2.631,
+      -93.201
+     ],
+     "round": 1.424,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      205.644,
+      688.559,
+      -1.92
+     ],
+     "r": 1.8,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      200.212,
+      688.865,
+      -1.937
+     ],
+     "r": 1.8,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      202.94,
+      689.026,
+      -0.043
+     ],
+     "r": 1.62,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      202.784,
+      686.193,
+      -1.386
+     ],
+     "r": 0.9,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      207.306,
+      703.242,
+      -0.206
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      200.198,
+      703.642,
+      -0.228
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      206.739,
+      709.368,
+      -3.096
+     ],
+     "r": 4.32,
+     "k": 0.5,
+     "note": "the radial concavity of the base, for a condyle",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      201.467,
+      709.665,
+      -3.112
+     ],
+     "r": 4.32,
+     "k": 0.5,
+     "note": "the ulnar concavity of the base, for a condyle",
+     "press": true
+    }
+   ],
+   "note": "Fig. 219 (little finger, Flexor digitorum sublimis on its middle phalanx) and Fig. 220 (2nd Row label): the little finger's middle phalanx is the shortest of its row, about 21 mm, slender, with the same double-hollowed base and two-condyled head. Blocked in a small broad base, the short tapering body and the condyles, the volar ridges kept thin."
+  }
+ ]
+}

@@ -5266,6 +5266,10 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           checks green. For the fill pass: the calcaneus is boxy from the
           side and its sustentaculum is a square tab (Figs. 264 to 267);
           the metatarsal shafts are thin.
+        - [x] Fingers (wave 2): done on the first cut, all seven checks
+          green. For the fill pass: the distal phalanges' tips are as
+          wide as their bases; Gray's are flat spades with a horseshoe
+          tuberosity (p. 230).
         - [ ] Head: the second cut stopped on the frontal alone. It was a
           solid cone, where Gray's frontal is a cockle-shell: a thin
           squama curving up and back to the coronal suture, with

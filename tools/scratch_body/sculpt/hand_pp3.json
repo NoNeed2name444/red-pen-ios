@@ -1,0 +1,237 @@
+{
+ "bone": "hand_pp3",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      233.099,
+      729.735,
+      -4.958
+     ],
+     "half": [
+      4.5,
+      6.02,
+      4.3
+     ],
+     "turn": [
+      -1.421,
+      -1.399,
+      -89.099
+     ],
+     "round": 3.01,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      234.948,
+      725.461,
+      -4.974
+     ],
+     "b": [
+      234.249,
+      712.436,
+      -5.215
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      234.249,
+      712.436,
+      -5.215
+     ],
+     "b": [
+      235.201,
+      696.824,
+      -4.224
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      231.385,
+      725.405,
+      -4.972
+     ],
+     "b": [
+      232.489,
+      712.409,
+      -5.214
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      232.489,
+      712.409,
+      -5.214
+     ],
+     "b": [
+      232.025,
+      696.775,
+      -4.223
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      236.062,
+      724.513,
+      -3.839
+     ],
+     "b": [
+      237.048,
+      697.388,
+      -3.132
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      230.302,
+      724.423,
+      -3.836
+     ],
+     "b": [
+      230.162,
+      697.28,
+      -3.128
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      233.662,
+      693.684,
+      -3.876
+     ],
+     "half": [
+      2.925,
+      5.11,
+      3.7
+     ],
+     "turn": [
+      -1.421,
+      -1.399,
+      -89.099
+     ],
+     "round": 2.633,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      237.096,
+      692.759,
+      -3.647
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      230.257,
+      692.653,
+      -3.643
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      233.648,
+      694.646,
+      -1.205
+     ],
+     "r": 1.701,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      233.718,
+      690.08,
+      -3.162
+     ],
+     "r": 1.1,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      237.54,
+      728.563,
+      -1.47
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      228.701,
+      728.425,
+      -1.465
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      232.93,
+      740.633,
+      -5.151
+     ],
+     "r": 7.7,
+     "k": 0.6,
+     "note": "the oval concave facet for the metacarpal head",
+     "press": true
+    }
+   ],
+   "note": "Fig. 220 (dorsal, labelled Base, Body, Head on the middle finger) and Fig. 219: the middle finger's first phalanx is the longest of the hand; the body is arched, convex behind and hollow in front lengthwise, and narrows below the base before the head swells. Sculpted the base wide and deep, the long body raised dorsally at its middle, the rough side ridges on the volar face, and two condyles with the articular surface reaching onto the volar side."
+  }
+ ]
+}

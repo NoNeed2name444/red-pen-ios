@@ -1,0 +1,198 @@
+{
+ "bone": "hand_dp2",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      249.126,
+      660.827,
+      -2.074
+     ],
+     "half": [
+      2.47,
+      4.3,
+      2.94
+     ],
+     "turn": [
+      -1.339,
+      -1.3,
+      -88.307
+     ],
+     "round": 1.729,
+     "k": 1.0,
+     "note": "the base, broad, for the head of the middle phalanx"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      249.6,
+      658.662,
+      -2.311
+     ],
+     "b": [
+      249.752,
+      652.086,
+      -2.317
+     ],
+     "ra": 2.079,
+     "rb": 1.89,
+     "k": 1.2,
+     "note": "the short body, narrowing, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      248.78,
+      658.638,
+      -2.31
+     ],
+     "b": [
+      249.014,
+      652.064,
+      -2.316
+     ],
+     "ra": 2.079,
+     "rb": 1.89,
+     "k": 1.2,
+     "note": "the short body, narrowing, ulnar half"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      249.47,
+      649.17,
+      -1.131
+     ],
+     "half": [
+      2.432,
+      2.55,
+      1.61
+     ],
+     "turn": [
+      -1.339,
+      -1.3,
+      -88.307
+     ],
+     "round": 1.288,
+     "k": 1.2,
+     "note": "the ungual tuberosity, flat on its volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      249.521,
+      647.442,
+      -1.08
+     ],
+     "r": 1.61,
+     "k": 1.2,
+     "note": "the tip of the tuberosity, rounded"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      250.837,
+      649.977,
+      -1.054
+     ],
+     "r": 1.61,
+     "k": 1.2,
+     "note": "the horseshoe's radial limb, spread sideways"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      252.146,
+      660.238,
+      0.094
+     ],
+     "r": 1.3,
+     "k": 1.0,
+     "note": "the base's radial volar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      248.058,
+      649.896,
+      -1.052
+     ],
+     "r": 1.61,
+     "k": 1.2,
+     "note": "the horseshoe's ulnar limb, spread sideways"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      246.149,
+      660.062,
+      0.099
+     ],
+     "r": 1.3,
+     "k": 1.0,
+     "note": "the base's ulnar volar tubercle"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      249.368,
+      652.572,
+      -2.431
+     ],
+     "b": [
+      249.515,
+      647.62,
+      -1.485
+     ],
+     "ra": 1.985,
+     "rb": 1.449,
+     "k": 1.2,
+     "note": "the dorsal face, convex, carried to the tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      249.47,
+      649.245,
+      1.278
+     ],
+     "r": 1.0,
+     "k": 0.8,
+     "note": "the shallow hollow inside the horseshoe",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      251.179,
+      665.861,
+      -2.122
+     ],
+     "r": 3.4,
+     "k": 0.5,
+     "note": "the radial concavity of the base, either side of its median ridge",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      246.781,
+      665.731,
+      -2.119
+     ],
+     "r": 3.4,
+     "k": 0.5,
+     "note": "the ulnar concavity of the base, either side of its median ridge",
+     "press": true
+    }
+   ],
+   "note": "Fig. 220 (dorsal, Ext. digit. commun. on the base) and Fig. 219 (Flexor digitorum profundus on the volar base): the index finger's ungual phalanx, small, convex behind and flat in front (Gray p. 230), ending in a roughened horseshoe that carries the pulp. Sculpted the broad base with its median ridge between two hollows, a narrow short body and a flattened tuberosity with a hollow inside its rim."
+  }
+ ]
+}

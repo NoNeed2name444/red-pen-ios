@@ -1,0 +1,237 @@
+{
+ "bone": "hand_pp4",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      220.0,
+      734.927,
+      -5.937
+     ],
+     "half": [
+      4.3,
+      6.02,
+      4.3
+     ],
+     "turn": [
+      -1.581,
+      -1.581,
+      -89.99
+     ],
+     "round": 3.01,
+     "k": 1.0,
+     "note": "the base, the broadest part, wider side to side than front to back"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      221.782,
+      730.824,
+      -5.943
+     ],
+     "b": [
+      220.88,
+      718.411,
+      -6.157
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      220.88,
+      718.411,
+      -6.157
+     ],
+     "b": [
+      221.589,
+      703.531,
+      -5.133
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, radial half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      218.218,
+      730.824,
+      -5.943
+     ],
+     "b": [
+      219.12,
+      718.411,
+      -6.157
+     ],
+     "ra": 3.335,
+     "rb": 2.9,
+     "k": 1.5,
+     "note": "the body from the base, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      219.12,
+      718.411,
+      -6.157
+     ],
+     "b": [
+      218.411,
+      703.531,
+      -5.133
+     ],
+     "ra": 2.9,
+     "rb": 2.755,
+     "k": 1.5,
+     "note": "the body tapering to the neck, ulnar half"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      222.88,
+      729.864,
+      -4.803
+     ],
+     "b": [
+      223.444,
+      704.069,
+      -4.042
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the radial ridge for the flexor sheath"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      217.12,
+      729.864,
+      -4.803
+     ],
+     "b": [
+      216.556,
+      704.069,
+      -4.042
+     ],
+     "ra": 0.9,
+     "rb": 0.72,
+     "k": 1.0,
+     "note": "the ulnar ridge for the flexor sheath"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      220.0,
+      700.546,
+      -4.778
+     ],
+     "half": [
+      2.795,
+      5.11,
+      3.7
+     ],
+     "turn": [
+      -1.581,
+      -1.581,
+      -89.99
+     ],
+     "round": 2.515,
+     "k": 1.5,
+     "note": "the head, smaller than the base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      223.42,
+      699.699,
+      -4.548
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      216.58,
+      699.699,
+      -4.548
+     ],
+     "r": 1.89,
+     "k": 1.5,
+     "note": "the head's ulnar condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      220.0,
+      701.479,
+      -2.109
+     ],
+     "r": 1.701,
+     "k": 1.5,
+     "note": "the head's articular surface carried onto the volar face"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      220.0,
+      697.074,
+      -4.056
+     ],
+     "r": 1.1,
+     "k": 0.5,
+     "note": "the shallow groove between the condyles",
+     "press": true
+    },
+    {
+     "kind": "ball",
+     "c": [
+      224.42,
+      733.759,
+      -2.444
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's radial tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      215.58,
+      733.759,
+      -2.444
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "note": "the base's ulnar tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      220.0,
+      745.626,
+      -6.163
+     ],
+     "r": 7.7,
+     "k": 0.6,
+     "note": "the oval concave facet for the metacarpal head",
+     "press": true
+    }
+   ],
+   "note": "Fig. 219 (volar surface, the Flexor digitorum sublimis marks on the middle row) and Fig. 220: the ring finger's first phalanx is nearly the middle finger's length and of the same build, its head slightly narrower than its base. Blocked in the oval cupped base for the fourth metacarpal, the flattened body as twin coils tapering distally, the flexor sheath ridges along its volar borders, and the condylar head with its groove."
+  }
+ ]
+}
