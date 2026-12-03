@@ -654,8 +654,9 @@ on 1 mm masks, so it is not trusted by default (open question 3).
 ### 4.5 From points to the solid
 
 1. **Refit.** u_final(p_v) is fitted to the lattices hierarchically (8, then the residual to 4, then to 2) with a small
-   membrane penalty (lambda = 0.05), each point weighted by trace(M^L(v))/3. This gives the committed coefficients. A4
-   bounds what the refit costs against the average.
+   membrane penalty (lambda = 0.05), each point weighted by trace(M^L(v))/3 of the level being fitted (one lattice at a
+   time; for 3D classes that is the level's presence mu^L). This gives the committed coefficients. A4 bounds what the
+   refit costs against the average.
 2. **Shape warp.** D_b^W(x) = D_b^T(W^-1(x)), with W(x) = x + u(x), for every template bone b with the same W. The
    inverse W^-1(y) is found by fixed-point steps x_{k+1} = y - u(x_k), which converge where the largest singular value
    of grad u is below 1, with error shrinking by that value per step. So:
@@ -664,8 +665,12 @@ on 1 mm masks, so it is not trusted by default (open question 3).
    - 8 fixed-point steps are run, then the residual |W(x) - y| is computed at every grid point of the band. Where it is
      above 0.005 mm, up to 4 Newton steps (x <- x - (I + grad u(x))^-1 (W(x) - y)) follow;
    - the largest residual after that is printed and must be <= 0.01 mm (A7).
-   It runs in z-slabs of 64 planes, so the skull at 0.5 mm stays within memory. The result is redistanced in a 4 mm band
-   (`tarsus._true_distance`).
+   It runs in z-slabs of 64 planes, so the skull at 0.5 mm stays within memory. The result is redistanced exactly: each
+   grid point within 6 mm (JOINT_REACH + 1, the band the carve reads) gets its signed distance to the warped field's
+   own marching-cubes zero surface, point to triangle; the rest is the warped field clipped to 6 mm. (Ruled 3 Dec in
+   place of `tarsus._true_distance`, a voxel distance eased by a blur: at h = 1 mm it moved the warped surface 0.4 to
+   0.5 mm at p95 on the phantom, and the template's own surface 0.3 to 0.4 mm; the exact distance leaves 0.10 to 0.13
+   mm at the warped template points, the warp's own error included.) A map that breaks A7 is reported, never warped.
 3. **Feature edits** (4.3), as residuals on the warped bones, giving D_b^E.
 4. **Posture** per bone, then the placement solve (7.2).
 5. **Size**: everything is scaled by s_sex about the frame's origin (6.1).
