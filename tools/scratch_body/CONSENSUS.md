@@ -257,30 +257,259 @@ the same Gray part (a facet and its own rim) or Gray says one lies on the other.
 border: both uses of a mask (closer sampling, a missing feature's abstention) only grow a zone, so an overlap there
 costs nothing. Each overlap is printed with its vertex count.
 
+**What a detector may read** (ruled on 3 December 2026 after five rounds of critique, each checked against the template
+by the supervisor's own probes). Numbers in brackets in points 1 to 12 refer to these points unless a section is named;
+9a to 9h are the tests of point 9. On this template at most 12 of section 14's 28 named features can pass, whatever the
+detectors do, and 9 if the trochlea fails (section 18, question 14).
+
+1. **The source, in its own bone frame.** A source's bone frame is the registration's rotation and shift (R, t) for that
+   bone, passed to the detectors as `frames=`. `_Bone` has no default frame on the detect path: a surface without its
+   frame is an error (the present code falls back to the build's frame, line 211). A bone that comes without its frame
+   has every feature missing with the reason "no frame", printed; detect_all skips no bone in silence (it does now, line
+   1755). A run on a source calls neither template_frames() nor the build's `_frame()`, nor imports a build module (the
+   trochlea's and the head's rules do now, through `_talus_build`). Rules written as directions in that frame (a
+   normal's component on an axis), as shares of the source's own extent along an axis, as statistics of the source's own
+   vertices (a median), or as the source's own gap to a partner bone, read the source and are allowed.
+
+2. **The template, only to bound and to choose.** A position or shape measured on the template, in any component, is a
+   template position: talus.HEAD_C, HEAD_AX, HEAD_R, foot.CALC_FACETS, foot.CALC_SULCUS, a window centre, a curve's
+   template curve. A detector may use one in these roles only:
+   - to bound where it looks: a point's candidates, the lines a curve chooses among, and a region's seed lie inside the
+     window (its centre and radius);
+   - to choose, in two cases: a region's seed is the rule's vertex nearest the window centre, and if the rule holds on
+     two or more patches of at least 10 mm2 that meet the window (hold a vertex within its radius), the region is
+     missing with the reason "more than one patch in the window"; a curve's line is the ridge or valley line, among
+     those that enter the window, with the least mean distance to the template curve.
+
+   A hit is the source's own whole object: a region's whole patch, a curve's whole line (not cut at the window's edge),
+   a point's own vertex. Nothing in a hit is measured against a template position. Everything else is removed from the
+   detectors: HEAD_C, HEAD_AX, HEAD_R (the head's ellipsoid and the trochlea's front cut at HEAD_C[2]), CALC_FACETS,
+   CALC_SULCUS (the sulcus calcanei's line), the window centre as the base of a point's prominence ring, CURVE_BAND_MM,
+   the point-by-point matching of a curve to its template curve, and a point's cost against its window centre with the
+   joint assignment built on it. Every curve's and every point's output changes and is run again. A rule's constant (a
+   share, a normal's component) is not a template position, but one set from a template position is named so in
+   CONST_KINDS with the value it was set from, and 9c steps it like any constant of its kind: TROCHLEA_FRONT_SHARE is
+   set from the build's front cut (7). **Tags may read the build**: a tag is the template's own named part, made from
+   the template build (3.3), so a tag rule may keep these values. The tag test (9e) then compares a detector that reads
+   only the source with a tag that says what the part is on the template.
+
+3. **Points and rings.** A point's measure is its prominence over the ring of surface at RING_MM = 2.5 to 3.5 mm about
+   the candidate itself (3.3), read on the source alone; the window centre is not its base. Its candidates are the
+   window's vertices whose measure exceeds every neighbour's over the mesh's one-ring (a tie goes to the lower vertex
+   index), taken in order of measure and merged by greedy suppression: the strongest is kept and every candidate within
+   NMS_MM = 2.25 mm of it (the foot's least resolvable scale) is dropped, and so on down the list. The hit is the
+   strongest candidate left. The ratio test is per point: the hit's measure is at least RATIO_MIN = 1.5 times the second
+   candidate's, or the point abstains; a window with one candidate passes it, printed "one candidate". It runs on every
+   run, the template's included; the zero-cost guard is removed. A point's window radius is at most 0.45 times the
+   distance to its nearest neighbour of the same kind, so two points' windows never share a candidate, and the joint
+   assignment is removed from points and rings. A point that abstains on the unmoved template is missing there.
+
+4. **The window's centre is on the surface**: the tag vertex nearest the tag's centroid. The radii and nearest-neighbour
+   distances are recomputed from the new centres; `--table` prints the old and new value of each. A point's tag is one
+   vertex, so its window is centred on it; with point 3 the point's search reads the centre only as a bound, so its tag
+   test (9e) counts.
+
+5. **A region is the whole connected patch of its rule that holds the seed**, whatever its size: the window bounds the
+   seed only. On the template a region's patch may hold, of another region's tag, the vertices its own tag shares with
+   that tag (the head's and the navicular surface's share 3,207: Gray puts the navicular surface on the head) and at
+   most as many more as its own boundary has vertices: one border row where two patches meet (the malleolar facets hold
+   38 and 47 of the trochlea's, against boundaries of 361 and 337). A patch that holds more is missing with that reason
+   and the counts: the trochlea without its front cut holds 1,115. Region tags only: a curve's tag lies on its region's
+   outline, and a point's is one vertex. A patch that covers more than half its bone, at the rule's thresholds or at any
+   step of 9c, fails 9c.
+
+6. **Contact facets.** A contact facet is the patch of a bone within the contact distance of its partner bone in the
+   same source; the contact distance is max(CONTACT_FLOOR_MM = 1 mm, 1.5 times the CONTACT_PCTL = 1st percentile of the
+   pair's gap), recomputed on that source and printed per pair (on the template: talus-calcaneus 1.35 mm,
+   talus-navicular 1.37 mm, calcaneus-cuboid 1.94 mm). A partner absent from a source, or an empty patch, makes the
+   facet missing in that source with that reason; there is no fallback. The talus's navicular surface and the
+   calcaneus's cuboid surface are found this way. The talus-calcaneus facets (three on each bone) are missing on the
+   template because the two bones' contact is one patch (15,501 talus vertices, 1,859.3 mm2, 24.3% of the talus) that
+   holds the seeds of all three facet windows: each facet's patch is that one patch, and it fails each facet's tag test
+   (9e: area and Jaccard). No split rule is ruled: none can be tested on this template (section 18). The sulcus tali's
+   rule reads its bone's posterior and middle calcaneal facets; the sulcus calcanei's rule is written the same way, a
+   valley line between its bone's posterior and middle talar facets chosen as in point 2, and foot.CALC_SULCUS is
+   removed. Both sulci are missing through those parents (11).
+
+7. **The head, the neck and the trochlea.** The head and the neck are missing on the template (11). The trochlea's rule
+   reads the source only: the up-facing vertices (TROCHLEA_NORMAL) behind the front share of the talus's own length
+   along the foot's long axis, z < z_max - TROCHLEA_FRONT_SHARE x (z_max - z_min), the head and neck taking the front
+   share. TROCHLEA_FRONT_SHARE = 0.34 is the smallest share at two decimals whose line falls behind the build's cut on
+   the template, z read in the talus's own bone frame (talus z -5.87 to 57.22, cut 36.00, line 35.77): the patch is the
+   tag less a strip 0.23 mm deep and holds no vertex of the neck's or the head's tag. An earlier draft's 0.3363, the cut
+   rounded to four places, falls 0.0006 mm in front of it and takes in one vertex of the neck's. It is a constant set
+   from a template position (2). 9c steps it by 20% (the line moves 4.3 mm; the trochlea's centroid 2.03 and 2.16 mm
+   against the 2.25 bar). The tag keeps the build's cut. The share is a proportion, not an edge the surface shows: the
+   template has no neck sulcus, so this front limit is recorded as a proportion in section 17. If the trochlea fails a
+   test of 9, it is missing with that test and its numbers, and so is every feature whose rule reads its hit: its two
+   edges and the two malleolar facets (and the rough depression of the medial surface, one of the six of point 12).
+
+8. **Curves.** A curve is either a ridge or valley line chosen as in point 2, or an arc of a region's outline. A ridge
+   (valley) line's candidates are the connected components, over mesh edges, of the bone's vertices whose ridge (valley)
+   measure is above the RIDGE_PCTL (GROOVE_PCTL) percentile of that measure over the window's vertices; a component
+   enters the window when one of its vertices lies within the radius, and the count of components that enter is printed.
+   A line is its component's vertices ordered along the component's first principal axis. The trochlea's medial and
+   lateral edges are arcs: the trochlea patch's boundary must be one closed loop (else both are missing with the loop
+   count), its vertices ordered by angle about the loop's own centre (a walk along the mesh's boundary edges stops at
+   branch points: at 137 of 312 vertices on the template), with every step under 1 mm, else both edges are missing with
+   the largest step. Each end is the loop vertex nearest the mean of the loop's vertices within TROCHLEA_END_MM = 1 mm
+   of its least z (the back) or its greatest z (the front), so one vertex on a flat row cannot move an end (argmin and
+   argmax of z can: one vertex moves the front end 24 mm along the seam). The two paths around the loop between the
+   ends, less their vertices within TROCHLEA_END_MM of either z (the back row and the front seam, which border the
+   posterior surface and the neck, not a malleolar facet), are the edges; the one with the larger mean x is the medial
+   edge (x medial in the talus's frame). Each edge's tag is cut from the trochlea's tag by the same rule. On this
+   template the edges fail 9c at the share's step (the lateral moves 0.94 mm against 0.75), so they are expected
+   missing; the builder's run decides. The groove under the sustentaculum (calcaneus, p. 266) is a valley line chosen as
+   in 2. The groove for the flexor hallucis longus is missing with its parent's reason (its rule reads the second
+   tubercle, which Gray places medial to the groove). The sulci are missing through their facets (6). Two curves are
+   compared, in every test, by resampling both at CURVE_SAMPLE_MM = 0.5 mm along their length and taking the mean
+   distance from one's samples to the other's polyline, both ways; the larger is compared and both are printed.
+
 **Search.** After level 8, the candidates for each feature are found within its window, with a detector for its kind:
-- `point`: the extremum of a directional height;
-- `curve`: a ridge or valley line of the principal curvatures, matched along the template curve by dynamic
-  programming;
+- `point`: the strongest of its own candidates by prominence, with a ratio test per point and no joint assignment
+  (point 3 above);
+- `curve`: a ridge or valley line inside the window that the template curve chooses, as a whole line, or an arc of a
+  region's outline (point 8);
 - `ring`: a tunnel by Euler-number change in the feature's ball, and for CT a dark canal path;
-- `region`: a closing curvature edge;
+- `region`: the whole connected patch of its rule (a contact patch for a facet) that holds the seed (points 5 and 6);
 - `sheet`: the medial surface of the bone between two facing surfaces less than 4 mm apart.
 
-On the template each detector must find its own tag, to within the feature's least resolvable scale (three times the
-sampling inside its mask, 2.25 mm on the foot): a point within it; a curve within 1 mm on average along the tag and
-within it everywhere; a region with its centroid within it and its area within 25% of the tag's. Moved rigidly, the
-template gives the same hits moved, to within 0.1 mm. A feature the template does not show clearly enough for its
-detector (confidence under 0.5) is listed as missing with that reason, and another part from the group's Gray table
-takes its place if the group would fall under the count section 14 sets (25 for the talus and calcaneus).
+**The template tests, confidence, missing features and the count** (points 9 to 12, numbered on from points 1 to 8
+above).
 
-**Assignment, jointly per region.** All `point` and `ring` candidates of one region (a bone, or a region of the skull
-base) are assigned to the template's features at once by `scipy.optimize.linear_sum_assignment`, on a cost of position
-(mm), radius (relative) and axis direction (degrees, rings only), each divided by its expected spread. A feature's
-assignment is kept only if its second-best candidate costs at least 1.5 times its best (a ratio test). Otherwise the
-feature abstains in that source. Phantom row p (two rings 4 mm apart, jittered 3 mm) must show no swap.
+9. **The template tests.** Every feature that counts passes these, run by program on the template and printed per
+   feature, per test and per direction, phase or step. Comparisons are by position: the moved mesh's vertices and faces
+   are renumbered by a seeded random permutation (the seed printed), and a moved hit is mapped back through the
+   permutation and the inverse motion before it is compared with the unmoved hit. Distances along the surface run along
+   the mesh edges. A region is compared by its centroid and its area (within 25% of the unmoved area), with its Jaccard
+   overlap and diameter printed; a curve as in point 8; a point by its distance along the surface.
+   - **a. Shift.** The group's surfaces are shifted along each of the six axis directions of the foot frame by 1.5 mm
+     (gate g2's p95 bound, 8.1) and by 3 mm, with the bone frames and the windows held where they were (as a source
+     arrives with a registration error). A rule that reads only the source follows a rigid shift exactly (the seven
+     passing features print 0.00 mm), and a hit held by a template position stays behind by much of it (0.7 to 1.9 mm in
+     its worst direction at 1.5 mm in the probe). The bar is a quarter of the shift, between the two: at 1.5 mm every
+     hit lies within 0.375 mm of the unmoved hit moved and none is missing or abstains; at 3 mm every hit lies within
+     0.75 mm, or a point abstains because a candidate left or entered its window (reported by name; it does not fail).
+     Any other missing hit fails.
+   - **b. Turn and bend.** The whole group is turned by 5 degrees about each axis of the foot frame through the group's
+     own centre (the vertex mean of all its bones, printed), so its joints stay closed; frames and windows held. The
+     bend is the field u = A sin(2 pi (z - z0) / lambda + phi) along the foot frame's y axis, z the foot's long axis, z0
+     the group's centroid, A = 3 mm, lambda = 100 mm, at eight phases 45 degrees apart, applied to every bone alike;
+     frames and windows held. Both tilt the surface against its held frame (the bend by up to 10.7 degrees, its slope up
+     to 0.19), and a rule written as a direction then moves with its surface's curvature, about R x the tilt in radians,
+     whatever its detector does. So every feature's movement is printed with the tilt it saw, and the 2.25 mm bar gates
+     now only the contact facets, whose rule reads no direction (each facet's gap change printed); it gates every
+     feature once T6 has measured the registration's rotation residual and the turn and bend are sized from it (section
+     17).
+   - **c. Rule stability and limit.** Every numeric value a detector uses (f lists them) is moved in both directions by
+     the step of its kind: a normal's component t by the angle of 9b's turn, to cos(arccos t - 5 degrees) and cos(arccos
+     t + 5 degrees) (0.849 and 0.745 at 0.8), resized with the turn from T6; a share, a length in mm, an area floor, a
+     ratio, a weight and a fraction by 20% of its value (a fraction kept within 0 and 1); a percentile by 10 points
+     (kept within 1 and 99); a count by 1; a threshold of 0 by sin 5 degrees (0.087) on a normal and 0.02 on a share.
+     Among them: CONF_MIN, the region boundary tolerance (0.75 mm), the patch floor (10 mm2), the area floors,
+     CONTACT_FLOOR_MM, CONTACT_PCTL, NMS_MM, RATIO_MIN, TROCHLEA_FRONT_SHARE, TROCHLEA_END_MM and the 9 mm ball's
+     radius. Pass: a region's area changes by at most 25% and its centroid by at most 2.25 mm; a point's position by at
+     most 2.25 mm and its measure by at most 25%; a curve by at most 0.75 mm. A feature that is missing or abstains at a
+     step fails that step. A patch that covers more than half its bone at any step fails. A region's spill into other
+     region tags (5) is printed at each step beside its area and centroid.
+   - **d. Joint space** (contact facets). The partner's surface is offset along its own outward normals by 0.5 mm
+     (narrowing the joint) and by -1 mm (widening it); the contact distance is recomputed on the offset source, and the
+     1st-percentile gap is printed before and after. Each facet's area changes by at most 25% and its centroid by at
+     most 2.25 mm.
+   - **e. The tag** (3.3's template test, kept): each detector finds its own tag on the template: a curve within 1 mm
+     (the larger of the two means of point 8's comparison) and within 2.25 mm, straight-line, at every sample; a region
+     with its centroid within 2.25 mm, its area within 25% and its Jaccard overlap, by vertex, at least TAG_JACCARD_MIN
+     = 0.75 of the tag's, holding no vertex of another region's tag (5); a point within 2.25 mm of its tag vertex, along
+     the surface.
+   - **f. Reach.** Every numeric literal in a function detect_all reaches is a named constant with its kind and unit in
+     one table (CONST_KINDS; kinds: normal, share, mm, area, ratio, fraction, percentile, weight, count), which the
+     supervisor reads in the diff. The only literals left unnamed are 0, 1 and -1 written as integers in a subscript, a
+     range() argument or an axis= or k= keyword, and 2 as an exponent (x ** 2) or a halving divisor (/ 2): 1.0, or 1
+     passed as a value (np.percentile(d, 1)), needs a name, as do 0.3 and 0.5 wherever they stand (the present detect
+     reach has 363 unnamed literals). CONST_KINDS lists every module-level constant of avg_features that detect_all
+     reaches, with its kind, unit and value; a tuple's elements each carry the kind (RING_MM is two lengths); a constant
+     set from a template position carries the position it was set from. A walk of the syntax tree of every function
+     detect_all reaches (function-local imports, default arguments and closures included) prints every constant read,
+     every name read from another build module, every attribute read on what a build-module call returns, every read of
+     the window record (W['centre'], W['r'], W['prior']) and every file read, and names every importlib, getattr,
+     __import__, globals and vars call. A read of a template position outside the roles of point 2 fails rule 2 by
+     itself. Each curve's template curve is moved by 3 mm along each axis in turn: the chosen line keeps the same vertex
+     set.
+   - **g. Frames wired.** One run moves the template by a known rotation and shift and passes the frames that motion
+     gives: every hit equals the unmoved hit moved, within 0.01 mm, and a counter shows that neither template_frames()
+     nor _frame() nor importlib.import_module nor a getattr on a build module was called on that path (the present code
+     fails it through _talus_build). check_A6 and sense_test, which call template_frames(), are template-only: the walk
+     of f shows detect_all does not reach them. This checks the wiring only; the old rigid test, which can fail nothing,
+     is removed.
+   - **h. Poison.** After the tags are made, every number held at module level in the build modules (talus, foot, and
+     any other the walk of f names), inside tuples and lists as well (HEAD_C, CALC_FACETS), is offset by 10 (a position
+     by 10 mm along x), and the detectors run again on the template: every feature that counts gives the same hit,
+     within 0.01 mm. A changed hit fails the feature and the offset value that changed it is named. A canary proves the
+     poison reaches: the present head rule, which reads HEAD_C, run under it must change its hit, or the test fails. The
+     window record is not poisoned: 9a moves the surface against it. avg_features's own constants are rule constants,
+     stepped by 9c. This catches a read the walk cannot name.
+
+   The tests are deterministic. They are set for the foot: on the skull base, where foramina lie 4.1 to 6 mm apart,
+   windows come out at 1.8 to 2.7 mm and would fail a 3 mm shift by construction, so section 15 sets its own sizes.
+
+10. **Region confidence**, measured on the source alone: min(1, area / 10 mm2) times the share of the region's boundary
+    vertices (at the rule's own thresholds) that lie within 0.75 mm along the surface of the boundary the rule gives at
+    each step of 9c, the worst step taken; the reverse share is printed beside it. A patch with no boundary on its bone,
+    or covering more than half of it, has confidence 0. The area factor binds on no kept region on the template (the
+    smallest kept, the calcaneus's cuboid surface, is 201.3 mm2), so the boundary share carries the measure; each kept
+    region's worst-step share is printed beside the 0.5 bar (CONF_MIN). Three rows must each print confidence under 0.5
+    and fail a test of 9: a 9 mm ball about a window centre (its radius a named constant), a rule that holds on the
+    whole bone, and a rule with a threshold of 0. A run with every confidence set to 1 must change the kept list; it is
+    printed as a second check only. Points and curves keep their CONF_TEXT measures.
+
+11. **Missing features.** A feature's parent is a feature whose hit its rule reads (the walk of 9f prints each read).
+    Gray's "on:" says where a part lies, not what finds it: the navicular surface lies on the head but is found by
+    contact, so it does not go with the head. A feature whose parent is missing is missing with its parent's reason. A
+    feature that fails a test of 9 is missing with the test and its numbers. A reason is printed by the rule or test
+    that made the feature missing, never typed; a reason that is a ruling prints as "ruled (section N)" with the
+    ruling's words. The head's rule reads the template's ellipsoid (HEAD_C, HEAD_AX, HEAD_R), which point 2 removes, and
+    no rule that reads the source alone is ruled, so the head is missing with the reason "no source-only rule" (section
+    18); the neck's rule reads the trochlea and the head, so the neck is missing with the head's reason, and the absence
+    of a constriction is printed beside it. Of the six of 12, the neck's upper and medial surfaces read the neck, the
+    talus's rough depression reads the trochlea and the calcaneus's posterior surface reads the tuberosity; each goes
+    with its parent. The claim rule (a later feature does not take a vertex an earlier feature of its bone holds) reads
+    every earlier feature that was found. A claim read is not a parent: a missing earlier feature claims nothing. The
+    walk of 9f prints each feature's claim reads, and the report marks a hit "claim open" in a source where a feature it
+    claims from is missing. A feature missing on the template is not a feature of the build: it keeps its tag for the
+    report only, with no mask (so no closer sampling), no landmark term and no abstention zone. This narrows the
+    abstention rule at the end of 3.3, which makes a source abstain around a feature not found in it. That rule stays
+    for a feature that passes 9 and is not found in one source. But a feature no detector finds on the template would
+    make every source abstain there, and 4.1 leaves a hole that size unfilled, so the class would fall back to the
+    template's own fine shape: the pull toward the template that 3.1 forbids under R1. The cost: correspondence there
+    rests on the surface fit alone, so the average may be blurred at those tags. Phantom row a prints the amplitude
+    error at each such tag, as information that cannot fail a build. REPLACED_BY is removed from the code path; each
+    missing feature keeps its reason only.
+
+12. **The count.** Each entry of FEATURES carries named=True for the 28 parts section 14 names and named=False
+    otherwise; the count is of named entries that pass 9 and 10, and adding an entry cannot change it without the flag.
+    It is printed twice: of section 14's 28 and of the 26 Gray names (section 14's two trochlea edges are curves of
+    Gray's one trochlea). The six other entries a builder chose (the upper and medial surfaces of the neck; the
+    calcaneus's posterior, lateral and medial surfaces; the talus's posterior surface and the rough depression of its
+    medial surface) stay in the table with named=False, are detected, tested by 9 and printed as "reported, not
+    counted", with no landmark term and no abstention zone; one added later needs the owner's word. The count prints the
+    keys it counts, not only their number. The ceiling is an upper bound: a point may still abstain under point 3's
+    ratio test, and the builder's run sets the count. Section 14's line "at least 25 named features" stays as written.
+    The task that builds these detectors reports the count with each missing feature's measured reason and is accepted
+    on its own tests whatever the count. On this template the count is at most 12 (section 18, question 14), and 9 if
+    the trochlea fails; the builder's run sets it. T2 as a whole is not accepted below 25 until the owner decides
+    (section 18), and his decision is recorded in section 14 with the shortfall and every reason; A6 is re-baselined to
+    the passing count in the same edit. No builder chooses a replacement.
+
+**No joint assignment.** A point's or a ring's window radius is at most 0.45 times the distance to its nearest neighbour
+of the same kind, so two windows of one kind share no candidate. Each feature takes the strongest of its own candidates
+by its kind's measure (a point's prominence, point 3; a ring's is set with the skull, section 15) and keeps it only if
+it passes its own ratio test; otherwise it abstains in that source. Phantom row p (two rings 4 mm apart, jittered 3 mm)
+must show no swap.
 
 A kept hit with confidence >= 0.5 becomes a landmark term (sigma 1 mm) or a curve term (sigma 1 mm) at levels 4 and 2. A
 feature not found in a source makes that source abstain inside the feature's region (mask plus 3 mm) at every level
-finer than 8 mm. It still votes at 8 mm there. How that hole is filled in the class's mean is said in 4.1.
+finer than 8 mm. It still votes at 8 mm there. How that hole is filled in the class's mean is said in 4.1. A feature
+missing on the template itself is not a feature of the build: it makes no source abstain (point 11).
 
 ### 3.4 The vote weight a_i^L(v)
 
@@ -1140,7 +1369,12 @@ goes into the result packet.
   - calcaneus: tuberosity with its medial and lateral processes, sustentaculum tali and the groove under it, peroneal
     trochlea, sulcus calcanei, the posterior, middle and anterior talar facets, the cuboid surface, the anterior
     tubercle.
-- Every detector finds its feature on the template itself; every search window printed with its nearest neighbour.
+- Every detector that counts finds its feature on the template itself (3.3, test 9e); every search window printed
+  with its nearest neighbour.
+- The detectors read only what 3.3 points 1 to 8 allow and pass its template tests (points 9 and 10); a missing feature
+  and the count follow points 11 and 12. On this template at most 12 named features can pass, and 9 if the trochlea
+  fails (section 18, question 14). "At least 25" stands until the owner answers that question; his answer is recorded
+  here with the shortfall and every reason.
 - Near pairs and the (empty) tarsus provenance manifest printed.
 - A known coefficient set encodes and decodes within 0.005 mm; a template failing the fingerprint is refused.
 - Job: `avg-tar-b0-tpl`.
@@ -1287,6 +1521,11 @@ the averaged attachments, route and fibre directions, as now. A muscle's surface
   skull phase reprint them from the template.
 - A copy of the 1918 scan whose pages match the committed traces can be found at an anonymous address. If not, the scan
   stays a reference row (credited, not fetched), and nothing in the pilot depends on it.
+- The 1.5 and 3 mm shifts, the 5 degree turn and the 3 mm bend stand in for the registration residual after level 8,
+  which T6 measures (phantom rows with hidden correspondences); the turn and the bend gate every feature only once T6
+  has measured the rotation residual, and the shift sizes are revisited then. The normal step of 3.3's test 9c is the
+  turn's angle (5 degrees) and is resized with it. The trochlea's front limit is a proportion of the talus's length set
+  from the build's cut (0.34), not an edge the template shows.
 
 ---
 
@@ -1344,6 +1583,18 @@ the averaged attachments, route and fibre directions, as now. A muscle's surface
     and they would vote only on feature parameters, posture angles and size.
 13. **The skull template's helper (R1, R5).** Remove the Visible Human-derived thinning from `inner.py`, or admit the VH
     and credit it as a helper? The skull phase needs the answer first (15).
+14. **The template's tarsus (3.3; section 14, T2).** The template does not show 16 of the 28 parts section 14 names: the
+    head (no rule reads it from the source alone) and the neck's constriction, the three talus-calcaneus facets on each
+    bone and the two sulci (its two bones touch over one patch of their cut interface), the talus's lateral process (not
+    in Gray), the posterior process's second, medial tubercle and the groove beside it, the calcaneus's anterior
+    tubercle, and the trochlea's two edges (their front ends follow a proportion, not an edge the template shows). At
+    most 12 named features can pass on it, and 9 if the trochlea fails. Either a template task makes the build show them
+    (the template's fingerprint then changes, and everything that baselines on it is run again), or the pilot's count is
+    lowered to what the template shows. The supervisor's recommendation: the template task, because the template is what
+    every source is registered to and what each tag names; a template whose talus and calcaneus touch over 1,860 mm2 in
+    one patch cannot hold Gray's three facets in correspondence in any source.
+15. **A head rule that reads the source alone (3.3 point 11).** No rule that reads the head from the source alone is
+    ruled; it belongs with the template task, which would give the head a surface the source can show.
 
 ---
 
@@ -1407,6 +1658,58 @@ the averaged attachments, route and fibre directions, as now. A muscle's surface
 - **"Make the averaged joint space a feature parameter written by a symmetric offset."** (Part of the thin-plate point,
   for surfaces facing across a joint.) Not needed: joint spaces are not set by W. The placement solve and the carve
   (7.2) set each joint to its averaged gap after the warp, and A8 checks it.
+- **The detector rules of 3.3 (ruled 3 December 2026).** The critics' points not taken there, or taken in another form.
+  Numbers in brackets are 3.3's points, and 9a to 9h its tests.
+  - **"Count only boundary vertices that lie on the rule's threshold"** (for a test and for confidence). Not taken: a
+    region bounded by a sharp edge of the bone keeps its boundary when the threshold moves; that is the crispest
+    boundary a detector can give, and the test would fail the best regions. Its place is checked by the tag test
+    instead, which now asks for a Jaccard overlap of 0.75 as well as the centroid and the area.
+  - **"Turn by 8 or 12 degrees, and count a feature the turn does not move as failing."** Not taken: a turn against a
+    held frame moves a direction rule by about R x the angle (1.7 mm per 5 degrees at R = 20 mm), so the size of the
+    turn, not the detector, would decide. The same holds at 5 degrees, so the turn and the bend gate every feature only
+    from T6.
+  - **"Move every threshold by 20%."** Taken for shares, lengths, floors, ratios, weights and fractions; for a normal's
+    component the step is the turn's angle (5 degrees), the frame error the turn stands for; 20% of 0.8 would be 13 to
+    21 degrees.
+  - **"Set the normal step from a measurement of the rims"** (fifth critique). Not taken: a step set from what passes
+    would pass by construction. Taken from the same point: the earlier draft's 0.1 had no measured basis and is 9.6
+    degrees at 0.8 but 5.9 at 0.3; the step is now the turn's angle, the same at every threshold. The change rescues no
+    feature: the edges fail at the share's step either way, and at 0.1 they move 1.33 to 1.58 mm.
+  - **"Split the talus's contact at the neck and count the head's medial facet as its own part."** Not taken now: the
+    template shows neither the neck nor separate facets, so neither rule could be tested; it belongs with the template
+    task.
+  - **"The trochlea's two edges are not Gray parts."** Taken in part: Gray names the trochlea and not its edges, so the
+    count is printed both ways (12). They stay named, because section 14 names them, and they fail 9c on this template.
+  - **"Fix one seam rule, a tolerance band or an exact proportion, in tags() and in the detector"** (fifth critique).
+    Changed: the share is set behind the build's cut, so the patch holds no vertex of another tag and the tag keeps the
+    build's cut; no band is added. An exact proportion at the cut is the knife edge the critique found.
+  - **"Write and measure a valley detector for the sulcus calcanei now, bounded by the window and chosen by its template
+    curve"** (fifth critique). Changed: its rule reads its bone's two facets, as the sulcus tali's does, so on this
+    template it is missing through them; it is measured when the facets can be.
+  - **"The head is missing because its patch is larger than its window can seed."** Withdrawn (fifth critique): point 5
+    lets the window bound the seed only. The head is missing because no rule reads it from the source alone (11).
+  - **"Measure a point's prominence about the window centre, because a ring about the hit moves when the hit moves"**
+    (the present code's reason). Not taken: a source's hit is where the source's point is, and its measure must move
+    with it; a ring about a template position puts that position into every point's measure, which point 2 forbids.
+  - **"Poison the window record in a test of its own"** (fifth critique). Changed: 9a moves the surface against the held
+    windows, which is that test; with the prominence read about the candidate, a point's measure no longer reads them.
+  - **"The talus-calcaneus facets are missing by a decision, not a test"** (fifth critique). Changed: the contact rule
+    gives one patch, and 9e prints each facet's failure with its numbers; that printed failure is the reason. That no
+    split rule is ruled is said beside it (section 18).
+  - **"A region's patch holds no vertex of another region's tag"** (an earlier draft). Changed: the tags themselves
+    share vertices where Gray puts one part on another, and two patches that meet share a border row, so a patch may
+    hold what its own tag shares and one border row more (5).
+  - **"A bone that comes without its frame stops the run with an error"** (fifth critique). Not taken: one bone without
+    its frame would stop the report of every other bone. Each of its features is missing with the reason "no frame",
+    printed, and the count shows them (1).
+  - **"A step of 9c that takes vertices of another region's tag fails rule 5"** (fifth critique). Not taken: the
+    trochlea's front limit is a proportion (section 17), so a step of it moves the limit 4.3 mm into the neck by
+    construction (658 vertices of the head's and the neck's tags at x0.8); whether that move is small is what 9c's bars
+    say. The spill is printed at each step (9c).
+  - **"Remove a missing feature's mask by a counterfactual build."** Changed: a missing feature has no mask at all (11).
+  - **"Fail a feature that abstains at 3 mm."** Changed: with the point search of point 3 a rigid shift leaves every
+    candidate's measure as it was, so an abstention at 3 mm comes only from a candidate leaving or entering the window;
+    it is reported by name. At 1.5 mm (g2's p95) an abstention fails.
 - Everything else the critics raised was checked against the draft and the repository and found to hold. Their
   numbers were re-run here where cheap (`e_levels`, `e_fade`, `e_crest`, `e_subset`: same values), and their
   repository facts were confirmed: the workflow's concurrency key and `run.log`, `RESULT_EXT` including `.log`,

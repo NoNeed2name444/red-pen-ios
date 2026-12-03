@@ -4841,6 +4841,13 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         job, and free text alone ended it with 0 and its count; ruled
         in 13.4 (the packet had asked every mode to fail). T1e stopped
         without a change: its builder lost the packet to a memory gap.
+        T1e2 (the same work under loop v3.4): the first run failed two
+        checks on rows the checkers had caught (Gray plates read by
+        name, a file that answered 403 or 429 left live, donors not
+        linked); re-cut twice with those made program checks and the
+        rows ruled one by one (held until fetched, merged where two
+        rows are one record, one Gray plate kept on its age, refused
+        by a checker on its editor's death year).
     [ ] L: the build loop takes the two posts the owner sent (3 Dec):
         checks a program runs, written before the build; return blocks
         (UNIT, VERDICT, REASON, EVIDENCE, SCOPE) for the failed units
@@ -4860,7 +4867,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         tools/scratch_body/BUILD-LOOP.md says what the loop does and
         what it does not guard against. v3.2 passes 143 smoke cases
         and 22 workflow scenarios (3 Dec, 02:09); a third round (seven
-        lenses, each with a planted copy) is running on it.
+        lenses, each with a planted copy) is running on it. Third and
+        fourth rounds done (3 Dec): every finding reproduced here
+        before it counted; v3.3 fixed 36 of 38 (two stated as limits),
+        v3.4 (c05db36) all 30 of the fourth round, each with a case
+        that fails on the old version. One attacker wrote four probe
+        files into the repository; moved out before the commit.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
@@ -4896,9 +4908,19 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         1.5 mm curve band go); each counted feature must follow its
         surface when the surfaces move 3 mm or bend with the frames
         held, and a region must not be bounded by its own threshold.
-        Being critiqued again; T2c2s waits on it. The count of 25 may
-        not be met by honest detectors: that is the owner's call once
-        measured.
+        Ruled 3 Dec after five rounds of critique, each checked here
+        with probes on the template: CONSENSUS.md 3.3 "What a detector
+        may read" (points 1 to 12: what a rule may read, points, the
+        window, regions, contact facets, the trochlea, curves, the
+        template tests 9a to 9h, confidence, missing features, the
+        count), with section 14 (T2), 17, 18 (questions 14 and 15) and
+        20. On this template at most 12 of the 28 named parts can pass,
+        and 9 if the trochlea fails: the head, the neck, the three
+        talus-calcaneus facets on each bone and the two sulci, among
+        others, are not shown by the template's build. Owner's call
+        (open question 14): a template task that makes the build show
+        them (recommended), or a lower count. Next: the detectors'
+        task, cut from points 1 to 12.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
     [x] P: T9 a GitHub machine reads the whole-skeleton sources and
