@@ -5203,7 +5203,10 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
       exactly the file. They were proven on a stick skeleton of the
       supervisor's, which passes them all, and they caught 42 of 42
       planted mistakes.
-    - S3, the skeleton kit (task T9c, after T9a lands): it assembles the
+    - S3, the skeleton kit (task T9c), done 3 Dec: all seven checks
+      green on the first attempt, both checkers green. A 24-view sheet
+      of all 206 bones draws in about 19 s (one mesh per colour), and
+      the whole check set runs in 46 s at 535 MB. It assembles the
       206 from the per-shape sculpts (the right side mirrored) and draws
       the whole-body 24-view turn and a sheet per region. It also finds
       where two bones overlap, reports each bone's numbers, and sets each
