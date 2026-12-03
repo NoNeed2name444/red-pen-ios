@@ -4990,6 +4990,17 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         now names the points the check samples (4 mm inside the rim,
         more than 1 mm past the field's edge; CONSENSUS, ruled on
         T6b's stop; lesson L13), and T6b runs again from that work.
+        An independent review of that run (three agents, each finding
+        put to three refuters) confirmed one defect, 3 of 3: R-a and
+        R-b solved in the source's units, so a source in metres with
+        outliers fitted differently from the same source in mm. The
+        second cut fixes it, and also makes the 6000-point thinning
+        independent of row order (refuted as outside the change, but
+        real). The API check now holds both; the fix was proven on a
+        scratch reference, where the two units agree to 1e-14. 3.4's
+        local outlier patch (8.2) is left out on purpose: it needs the
+        previous round's class centre, so it comes with the shard role
+        (T6c), from round 1.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
@@ -5172,7 +5183,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     once not bone by bone". So the old S2 (talus and calcaneus first) and
     S3 (the rest later) are replaced by one sculpt of the whole skeleton,
     pass by pass:
-    - S2, the armature (task T9b, seven checks): a program,
+    - S2, the armature (task T9b, seven checks), done 3 Dec: all
+      seven checks green, both checkers green, the code read line by
+      line. A loop fault (three stamps at once overwrote one record in
+      an unlocked graph file) stopped its first run; its record was put
+      back from its intact stamp, and the lock is the loop's next fix.
+      Boxes without a Gray size take their landmarks' span (C4 56 mm
+      wide, T6 64 by 61 mm, L3 86 mm wide, MT1 63.5 mm long), so a
+      vertebra's processes lie inside its box. A program,
       make_armature.py, writes armature.json. It places every one of the
       120 shapes (a paired bone is sculpted as the left and mirrored) in
       one 1.75 m man in the anatomical position: its box, its axes, its
