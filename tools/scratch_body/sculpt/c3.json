@@ -1,0 +1,663 @@
+{
+ "bone": "c3",
+ "side": "mid",
+ "grid_mm": 0.6,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      1.0,
+      1537.95,
+      -1.95
+     ],
+     "b": [
+      1.0,
+      1566.95,
+      -6.55
+     ],
+     "ra": 7.75,
+     "rb": 7.75,
+     "k": 2.5,
+     "note": "body: its outline from above, column by column"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -1.0,
+      1537.95,
+      -1.95
+     ],
+     "b": [
+      -1.0,
+      1566.95,
+      -6.55
+     ],
+     "ra": 7.75,
+     "rb": 7.75,
+     "k": 2.5
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      1574.2,
+      -4.25
+     ],
+     "half": [
+      17.5,
+      15.0,
+      15.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.0,
+     "press": true,
+     "note": "upper surface flat"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      0.0,
+      1530.7,
+      -4.25
+     ],
+     "half": [
+      17.5,
+      15.0,
+      15.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.0,
+     "press": true,
+     "note": "lower surface flat"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1540.7,
+      -13.34
+     ],
+     "b": [
+      0.0,
+      1564.2,
+      -17.06
+     ],
+     "ra": 4.5,
+     "rb": 4.5,
+     "k": 1.5,
+     "press": true,
+     "note": "the back of the body hollowed"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -7.55,
+      1560.2,
+      -0.57
+     ],
+     "b": [
+      -7.55,
+      1560.2,
+      -9.5
+     ],
+     "ra": 1.7,
+     "rb": 1.7,
+     "k": 1.0
+    },
+    {
+     "kind": "coil",
+     "a": [
+      7.55,
+      1560.2,
+      -0.57
+     ],
+     "b": [
+      7.55,
+      1560.2,
+      -9.5
+     ],
+     "ra": 1.7,
+     "rb": 1.7,
+     "k": 1.0,
+     "note": "lip on the side of the upper surface"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -5.75,
+      1546.7,
+      2.97
+     ],
+     "b": [
+      5.75,
+      1546.7,
+      2.97
+     ],
+     "ra": 1.8,
+     "rb": 1.8,
+     "k": 1.5,
+     "note": "the front lip of the lower surface"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -9.38,
+      1552.7,
+      -11.5
+     ],
+     "half": [
+      4.01,
+      3.8,
+      2.8
+     ],
+     "turn": [
+      4.41,
+      141.28,
+      1.55
+     ],
+     "k": 2.0,
+     "round": 1.8
+    },
+    {
+     "kind": "slab",
+     "c": [
+      9.38,
+      1552.7,
+      -11.5
+     ],
+     "half": [
+      4.01,
+      3.8,
+      2.8
+     ],
+     "turn": [
+      1.21,
+      38.65,
+      3.44
+     ],
+     "k": 2.0,
+     "round": 1.8,
+     "note": "pedicle, lateral and backward"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -14.5,
+      1549.95,
+      -16.5
+     ],
+     "half": [
+      5.0,
+      15.25,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0
+    },
+    {
+     "kind": "slab",
+     "c": [
+      14.5,
+      1549.95,
+      -16.5
+     ],
+     "half": [
+      5.0,
+      15.25,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "round": 3.0,
+     "note": "articular pillar"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -14.25,
+      1568.37,
+      -22.92
+     ],
+     "half": [
+      7.0,
+      14.0,
+      12.0
+     ],
+     "turn": [
+      55.0,
+      -0.0,
+      0.0
+     ],
+     "k": 1.2,
+     "press": true
+    },
+    {
+     "kind": "slab",
+     "c": [
+      14.25,
+      1568.37,
+      -22.92
+     ],
+     "half": [
+      7.0,
+      14.0,
+      12.0
+     ],
+     "turn": [
+      55.0,
+      -0.0,
+      0.0
+     ],
+     "k": 1.2,
+     "press": true,
+     "note": "superior facet: backward and upward"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -14.75,
+      1531.53,
+      -7.88
+     ],
+     "half": [
+      7.0,
+      14.0,
+      12.0
+     ],
+     "turn": [
+      55.0,
+      -0.0,
+      0.0
+     ],
+     "k": 1.2,
+     "press": true
+    },
+    {
+     "kind": "slab",
+     "c": [
+      14.75,
+      1531.53,
+      -7.88
+     ],
+     "half": [
+      7.0,
+      14.0,
+      12.0
+     ],
+     "turn": [
+      55.0,
+      -0.0,
+      0.0
+     ],
+     "k": 1.2,
+     "press": true,
+     "note": "inferior facet: forward and downward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -7.75,
+      1553.45,
+      -1.0
+     ],
+     "b": [
+      -24.0,
+      1552.75,
+      -1.4
+     ],
+     "ra": 2.5,
+     "rb": 2.7,
+     "k": 1.8
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -17.0,
+      1552.95,
+      -13.5
+     ],
+     "b": [
+      -25.4,
+      1552.15,
+      -7.2
+     ],
+     "ra": 2.8,
+     "rb": 2.8,
+     "k": 1.8
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -20.7,
+      1552.45,
+      -4.3
+     ],
+     "b": [
+      -25.2,
+      1551.95,
+      -4.3
+     ],
+     "ra": 2.6,
+     "rb": 2.6,
+     "k": 1.8
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -24.0,
+      1552.75,
+      -1.4
+     ],
+     "r": 2.9,
+     "k": 1.5
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -25.4,
+      1552.15,
+      -7.2
+     ],
+     "r": 2.9,
+     "k": 1.5
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -12.75,
+      1544.45,
+      -7.75
+     ],
+     "b": [
+      -12.75,
+      1560.45,
+      -7.75
+     ],
+     "ra": 2.4,
+     "rb": 2.4,
+     "k": 0.6,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -21.2,
+      1555.45,
+      -4.3
+     ],
+     "b": [
+      -25.7,
+      1555.05,
+      -4.3
+     ],
+     "ra": 1.2,
+     "rb": 1.2,
+     "k": 0.5,
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      7.75,
+      1553.45,
+      -1.0
+     ],
+     "b": [
+      24.0,
+      1552.75,
+      -1.4
+     ],
+     "ra": 2.5,
+     "rb": 2.7,
+     "k": 1.8,
+     "note": "anterior root of the transverse process (the costal element)"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.0,
+      1552.95,
+      -13.5
+     ],
+     "b": [
+      25.4,
+      1552.15,
+      -7.2
+     ],
+     "ra": 2.8,
+     "rb": 2.8,
+     "k": 1.8,
+     "note": "posterior root"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      20.7,
+      1552.45,
+      -4.3
+     ],
+     "b": [
+      25.2,
+      1551.95,
+      -4.3
+     ],
+     "ra": 2.6,
+     "rb": 2.6,
+     "k": 1.8,
+     "note": "the bar outside the foramen"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      24.0,
+      1552.75,
+      -1.4
+     ],
+     "r": 2.9,
+     "k": 1.5,
+     "note": "anterior tubercle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      25.4,
+      1552.15,
+      -7.2
+     ],
+     "r": 2.9,
+     "k": 1.5,
+     "note": "posterior tubercle"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      12.75,
+      1544.45,
+      -7.75
+     ],
+     "b": [
+      12.75,
+      1560.45,
+      -7.75
+     ],
+     "ra": 2.4,
+     "rb": 2.4,
+     "k": 0.6,
+     "press": true,
+     "note": "foramen transversarium"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      21.2,
+      1555.45,
+      -4.3
+     ],
+     "b": [
+      25.7,
+      1555.05,
+      -4.3
+     ],
+     "ra": 1.2,
+     "rb": 1.2,
+     "k": 0.5,
+     "press": true,
+     "note": "sulcus for the spinal nerve"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -6.5,
+      1550.2,
+      -24.25
+     ],
+     "half": [
+      7.8,
+      4.6,
+      2.0
+     ],
+     "turn": [
+      -1.6,
+      33.15,
+      -5.36
+     ],
+     "k": 2.0,
+     "round": 1.6
+    },
+    {
+     "kind": "slab",
+     "c": [
+      -6.75,
+      1546.95,
+      -24.5
+     ],
+     "half": [
+      8.13,
+      2.2,
+      2.4
+     ],
+     "turn": [
+      -1.04,
+      33.68,
+      -3.42
+     ],
+     "k": 2.0,
+     "round": 1.6
+    },
+    {
+     "kind": "slab",
+     "c": [
+      6.5,
+      1550.2,
+      -24.25
+     ],
+     "half": [
+      7.8,
+      4.6,
+      2.0
+     ],
+     "turn": [
+      -7.07,
+      146.68,
+      -2.11
+     ],
+     "k": 2.0,
+     "round": 1.6,
+     "note": "lamina, narrow"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      6.75,
+      1546.95,
+      -24.5
+     ],
+     "half": [
+      8.13,
+      2.2,
+      2.4
+     ],
+     "turn": [
+      -4.5,
+      146.25,
+      -1.36
+     ],
+     "k": 2.0,
+     "round": 1.6
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1548.95,
+      -29.0
+     ],
+     "b": [
+      0.0,
+      1541.9,
+      -35.0
+     ],
+     "ra": 3.6,
+     "rb": 2.8,
+     "k": 2.0,
+     "note": "spinous process, short"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1541.9,
+      -35.0
+     ],
+     "b": [
+      -3.2,
+      1541.1,
+      -39.0
+     ],
+     "ra": 2.3,
+     "rb": 2.2,
+     "k": 1.2
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1541.9,
+      -35.0
+     ],
+     "b": [
+      3.2,
+      1541.1,
+      -39.0
+     ],
+     "ra": 2.3,
+     "rb": 2.2,
+     "k": 1.2,
+     "note": "bifid end"
+    }
+   ],
+   "note": "Looked at Fig. 84 (a cervical vertebra from above) and Fig. 85 (from the side) and Gray p. 97-98 for the third cervical: a small oblong body 17.5 mm wide and 15.5 deep, its upper surface lipped either side and its lower front lip prolonged down; short pedicles lateral and back to the articular pillars, their facets sloping 35 degrees from the horizontal, the pillar of c2 above; transverse processes of two roots round the foramen transversarium with a nerve groove above; narrow laminae and a short bifid spine."
+  }
+ ]
+}

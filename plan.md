@@ -5275,6 +5275,17 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           pass: the scapula's spine and coracoid are still rods; the
           radial head is 17 mm across and the clavicle's S-curve shallow,
           both held by the armature's boxes, which want widening first.
+        - [x] Upper column (wave 2): C1 to T12, done on the first cut,
+          all seven checks green. The transverse processes' tips sit on
+          the ribs already sculpted. For the fill pass: the cervical
+          pillars are square from above and the thoracic bodies plain
+          cylinders.
+        - [ ] Face (wave 2): all nine bones built with every check green
+          but one: the maxilla and lacrimal meet 4.5 mm inside the
+          head's ethmoid, which was too wide in front (landmarks.py puts
+          the dacryon 11.5 mm from the midline). A one-file repair of the
+          ethmoid brings its front in to 12 mm; it waits on a repair mode
+          for the check, then the face is rerun on its files.
         - [x] Head: done on the fourth cut. The second and third cuts
           stopped on the frontal: first a solid cone, then a right
           squama with its orbital plates built as rods. It is now Gray's
