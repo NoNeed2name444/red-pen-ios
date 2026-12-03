@@ -1,0 +1,5228 @@
+{
+ "v": 1,
+ "results": [
+  {
+   "id": "nih3d-3dpx-009391-talus",
+   "ok": true,
+   "kind": "file",
+   "address": "https://3d.nih.gov/api/submissions/33536/files/input/1030446",
+   "sha256": "689c5ff3bc2d3549faeeb4be8451bac590fc7b597593f076de6b2cc23a0c12da",
+   "bytes": 192484,
+   "files": [
+    {
+     "name": "1030446",
+     "address": "https://3d.nih.gov/api/submissions/33536/files/input/1030446",
+     "bytes": 192484,
+     "sha256": "689c5ff3bc2d3549faeeb4be8451bac590fc7b597593f076de6b2cc23a0c12da",
+     "md5_ok": null,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1926,
+       "n_faces": 3848,
+       "extent": [
+        45.5,
+        64.9,
+        59.9
+       ],
+       "median_edge": 1.964,
+       "closed": true,
+       "bone": null,
+       "side": null
+      }
+     ]
+    }
+   ],
+   "skipped": {},
+   "n_files": 1,
+   "n_surfaces": 1,
+   "bones": {},
+   "donors": 1,
+   "sex": null
+  },
+  {
+   "id": "ssm-tarsal-spharm-pmc5282805",
+   "ok": true,
+   "kind": "file",
+   "address": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13047-016-0178-x/MediaObjects/13047_2016_178_MOESM1_ESM.xls",
+   "sha256": "a7b1cea98d46debaf56e92a4bfb035b7aa1add4e62c074338b12ad4dd243b299",
+   "bytes": 130048,
+   "files": [
+    {
+     "name": "13047_2016_178_MOESM1_ESM.xls",
+     "address": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13047-016-0178-x/MediaObjects/13047_2016_178_MOESM1_ESM.xls",
+     "bytes": 130048,
+     "sha256": "a7b1cea98d46debaf56e92a4bfb035b7aa1add4e62c074338b12ad4dd243b299",
+     "md5_ok": null,
+     "surfaces": [
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.7
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "R"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "cuboid_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "cuboid",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.9
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.9
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "L"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.7,
+        0.6
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "navicular_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "navicular",
+       "side": "R"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.9,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.9,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.9,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.9,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.9,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.9,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.7
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.9,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.024,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.9
+       ],
+       "median_edge": 0.022,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.8
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.02,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.9,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "talus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.8,
+        0.8
+       ],
+       "median_edge": 0.023,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.017,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.018,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.6
+       ],
+       "median_edge": 0.018,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.7,
+        0.6
+       ],
+       "median_edge": 0.017,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.6
+       ],
+       "median_edge": 0.018,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.018,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.5,
+        0.6
+       ],
+       "median_edge": 0.017,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.6
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_l",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.017,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.5
+       ],
+       "median_edge": 0.015,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.015,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.6,
+        0.6,
+        0.7
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.6,
+        0.6
+       ],
+       "median_edge": 0.016,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        2.3,
+        1.0,
+        1.4
+       ],
+       "median_edge": 0.021,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.7,
+        0.7,
+        0.7
+       ],
+       "median_edge": 0.018,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        1.2,
+        0.8,
+        1.3
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      },
+      {
+       "item": "calcaneus_r",
+       "n_points": 10102,
+       "n_faces": 20200,
+       "extent": [
+        0.8,
+        0.7,
+        0.9
+       ],
+       "median_edge": 0.019,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    }
+   ],
+   "skipped": {},
+   "n_files": 1,
+   "n_surfaces": 109,
+   "bones": {
+    "cuboid": {
+     "L": 15,
+     "R": 14,
+     "?": 0
+    },
+    "navicular": {
+     "L": 15,
+     "R": 12,
+     "?": 0
+    },
+    "talus": {
+     "L": 12,
+     "R": 15,
+     "?": 0
+    },
+    "calcaneus": {
+     "L": 13,
+     "R": 13,
+     "?": 0
+    }
+   },
+   "donors": 30,
+   "sex": "m"
+  },
+  {
+   "id": "mri-foot-ssm-grant-zenodo-3464747",
+   "ok": false,
+   "kind": "record",
+   "address": "https://zenodo.org/api/records/3464747",
+   "sha256": null,
+   "bytes": null,
+   "files": [
+    {
+     "name": "A17_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_R_Talus.stl/content",
+     "bytes": 572684,
+     "sha256": "6b02f864492b779d985cf3be8fc6d373504526ac1fe35a475afde90ea98d15b9",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5732,
+       "n_faces": 11452,
+       "extent": [
+        67.0,
+        49.1,
+        47.0
+       ],
+       "median_edge": 1.179,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A17_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_R_Midfoot.stl/content",
+     "bytes": 6981084,
+     "sha256": "114c72a1750b2c7feea7bc618d14242a7b821d8236f90fb487a2243a9a8360b0",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 18764,
+       "n_faces": 37484,
+       "extent": [
+        125.5,
+        42.6,
+        70.9
+       ],
+       "median_edge": 1.159,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A17_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_R_Calc.stl/content",
+     "bytes": 3253680,
+     "sha256": "ddc298680b2db4facbfcf1a2398ab7c42ccd73a1f5042570b4245283f008e613",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 8771,
+       "n_faces": 17522,
+       "extent": [
+        68.1,
+        54.9,
+        85.0
+       ],
+       "median_edge": 1.193,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M02_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_L_1Met.stl/content",
+     "bytes": 905006,
+     "sha256": "935b3232f7ee96c7a3b17c3667bb174d552383f86931b89b9ab3b7e7bfab6114",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2432,
+       "n_faces": 4860,
+       "extent": [
+        59.9,
+        27.7,
+        49.5
+       ],
+       "median_edge": 1.319,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M05_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M05_R_Talus.stl/content",
+     "bytes": 407684,
+     "sha256": "4ef29e2d35d81b8b59f5caf31dcbc3f6c7a87315f668d83d2a4bb2250fe1a53a",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4078,
+       "n_faces": 8152,
+       "extent": [
+        59.1,
+        45.0,
+        50.9
+       ],
+       "median_edge": 1.56,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M01_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M01_R_Midfoot.stl/content",
+     "bytes": 6013456,
+     "sha256": "0d18b4cec405893302934c1f584573707cb9afaed272e1cbf8b16b330520e325",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 16148,
+       "n_faces": 32264,
+       "extent": [
+        116.8,
+        42.1,
+        75.3
+       ],
+       "median_edge": 1.197,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M01_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M01_R_1Met.stl/content",
+     "bytes": 955982,
+     "sha256": "974e2b79fd501d576be11165f5c5ec9653931e355e82b749ebe39f7b32e09323",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2571,
+       "n_faces": 5138,
+       "extent": [
+        61.2,
+        28.9,
+        47.6
+       ],
+       "median_edge": 1.324,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M01_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M01_L_Midfoot.stl/content",
+     "bytes": 6067376,
+     "sha256": "1e521c336a08bcf8ec2b7d1fe5cdc5cc8d9bfba8463864912e42b057a71be1a9",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 16412,
+       "n_faces": 32636,
+       "extent": [
+        115.9,
+        35.7,
+        80.6
+       ],
+       "median_edge": 1.194,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M05_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M05_R_Midfoot.stl/content",
+     "bytes": 5038844,
+     "sha256": "067cbdae6419c97bca422ec64110880da4f2900295519aa33097d8406b514c7d",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 13513,
+       "n_faces": 26994,
+       "extent": [
+        116.2,
+        47.7,
+        66.7
+       ],
+       "median_edge": 1.219,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M01_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M01_L_Calc.stl/content",
+     "bytes": 2029165,
+     "sha256": "a149118612e9c6a02cb84c3ad0fb394fd21a894affdd1a3142a1342ac0ecdcb8",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5474,
+       "n_faces": 10940,
+       "extent": [
+        61.8,
+        53.1,
+        83.6
+       ],
+       "median_edge": 1.404,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M01_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M01_L_1Met.stl/content",
+     "bytes": 1079520,
+     "sha256": "d2abd0b37fc42e4165490e6b6396753b16534c3e430746711ee38e8f0bb618d5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2900,
+       "n_faces": 5796,
+       "extent": [
+        64.6,
+        31.0,
+        41.9
+       ],
+       "median_edge": 1.316,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A17_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_L_Midfoot.stl/content",
+     "bytes": 6755626,
+     "sha256": "5c845744a8a759e8e556e31dcb1b00eae2bdba2696395248f3a9ae00fb7e8096",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 18058,
+       "n_faces": 36056,
+       "extent": [
+        121.2,
+        42.2,
+        70.0
+       ],
+       "median_edge": 1.159,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A20_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A20_R_Talus.stl/content",
+     "bytes": 681784,
+     "sha256": "0ca5265e21f38acd26711bdceff0d07a8e26c393c875d73cde751eaa1aba9181",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6819,
+       "n_faces": 13634,
+       "extent": [
+        55.9,
+        38.8,
+        36.8
+       ],
+       "median_edge": 0.908,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A20_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A20_L_Talus.stl/content",
+     "bytes": 687184,
+     "sha256": "33645610e684d21362b252bc418c8e0915811aa666b94c2266c5d81abe10ef68",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6875,
+       "n_faces": 13742,
+       "extent": [
+        56.7,
+        39.3,
+        37.2
+       ],
+       "median_edge": 0.913,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A20_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A20_L_1Met.stl/content",
+     "bytes": 1897548,
+     "sha256": "fb180009645becf06e026c3f53e0a06eb1971ee862f639824a28930a339b9fda",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5100,
+       "n_faces": 10192,
+       "extent": [
+        62.5,
+        27.3,
+        38.2
+       ],
+       "median_edge": 0.908,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A17_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_L_Calc.stl/content",
+     "bytes": 868384,
+     "sha256": "c13d82ea147d84fff1d48ad601c786a3be6028a5ebbeb9141463fa5da4e30b8e",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 8697,
+       "n_faces": 17366,
+       "extent": [
+        68.8,
+        57.1,
+        82.2
+       ],
+       "median_edge": 1.188,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A17_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A17_L_1Met.stl/content",
+     "bytes": 1384312,
+     "sha256": "8d24a18c838abe50495db46ad220baaae67de83dc7eac6e7154fe11109963733",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3710,
+       "n_faces": 7420,
+       "extent": [
+        65.9,
+        30.6,
+        41.0
+       ],
+       "median_edge": 1.17,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A14_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A14_R_Midfoot.stl/content",
+     "bytes": 13031393,
+     "sha256": "3c4a16fd6e1db6157aae9b2af18ae609035297335d9437413e1bd82ed87be237",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 35049,
+       "n_faces": 70030,
+       "extent": [
+        124.1,
+        43.0,
+        83.3
+       ],
+       "median_edge": 0.899,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M05_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M05_R_Calc.stl/content",
+     "bytes": 2378101,
+     "sha256": "8d6165c71af9e294db54684bd3d6eadbff5651e30003f69e20adee3aa559e986",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6402,
+       "n_faces": 12800,
+       "extent": [
+        66.4,
+        51.8,
+        78.9
+       ],
+       "median_edge": 1.554,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A14_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A14_L_Talus.stl/content",
+     "bytes": 928884,
+     "sha256": "02c3f35c3f5ecc5d1a9334372b55906b4523f6b1c95eacca8f36bdf10f1215e7",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 9294,
+       "n_faces": 18576,
+       "extent": [
+        63.5,
+        45.0,
+        46.0
+       ],
+       "median_edge": 0.899,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A14_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A14_L_Midfoot.stl/content",
+     "bytes": 12536677,
+     "sha256": "de8ffa22ef72353657ca5a71f1cb93d4875b59ab21d3dbbff88bd43472dbbb7c",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 33677,
+       "n_faces": 67258,
+       "extent": [
+        124.9,
+        48.3,
+        80.5
+       ],
+       "median_edge": 0.905,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A14_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A14_L_Calc.stl/content",
+     "bytes": 5493509,
+     "sha256": "ef0cd0e92f0716e40d77fd84c78f2c68d656ddc7b096975e45188fb96f4e84c8",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 14849,
+       "n_faces": 29606,
+       "extent": [
+        68.7,
+        54.3,
+        79.0
+       ],
+       "median_edge": 0.935,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A11_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A11_R_Talus.stl/content",
+     "bytes": 704684,
+     "sha256": "d9df5d182337f4907280d58579ef8d5c693244134895ef364383c52410b0ff95",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7048,
+       "n_faces": 14092,
+       "extent": [
+        54.3,
+        41.0,
+        38.7
+       ],
+       "median_edge": 0.904,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A11_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A11_R_Midfoot.stl/content",
+     "bytes": 10001272,
+     "sha256": "461f707003f094c5c9aa46ef92da0864773bf01b866c2a68637863ef3a39e22d",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 26815,
+       "n_faces": 53542,
+       "extent": [
+        110.3,
+        40.1,
+        67.5
+       ],
+       "median_edge": 0.898,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A11_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A11_L_Midfoot.stl/content",
+     "bytes": 9934407,
+     "sha256": "eeb4c1091a387558c02c1165639ad02b812d3ae6ed1c4334883692a00b858a53",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 26727,
+       "n_faces": 53242,
+       "extent": [
+        111.6,
+        38.0,
+        70.3
+       ],
+       "median_edge": 0.894,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A11_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A11_L_Calc.stl/content",
+     "bytes": 1092584,
+     "sha256": "8005f53a6941f62c120a617fc9d40d0743d119c6570c4520f8e6f82f8702ba43",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 10953,
+       "n_faces": 21850,
+       "extent": [
+        61.4,
+        43.3,
+        74.1
+       ],
+       "median_edge": 0.934,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A11_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A11_L_1Met.stl/content",
+     "bytes": 1868866,
+     "sha256": "643759b79ab71a408612c6d8c41ddc552181c069968a2c1933a6e04878fa4ec7",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5013,
+       "n_faces": 10018,
+       "extent": [
+        60.3,
+        26.6,
+        42.6
+       ],
+       "median_edge": 0.918,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A10_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_R_Talus.stl/content",
+     "bytes": 766684,
+     "sha256": "3c405f0fff4afdca236700790843e541cfde2414ba190b38a947be569eec43bb",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7670,
+       "n_faces": 15332,
+       "extent": [
+        55.1,
+        42.4,
+        39.7
+       ],
+       "median_edge": 0.889,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A10_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_R_Midfoot.stl/content",
+     "bytes": 9872938,
+     "sha256": "dd1d397f525ba00bbab11a4c6059311fda7da746bf139d9985998fc4c3719bc3",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 26525,
+       "n_faces": 52966,
+       "extent": [
+        118.9,
+        43.2,
+        67.3
+       ],
+       "median_edge": 0.897,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A10_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_L_Talus.stl/content",
+     "bytes": 737484,
+     "sha256": "3789d3235cfd9a4cf0cd73ba12cafb78f5dd6218f09e5c6fc83711c321bea6fb",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7382,
+       "n_faces": 14748,
+       "extent": [
+        52.8,
+        41.5,
+        41.2
+       ],
+       "median_edge": 0.898,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A10_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_L_Midfoot.stl/content",
+     "bytes": 9642617,
+     "sha256": "1f124a581d08388347d18e8aa7b7f85dbf40ba8a2e9daadad9a4441852ed15f5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 25789,
+       "n_faces": 51482,
+       "extent": [
+        115.5,
+        48.5,
+        64.5
+       ],
+       "median_edge": 0.897,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A10_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_L_Calc.stl/content",
+     "bytes": 4060212,
+     "sha256": "3c6439ab9f63c8c9aa231d986a366017218cd5b3aa292af47d058a440fdc761a",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 10939,
+       "n_faces": 21850,
+       "extent": [
+        58.9,
+        44.5,
+        73.1
+       ],
+       "median_edge": 0.938,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A10_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A10_L_1Met.stl/content",
+     "bytes": 1803460,
+     "sha256": "346038b75ea3ac7e1996017fc58d4f0010ec29c9e43d53291851d66b9e6592f6",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4841,
+       "n_faces": 9673,
+       "extent": [
+        59.4,
+        27.0,
+        41.5
+       ],
+       "median_edge": 0.922,
+       "closed": false,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A09_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_R_Talus.stl/content",
+     "bytes": 893784,
+     "sha256": "82baf299468e90fe530454c6edca9cc1714778e247eaa45de341a8ec6f010eb8",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 8939,
+       "n_faces": 17874,
+       "extent": [
+        59.0,
+        43.5,
+        43.0
+       ],
+       "median_edge": 0.892,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A09_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_R_Midfoot.stl/content",
+     "bytes": 10362321,
+     "sha256": "38d1480f1105f3c322c5e16ee69ece2b09bbfc5659cb2200399e21b33328e53f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 27837,
+       "n_faces": 55566,
+       "extent": [
+        113.8,
+        45.1,
+        93.0
+       ],
+       "median_edge": 0.934,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A09_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_R_1Met.stl/content",
+     "bytes": 2068316,
+     "sha256": "12fb543892e71b0ac379d5b26d98baed904733141a9a920db0994b02d3f25135",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5560,
+       "n_faces": 11084,
+       "extent": [
+        60.4,
+        27.5,
+        46.2
+       ],
+       "median_edge": 0.908,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A09_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_L_Talus.stl/content",
+     "bytes": 865784,
+     "sha256": "5bd8217732da10cd2ff853d1fdc33af41ccaa15836165448c388242cf34190a9",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 8659,
+       "n_faces": 17314,
+       "extent": [
+        57.6,
+        44.0,
+        42.0
+       ],
+       "median_edge": 0.904,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A09_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_L_Midfoot.stl/content",
+     "bytes": 10368766,
+     "sha256": "5bb1c588182e5251f7e8a7e2f21b6f8c3efea420a151308708f4fdad6042f024",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 27881,
+       "n_faces": 55618,
+       "extent": [
+        113.8,
+        42.6,
+        78.7
+       ],
+       "median_edge": 0.927,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A09_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_L_Calc.stl/content",
+     "bytes": 4669492,
+     "sha256": "f44babccbf97de4ec34d77c338d4273455f51a5c75dc04edfd0ca62228d51b59",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 12582,
+       "n_faces": 25144,
+       "extent": [
+        65.8,
+        50.2,
+        73.5
+       ],
+       "median_edge": 0.945,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A09_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A09_L_1Met.stl/content",
+     "bytes": 1999776,
+     "sha256": "734b7e8906a645f13bb6269976518966a24afba8f089ae3059601570c68464d5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5361,
+       "n_faces": 10714,
+       "extent": [
+        60.7,
+        27.4,
+        42.9
+       ],
+       "median_edge": 0.929,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A01_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A01_L_Talus.stl/content",
+     "bytes": 4108198,
+     "sha256": "9c1516fc62f726f9fdcafc7afa4aed3b0e61faa7f2695947ce2d3237843caab9",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 10953,
+       "n_faces": 21890,
+       "extent": [
+        66.2,
+        50.3,
+        48.9
+       ],
+       "median_edge": 0.897,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A01_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A01_L_Calc.stl/content",
+     "bytes": 1599784,
+     "sha256": "87a577c9370b247dead7683dd5f6c6096d180a373d3bbbb8088bd7f6d87b3ecc",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 16007,
+       "n_faces": 31994,
+       "extent": [
+        70.2,
+        57.2,
+        87.0
+       ],
+       "median_edge": 0.952,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M08_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_L_Calc.stl/content",
+     "bytes": 2348480,
+     "sha256": "60f9adb2211c647d191142e92a06823cfde1aa741ba3dd869143d60f94c02a41",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6329,
+       "n_faces": 12654,
+       "extent": [
+        63.1,
+        49.8,
+        76.5
+       ],
+       "median_edge": 1.315,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M08_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_L_Midfoot.stl/content",
+     "bytes": 7558675,
+     "sha256": "04ec07bae53b11d7f8fc89d7c6832bfd316b39b789394e1fbef701c353af6137",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 20340,
+       "n_faces": 40476,
+       "extent": [
+        121.1,
+        45.2,
+        76.1
+       ],
+       "median_edge": 1.148,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M03_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_R_Talus.stl/content",
+     "bytes": 469884,
+     "sha256": "df8e32082b15f580f00648111eea0b0f224223c8a242af7e7146651f93aeb30b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4700,
+       "n_faces": 9396,
+       "extent": [
+        60.4,
+        49.2,
+        45.4
+       ],
+       "median_edge": 1.279,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M08_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_L_Talus.stl/content",
+     "bytes": 449384,
+     "sha256": "391d5e7967480c703cbbeac59b32c36b8f65f8f53c499c582effb2257a7a1eec",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4495,
+       "n_faces": 8986,
+       "extent": [
+        65.5,
+        46.6,
+        43.3
+       ],
+       "median_edge": 1.292,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M04_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_L_Calc.stl/content",
+     "bytes": 2226513,
+     "sha256": "b26471af36f519ca5a6b1bbdcac96954a216418f613be361cb545a2b9b665d07",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6000,
+       "n_faces": 11996,
+       "extent": [
+        68.4,
+        54.4,
+        81.9
+       ],
+       "median_edge": 1.364,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M04_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_L_Midfoot.stl/content",
+     "bytes": 5999921,
+     "sha256": "c0cfd36e186245e2d4942515ee5d28030a68ef5bdf157da90f63947abe22071f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 16123,
+       "n_faces": 32238,
+       "extent": [
+        121.7,
+        40.7,
+        82.0
+       ],
+       "median_edge": 1.194,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M08_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_R_1Met.stl/content",
+     "bytes": 1058682,
+     "sha256": "eb338aedbe03455b87fd2fa3c2112308d2f213a3d5cd2e3e7ade039516fa8f25",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2842,
+       "n_faces": 5680,
+       "extent": [
+        60.1,
+        32.9,
+        47.0
+       ],
+       "median_edge": 1.303,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M08_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_R_Midfoot.stl/content",
+     "bytes": 7258071,
+     "sha256": "40c4e05c10e310c4641e5a0422bc218a17cb991f8baccfb00150ea67845ba718",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 19518,
+       "n_faces": 38920,
+       "extent": [
+        122.4,
+        47.2,
+        74.7
+       ],
+       "median_edge": 1.163,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M08_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M08_R_Talus.stl/content",
+     "bytes": 446984,
+     "sha256": "337069d2b66d05096f25d1e281886ee00b75d39d2b96f0b31e108681b740c1f3",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4471,
+       "n_faces": 8938,
+       "extent": [
+        66.9,
+        48.2,
+        44.3
+       ],
+       "median_edge": 1.306,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M09_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_L_Calc.stl/content",
+     "bytes": 1794364,
+     "sha256": "4841bcbae1cd4429df40ebb5e82881d57cfabdc5450ae69f38a9169350944dfb",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4832,
+       "n_faces": 9660,
+       "extent": [
+        58.3,
+        44.4,
+        69.2
+       ],
+       "median_edge": 1.327,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M04_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_L_Talus.stl/content",
+     "bytes": 431784,
+     "sha256": "b65e1358776e607f2a74c1b54853a72457f0905ef4f2e0668d74c000c581e6f3",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4319,
+       "n_faces": 8634,
+       "extent": [
+        66.4,
+        50.0,
+        50.3
+       ],
+       "median_edge": 1.329,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M09_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_L_Midfoot.stl/content",
+     "bytes": 5311811,
+     "sha256": "6b2bf006eb235a00f800550caa0039cc085b4b91896ec36ca1cec732c401cb0a",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 14261,
+       "n_faces": 28458,
+       "extent": [
+        111.0,
+        38.6,
+        64.0
+       ],
+       "median_edge": 1.173,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M09_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_L_Talus.stl/content",
+     "bytes": 314484,
+     "sha256": "b39df7e6a093ab55ecb31e8f81ea9db753d66cb0778ffbfb2232f9dc20ed09b5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3146,
+       "n_faces": 6288,
+       "extent": [
+        57.6,
+        40.6,
+        39.9
+       ],
+       "median_edge": 1.32,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A12_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A12_L_Calc.stl/content",
+     "bytes": 1137984,
+     "sha256": "6fa679b4d152059682cf4c5320a2258ec9a684a8340902b545f88df06f33e88b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 11389,
+       "n_faces": 22758,
+       "extent": [
+        55.5,
+        48.2,
+        77.6
+       ],
+       "median_edge": 0.94,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A18_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_R_Talus.stl/content",
+     "bytes": 794484,
+     "sha256": "1db3991ab7e76e3bbdc1cfbb1ab6b4f66d7a1d0f91ab94621963abcc11d7d494",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7948,
+       "n_faces": 15888,
+       "extent": [
+        53.2,
+        43.1,
+        40.5
+       ],
+       "median_edge": 0.91,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A19_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A19_L_Calc.stl/content",
+     "bytes": 843584,
+     "sha256": "40bb901cbbbc19f3aebc00150ec6298364a5f71351d21663fc0005f47c3aa4f1",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 8441,
+       "n_faces": 16870,
+       "extent": [
+        63.0,
+        53.3,
+        86.5
+       ],
+       "median_edge": 1.17,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M03_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_R_1Met.stl/content",
+     "bytes": 948488,
+     "sha256": "579c6d0d0498e1298c516d127bec7d4c735063f5068c3cc74454c9cafd7eeffa",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2546,
+       "n_faces": 5088,
+       "extent": [
+        63.9,
+        28.4,
+        44.1
+       ],
+       "median_edge": 1.354,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M03_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_L_Talus.stl/content",
+     "bytes": 477184,
+     "sha256": "ad137d2459920282b17c0696eb56a28c085af46ed270995981918197e9cd5b80",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4775,
+       "n_faces": 9542,
+       "extent": [
+        61.2,
+        46.6,
+        44.0
+       ],
+       "median_edge": 1.277,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M03_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_L_Midfoot.stl/content",
+     "bytes": 5774999,
+     "sha256": "8936b4f58a08c49dd8f39f6e5b6ea7df36249be5dad66048752cbd770a86cd98",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 15562,
+       "n_faces": 31120,
+       "extent": [
+        120.4,
+        40.6,
+        80.8
+       ],
+       "median_edge": 1.222,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M03_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_L_Calc.stl/content",
+     "reason": "fetch: <urlopen error _ssl.c:1018: The handshake operation timed out>"
+    },
+    {
+     "name": "M03_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_L_1Met.stl/content",
+     "bytes": 936601,
+     "sha256": "12e07b87167f809860fa9d9ad635b73eed734953371ee07f98da0b6b2b902fa2",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2515,
+       "n_faces": 5026,
+       "extent": [
+        58.9,
+        30.4,
+        49.4
+       ],
+       "median_edge": 1.33,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M06_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_R_Midfoot.stl/content",
+     "bytes": 7360756,
+     "sha256": "c97ae69680f930704edf90f3a6c5fe8a9d6f43eea94c8454e2f824c93f56e921",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 19801,
+       "n_faces": 39570,
+       "extent": [
+        119.6,
+        43.5,
+        75.9
+       ],
+       "median_edge": 1.168,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M06_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_R_Talus.stl/content",
+     "bytes": 476884,
+     "sha256": "003cabe2af37f947c323a0525fbab7f73c579a06be66b94ef6965ea0efdddcc2",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4768,
+       "n_faces": 9536,
+       "extent": [
+        63.1,
+        49.9,
+        50.9
+       ],
+       "median_edge": 1.532,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M07_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M07_L_Midfoot.stl/content",
+     "bytes": 8519050,
+     "sha256": "99879deb1846b19ab9d3a10c604e6c802a606f06d6ea3a10d559d26cdbd5932f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 22904,
+       "n_faces": 45724,
+       "extent": [
+        126.3,
+        44.5,
+        74.5
+       ],
+       "median_edge": 1.11,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M07_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M07_R_1Met.stl/content",
+     "bytes": 1061023,
+     "sha256": "2fd6a879e01d250148d5ad0f1c9f612c792928ce2c7181e80f7bc8e7d9861644",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2850,
+       "n_faces": 5696,
+       "extent": [
+        66.4,
+        28.8,
+        49.1
+       ],
+       "median_edge": 1.304,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A18_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_R_Midfoot.stl/content",
+     "bytes": 11076304,
+     "sha256": "5d616507b8eaa65b47201f23202c38857a6feac47220be97bb603a5a25285cba",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 29798,
+       "n_faces": 59516,
+       "extent": [
+        111.0,
+        42.2,
+        84.4
+       ],
+       "median_edge": 0.901,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M07_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M07_R_Midfoot.stl/content",
+     "bytes": 8109476,
+     "sha256": "00253f5acfa8f1ee57b9a7ae2fd0cd7511ea414b21d38deab6f2e6135549c6a5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 21826,
+       "n_faces": 43620,
+       "extent": [
+        127.2,
+        40.6,
+        80.6
+       ],
+       "median_edge": 1.128,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M02_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_R_Talus.stl/content",
+     "bytes": 340684,
+     "sha256": "7dce176ec61e017e95b62718a1f4e0d0006ecce4785db09a33316bbb7a8f2977",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3408,
+       "n_faces": 6812,
+       "extent": [
+        56.3,
+        43.6,
+        43.2
+       ],
+       "median_edge": 1.342,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M02_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_R_Midfoot.stl/content",
+     "bytes": 5608434,
+     "sha256": "9c1ea43225cbf1d95d5ddf6635da78a30f3e0561ddef767721e2d0e5e0ac7b4d",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 15083,
+       "n_faces": 30130,
+       "extent": [
+        115.9,
+        43.1,
+        78.8
+       ],
+       "median_edge": 1.188,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M02_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_R_Calc.stl/content",
+     "bytes": 1969159,
+     "sha256": "8541315b23f3cf46db65cf9497fa4e6695328a2f57aa8cf7f7517f0bf697cbcf",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5293,
+       "n_faces": 10582,
+       "extent": [
+        60.2,
+        49.9,
+        75.9
+       ],
+       "median_edge": 1.329,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "A18_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_L_Talus.stl/content",
+     "bytes": 745084,
+     "sha256": "bf1953004efdff548205d6093e37c4ff934c502eb843010e6a3a3f0f9518703b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7456,
+       "n_faces": 14900,
+       "extent": [
+        53.7,
+        39.7,
+        39.0
+       ],
+       "median_edge": 0.919,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A18_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_L_Midfoot.stl/content",
+     "bytes": 10692087,
+     "sha256": "d2538272fbae6b151288c558bdebca839de899aa3efc59b202ad1b2226390e49",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 28829,
+       "n_faces": 57506,
+       "extent": [
+        111.0,
+        37.9,
+        81.5
+       ],
+       "median_edge": 0.894,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M02_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_R_1Met.stl/content",
+     "bytes": 919293,
+     "sha256": "c2a1db63e265f57265f31de1773cb05e922745b0951c883f884d5c928cc8a318",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2462,
+       "n_faces": 4920,
+       "extent": [
+        66.2,
+        29.0,
+        40.2
+       ],
+       "median_edge": 1.317,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M02_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_L_Talus.stl/content",
+     "bytes": 352384,
+     "sha256": "1dc30fc305ef5c94c2bca7e40840b60f289abb86be11f2f5956cd60afef76e93",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3525,
+       "n_faces": 7046,
+       "extent": [
+        54.3,
+        42.5,
+        41.7
+       ],
+       "median_edge": 1.302,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A18_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_L_Calc.stl/content",
+     "bytes": 1226884,
+     "sha256": "18d3ea69deffca867eb259cdbca75cfc4978275fe90d8c1cbdfaa6e4605d71dd",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 12295,
+       "n_faces": 24536,
+       "extent": [
+        55.8,
+        52.7,
+        75.5
+       ],
+       "median_edge": 0.926,
+       "closed": false,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M06_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_L_Talus.stl/content",
+     "bytes": 462684,
+     "sha256": "830889dfe7baa5732f614350d69b8b78ba0598f20baf5c03120ec7343b1d681c",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4628,
+       "n_faces": 9252,
+       "extent": [
+        62.1,
+        48.6,
+        48.5
+       ],
+       "median_edge": 1.552,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M06_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_L_Midfoot.stl/content",
+     "bytes": 8664692,
+     "sha256": "97722fd835f5be9d0f02d4b3c314766a61cef99c73bcca5e82d9b2557e31fa41",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 23374,
+       "n_faces": 46656,
+       "extent": [
+        119.0,
+        40.4,
+        78.7
+       ],
+       "median_edge": 1.114,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M02_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_L_Midfoot.stl/content",
+     "bytes": 5924969,
+     "sha256": "b39818c398110481d83d5685834eb5f0e5a2c42be47bc1270ac77f6d74752182",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 15910,
+       "n_faces": 31752,
+       "extent": [
+        116.3,
+        41.9,
+        73.1
+       ],
+       "median_edge": 1.162,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M02_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M02_L_Calc.stl/content",
+     "bytes": 2231321,
+     "sha256": "0bb31fe230b68d249b6e205faab4963dee6a6f5fb118444cebb1c0a1ee287ea1",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6008,
+       "n_faces": 12012,
+       "extent": [
+        58.9,
+        48.4,
+        77.4
+       ],
+       "median_edge": 1.282,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M06_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_L_Calc.stl/content",
+     "bytes": 2731323,
+     "sha256": "4b3f7852b5a7628f0ce26d220da015b3a87532dc88890993210df3c75efb388f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 7352,
+       "n_faces": 14700,
+       "extent": [
+        64.5,
+        51.7,
+        90.7
+       ],
+       "median_edge": 1.565,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "A18_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/A18_L_1Met.stl/content",
+     "bytes": 2026916,
+     "sha256": "c3bdbc78ff9ed636f8beeead1a04332d44f0b3656e411d6522ff5ef6263a94ce",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5499,
+       "n_faces": 10978,
+       "extent": [
+        59.4,
+        27.0,
+        39.0
+       ],
+       "median_edge": 0.886,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M14_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M14_R_Talus.stl/content",
+     "bytes": 129984,
+     "sha256": "982fb26b081da2054c9cbb1ae1882639916f50c41b5b19f4002fd09dde7d76c4",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1301,
+       "n_faces": 2598,
+       "extent": [
+        53.5,
+        42.5,
+        41.2
+       ],
+       "median_edge": 2.069,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M11_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M11_L_Talus.stl/content",
+     "bytes": 261684,
+     "sha256": "5d7b71b4f9a810de6e5ce86e0e8ac70ff854451bc2cb7a719c367c7ac1a23732",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2618,
+       "n_faces": 5232,
+       "extent": [
+        50.6,
+        37.6,
+        39.4
+       ],
+       "median_edge": 1.352,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M14_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M14_R_Calc.stl/content",
+     "bytes": 734172,
+     "sha256": "01b8ec4e66846636e2e803f1c444e1f63ecb7c42a420f56ad38adcf99d7653ce",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1976,
+       "n_faces": 3948,
+       "extent": [
+        58.4,
+        52.8,
+        77.8
+       ],
+       "median_edge": 2.248,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M03_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_R_Midfoot.stl/content",
+     "bytes": 5872735,
+     "sha256": "7320bcccbe353c8ad22e445ceb999f053274197bfaf4befb7100996515df1b8f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 15833,
+       "n_faces": 31634,
+       "extent": [
+        121.4,
+        40.8,
+        85.9
+       ],
+       "median_edge": 1.224,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M11_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M11_R_1Met.stl/content",
+     "bytes": 651455,
+     "sha256": "0c0766d2412e26de7bebbb038c58c39011f6fa960bc47105fcf969a0c80a78b8",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1750,
+       "n_faces": 3496,
+       "extent": [
+        59.5,
+        23.5,
+        36.2
+       ],
+       "median_edge": 1.333,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M11_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M11_R_Talus.stl/content",
+     "bytes": 265384,
+     "sha256": "41df5b590bf56b72fe2488d950270b0af93c33c0f990560d5340d3895f02af02",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2655,
+       "n_faces": 5306,
+       "extent": [
+        50.6,
+        39.2,
+        39.7
+       ],
+       "median_edge": 1.339,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M12_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M12_L_1Met.stl/content",
+     "bytes": 664741,
+     "sha256": "ab3eeae675994391f3e95f6ceb5c6b6e3f2484ee299978964d484e30de06c42b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1785,
+       "n_faces": 3566,
+       "extent": [
+        57.3,
+        29.2,
+        36.9
+       ],
+       "median_edge": 1.372,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M04_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_R_Midfoot.stl/content",
+     "bytes": 5746291,
+     "sha256": "9b1a203ae598087e985c4a0a96b0bdba3983b39072efe5dc8a762e324a1e1d70",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 15516,
+       "n_faces": 30996,
+       "extent": [
+        122.2,
+        39.2,
+        92.0
+       ],
+       "median_edge": 1.208,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M14_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M14_R_1Met.stl/content",
+     "bytes": 697991,
+     "sha256": "79a3dc74bf9e0dfdc393ac62e533678c0e68123b65b9aec9f5df3494635e5bdf",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1875,
+       "n_faces": 3746,
+       "extent": [
+        51.2,
+        26.2,
+        49.5
+       ],
+       "median_edge": 1.402,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M04_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_R_1Met.stl/content",
+     "bytes": 973891,
+     "sha256": "f20312e5ace0fd832bc804878b88f3590ac33546684cea24b6e6975911f387a0",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2611,
+       "n_faces": 5218,
+       "extent": [
+        64.7,
+        30.2,
+        48.4
+       ],
+       "median_edge": 1.331,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M12_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M12_L_Talus.stl/content",
+     "bytes": 139784,
+     "sha256": "6a180f88151ec436c9ad9190f3ac367aa622a566520d5645f612624038b5b66c",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1399,
+       "n_faces": 2794,
+       "extent": [
+        53.0,
+        38.6,
+        37.7
+       ],
+       "median_edge": 2.064,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M03_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M03_R_Calc.stl/content",
+     "bytes": 2241591,
+     "sha256": "d51f97c12ceac2996f66e399d5ee90cd331acaf3d03ad351c1e864aa1ab8adaf",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 6037,
+       "n_faces": 12070,
+       "extent": [
+        66.8,
+        51.4,
+        83.7
+       ],
+       "median_edge": 1.28,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M14_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M14_L_Calc.stl/content",
+     "bytes": 767572,
+     "sha256": "14caab3f0a54b4b18884ee9c8cbfc9c1455c1a85208edc81240f74fdf38602a6",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2069,
+       "n_faces": 4134,
+       "extent": [
+        60.7,
+        49.5,
+        75.9
+       ],
+       "median_edge": 2.177,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M12_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M12_R_1Met.stl/content",
+     "bytes": 664897,
+     "sha256": "ca961cc2e2b7d1042b532b287eed02906e8be6feb243fbe287378d4e49a03b57",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1789,
+       "n_faces": 3574,
+       "extent": [
+        53.4,
+        28.6,
+        41.0
+       ],
+       "median_edge": 1.397,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M12_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M12_R_Talus.stl/content",
+     "bytes": 129684,
+     "sha256": "02f32021d0bcc97ef59c8e5f3766dd54663ee38f3d137c22737d00dd517afa8b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1298,
+       "n_faces": 2592,
+       "extent": [
+        52.2,
+        41.9,
+        38.0
+       ],
+       "median_edge": 2.1,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_L_1Met.stl/content",
+     "bytes": 718591,
+     "sha256": "8e862a5980e450496a3a6e9ac24dfc9528ded337777517cac4177b8a30a756fb",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1931,
+       "n_faces": 3858,
+       "extent": [
+        58.6,
+        28.4,
+        41.2
+       ],
+       "median_edge": 1.364,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M04_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M04_R_Talus.stl/content",
+     "bytes": 449284,
+     "sha256": "073a185fdf63f7d0a5f36cb681e28bb058f199e3949cdb0b9b6432f6a59dca39",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4494,
+       "n_faces": 8984,
+       "extent": [
+        61.8,
+        50.2,
+        50.3
+       ],
+       "median_edge": 1.325,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_L_Calc.stl/content",
+     "bytes": 710148,
+     "sha256": "65646350abde5cadc462aec2456591f1927fc3075786d8bcf1582afbace6ba6f",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1911,
+       "n_faces": 3818,
+       "extent": [
+        52.8,
+        45.5,
+        80.0
+       ],
+       "median_edge": 2.249,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M13_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_L_Midfoot.stl/content",
+     "bytes": 1924548,
+     "sha256": "fa5c8e63af9458d5e9dd225bd7b266887dbb0ac47d5e1b991372765525579929",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5144,
+       "n_faces": 10296,
+       "extent": [
+        109.9,
+        42.8,
+        68.4
+       ],
+       "median_edge": 1.93,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M06_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M06_R_1Met.stl/content",
+     "bytes": 1329529,
+     "sha256": "4e278f20c0bfa854eab3bc64f5e7f4be61c8cccd8b71745ce035d879fd488c98",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3576,
+       "n_faces": 7148,
+       "extent": [
+        70.2,
+        32.8,
+        56.0
+       ],
+       "median_edge": 1.528,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_R_1Met.stl/content",
+     "bytes": 687055,
+     "sha256": "559247c8da94ae5b27e49492cea4b8c3e42e048359b9c8b8399013c440ace61b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1860,
+       "n_faces": 3716,
+       "extent": [
+        58.1,
+        27.3,
+        44.9
+       ],
+       "median_edge": 1.396,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_R_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_R_Calc.stl/content",
+     "bytes": 732891,
+     "sha256": "337ebbb9b8ed26bbccffe1d952f245df770332ac9bcb303b15f555a56f5cce70",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1976,
+       "n_faces": 3948,
+       "extent": [
+        50.4,
+        46.9,
+        81.0
+       ],
+       "median_edge": 2.227,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_R_Midfoot.stl/content",
+     "bytes": 2088683,
+     "sha256": "8e1dd96f23c85777f76d844c1c47beb7908a65039c4ebdd435415d9db367aff1",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 5550,
+       "n_faces": 11140,
+       "extent": [
+        110.2,
+        44.9,
+        69.2
+       ],
+       "median_edge": 1.884,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M13_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M13_R_Talus.stl/content",
+     "bytes": 129084,
+     "sha256": "b9d7d6af1252640bc4528d933570278d3b57cd31ca9ce8fa4f3280089ee7e2e4",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1292,
+       "n_faces": 2580,
+       "extent": [
+        55.9,
+        44.8,
+        42.6
+       ],
+       "median_edge": 2.131,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M14_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M14_L_1Met.stl/content",
+     "bytes": 663453,
+     "sha256": "b1d631ef4fc6f3f3844ecb63ee9975190d0a6ec4629e7e98ed85ae8f6f182e8d",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1785,
+       "n_faces": 3566,
+       "extent": [
+        54.9,
+        23.8,
+        42.8
+       ],
+       "median_edge": 1.369,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M05_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M05_R_1Met.stl/content",
+     "bytes": 1026628,
+     "sha256": "ca7489150971fa83e8a1206a173a1e0a1eb2147d8ae88a54cf3a2c54ecbede85",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2752,
+       "n_faces": 5500,
+       "extent": [
+        66.4,
+        29.6,
+        36.4
+       ],
+       "median_edge": 1.53,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M09_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_R_1Met.stl/content",
+     "bytes": 869871,
+     "sha256": "1d87854be6b431eb9de90deec16ba45b49fc9cb9d24d4d4618519f5758e7aeb2",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2335,
+       "n_faces": 4666,
+       "extent": [
+        58.4,
+        27.7,
+        33.9
+       ],
+       "median_edge": 1.283,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M09_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_R_Midfoot.stl/content",
+     "bytes": 5560210,
+     "sha256": "49d141590e11ec31ba35853ca1878fb74dde40b2a2d7f2203e1c6f4b5a545640",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 14910,
+       "n_faces": 29768,
+       "extent": [
+        113.2,
+        44.1,
+        66.7
+       ],
+       "median_edge": 1.171,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M09_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M09_R_Talus.stl/content",
+     "bytes": 323284,
+     "sha256": "3f7214c9631e94323c1cb8d8d13d015701e80c54a2ff0a26a51789927f883e8a",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3234,
+       "n_faces": 6464,
+       "extent": [
+        56.6,
+        40.2,
+        39.8
+       ],
+       "median_edge": 1.306,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M10_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_L_1Met.stl/content",
+     "bytes": 942687,
+     "sha256": "fdca37030773852ef5cb48f2b286650a63fbec413310c6f188ac15d143602ff5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2534,
+       "n_faces": 5064,
+       "extent": [
+        57.9,
+        28.2,
+        44.6
+       ],
+       "median_edge": 1.291,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M10_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_L_Calc.stl/content",
+     "bytes": 567923,
+     "sha256": "273ba6b6f0613ab9d88e583f1caceb020ec56cebdce974230b751f4e7a48a659",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1531,
+       "n_faces": 3058,
+       "extent": [
+        54.2,
+        46.7,
+        81.5
+       ],
+       "median_edge": 2.349,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M10_L_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_L_Midfoot.stl/content",
+     "bytes": 6256490,
+     "sha256": "204081c02021f41cba008eeee103a817d12efb80595cb5ebab995a2739674a36",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 16767,
+       "n_faces": 33490,
+       "extent": [
+        111.1,
+        38.2,
+        72.8
+       ],
+       "median_edge": 1.133,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M10_L_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_L_Talus.stl/content",
+     "bytes": 107884,
+     "sha256": "43d4508bc55292a4cb35f36c20003debd5b29e5f7d952eff5ac1d90637c7a27b",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1080,
+       "n_faces": 2156,
+       "extent": [
+        52.2,
+        41.4,
+        41.7
+       ],
+       "median_edge": 2.218,
+       "closed": true,
+       "bone": "talus",
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M10_R_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_R_1Met.stl/content",
+     "bytes": 849787,
+     "sha256": "2ddd69b962fe4584b2e31a622cff8ef0f73552732e038cc76793fc1b96f7abbf",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 2280,
+       "n_faces": 4556,
+       "extent": [
+        57.6,
+        27.2,
+        41.6
+       ],
+       "median_edge": 1.321,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M10_R_Midfoot.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_R_Midfoot.stl/content",
+     "bytes": 6372660,
+     "sha256": "a5e4415eefea772196377191dacc65ad66a638f530591f66d06b96ad33ec59a9",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 17068,
+       "n_faces": 34088,
+       "extent": [
+        114.0,
+        43.5,
+        66.5
+       ],
+       "median_edge": 1.149,
+       "closed": true,
+       "bone": null,
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M10_R_Talus.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M10_R_Talus.stl/content",
+     "bytes": 360284,
+     "sha256": "c89e156a8bafc6ed085104aaceca078f91a780902360bfc27bf367eefa066edc",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 3604,
+       "n_faces": 7204,
+       "extent": [
+        53.6,
+        41.8,
+        43.1
+       ],
+       "median_edge": 1.3,
+       "closed": true,
+       "bone": "talus",
+       "side": "R"
+      }
+     ]
+    },
+    {
+     "name": "M11_L_1Met.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M11_L_1Met.stl/content",
+     "bytes": 670452,
+     "sha256": "237bc2983699dddade0e2c51ee1c730593ef8fdc98ac64eaa83590b51fa87dd6",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 1803,
+       "n_faces": 3602,
+       "extent": [
+        56.6,
+        22.4,
+        45.4
+       ],
+       "median_edge": 1.352,
+       "closed": true,
+       "bone": null,
+       "side": "L"
+      }
+     ]
+    },
+    {
+     "name": "M11_L_Calc.stl",
+     "address": "https://zenodo.org/api/records/3464747/files/M11_L_Calc.stl/content",
+     "bytes": 1665435,
+     "sha256": "a4768f86366ed0adb3d27191f97ed78b091162e3808b3ffe74e1b57d0173b5b5",
+     "md5_ok": true,
+     "surfaces": [
+      {
+       "item": "stl",
+       "n_points": 4491,
+       "n_faces": 8978,
+       "extent": [
+        57.8,
+        47.1,
+        75.5
+       ],
+       "median_edge": 1.387,
+       "closed": true,
+       "bone": "calcaneus",
+       "side": "L"
+      }
+     ]
+    }
+   ],
+   "skipped": {
+    "txt": 4
+   },
+   "n_files": 121,
+   "n_surfaces": 120,
+   "bones": {
+    "talus": {
+     "L": 15,
+     "R": 18,
+     "?": 0
+    },
+    "calcaneus": {
+     "L": 19,
+     "R": 6,
+     "?": 0
+    }
+   },
+   "donors": null,
+   "sex": null,
+   "reason": "1 of 121 files failed"
+  },
+  {
+   "id": "zenodo-talocrural-ssm-4274217",
+   "ok": false,
+   "kind": "archive",
+   "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+   "sha256": null,
+   "bytes": null,
+   "files": [
+    {
+     "name": "KSBL_L_01_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_fibula.ply",
+     "bytes": 1386590,
+     "sha256": "2e908bafed82e05d0491b479e7468250cf6536c7080c98d4bba9d0f311cb3893",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_01_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_talus.ply",
+     "bytes": 1399075,
+     "sha256": "44aa8c430f8aac34dfe579a982606ca445c6ae564bc09079d20a3fd11a400956",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_01_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_tibia.ply",
+     "bytes": 1396646,
+     "sha256": "8ecce136c1b2b148a0bb1a5ee89bbfe9ebbe0193d8444742d6c1392acfb6d9a7",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_02_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_fibula.ply",
+     "bytes": 1387601,
+     "sha256": "dc9941a5947465014833b5156ae82f3ea3b23b7daec1fcdf56d497e53deb9bf8",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_02_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_talus.ply",
+     "bytes": 1402457,
+     "sha256": "eba5ff5389821d209c2dcd8a8567f878d7d56796c170f6e129bf55a0617fd503",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_02_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_tibia.ply",
+     "bytes": 1400317,
+     "sha256": "9d489009536750208839f6cc06963725e3838ce2805a67d811b6465a0dcf83fa",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_03_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_fibula.ply",
+     "bytes": 1387662,
+     "sha256": "dedd585e4630d3deb641c8a07c637f45e6bc7c1089b6bd0bd5e9fbfffaae279f",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_03_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_talus.ply",
+     "bytes": 1397150,
+     "sha256": "f197eebe82f7410a7fd182c7c8cae9a968a36175a61e16fb50d87e0fd882930e",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_03_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_tibia.ply",
+     "bytes": 1395846,
+     "sha256": "2638b125660487a3ee80467e0f28350b21b7d3627b2be9c6e4f951f12a2ca970",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_04_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_fibula.ply",
+     "bytes": 1387612,
+     "sha256": "123b0208234d9d404c01afaad84a80579eb460f91207bb506bc3635056a06605",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_04_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_talus.ply",
+     "bytes": 1402066,
+     "sha256": "d0fb41c04491667831673954a48e0127851aee49c234894f39615b9d89f9c754",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_04_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_tibia.ply",
+     "bytes": 1401867,
+     "sha256": "004bae417ad44eba14466eea4a5e66ee0a8e15033a0b2ef77317575ac61647d4",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_05_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_fibula.ply",
+     "bytes": 1387338,
+     "sha256": "b0afe7f89d12ae09a76c4d6b0db9544efbc66b392c140b30fa8e255c09cd6ec8",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_05_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_talus.ply",
+     "bytes": 1402250,
+     "sha256": "f94c878e1469f70b0091d1ef7b03d42f30753978dd6fe5a2f22e64d1f4e156bb",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_05_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_tibia.ply",
+     "bytes": 1398884,
+     "sha256": "6b1906676ffdd2bcad749889460e96460a5278c994aa6b1360c97340a1e4af74",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_06_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_fibula.ply",
+     "bytes": 1387493,
+     "sha256": "ad15a5633755fe6cb26d9ef2aaded7a7e6aeca112da04381f590e3c6b3eeca8d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_06_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_talus.ply",
+     "bytes": 1400030,
+     "sha256": "c500e30ffa80803894aa52d7ecf60c26490da7f184a49c4382bbfb93ef68299b",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_06_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_tibia.ply",
+     "bytes": 1399659,
+     "sha256": "50c6cc38a0130ad8f437d3cec79d64011b868633ace388ad12332184abec8c69",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_07_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_fibula.ply",
+     "bytes": 1385222,
+     "sha256": "680b4d00c358ef80fc785efd9fb44e7a356138149c2e88ff2b173e7552830d53",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_07_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_talus.ply",
+     "bytes": 1399838,
+     "sha256": "26e4fbe75fd27f6390661441e9f8de2045906904f3bdc6106de4c0ce150d27b7",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_07_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_tibia.ply",
+     "bytes": 1397436,
+     "sha256": "1283de0a6302d35869c25633a89c0c428025212c38497af54b2bc9904b8c06c6",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_08_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_fibula.ply",
+     "bytes": 1387393,
+     "sha256": "942108acd89aaaf509f13c79579537a943d436c5663bec5a383ce54a48a00583",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_08_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_talus.ply",
+     "bytes": 1398157,
+     "sha256": "7f1b9cdcef2244e5e62a00b910c4df71e487115634cccfa714c8b551cae13143",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_08_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_tibia.ply",
+     "bytes": 1395715,
+     "sha256": "f3d99eba6eeaa96840b1694806c80d37d44a30febb36cc4aae8f476237b1a64b",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_09_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_fibula.ply",
+     "bytes": 1387491,
+     "sha256": "122ff52c0f7db8d65d44e977b09e2780369745f3f36bd053b23a2f40d68bb820",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_09_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_talus.ply",
+     "bytes": 1403783,
+     "sha256": "755b6832df71d85ef8539ab2576dec85019526afebdfff83ad0c879c672d6753",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_09_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_tibia.ply",
+     "bytes": 1400639,
+     "sha256": "ac02450f1a45362e9be6acebf14cb22384bbee2e6794c6e8e9741471546b8044",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_10_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_fibula.ply",
+     "bytes": 1389231,
+     "sha256": "9f1f672d0658d73483ac35aacef647a0815363689e86ab99d39b80d51b4e090d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_10_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_talus.ply",
+     "bytes": 1405155,
+     "sha256": "16b2e2f17c23450301490cd6a38db7bbd35ab4c5a68165f81d3c9c10a99324d1",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_10_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_tibia.ply",
+     "bytes": 1404439,
+     "sha256": "2647cc207f5906efe97533bfe0e4d705fa10457df6ae252d80cb388d360d29a1",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_11_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_fibula.ply",
+     "bytes": 1387511,
+     "sha256": "b074e0e2438a7e67ae0e0e9f3945598055bfc7fed416ab9a81601bd51ca9cc1d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_11_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_talus.ply",
+     "bytes": 1400882,
+     "sha256": "9a12cd8966f86af5d89f785569cacf4a6117bd7f8e4793055222ee021b324fd7",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_11_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_tibia.ply",
+     "bytes": 1397248,
+     "sha256": "e48c7698b153d27a96ea2f8a712b07bc1ae8d410a54159669b849ed4c941d36a",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_12_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_fibula.ply",
+     "bytes": 1387355,
+     "sha256": "c33506ae370a45fd84d110b91e7a5d02306cae05e7bcc1290e9f7a1c5429e8fd",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_12_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_talus.ply",
+     "bytes": 1402224,
+     "sha256": "9de9a3b044434e5e9b1f8de30c1bbe999219c8a2e8de5f085a9d1b9947089aa3",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_12_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_tibia.ply",
+     "bytes": 1398309,
+     "sha256": "dcb45de1aff9bdb40f89567edd4a89ecc016a28c1e8102a62fbf14e159ba9a07",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_13_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_fibula.ply",
+     "bytes": 1388256,
+     "sha256": "085f0a47a8a0a50a9f91d63b53eff02e33a4af5f1d532d5ef65d31b19257801d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_13_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_talus.ply",
+     "bytes": 1406625,
+     "sha256": "910ae3920b1a5a30d40f23a2885eb3696fd847da104d678cb55d16b293f22c8b",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_L_13_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_tibia.ply",
+     "bytes": 1406124,
+     "sha256": "29aaf43cc4e40eddfee0e6a15fe7858f9fd8c6dacc7571e6fac07a2fa966387b",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_01_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_fibula.ply",
+     "bytes": 1407492,
+     "sha256": "5de068002a1673fbb8a435b1c02d28f7fb10bd1c11c7ae16f96d02c7fa23ce0b",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_01_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_talus.ply",
+     "bytes": 1401386,
+     "sha256": "4a4cd5cf4780ad476d1a3f3cd5beb65dd57e46a91ce72b0ae303f24637686219",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_01_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_tibia.ply",
+     "bytes": 1398547,
+     "sha256": "1f9402d892b541bbf64693bdad81d2b193a7f84c174c79871c6ac5ea0a9714f5",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_02_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_fibula.ply",
+     "bytes": 1406900,
+     "sha256": "9771df4dbe9b709f1e56eea3584a2b576f46d4c80a27801fe179fd3f19df1741",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_02_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_talus.ply",
+     "bytes": 1399287,
+     "sha256": "70491287e8de1836990b8a772304fedfe6e884a1bdefff9b4dcf26b3db299d8d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_02_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_tibia.ply",
+     "bytes": 1394849,
+     "sha256": "7ad085cd4ac28da2c3a89cfbb4c5210a8b21b7747ac5962202f3216e9cf05517",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_03_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_fibula.ply",
+     "bytes": 1407486,
+     "sha256": "f07498d12cd6a5f2a398b86c42a20b281d7a62e33ca22ff7c2db2e1632e78d8e",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_03_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_talus.ply",
+     "bytes": 1395713,
+     "sha256": "bb6bef4ca3a1009eb59b38e5240223c65aab1d02171bfd09f6a84ee4f866c93e",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_03_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_tibia.ply",
+     "bytes": 1394709,
+     "sha256": "882de6f6aed3f3966f72375b24a5c1b814ead34dffbbb7c7ef1756295a52a168",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_04_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_fibula.ply",
+     "bytes": 1407265,
+     "sha256": "201c81214496e35df8aace35e8d01829d3f293b9eb0565e44d7395ac72227c6d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_04_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_talus.ply",
+     "bytes": 1396320,
+     "sha256": "8bb9fb3dcb54583e15f0ff689075898f5fbf015b1621f73c233b668da18f35ab",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_04_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_tibia.ply",
+     "bytes": 1394793,
+     "sha256": "7a7b75e1a8a201655f8ea85fd29ad87ffbed43dd1d20fc570a9bff31896da958",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_05_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_fibula.ply",
+     "bytes": 1407556,
+     "sha256": "29a7d7ab936c016e8dabf5474d00c96cc4869f975a9f6fd56db254fa8e4a6b85",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_05_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_talus.ply",
+     "bytes": 1391628,
+     "sha256": "3ee18df4e211b83e6edb9ba4d34cd12af96f6e554a7c87f7456c1b09665dbb6e",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_05_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_tibia.ply",
+     "bytes": 1391726,
+     "sha256": "a4a60e41377767587105e9454ac735f198491e94b8e5f5dea15bcbf91b35e261",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_06_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_fibula.ply",
+     "bytes": 1407595,
+     "sha256": "3e42c00c70147fbaca24970e36b0364a07d2da93dbeba067a698c1f85b543420",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_06_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_talus.ply",
+     "bytes": 1393530,
+     "sha256": "d11c48968b51e971c3380c1efb6008100e479830793259b8d23003254f788ddb",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_06_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_tibia.ply",
+     "bytes": 1392311,
+     "sha256": "d7486aa496ecfaed3dd8a6f292292933bb7a2aa13258e4042d1377b444b977de",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_07_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_fibula.ply",
+     "bytes": 1407350,
+     "sha256": "afb165a587b0067d2c7fd5817faf6457e6e49324eb39c66944338ebc1c2ed512",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_07_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_talus.ply",
+     "bytes": 1394198,
+     "sha256": "7902fe7d97cadf9cdd42a78d09f974dff2919a4dd5a93ffbd19d7f7a30ca8274",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_07_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_tibia.ply",
+     "bytes": 1394653,
+     "sha256": "e05eb67729bb45ecd49fa486e63c92ac7fd1c172464ea17833f92af2b122dded",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_08_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_fibula.ply",
+     "bytes": 1407355,
+     "sha256": "47c57e42b4f706ffa6d6686063d623a0565f86529fbdee666c66b5f10d001d45",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_08_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_talus.ply",
+     "bytes": 1394837,
+     "sha256": "6af081c49f2717bcdf7afd1a8c28a0a0b41e1d668fe2dd1c1e8af98c215d5162",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_08_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_tibia.ply",
+     "bytes": 1395109,
+     "sha256": "4910509b1dac5475939f8d1d519fe45c8d67ab78ea7a5383344ae9665c75504d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_09_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_fibula.ply",
+     "bytes": 1401787,
+     "sha256": "b43739ea6bcb0b8687b82b6d5e97b263cf191a0c7c907b869418cd1bae5c4294",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_09_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_talus.ply",
+     "bytes": 1397113,
+     "sha256": "79cec0e31693c0b6d876d4ecf8db3decd31e9f599237dff5f5a63213f5c752c7",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_09_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_tibia.ply",
+     "bytes": 1396957,
+     "sha256": "1517a4e5531a433d575b30b06247af2beea5006a966d181a82b00c5f87976fee",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_10_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_fibula.ply",
+     "bytes": 1407510,
+     "sha256": "40f230ad953a90901492ec481084a59db5a93c6b8342deadf12d63fd6341e26f",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_10_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_talus.ply",
+     "bytes": 1395780,
+     "sha256": "8ba9b5b3246f9176a81bb37e1d5f313a42ecb0ffbe5d803164f7a87bf60c35ac",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_10_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_tibia.ply",
+     "bytes": 1395608,
+     "sha256": "17a868e1bfd894eda7ea0a6eb03540071a686534f8ffd77c40e66c716b248532",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_11_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_fibula.ply",
+     "bytes": 1406321,
+     "sha256": "e6362f1f6ef006edcd1b652fd718330bb812c07c2de43a97df0357c2a4722bf4",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_11_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_talus.ply",
+     "bytes": 1398377,
+     "sha256": "30b78ea5fa3df801b2ddc0ac1d62d87d9b0bb7fa8922e0c9f935e988b1cfa6d0",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_11_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_tibia.ply",
+     "bytes": 1395824,
+     "sha256": "bb98a51d585d7a29dc21dd39e2959f699d8e66c7026b56e448ed815be5a4dee8",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_12_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_fibula.ply",
+     "bytes": 1407350,
+     "sha256": "119a004768ffd0043d4905e78fc0588007edb2df4a2ca502f3b170c09ea6c4b3",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_12_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_talus.ply",
+     "bytes": 1396935,
+     "sha256": "8e006cff3c3186eaf55d14b2dd0926a63f70dd386d0a19e594c9a7d3218b12d9",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_12_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_tibia.ply",
+     "bytes": 1397364,
+     "sha256": "7ce1d87fbd932c3ac0f07860e2172689077a0dfe41385768f515677239758956",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_13_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_fibula.ply",
+     "bytes": 1407379,
+     "sha256": "2a94093b53ac09f936c66201e605da345ff392b281ed2d80f8cb6ae202ee986e",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_13_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_talus.ply",
+     "bytes": 1394210,
+     "sha256": "4f5e895f81cf430f19d8a9c4ba0eb184b3b783bc04d8103c97ae3257c121ffe5",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_13_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_tibia.ply",
+     "bytes": 1394387,
+     "sha256": "5dee218e1763563ef1b3092ad7687763cfaca5d32acf690832e6ada2ac0aa9fd",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_14_fibula.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_fibula.ply",
+     "bytes": 1407584,
+     "sha256": "4b2876d09150804b86b1888cb5890c1caecad0536676c6846db484270dfd5030",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_14_talus.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_talus.ply",
+     "bytes": 1400318,
+     "sha256": "ef52aee6d088623bfec5f905ec00643258dd9fcbae8bbb91ef12af7630e581a8",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    },
+    {
+     "name": "KSBL_R_14_tibia.ply",
+     "address": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content",
+     "member": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_tibia.ply",
+     "bytes": 1402446,
+     "sha256": "b8750762885df23d0d7f002be2967094e5dc9d835a0335160fd14bbcf92e382d",
+     "md5_ok": null,
+     "reason": "read: ply file: PLY face layout is not a single vertex_indices list"
+    }
+   ],
+   "skipped": {
+    "m": 15,
+    "mat": 6,
+    "xlsx": 6,
+    "k": 136,
+    "xplt": 324,
+    "txt": 1,
+    "pts": 2,
+    "": 1,
+    "md": 1,
+    "dcm": 325
+   },
+   "n_files": 81,
+   "n_surfaces": 0,
+   "bones": {},
+   "donors": null,
+   "sex": null,
+   "reason": "81 of 81 files failed"
+  },
+  {
+   "id": "dryad-arch-recoil-866t1g1vt",
+   "ok": false,
+   "kind": "file",
+   "address": "https://datadryad.org/api/v2/files/2235063/download",
+   "sha256": null,
+   "bytes": null,
+   "files": [
+    {
+     "name": "download",
+     "address": "https://datadryad.org/api/v2/files/2235063/download",
+     "reason": "fetch: HTTP 401"
+    }
+   ],
+   "skipped": {},
+   "n_files": 1,
+   "n_surfaces": 0,
+   "bones": {},
+   "donors": 7,
+   "sex": null,
+   "reason": "1 of 1 files failed"
+  },
+  {
+   "id": "ct-franciosa-cad-foot",
+   "ok": false,
+   "kind": "archive",
+   "address": "https://zenodo.org/api/records/5192130/files/Human%20foot%20model.zip/content",
+   "sha256": null,
+   "bytes": null,
+   "files": [],
+   "skipped": {
+    "x_t": 1,
+    "sat": 1,
+    "step": 1,
+    "sldprt": 8,
+    "sldasm": 1
+   },
+   "n_files": 0,
+   "n_surfaces": 0,
+   "bones": {},
+   "donors": 1,
+   "sex": "m",
+   "reason": "no surface file"
+  },
+  {
+   "id": "bodyparts3d-2025-cc-by",
+   "ok": false,
+   "kind": "archive",
+   "address": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+   "sha256": null,
+   "bytes": null,
+   "files": [],
+   "skipped": {},
+   "n_files": 0,
+   "n_surfaces": 0,
+   "bones": {},
+   "donors": 1,
+   "sex": null,
+   "reason": "2234 surface files, over the limit 400"
+  }
+ ]
+}
