@@ -4965,6 +4965,14 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         it ran (the loop fingerprints that folder). Re-cut as T5c4 from
         those files; check files now go in before any task starts, never
         during a run.
+        T5c4 landed 3 Dec (six checks green, on its second attempt). The
+        first attempt asked an archive's size with its byte 0, which is
+        the first member's header, so a member nobody listed was read;
+        the size is now asked past the archive's end. Two faults the
+        checkers found are older than T5c4 and stay for a later task: a
+        server's Content-Length that is not a number escapes the fetch
+        as a plain error instead of a refusal, and an address with a
+        space passes the address test but fails at request time.
         Next: the real probe of the foot's rows on a runner, and
         T5c, which keeps a record's
         or an archive's list of measured files in its ledger row so
@@ -5146,10 +5154,42 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     own formulas, the field against a brute-force one, the pass rules
     with 34 wrong sculpts refused, a closed outward mesh, the 24-view
     turn sheet, and a 1,115-stroke sculpt within time and memory):
-    strokes to field, mesh and turn. S2, the first sculpts: talus and calcaneus, the two bones
-    the owner judged by eye before, shown to the owner pass by pass. S3,
-    the rest of the 206 (one side sculpted, its pair mirrored; about 121
-    distinct shapes), all at once once S2 shows the method holds.
+    strokes to field, mesh and turn. Landed 3 Dec, all seven checks
+    green on the first attempt (the 1,115-stroke sculpt meshed in 4 s
+    and turned in 17 s, at 250 MB). The checkers noted two edges for a
+    later pass: the command creates its output folder outside its
+    error handling, so a bad --out prints a traceback; and strokes at
+    absurd coordinates (1e200 mm) give a degenerate grid instead of a
+    refusal.
+  - 3 Dec, the owner: "build the entire 206 bone skeleton from clay at
+    once not bone by bone". So the old S2 (talus and calcaneus first) and
+    S3 (the rest later) are replaced by one sculpt of the whole skeleton,
+    pass by pass:
+    - S2, the armature (task T9b, seven checks): a program,
+      make_armature.py, writes armature.json. It places every one of the
+      120 shapes (a paired bone is sculpted as the left and mirrored) in
+      one 1.75 m man in the anatomical position: its box, its axes, its
+      ends and joint surfaces, and the Gray pages it follows. It also
+      lists the 182 joints with their kind and gap. The checks cover the
+      shapes and boxes, the joints, the 15 head and neck landmarks of
+      landmarks.py, the body's levels (shoulder, elbow, wrist, knee,
+      ankle), the long bones' and the column's lengths, the pose (palms
+      forward, the column's four curves) and that the program writes
+      exactly the file. They were proven on a stick skeleton of the
+      supervisor's, which passes them all, and they caught 42 of 42
+      planted mistakes.
+    - S3, the skeleton kit (task T9c, after T9a lands): it assembles the
+      206 from the per-shape sculpts (the right side mirrored) and draws
+      the whole-body 24-view turn and a sheet per region. It also finds
+      where two bones overlap, reports each bone's numbers, and sets each
+      bone beside its Gray plates.
+    - S4, the sculpt (T9d): one pass at a time across all 206 bones
+      (clay, then fill, detail and paint), with region sculptors working
+      in parallel. The regions are the cranium and ear; the face; the
+      cervical and thoracic column; the lumbar column, sacrum, coccyx and
+      leg; the thorax; the arm; the carpals and metacarpals; the hand's
+      phalanges; the tarsals and metatarsals; and the foot's phalanges.
+      After each pass, the whole skeleton's turn goes to the owner.
 
 ### Waiting on the owner
 
