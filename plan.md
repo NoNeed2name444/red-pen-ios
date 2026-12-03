@@ -5262,6 +5262,10 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           stick looks like a disc). It was proven on a planted
           stick-shaped pisiform (0.34, caught). The lunate is now Gray's
           crescent, deeply hollowed below (p. 224, Fig. 222).
+        - [x] Tarsus and metatarsals: done on the first cut, all seven
+          checks green. For the fill pass: the calcaneus is boxy from the
+          side and its sustentaculum is a square tab (Figs. 264 to 267);
+          the metatarsal shafts are thin.
         - [ ] Head: the second cut stopped on the frontal alone. It was a
           solid cone, where Gray's frontal is a cockle-shell: a thin
           squama curving up and back to the coronal suture, with

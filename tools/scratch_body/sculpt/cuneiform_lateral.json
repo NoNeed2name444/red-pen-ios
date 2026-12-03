@@ -1,0 +1,142 @@
+{
+ "bone": "cuneiform_lateral",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      49.26,
+      47.885,
+      27.97
+     ],
+     "half": [
+      6.3,
+      4.0,
+      10.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.0,
+     "k": 2.5,
+     "note": "dorsal surface oblong, the base of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      49.26,
+      42.885,
+      27.97
+     ],
+     "half": [
+      6.0,
+      4.0,
+      10.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.0,
+     "k": 2.5,
+     "note": "upper part of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      49.56,
+      37.885,
+      27.27
+     ],
+     "half": [
+      5.3,
+      4.0,
+      9.2
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.0,
+     "k": 2.5,
+     "note": "lower part, narrowing"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      49.56,
+      32.885,
+      26.97
+     ],
+     "half": [
+      4.3,
+      3.0,
+      8.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 2.5,
+     "k": 2.5,
+     "note": "the wedge narrowing to a rounded plantar margin"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      52.76,
+      47.885,
+      19.97
+     ],
+     "r": 3.5,
+     "k": 3.0,
+     "note": "postero-lateral angle prolonged backward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      52.26,
+      37.385,
+      22.97
+     ],
+     "r": 3.5,
+     "k": 2.0,
+     "note": "posterior lateral facet for the cuboid"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      49.26,
+      40.385,
+      32.97
+     ],
+     "r": 4.0,
+     "k": 2.0,
+     "note": "anterior surface, triangular, for the third metatarsal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      47.26,
+      44.385,
+      21.47
+     ],
+     "r": 4.0,
+     "k": 2.0,
+     "note": "posterior surface for the navicular"
+    }
+   ],
+   "note": "Checked Fig. 282 (postero-medial) and Fig. 283 (lateral) of the left third cuneiform: wedge-shaped with the base uppermost, between the second cuneiform and the cuboid; shaped the oblong dorsal surface with its postero-lateral angle prolonged backward, the triangular anterior surface for the third metatarsal and the large posterior facet for the cuboid on its lateral side."
+  }
+ ]
+}

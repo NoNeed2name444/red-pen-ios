@@ -1,0 +1,193 @@
+{
+ "bone": "talus",
+ "side": "left",
+ "grid_mm": 0.7,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      44.13,
+      60.394,
+      -44.391
+     ],
+     "half": [
+      16.0,
+      12.0,
+      13.5
+     ],
+     "turn": [
+      4.738,
+      -97.387,
+      -4.157
+     ],
+     "round": 7.0,
+     "k": 3.0,
+     "note": "body, cuboidal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.028,
+      64.375,
+      -43.226
+     ],
+     "b": [
+      38.13,
+      64.375,
+      -44.786
+     ],
+     "ra": 11.0,
+     "rb": 11.0,
+     "k": 3.0,
+     "note": "trochlea: convex from before backward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      50.126,
+      62.7,
+      -36.284
+     ],
+     "r": 9.5,
+     "k": 3.0,
+     "note": "trochlea broader in front: its lateral front corner"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.245,
+      62.7,
+      -38.105
+     ],
+     "r": 9.5,
+     "k": 3.0,
+     "note": "trochlea broader in front: its medial front corner"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      52.204,
+      59.495,
+      -44.434
+     ],
+     "r": 9.0,
+     "k": 3.0,
+     "note": "lateral surface: large triangular facet for the lateral malleolus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      58.112,
+      52.431,
+      -43.341
+     ],
+     "r": 5.0,
+     "k": 3.0,
+     "note": "lateral process below the fibular facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      35.68,
+      60.005,
+      -41.484
+     ],
+     "r": 8.5,
+     "k": 3.0,
+     "note": "medial surface: pear-shaped facet for the medial malleolus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      47.988,
+      56.776,
+      -58.428
+     ],
+     "r": 6.0,
+     "k": 3.0,
+     "note": "posterior process, lateral to the flexor groove"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      39.356,
+      58.039,
+      -31.062
+     ],
+     "b": [
+      36.72,
+      53.792,
+      -18.652
+     ],
+     "ra": 10.0,
+     "rb": 9.5,
+     "k": 3.0,
+     "note": "neck, forward and medialward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      43.275,
+      51.122,
+      -10.961
+     ],
+     "b": [
+      30.392,
+      50.624,
+      -12.7
+     ],
+     "ra": 8.5,
+     "rb": 8.5,
+     "k": 3.0,
+     "note": "head: large, oval and convex, for the navicular"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      32.69,
+      50.599,
+      -22.534
+     ],
+     "r": 6.0,
+     "k": 2.5,
+     "note": "middle calcaneal facet under the neck"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      58.772,
+      43.401,
+      -32.995
+     ],
+     "b": [
+      32.216,
+      42.819,
+      -30.455
+     ],
+     "ra": 4.5,
+     "rb": 4.0,
+     "k": 1.5,
+     "press": true,
+     "note": "sulcus tali, oblique, broader in front"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      40.735,
+      83.188,
+      -41.581
+     ],
+     "r": 7.0,
+     "k": 1.5,
+     "press": true,
+     "note": "trochlea slightly concave from side to side"
+    }
+   ],
+   "note": "Read Fig. 270 to Fig. 273 (left talus from above, below and the two sides): the cuboidal body under its trochlea, convex from before backward and broader in front, the medial and lateral malleolar facets on its sides, the posterior process behind, the constricted neck turned forward and medialward to the large oval head for the navicular; the sulcus tali pressed obliquely between the posterior and middle calcaneal facets below."
+  }
+ ]
+}

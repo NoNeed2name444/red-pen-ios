@@ -1,0 +1,160 @@
+{
+ "bone": "cuneiform_medial",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      25.25,
+      26.645,
+      30.775
+     ],
+     "half": [
+      6.6,
+      4.5,
+      11.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.5,
+     "k": 3.0,
+     "note": "plantar surface, rough, the base of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      25.25,
+      32.145,
+      31.275
+     ],
+     "half": [
+      7.2,
+      5.0,
+      11.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.5,
+     "k": 3.0,
+     "note": "lower part, the broad base of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      25.75,
+      38.145,
+      30.275
+     ],
+     "half": [
+      6.0,
+      5.0,
+      10.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.5,
+     "k": 3.0,
+     "note": "middle of the wedge, narrowing upward"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      25.75,
+      43.645,
+      30.275
+     ],
+     "half": [
+      4.8,
+      4.5,
+      10.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 3.5,
+     "k": 3.0,
+     "note": "dorsal part, the narrow edge, turned up and lateralward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      25.75,
+      47.145,
+      21.775
+     ],
+     "b": [
+      25.75,
+      47.145,
+      38.775
+     ],
+     "ra": 3.0,
+     "rb": 3.0,
+     "k": 3.0,
+     "note": "dorsal edge, rough for ligaments"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      24.25,
+      31.645,
+      36.775
+     ],
+     "r": 6.5,
+     "k": 3.0,
+     "note": "anterior surface: kidney-shaped, much larger, for the first metatarsal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      22.25,
+      27.645,
+      35.775
+     ],
+     "r": 5.0,
+     "k": 3.0,
+     "note": "impression for the tibialis anterior at the anterior plantar angle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      25.25,
+      25.645,
+      24.775
+     ],
+     "r": 4.5,
+     "k": 3.0,
+     "note": "tuberosity at the back of the plantar surface"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      46.25,
+      30.645,
+      30.775
+     ],
+     "r": 14.0,
+     "k": 3.0,
+     "press": true,
+     "note": "lateral surface concave"
+    }
+   ],
+   "note": "From Fig. 278 (antero-medial) and Fig. 279 (postero-lateral) of the left first cuneiform: the largest cuneiform, a wedge with its broad base below and its narrow edge above; blocked in the kidney-shaped anterior surface for the first metatarsal, much larger than the small triangular posterior facet for the navicular, and hollowed the lateral face."
+  }
+ ]
+}

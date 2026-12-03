@@ -1,0 +1,259 @@
+{
+ "bone": "mt3",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      50.231,
+      35.799,
+      42.304
+     ],
+     "half": [
+      4.2,
+      4.8,
+      6.6
+     ],
+     "turn": [
+      -53.749,
+      -55.962,
+      -79.41
+     ],
+     "round": 2.4,
+     "k": 2.5,
+     "note": "base, wedge-shaped, taller than wide"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.196,
+      35.509,
+      43.113
+     ],
+     "b": [
+      49.255,
+      26.253,
+      64.571
+     ],
+     "ra": 4.56,
+     "rb": 3.7,
+     "k": 3.0,
+     "note": "the base flaring into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.196,
+      37.431,
+      43.799
+     ],
+     "b": [
+      49.255,
+      27.299,
+      64.944
+     ],
+     "ra": 4.56,
+     "rb": 2.9600000000000004,
+     "k": 3.0,
+     "note": "the dorsal half of the wedge-shaped base, tapering into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.196,
+      33.588,
+      42.427
+     ],
+     "b": [
+      49.255,
+      25.208,
+      64.198
+     ],
+     "ra": 4.56,
+     "rb": 2.9600000000000004,
+     "k": 3.0,
+     "note": "the plantar half of the wedge-shaped base, tapering into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.102,
+      33.31,
+      44.811
+     ],
+     "b": [
+      48.755,
+      22.96,
+      76.541
+     ],
+     "ra": 3.7,
+     "rb": 3.35,
+     "k": 2.5,
+     "note": "body, proximal half, tapering"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      48.755,
+      22.96,
+      76.541
+     ],
+     "b": [
+      47.409,
+      10.868,
+      107.649
+     ],
+     "ra": 3.35,
+     "rb": 3.0,
+     "k": 2.5,
+     "note": "body, distal half: curved, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.102,
+      35.053,
+      45.433
+     ],
+     "b": [
+      47.409,
+      12.281,
+      108.153
+     ],
+     "ra": 2.59,
+     "rb": 2.0999999999999996,
+     "k": 2.5,
+     "note": "dorsal ridge of the prismoid body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      48.912,
+      31.608,
+      46.277
+     ],
+     "b": [
+      46.51,
+      10.033,
+      107.312
+     ],
+     "ra": 2.59,
+     "rb": 2.0999999999999996,
+     "k": 2.5,
+     "note": "medial plantar border"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      51.13,
+      31.578,
+      46.361
+     ],
+     "b": [
+      48.308,
+      10.008,
+      107.38
+     ],
+     "ra": 2.59,
+     "rb": 2.0999999999999996,
+     "k": 2.5,
+     "note": "lateral plantar border"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      46.311,
+      11.516,
+      105.835
+     ],
+     "r": 4.7,
+     "k": 2.5,
+     "note": "head, medial half: convex, oblong from above downward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      48.659,
+      11.484,
+      105.925
+     ],
+     "r": 4.7,
+     "k": 2.5,
+     "note": "head, lateral half"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      46.367,
+      9.998,
+      103.797
+     ],
+     "r": 3.5250000000000004,
+     "k": 2.5,
+     "note": "head extending farther backward below: medial plantar eminence"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      48.716,
+      9.966,
+      103.886
+     ],
+     "r": 3.5250000000000004,
+     "k": 2.5,
+     "note": "lateral plantar eminence"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      44.705,
+      12.739,
+      105.204
+     ],
+     "r": 2.115,
+     "k": 2.5,
+     "note": "medial tubercle of the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      50.34,
+      12.663,
+      105.419
+     ],
+     "r": 2.115,
+     "k": 2.5,
+     "note": "lateral tubercle of the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      46.762,
+      37.023,
+      41.849
+     ],
+     "r": 2.6,
+     "k": 2.0,
+     "note": "medial facets for the second metatarsal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      54.596,
+      33.486,
+      39.859
+     ],
+     "r": 2.8,
+     "k": 2.0,
+     "note": "lateral facet for the fourth metatarsal"
+    }
+   ],
+   "note": "Fig. 286: the third metatarsal (left), a little shorter than the second; its flat triangular base for the third cuneiform with two small facets medially for the second metatarsal and one laterally for the fourth, the body slender and curved, concave below, and the rounded head."
+  }
+ ]
+}

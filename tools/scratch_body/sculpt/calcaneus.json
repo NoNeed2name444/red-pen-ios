@@ -1,0 +1,246 @@
+{
+ "bone": "calcaneus",
+ "side": "left",
+ "grid_mm": 0.8,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      37.458,
+      28.014,
+      -67.594
+     ],
+     "half": [
+      26.0,
+      15.0,
+      13.0
+     ],
+     "turn": [
+      2.921,
+      -80.156,
+      -3.47
+     ],
+     "round": 7.0,
+     "k": 3.0,
+     "note": "the body, irregularly cuboidal, its long axis forward and lateralward"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      34.43,
+      30.104,
+      -82.178
+     ],
+     "half": [
+      11.0,
+      18.0,
+      14.5
+     ],
+     "turn": [
+      2.921,
+      -80.156,
+      -3.47
+     ],
+     "round": 9.0,
+     "k": 3.0,
+     "note": "heel: the tuber, taller and broader behind"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      42.755,
+      34.61,
+      -48.688
+     ],
+     "r": 11.0,
+     "k": 3.0,
+     "note": "posterior articular surface for the talus, convex, looking up and forward"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      49.515,
+      26.172,
+      -30.13
+     ],
+     "half": [
+      18.0,
+      10.0,
+      10.5
+     ],
+     "turn": [
+      2.921,
+      -80.156,
+      -3.47
+     ],
+     "round": 6.0,
+     "k": 3.0,
+     "note": "anterior part, lower and narrower, to the cuboid surface"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      33.562,
+      37.071,
+      -25.548
+     ],
+     "half": [
+      9.0,
+      4.0,
+      7.0
+     ],
+     "turn": [
+      2.921,
+      -80.156,
+      -3.47
+     ],
+     "round": 3.9,
+     "k": 3.0,
+     "note": "sustentaculum tali, the shelf jutting medially"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      38.721,
+      31.378,
+      -30.932
+     ],
+     "r": 8.0,
+     "k": 3.0,
+     "note": "root of the sustentaculum on the body"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      13.215,
+      22.569,
+      -43.456
+     ],
+     "r": 13.0,
+     "k": 3.0,
+     "press": true,
+     "note": "medial surface, deeply concave under the sustentaculum"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      27.354,
+      17.356,
+      -84.952
+     ],
+     "r": 7.0,
+     "k": 3.0,
+     "note": "medial process of the tuberosity, broader and larger"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      40.797,
+      16.505,
+      -89.374
+     ],
+     "r": 5.5,
+     "k": 3.0,
+     "note": "lateral process, small, prominent and rounded"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      34.898,
+      28.109,
+      -82.407
+     ],
+     "r": 12.0,
+     "k": 3.0,
+     "note": "posterior surface, prominent and convex, wider below than above"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      38.584,
+      53.021,
+      -66.953
+     ],
+     "r": 9.0,
+     "k": 3.0,
+     "press": true,
+     "note": "upper surface behind the facet, concave from before backward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.83,
+      43.71,
+      -37.199
+     ],
+     "b": [
+      34.712,
+      42.858,
+      -36.511
+     ],
+     "ra": 3.5,
+     "rb": 3.5,
+     "k": 1.5,
+     "press": true,
+     "note": "calcaneal sulcus in front of the posterior facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      56.507,
+      24.76,
+      -39.584
+     ],
+     "r": 4.5,
+     "k": 3.0,
+     "note": "trochlear process between the peroneal grooves"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      50.575,
+      16.905,
+      -26.93
+     ],
+     "r": 5.0,
+     "k": 3.0,
+     "note": "anterior tubercle of the plantar surface"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      55.326,
+      31.334,
+      -5.314
+     ],
+     "r": 8.0,
+     "k": 2.0,
+     "press": true,
+     "note": "cuboid surface, concave from above downward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      41.878,
+      18.944,
+      -53.767
+     ],
+     "b": [
+      46.579,
+      18.776,
+      -38.311
+     ],
+     "ra": 7.0,
+     "rb": 6.0,
+     "k": 3.0,
+     "note": "plantar surface in front, narrowing"
+    }
+   ],
+   "note": "Looked at Fig. 264 to Fig. 267 (left calcaneus from above, below, lateral and medial) and the bone in Fig. 268: blocked in the tall heel tuber with its two plantar processes, the convex posterior facet hump in the middle of the upper surface, the lower and narrower anterior part ending on the cuboid surface, the sustentaculum shelf jutting medially under the middle facet, the deep medial concavity and the small trochlear process on the lateral face."
+  }
+ ]
+}

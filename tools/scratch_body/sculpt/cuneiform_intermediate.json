@@ -1,0 +1,148 @@
+{
+ "bone": "cuneiform_intermediate",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      36.75,
+      49.285,
+      28.275
+     ],
+     "half": [
+      6.2,
+      3.5,
+      9.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 2.5,
+     "k": 2.5,
+     "note": "dorsal surface: the quadrilateral base of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      36.75,
+      45.285,
+      28.275
+     ],
+     "half": [
+      5.4,
+      3.5,
+      9.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 2.5,
+     "k": 2.5,
+     "note": "upper part of the wedge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      36.75,
+      41.285,
+      28.275
+     ],
+     "half": [
+      4.2,
+      3.5,
+      9.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 2.5,
+     "k": 2.5,
+     "note": "lower part, narrower"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      36.75,
+      37.785,
+      28.275
+     ],
+     "half": [
+      3.4,
+      3.0,
+      8.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 2.5,
+     "k": 2.5,
+     "note": "the wedge narrowing downward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      36.75,
+      35.285,
+      22.275
+     ],
+     "b": [
+      36.75,
+      35.285,
+      34.275
+     ],
+     "ra": 2.5,
+     "rb": 2.5,
+     "k": 2.5,
+     "note": "plantar edge, sharp and tuberculated"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      34.75,
+      46.285,
+      22.275
+     ],
+     "r": 3.5,
+     "k": 2.0,
+     "note": "L-shaped medial facet for the first cuneiform"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      38.75,
+      43.285,
+      22.275
+     ],
+     "r": 3.5,
+     "k": 2.0,
+     "note": "posterior lateral facet for the third cuneiform"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.75,
+      44.285,
+      27.275
+     ],
+     "r": 4.0,
+     "k": 2.0,
+     "note": "core of the wedge"
+    }
+   ],
+   "note": "Compared with Fig. 280 (antero-medial) and Fig. 281 (postero-lateral) of the left second cuneiform: the smallest of the three, a very regular wedge with the thin edge downward; laid the quadrilateral dorsal base, the triangular facets front and back for the second metatarsal and the navicular, and the side facets for the first and third cuneiforms."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "bone": "cuboid",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      64.145,
+      27.9,
+      6.775
+     ],
+     "half": [
+      8.0,
+      10.0,
+      17.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 6.0,
+     "k": 3.0,
+     "note": "medial part, the pyramid base, long front to back"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      70.645,
+      25.4,
+      7.275
+     ],
+     "half": [
+      6.0,
+      7.5,
+      13.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      -25.0
+     ],
+     "round": 4.0,
+     "k": 3.0,
+     "note": "lateral part, the apex: dorsal surface directed upward and lateralward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      72.645,
+      24.4,
+      17.775
+     ],
+     "r": 5.0,
+     "k": 2.5,
+     "note": "lateral facet for the fifth metatarsal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      62.645,
+      29.9,
+      22.275
+     ],
+     "r": 5.5,
+     "k": 2.5,
+     "note": "medial facet for the fourth metatarsal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      75.645,
+      19.9,
+      12.275
+     ],
+     "b": [
+      57.645,
+      19.4,
+      15.275
+     ],
+     "ra": 3.5,
+     "rb": 3.0,
+     "k": 2.5,
+     "note": "ridge and tuberosity behind the peroneal sulcus"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      78.645,
+      14.9,
+      17.275
+     ],
+     "b": [
+      56.645,
+      14.9,
+      22.275
+     ],
+     "ra": 3.5,
+     "rb": 3.0,
+     "k": 1.0,
+     "press": true,
+     "note": "peroneal sulcus, running forward and medialward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      59.645,
+      20.9,
+      -7.725
+     ],
+     "r": 5.0,
+     "k": 2.5,
+     "note": "process under the calcaneus at the infero-medial angle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      59.645,
+      30.9,
+      -18.725
+     ],
+     "r": 9.0,
+     "k": 1.5,
+     "press": true,
+     "note": "posterior surface, concavo-convex for the calcaneus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      58.645,
+      28.9,
+      10.275
+     ],
+     "r": 7.0,
+     "k": 3.0,
+     "note": "medial surface, broad, with the facet for the third cuneiform"
+    }
+   ],
+   "note": "Studied Fig. 274 (antero-medial) and Fig. 275 (postero-lateral) of the left cuboid: a pyramid with its base medial, long from front to back on the medial side and short laterally; set the concavo-convex calcaneal surface behind, the two metatarsal facets in front, the ridge and tuberosity behind the peroneal sulcus on the plantar side and the process that props the calcaneus at the infero-medial angle."
+  }
+ ]
+}

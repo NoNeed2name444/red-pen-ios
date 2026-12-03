@@ -1,0 +1,126 @@
+{
+ "bone": "navicular",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "ball",
+     "c": [
+      18.5,
+      40.705,
+      8.0
+     ],
+     "r": 7.5,
+     "k": 3.0,
+     "note": "tuberosity, rounded, medial and downward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      25.5,
+      43.205,
+      8.0
+     ],
+     "r": 8.5,
+     "k": 3.0,
+     "note": "medial part, behind the first cuneiform facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      32.5,
+      45.205,
+      7.5
+     ],
+     "r": 9.0,
+     "k": 3.0,
+     "note": "middle part, behind the second cuneiform facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      39.5,
+      45.705,
+      7.5
+     ],
+     "r": 8.5,
+     "k": 3.0,
+     "note": "lateral part, broader, behind the third cuneiform facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      45.5,
+      45.205,
+      8.0
+     ],
+     "r": 7.5,
+     "k": 3.0,
+     "note": "lateral end, rough for ligaments"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      33.5,
+      45.205,
+      7.0
+     ],
+     "half": [
+      13.0,
+      7.0,
+      8.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "round": 5.0,
+     "k": 3.0,
+     "note": "body, broad side to side, thin front to back"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.0,
+      47.705,
+      -13.0
+     ],
+     "r": 13.0,
+     "k": 1.5,
+     "press": true,
+     "note": "posterior surface: oval, concave, for the head of the talus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      34.5,
+      60.705,
+      8.0
+     ],
+     "r": 7.0,
+     "k": 2.5,
+     "press": true,
+     "note": "dorsal surface, convex from side to side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.5,
+      29.705,
+      10.0
+     ],
+     "r": 6.0,
+     "k": 2.5,
+     "press": true,
+     "note": "plantar surface, irregular"
+    }
+   ],
+   "note": "Saw Fig. 276 (antero-lateral) and Fig. 277 (posterior) of the left navicular: a boat-shaped bone, broad from side to side and thin from front to back; the posterior surface pressed into an oval dish for the head of the talus, the anterior surface convex with its three cuneiform facets, the rounded tuberosity bulging medially and downward."
+  }
+ ]
+}

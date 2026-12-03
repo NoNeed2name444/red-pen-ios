@@ -1,0 +1,270 @@
+{
+ "bone": "mt1",
+ "side": "left",
+ "grid_mm": 0.6,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      23.547,
+      30.493,
+      49.699
+     ],
+     "half": [
+      5.5,
+      7.8,
+      10.5
+     ],
+     "turn": [
+      -59.433,
+      -61.401,
+      -76.129
+     ],
+     "round": 3.9,
+     "k": 2.5,
+     "note": "base, wedge-shaped, taller than wide"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.468,
+      29.983,
+      52.054
+     ],
+     "b": [
+      23.277,
+      26.299,
+      66.697
+     ],
+     "ra": 7.409999999999999,
+     "rb": 7.5,
+     "k": 3.0,
+     "note": "the base flaring into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.468,
+      33.003,
+      52.708
+     ],
+     "b": [
+      23.277,
+      28.498,
+      67.174
+     ],
+     "ra": 7.409999999999999,
+     "rb": 6.0,
+     "k": 3.0,
+     "note": "the dorsal half of the wedge-shaped base, tapering into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.468,
+      26.963,
+      51.399
+     ],
+     "b": [
+      23.277,
+      24.1,
+      66.221
+     ],
+     "ra": 7.409999999999999,
+     "rb": 6.0,
+     "k": 3.0,
+     "note": "the plantar half of the wedge-shaped base, tapering into the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.7,
+      29.05,
+      53.999
+     ],
+     "b": [
+      22.927,
+      25.856,
+      77.595
+     ],
+     "ra": 7.5,
+     "rb": 6.75,
+     "k": 2.5,
+     "note": "body, proximal half, tapering"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      22.927,
+      25.856,
+      77.595
+     ],
+     "b": [
+      22.153,
+      18.997,
+      100.397
+     ],
+     "ra": 6.75,
+     "rb": 6.0,
+     "k": 2.5,
+     "note": "body, distal half: curved, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.7,
+      32.715,
+      54.793
+     ],
+     "b": [
+      22.153,
+      21.929,
+      101.032
+     ],
+     "ra": 5.25,
+     "rb": 4.199999999999999,
+     "k": 2.5,
+     "note": "dorsal ridge of the prismoid body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      21.386,
+      26.444,
+      55.404
+     ],
+     "b": [
+      20.354,
+      17.251,
+      99.958
+     ],
+     "ra": 5.25,
+     "rb": 4.199999999999999,
+     "k": 2.5,
+     "note": "medial plantar border"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      25.884,
+      26.413,
+      55.547
+     ],
+     "b": [
+      23.952,
+      17.226,
+      100.073
+     ],
+     "ra": 5.25,
+     "rb": 4.199999999999999,
+     "k": 2.5,
+     "note": "lateral plantar border"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      20.259,
+      19.688,
+      97.208
+     ],
+     "r": 8.0,
+     "k": 2.5,
+     "note": "head, medial half: convex, oblong from above downward"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      24.257,
+      19.661,
+      97.335
+     ],
+     "r": 8.0,
+     "k": 2.5,
+     "note": "head, lateral half"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      20.337,
+      16.678,
+      94.101
+     ],
+     "r": 6.0,
+     "k": 2.5,
+     "note": "head extending farther backward below: medial plantar eminence"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      24.335,
+      16.65,
+      94.228
+     ],
+     "r": 6.0,
+     "k": 2.5,
+     "note": "lateral plantar eminence"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      17.512,
+      21.61,
+      95.894
+     ],
+     "r": 3.6,
+     "k": 2.5,
+     "note": "medial tubercle of the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      27.107,
+      21.544,
+      96.2
+     ],
+     "r": 3.6,
+     "k": 2.5,
+     "note": "lateral tubercle of the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      22.782,
+      21.768,
+      49.831
+     ],
+     "r": 5.5,
+     "k": 3.0,
+     "note": "rough prominence at the plantar angle for the peroneus longus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      18.286,
+      13.519,
+      94.986
+     ],
+     "r": 4.2,
+     "k": 2.5,
+     "note": "grooved facet for the medial sesamoid"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      26.282,
+      13.464,
+      95.241
+     ],
+     "r": 4.2,
+     "k": 2.5,
+     "note": "grooved facet for the lateral sesamoid"
+    }
+   ],
+   "note": "Fig. 284 shows the first metatarsal (left): remarkable for its great thickness and the shortest of the five; blocked in the large kidney-shaped base for the first cuneiform with the rough prominence below for the peroneus longus, the strong prismoid body, and the large head with its two plantar grooved facets for the sesamoid bones."
+  }
+ ]
+}
