@@ -5254,19 +5254,19 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           both checkers green. The first cut's eye check had read the
           middle phalanges as metatarsals, so the packets now carry a
           short glossary of the bone names and Gray's words on the toes.
-        - [ ] Carpus and head: both stopped on the same blind spot in
-          the check. Gray drew the wrist's lone bones and the ear bones
-          from no named side, and the check skipped every such plate:
-          it compared none of the wrist's bones and drew no sheet for
-          the ear bones. The repaired check compares these plates from
+        - [x] Carpus: done on the second cut, all seven checks green.
+          The first cut stopped on a blind spot in the check: Gray drew
+          the wrist's lone bones from no named side, and the check
+          skipped every such plate. The repaired check compares them from
           each side where the sculpt shows its broad face (end-on, a
-          stick looks like a disc). It fails a region where a bone gets
-          no sheet, and adds the hand's and the metatarsals' lone-bone
-          plates. It is proven on the real wrist sculpts (8 of 13 bones
-          scored, 0.75 to 0.94) and on a planted stick-shaped pisiform
-          (0.34, caught). It goes in between runs, then both regions
-          are re-cut. The lunate also needs reworking as Gray's crescent
-          with a deeply hollowed underside (p. 224, Fig. 222).
+          stick looks like a disc). It was proven on a planted
+          stick-shaped pisiform (0.34, caught). The lunate is now Gray's
+          crescent, deeply hollowed below (p. 224, Fig. 222).
+        - [ ] Head: the second cut stopped on the frontal alone. It was a
+          solid cone, where Gray's frontal is a cockle-shell: a thin
+          squama curving up and back to the coronal suture, with
+          horizontal orbital plates below (Figs. 134, 135, 188). Third
+          cut running; the other eight skull and ear bones passed.
         - [x] Thorax: done on the second cut, all seven checks green on
           the first attempt. The armature was left as it is: the first
           rib's front end has to sit just under the clavicle, which sets

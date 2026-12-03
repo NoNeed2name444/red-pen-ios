@@ -1,0 +1,148 @@
+{
+ "bone": "triquetral",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "ball",
+     "c": [
+      220.3,
+      829.0,
+      -8.2
+     ],
+     "r": 6.0,
+     "k": 2.5,
+     "note": "the body of the pyramid"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      222.5,
+      830.0,
+      -8.2
+     ],
+     "b": [
+      213.2,
+      826.2,
+      -8.0
+     ],
+     "ra": 5.2,
+     "rb": 3.4,
+     "k": 2.0,
+     "note": "tapering to the apex, medial and distal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      222.8,
+      832.0,
+      -5.0
+     ],
+     "r": 3.6,
+     "k": 2.0,
+     "note": "the palmar-lateral part beside the lunate"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      219.0,
+      832.0,
+      -12.0
+     ],
+     "r": 3.2,
+     "k": 2.0,
+     "note": "the dorsal ridge"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.23,
+      836.11,
+      -9.0
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      -3.87,
+      16.24
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the flat quadrilateral facet for the lunate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      223.26,
+      816.33,
+      -7.68
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      -53.13
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the long oblique concavo-convex facet for the hamate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      215.94,
+      830.92,
+      3.65
+     ],
+     "half": [
+      8.0,
+      3.5,
+      3.5
+     ],
+     "turn": [
+      0.0,
+      -98.11,
+      -7.95
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the small oval facet for the pisiform on the palmar surface"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      220.3,
+      843.5,
+      -8.0
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "k": 2.0,
+     "press": true,
+     "note": "the proximal surface, under the articular disc"
+    }
+   ],
+   "note": "Looked at Fig. 223 (the left triangular), Fig. 219 and Fig. 220: pyramidal, the apex medial and distal, the base on the lunate. Blocked in the body and its tapering apex, pressed the flat facet for the lunate, the oblique facet for the hamate below, and the small oval facet for the pisiform on the palmar surface."
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "bone": "hamate",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      223.0,
+      820.5,
+      -6.8
+     ],
+     "b": [
+      216.0,
+      804.0,
+      -5.0
+     ],
+     "ra": 3.6,
+     "rb": 7.0,
+     "k": 2.5,
+     "note": "the wedge: its apex up toward the lunate, broad below"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      216.5,
+      801.5,
+      -5.0
+     ],
+     "half": [
+      7.5,
+      3.5,
+      6.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 2.5,
+     "round": 3.0,
+     "note": "the distal base for the fourth and fifth metacarpals"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      221.8,
+      816.0,
+      -6.0
+     ],
+     "b": [
+      221.0,
+      806.0,
+      -5.5
+     ],
+     "ra": 4.0,
+     "rb": 4.6,
+     "k": 3.0,
+     "note": "the lateral part beside the capitate"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      218.8,
+      802.5,
+      -0.5
+     ],
+     "b": [
+      219.0,
+      811.0,
+      0.5
+     ],
+     "ra": 3.4,
+     "rb": 3.0,
+     "k": 3.0,
+     "note": "the root of the hamulus along the palmar surface"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      218.9,
+      804.0,
+      0.5
+     ],
+     "b": [
+      218.5,
+      809.0,
+      6.6
+     ],
+     "ra": 3.0,
+     "rb": 2.2,
+     "k": 3.0,
+     "note": "the hamulus, hook-like, projecting forward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      213.0,
+      808.0,
+      -6.5
+     ],
+     "b": [
+      216.5,
+      815.0,
+      -7.0
+     ],
+     "ra": 3.2,
+     "rb": 3.6,
+     "k": 3.0,
+     "note": "the medial part under the triquetral facet"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.97,
+      814.11,
+      -5.0
+     ],
+     "half": [
+      8.0,
+      12.0,
+      12.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      8.46
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the capitate, lateral"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      228.9,
+      830.32,
+      -8.07
+     ],
+     "half": [
+      8.0,
+      3.0,
+      3.0
+     ],
+     "turn": [
+      -0.0,
+      10.35,
+      61.17
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the narrow apex for the lunate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      213.74,
+      827.67,
+      -7.32
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      -0.0,
+      126.87
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the oblique facet for the triangular, medial"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      220.42,
+      792.03,
+      -6.42
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      6.03,
+      -85.77
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the fourth metacarpal"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      205.82,
+      790.92,
+      -6.33
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      7.93,
+      -121.78
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the fifth metacarpal"
+    }
+   ],
+   "note": "Looked at Fig. 228 (the left hamate), Fig. 219 and Fig. 220: wedge-shaped, its apex up toward the lunate, a hook-like hamulus on the palmar surface, two distal facets. Blocked in the wedge, its broad distal base and the hamulus; pressed the facets for capitate, lunate, triangular and the fourth and fifth metacarpals."
+  }
+ ]
+}

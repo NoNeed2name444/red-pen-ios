@@ -1,0 +1,138 @@
+{
+ "bone": "pisiform",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      216.6,
+      828.6,
+      2.2
+     ],
+     "b": [
+      216.4,
+      833.6,
+      3.0
+     ],
+     "ra": 4.2,
+     "rb": 4.0,
+     "k": 2.0,
+     "note": "the oval body, its long way up and down"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      216.2,
+      831.0,
+      4.9
+     ],
+     "r": 3.3,
+     "k": 2.0,
+     "note": "the rough palmar surface"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      216.9,
+      831.4,
+      0.4
+     ],
+     "r": 3.4,
+     "k": 2.0,
+     "note": "the dorsal part bearing the facet"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      216.2,
+      829.8,
+      6.2
+     ],
+     "r": 2.2,
+     "k": 1.5,
+     "note": "the palmar prominence, the flexor carpi ulnaris"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      216.6,
+      833.0,
+      3.4
+     ],
+     "r": 3.0,
+     "k": 1.5,
+     "note": "the proximal end"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      218.06,
+      832.08,
+      -10.65
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      -0.0,
+      81.31,
+      6.59
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the flat oval facet for the triangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      228.8,
+      831.0,
+      2.5
+     ],
+     "half": [
+      8.0,
+      8.0,
+      8.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 1.5,
+     "press": true,
+     "note": "the lateral surface, slightly concave"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      204.0,
+      831.0,
+      2.5
+     ],
+     "half": [
+      8.0,
+      8.0,
+      8.0
+     ],
+     "turn": [
+      0.0,
+      180.0,
+      0.0
+     ],
+     "k": 1.5,
+     "press": true,
+     "note": "the medial surface"
+    }
+   ],
+   "note": "Looked at Fig. 224 (the left pisiform), Fig. 219 (volar): a small pea-shaped bone on the palmar surface of the triangular, oval, its long axis up and down. Blocked in the oval body and its rough palmar prominence, pressed the flat dorsal facet for the triangular."
+  }
+ ]
+}

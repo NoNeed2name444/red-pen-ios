@@ -1,0 +1,190 @@
+{
+ "bone": "lunate",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      232.4,
+      834.2,
+      -8.8
+     ],
+     "half": [
+      7.8,
+      9.4,
+      7.8
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 2.0,
+     "round": 5.0,
+     "note": "the body of the bone between the radius and the capitate"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      232.2,
+      837.4,
+      -9.0
+     ],
+     "r": 8.6,
+     "k": 3.0,
+     "note": "the superior surface, convex and smooth, for the radius"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.3,
+      826.0,
+      -15.4
+     ],
+     "half": [
+      6.0,
+      4.4,
+      2.2
+     ],
+     "turn": [
+      12.0,
+      0.0,
+      0.0
+     ],
+     "k": 3.0,
+     "round": 2.1,
+     "note": "the dorsal horn of the crescent, the broader (Gray), leaning back"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.3,
+      826.0,
+      -2.2
+     ],
+     "half": [
+      5.2,
+      4.4,
+      2.0
+     ],
+     "turn": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "k": 3.0,
+     "round": 1.9,
+     "note": "the volar horn of the crescent, the narrower, leaning forward"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      230.5,
+      821.8,
+      -8.6
+     ],
+     "b": [
+      233.5,
+      821.8,
+      -8.6
+     ],
+     "ra": 6.7,
+     "rb": 6.7,
+     "k": 1.0,
+     "press": true,
+     "note": "the deep distal concavity for the head of the capitate, longer from before backward than across: the crescent"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      247.52,
+      836.0,
+      -5.15
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      -13.85,
+      0.0
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the narrow flattened semilunar facet for the navicular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      217.58,
+      831.84,
+      -10.02
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      0.0,
+      37.83,
+      -158.87
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the smooth quadrilateral facet for the triangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      222.1,
+      817.68,
+      -5.93
+     ],
+     "half": [
+      8.0,
+      4.0,
+      4.0
+     ],
+     "turn": [
+      0.0,
+      -19.68,
+      -116.31
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the long narrow facet for the hamate on the medial rim"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      230.54,
+      854.21,
+      -11.91
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      -0.0,
+      14.81,
+      93.42
+     ],
+     "k": 2.0,
+     "press": true,
+     "note": "the radial surface kept smooth"
+    }
+   ],
+   "note": "Looked at Fig. 222 (the left lunate, its two views), Fig. 219 and Fig. 220, and read Gray on the bone (p. 224): known by its deep concavity and crescentic outline; the superior surface convex for the radius, the inferior deeply concave and longer from before backward than across, for the capitate head, with a long narrow hamate facet; the dorsal surface the broader. Blocked in the body and the convex dome, a volar and a broader dorsal horn leaning apart, and pressed a deep hollow up into the distal face between them, so from the side it reads as Gray's crescent and from below as the deep capitate facet of his left-hand view."
+  }
+ ]
+}

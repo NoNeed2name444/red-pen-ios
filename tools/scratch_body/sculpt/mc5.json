@@ -1,0 +1,201 @@
+{
+ "bone": "mc5",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      208.79,
+      792.21,
+      -5.79
+     ],
+     "half": [
+      4.2,
+      5.6,
+      5.2
+     ],
+     "turn": [
+      -2.49,
+      -2.64,
+      -93.21
+     ],
+     "k": 3.0,
+     "round": 3.36,
+     "note": "the base, cuboidal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      208.89,
+      794.01,
+      -5.89
+     ],
+     "b": [
+      208.32,
+      784.01,
+      -5.82
+     ],
+     "ra": 5.2,
+     "rb": 4.85,
+     "k": 0.0,
+     "note": "the base flaring into the shaft"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      208.32,
+      784.01,
+      -5.82
+     ],
+     "b": [
+      207.65,
+      772.09,
+      -5.65
+     ],
+     "ra": 4.85,
+     "rb": 3.9,
+     "k": 0.0,
+     "note": "the shaft, its dorsal side convex"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      207.65,
+      772.09,
+      -5.65
+     ],
+     "b": [
+      206.9,
+      758.92,
+      -4.5
+     ],
+     "ra": 3.9,
+     "rb": 4.25,
+     "k": 0.0,
+     "note": "the shaft past its narrowest"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      206.9,
+      758.92,
+      -4.5
+     ],
+     "b": [
+      206.42,
+      750.48,
+      -3.42
+     ],
+     "ra": 4.25,
+     "rb": 4.6,
+     "k": 0.0,
+     "note": "the neck widening to the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      206.3,
+      748.38,
+      -3.3
+     ],
+     "r": 5.8,
+     "k": 3.0,
+     "note": "the head, rounded, its articular surface for the first phalanx"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      208.57,
+      749.58,
+      -1.17
+     ],
+     "r": 3.6,
+     "k": 2.5,
+     "note": "the palmar eminence of the head, one side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      204.18,
+      749.83,
+      -1.18
+     ],
+     "r": 3.6,
+     "k": 2.5,
+     "note": "the palmar eminence, the other side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      205.06,
+      793.67,
+      -6.87
+     ],
+     "r": 2.4,
+     "k": 1.5,
+     "note": "the tubercle on the ulnar side of the base, the extensor carpi ulnaris"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      213.24,
+      802.77,
+      -5.56
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      0.0,
+      -3.76,
+      57.84
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the saddle facet for the hamate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      222.03,
+      792.32,
+      -6.0
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      9.96
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the fourth metacarpal, lateral"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      199.98,
+      746.28,
+      -4.19
+     ],
+     "r": 1.5,
+     "k": 1.0,
+     "press": true,
+     "note": "the pit for the collateral ligament"
+    }
+   ],
+   "note": "Looked at Fig. 233 (the fifth metacarpal, left), Fig. 219 and Fig. 220: the smallest of the four, a saddle facet for the hamate, one facet laterally for the fourth, a tubercle on the ulnar side of the base. Blocked in base and tubercle, shaft and head; pressed the facets for hamate and fourth metacarpal."
+  }
+ ]
+}

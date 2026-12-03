@@ -1,0 +1,213 @@
+{
+ "bone": "capitate",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      233.5,
+      808.6,
+      -6.0
+     ],
+     "half": [
+      7.0,
+      6.4,
+      7.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 3.0,
+     "round": 4.0,
+     "note": "the body, the largest of the carpal bones"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      231.5,
+      818.5,
+      -7.5
+     ],
+     "r": 5.8,
+     "k": 3.0,
+     "note": "the round head, received in the cup of navicular and lunate"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      232.0,
+      818.0,
+      -7.0
+     ],
+     "b": [
+      233.0,
+      811.0,
+      -6.0
+     ],
+     "ra": 4.6,
+     "rb": 5.8,
+     "k": 3.0,
+     "note": "the neck, narrower, under the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      236.8,
+      819.8,
+      -4.8
+     ],
+     "r": 4.0,
+     "k": 3.0,
+     "note": "the lateral shoulder for the navicular"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      228.0,
+      805.5,
+      -6.0
+     ],
+     "b": [
+      238.5,
+      805.5,
+      -6.0
+     ],
+     "ra": 4.0,
+     "rb": 4.0,
+     "k": 3.0,
+     "note": "the distal base, broad, for the third metacarpal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      235.0,
+      809.0,
+      0.0
+     ],
+     "b": [
+      239.6,
+      808.0,
+      0.2
+     ],
+     "ra": 3.5,
+     "rb": 3.2,
+     "k": 3.0,
+     "note": "the palmar surface, round, reaching laterally"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      244.36,
+      831.04,
+      -5.0
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      54.2
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the navicular facet on the head"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.0,
+      832.14,
+      -8.25
+     ],
+     "half": [
+      8.0,
+      4.0,
+      4.0
+     ],
+     "turn": [
+      -0.0,
+      15.57,
+      88.64
+     ],
+     "k": 1.5,
+     "press": true,
+     "note": "the head under the lunate kept round"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      245.05,
+      814.45,
+      -8.34
+     ],
+     "half": [
+      8.0,
+      13.0,
+      13.0
+     ],
+     "turn": [
+      -0.0,
+      31.94,
+      0.0
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the lesser multangular, lateral"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      218.03,
+      811.89,
+      -5.0
+     ],
+     "half": [
+      8.0,
+      12.0,
+      12.0
+     ],
+     "turn": [
+      0.0,
+      -0.0,
+      -171.54
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the hamate, medial"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.0,
+      794.0,
+      -5.0
+     ],
+     "half": [
+      8.0,
+      10.0,
+      10.0
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      -90.0
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the distal facet for the third metacarpal"
+    }
+   ],
+   "note": "Looked at Fig. 227 (the left capitate), Fig. 219 and Fig. 220: the largest carpal, a round head received in the cup of navicular and lunate, a constricted neck, the body below. Blocked in head, neck and body, pressed the facets for navicular and lunate above, lesser multangular laterally, hamate medially and the third metacarpal below."
+  }
+ ]
+}

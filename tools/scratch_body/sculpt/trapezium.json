@@ -1,0 +1,181 @@
+{
+ "bone": "trapezium",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      258.2,
+      815.0,
+      1.8
+     ],
+     "half": [
+      7.2,
+      10.2,
+      6.6
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 3.0,
+     "round": 5.0,
+     "note": "the body of the greater multangular"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      255.0,
+      809.5,
+      7.0
+     ],
+     "b": [
+      257.5,
+      818.0,
+      8.6
+     ],
+     "ra": 3.0,
+     "rb": 2.6,
+     "k": 3.0,
+     "note": "the tubercle and ridge on the palmar surface"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      262.5,
+      810.5,
+      3.5
+     ],
+     "r": 5.2,
+     "k": 3.0,
+     "note": "the lateral mass bearing the saddle for the first metacarpal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      252.8,
+      806.5,
+      -0.5
+     ],
+     "r": 3.6,
+     "k": 3.0,
+     "note": "the distal-medial corner with the facet for the second metacarpal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      255.0,
+      822.0,
+      -1.5
+     ],
+     "r": 3.8,
+     "k": 3.0,
+     "note": "the proximal part under the navicular facet"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      250.01,
+      832.39,
+      -4.1
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      -0.0,
+      28.61,
+      114.43
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the smooth facet for the navicular, proximal"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      246.47,
+      816.31,
+      -5.54
+     ],
+     "half": [
+      8.0,
+      15.0,
+      15.0
+     ],
+     "turn": [
+      -0.0,
+      145.39,
+      25.79
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the large concave facet for the lesser multangular, medial"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      263.5,
+      801.02,
+      9.0
+     ],
+     "half": [
+      8.0,
+      8.0,
+      8.0
+     ],
+     "turn": [
+      0.0,
+      -38.98,
+      -64.7
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the saddle for the first metacarpal, distal and lateral"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      246.82,
+      797.02,
+      -4.05
+     ],
+     "half": [
+      8.0,
+      3.5,
+      3.5
+     ],
+     "turn": [
+      0.0,
+      25.17,
+      -119.37
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the small facet for the second metacarpal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      253.2,
+      813.0,
+      8.0
+     ],
+     "r": 1.4,
+     "k": 1.0,
+     "press": true,
+     "note": "the groove medial to the tubercle, for the flexor carpi radialis"
+    }
+   ],
+   "note": "Looked at Fig. 225 (the left greater multangular), Fig. 219 (volar) and Fig. 220: an irregular bone lateral in the distal row, a tubercle and groove on the palmar surface. Blocked in the body, the lateral mass with the saddle facet for the first metacarpal, the palmar tubercle; pressed the facets for navicular, lesser multangular (wrapping its palmar side) and the second metacarpal, and the groove for the flexor carpi radialis."
+  }
+ ]
+}

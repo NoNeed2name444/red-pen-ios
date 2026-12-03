@@ -1,0 +1,233 @@
+{
+ "bone": "mc2",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      245.12,
+      796.9,
+      -3.88
+     ],
+     "half": [
+      4.5,
+      6.2,
+      5.4
+     ],
+     "turn": [
+      -1.34,
+      -1.3,
+      -88.31
+     ],
+     "k": 3.0,
+     "round": 3.6,
+     "note": "the base, cuboidal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      245.06,
+      799.0,
+      -3.94
+     ],
+     "b": [
+      245.35,
+      789.0,
+      -4.15
+     ],
+     "ra": 5.6,
+     "rb": 5.25,
+     "k": 0.0,
+     "note": "the base flaring into the shaft"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      245.35,
+      789.0,
+      -4.15
+     ],
+     "b": [
+      245.9,
+      770.37,
+      -4.1
+     ],
+     "ra": 5.25,
+     "rb": 4.3,
+     "k": 0.0,
+     "note": "the shaft, its dorsal side convex"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      245.9,
+      770.37,
+      -4.1
+     ],
+     "b": [
+      246.53,
+      748.97,
+      -3.07
+     ],
+     "ra": 4.3,
+     "rb": 4.65,
+     "k": 0.0,
+     "note": "the shaft past its narrowest"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      246.53,
+      748.97,
+      -3.07
+     ],
+     "b": [
+      246.78,
+      740.49,
+      -2.22
+     ],
+     "ra": 4.65,
+     "rb": 5.0,
+     "k": 0.0,
+     "note": "the neck widening to the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      246.84,
+      738.6,
+      -2.16
+     ],
+     "r": 6.0,
+     "k": 3.0,
+     "note": "the head, rounded, its articular surface for the first phalanx"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      249.0,
+      739.92,
+      -0.0
+     ],
+     "r": 3.72,
+     "k": 2.5,
+     "note": "the palmar eminence of the head, one side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      244.6,
+      739.79,
+      0.0
+     ],
+     "r": 3.72,
+     "k": 2.5,
+     "note": "the palmar eminence, the other side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      249.09,
+      798.12,
+      -3.92
+     ],
+     "r": 3.6,
+     "k": 2.0,
+     "note": "the lateral ridge of the base, toward the greater multangular"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      241.09,
+      797.89,
+      -3.91
+     ],
+     "r": 3.6,
+     "k": 2.0,
+     "note": "the medial ridge of the base"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      245.56,
+      808.96,
+      -3.44
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      0.0,
+      -6.03,
+      85.77
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the grooved proximal facet for the lesser multangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      254.24,
+      808.64,
+      -1.6
+     ],
+     "half": [
+      8.0,
+      4.0,
+      4.0
+     ],
+     "turn": [
+      0.0,
+      -11.97,
+      56.75
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the greater multangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      231.0,
+      793.9,
+      -5.1
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      122.71,
+      -122.71
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the third metacarpal"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      253.41,
+      736.16,
+      -3.09
+     ],
+     "r": 1.6,
+     "k": 1.0,
+     "press": true,
+     "note": "the pit for the collateral ligament, lateral"
+    }
+   ],
+   "note": "Looked at Fig. 230 (the second metacarpal, left), Fig. 219 and Fig. 220: the longest metacarpal, its base prolonged upward and grooved for the lesser multangular, a facet for the greater multangular laterally and for the third metacarpal medially. Blocked in the base, the shaft (dorsally convex), the rounded head; pressed the base facets."
+  }
+ ]
+}

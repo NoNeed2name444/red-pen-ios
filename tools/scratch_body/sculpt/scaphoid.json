@@ -1,0 +1,204 @@
+{
+ "bone": "scaphoid",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      243.8,
+      838.5,
+      -4.6
+     ],
+     "b": [
+      253.0,
+      829.0,
+      -0.8
+     ],
+     "ra": 6.4,
+     "rb": 5.2,
+     "k": 3.0,
+     "note": "the body along its long axis, proximal-medial to distal-lateral, the boat shape of Fig. 219"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      246.8,
+      840.5,
+      -5.2
+     ],
+     "r": 6.2,
+     "k": 3.0,
+     "note": "the convex proximal surface for the radius, smooth and triangular"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      251.8,
+      830.0,
+      -0.5
+     ],
+     "b": [
+      255.2,
+      831.6,
+      2.8
+     ],
+     "ra": 4.8,
+     "rb": 4.0,
+     "k": 3.0,
+     "note": "the tubercle, palmar and lateral, and the narrow rough lateral surface"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      243.0,
+      829.0,
+      -5.0
+     ],
+     "r": 4.2,
+     "k": 3.0,
+     "note": "the medial-distal part bearing the capitate facet"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      247.0,
+      828.6,
+      -4.0
+     ],
+     "b": [
+      253.0,
+      828.6,
+      -2.5
+     ],
+     "ra": 4.0,
+     "rb": 4.0,
+     "k": 3.0,
+     "note": "the distal surface under the facets for the two multangulars"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      231.5,
+      818.5,
+      -7.5
+     ],
+     "r": 8.2,
+     "k": 1.0,
+     "press": true,
+     "note": "the concave facet for the head of the capitate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      232.67,
+      836.0,
+      -8.81
+     ],
+     "half": [
+      8.0,
+      11.0,
+      11.0
+     ],
+     "turn": [
+      -0.0,
+      166.15,
+      0.0
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the flat semilunar facet for the lunate"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      235.64,
+      818.96,
+      -5.0
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      0.0,
+      -0.0,
+      -125.8
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the capitate facet, medial and distal"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      246.32,
+      818.31,
+      -3.32
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      -8.98,
+      -94.96
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the lesser multangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      256.9,
+      819.78,
+      -0.95
+     ],
+     "half": [
+      8.0,
+      5.0,
+      5.0
+     ],
+     "turn": [
+      0.0,
+      -15.05,
+      -60.2
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the facet for the greater multangular"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      246.56,
+      854.63,
+      -9.3
+     ],
+     "half": [
+      8.0,
+      6.0,
+      6.0
+     ],
+     "turn": [
+      -0.0,
+      21.19,
+      91.95
+     ],
+     "k": 2.0,
+     "press": true,
+     "note": "the radial facet kept a smooth dome"
+    }
+   ],
+   "note": "Looked at Fig. 219 (volar), Fig. 220 (dorsal) and Fig. 221 (the left navicular): a boat-shaped bone, long axis from proximal-medial down to the distal-lateral tubercle. Blocked in the convex proximal dome for the radius, the distal body under the two multangular facets, the palmar-lateral tubercle; pressed the flat semilunar facet for the lunate and the concave medial-distal cup for the capitate head, as Gray describes."
+  }
+ ]
+}

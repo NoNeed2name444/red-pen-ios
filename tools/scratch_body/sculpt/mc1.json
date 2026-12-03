@@ -1,0 +1,201 @@
+{
+ "bone": "mc1",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      263.23,
+      802.32,
+      7.32
+     ],
+     "half": [
+      4.5,
+      7.0,
+      5.6
+     ],
+     "turn": [
+      -17.02,
+      -12.5,
+      -71.82
+     ],
+     "k": 3.0,
+     "round": 3.6,
+     "note": "the base, cuboidal"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      262.6,
+      804.2,
+      6.64
+     ],
+     "b": [
+      265.59,
+      795.05,
+      9.4
+     ],
+     "ra": 6.0,
+     "rb": 5.8,
+     "k": 0.0,
+     "note": "the base flaring into the shaft"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      265.59,
+      795.05,
+      9.4
+     ],
+     "b": [
+      267.85,
+      788.11,
+      11.36
+     ],
+     "ra": 5.8,
+     "rb": 5.0,
+     "k": 0.0,
+     "note": "the shaft, its dorsal side convex"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      267.85,
+      788.11,
+      11.36
+     ],
+     "b": [
+      270.21,
+      781.17,
+      14.28
+     ],
+     "ra": 5.0,
+     "rb": 5.2,
+     "k": 0.0,
+     "note": "the shaft past its narrowest"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      270.21,
+      781.17,
+      14.28
+     ],
+     "b": [
+      272.75,
+      773.74,
+      17.58
+     ],
+     "ra": 5.2,
+     "rb": 5.4,
+     "k": 0.0,
+     "note": "the neck widening to the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      273.32,
+      772.03,
+      18.19
+     ],
+     "r": 6.0,
+     "k": 3.0,
+     "note": "the head, rounded, its articular surface for the first phalanx"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      275.06,
+      774.47,
+      19.66
+     ],
+     "r": 3.72,
+     "k": 2.5,
+     "note": "the palmar eminence of the head, one side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      270.87,
+      773.23,
+      20.1
+     ],
+     "r": 3.72,
+     "k": 2.5,
+     "note": "the palmar eminence, the other side"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      275.92,
+      772.4,
+      18.06
+     ],
+     "r": 5.0,
+     "k": 2.0,
+     "note": "the head broad side to side, the radial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      270.96,
+      770.94,
+      18.59
+     ],
+     "r": 5.0,
+     "k": 2.0,
+     "note": "the ulnar condyle of the head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      266.48,
+      803.87,
+      6.76
+     ],
+     "r": 3.6,
+     "k": 3.0,
+     "note": "the base broad, its radial tubercle for the abductor pollicis longus"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      259.61,
+      801.84,
+      7.49
+     ],
+     "r": 3.6,
+     "k": 3.0,
+     "note": "the base, its ulnar side"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      260.0,
+      812.64,
+      2.0
+     ],
+     "half": [
+      8.0,
+      8.0,
+      8.0
+     ],
+     "turn": [
+      -0.0,
+      53.91,
+      89.48
+     ],
+     "k": 0.6,
+     "press": true,
+     "note": "the saddle-shaped facet for the greater multangular"
+    }
+   ],
+   "note": "Looked at Fig. 229 (the first metacarpal, left), Fig. 219 and Fig. 220: shorter and stouter than the others, flattened, its base with a saddle facet for the greater multangular, the head less convex and broad from side to side. Blocked in the broad base, the stout shaft and the wide head."
+  }
+ ]
+}
