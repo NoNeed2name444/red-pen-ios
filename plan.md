@@ -4920,9 +4920,20 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         tarsus._true_distance; at 1 mm that moves the surface 0.4 to
         0.5 mm at p95, which is why the exact distance is used. The
         facet clause of A7 is T4c2's.
-        Next: T5b, the probe of the foot's real 3D sources on a runner
-        (what each address answers and holds, measured; a reference
-        run of it is on a runner now), and T5c, which keeps a record's
+        T5b2, the probe of the foot's real 3D sources
+        (avg_role_probe.py): accepted 3 Dec, three attempts, all seven
+        checks green. It reads what each admitted address answers and
+        holds, in numbers only, and charges a failed download's bytes
+        to the row's budget (read from the download's own count, the
+        whole grant when that cannot be read); ids are cleaned before
+        they reach the log. Left for later tasks: _measure peaks near
+        1.3 GB on an 8M-face mesh (needs its own bound); the listing
+        budget is a fixed 80 MB, not what the row has left; the
+        archive's tail exemption could pass a request for a
+        non-surface member placed last; a missing ledger stops the
+        whole probe rather than one row.
+        Next: the real probe of the foot's rows on a runner, and
+        T5c, which keeps a record's
         or an archive's list of measured files in its ledger row so
         avg_fetch can fetch the row by that list (59 MRI bones sit in
         one record, 27 tali in one archive). Then T6, registration,
