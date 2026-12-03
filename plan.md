@@ -4850,7 +4850,17 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         attempts, and a repair that turns no unit green ends the task;
         TASK.md on disk; lessons (tools/scratch_body/LESSONS.md) copied
         into every later task they apply to. Being tested by breaking
-        it in sandboxes before the ledger task runs on it again.
+        it in sandboxes before the ledger task runs on it again. The
+        second attack round (six lenses) found 41 real gaps, each
+        reproduced here (claims spelled in look-alike letters, moves
+        and links that hid a file from the scope check, checks that
+        rewrote what they graded, lint bypasses, a chain counted from
+        the files on disk, acceptance without the gated bytes); all
+        are closed in loop v3.2 or written down as its limits.
+        tools/scratch_body/BUILD-LOOP.md says what the loop does and
+        what it does not guard against. v3.2 passes 143 smoke cases
+        and 22 workflow scenarios (3 Dec, 02:09); a third round (seven
+        lenses, each with a planted copy) is running on it.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
@@ -4871,7 +4881,24 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         feature's least resolvable scale (2.25 mm) and moves with the
         template; a feature under confidence 0.5 is replaced from
         Gray's table; the flattening must remove the process; the
-        residual request stays under its cap. T2c2r running.
+        residual request stays under its cap. T2c2r stopped on 3 Dec
+        on the rule for regions: a closing curvature edge reproduced
+        0 of 20 region tags. Its avg_features.py changes are saved
+        unaccepted. Ruling, draft 1 withdrawn after three critics:
+        its fallback reproduced nothing, the talus head stayed
+        missing (its window centre lies inside the bone), and its
+        test could not fail a copied rule; checked here, the present
+        rigid test moves the frames with the surfaces, so it cannot
+        fail anything (every INVARIANT reads 0.000). Draft 2: a rule
+        written as a direction in the bone frame reads the source; a
+        template position bounds the search only, never shapes the
+        answer (the head ellipsoid, the drawn facet outlines and the
+        1.5 mm curve band go); each counted feature must follow its
+        surface when the surfaces move 3 mm or bend with the frames
+        held, and a region must not be bounded by its own threshold.
+        Being critiqued again; T2c2s waits on it. The count of 25 may
+        not be met by honest detectors: that is the owner's call once
+        measured.
     [ ] C, after those: T2d template role, T5b probe role (the foot's
         sources read from a GitHub machine).
     [x] P: T9 a GitHub machine reads the whole-skeleton sources and
