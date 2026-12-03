@@ -26,7 +26,7 @@ ALL120 = [s["shape"] for s in BONES["shapes"]]
 
 # ----------------------------------------------------------------------------------- verdicts, by id and region
 VER = {}
-for reg in ("foot", "head", "whole"):
+for reg in ("foot", "head", "whole", "hand", "spine", "ossicles"):
     for f in sorted(glob.glob(INV + "/" + reg + "/*.verify.json")):
         for v in json.load(open(f))["verdicts"]:
             VER.setdefault(v["id"], []).append(dict(v, _reg=reg, _file=os.path.basename(f)))
@@ -76,7 +76,8 @@ def read_licence(text):
         return "CC-BY-" + first_bare.group(1)
     if re.search(r"\bCC0|cc-zero|CC0 1\.0", text):
         return "CC0-1.0"
-    if re.search(r"Public Domain Mark|publicdomain/mark|\bpdm\b|NOT_IN_COPYRIGHT|PD-scan|PD-old|PD-US|[Pp]ublic [Dd]omain|\bPD\b", text):
+    # a negated mention ("no 'public domain' ... was found") is not a licence: the lookbehinds skip it
+    if re.search(r"Public Domain Mark|publicdomain/mark|\bpdm\b|NOT_IN_COPYRIGHT|PD-scan|PD-old|PD-US|(?<!no ')(?<!no )[Pp]ublic [Dd]omain|\bPD\b", text):
         if "U.S. government" in text or "NLM" in text:
             return "US-Gov-PD"
         return "PD"
@@ -790,6 +791,481 @@ def lic_of(vs):
     return None
 
 
+# ----------------------------------------------------------------------------------- hand, spine and ossicles: the rows
+def src(id, cls, shapes, donor, donors, status=None, reason="", merged=(), derived=None, lic=None, look=None, view=None,
+        addr=None, upstream=None, fig=None):
+    """One source of the decisions table above (see BIG)."""
+    return dict(id=id, cls=cls, shapes=shapes, donor=donor, donors=donors, status=status, reason=reason,
+                merged=list(merged), derived=derived, lic=lic, look=look, view=view, addr=addr, upstream=upstream, fig=fig)
+
+
+# ----------------------------------------------------------------------------------- hand, spine and ossicles rows
+# The decisions of the three regions (T1e2): one entry per source, written as src(...). A source is one row;
+# copies that two searches found (same record, same file, same item) are merged into one row with the other ids in
+# merged. The verdict's own words decide the status unless the entry names one: admitted with a licence is probe
+# (nothing is fetched by a build), a refusal for download alone (403, 429, an HTML or login page) is held with
+# "download: <what came back>; re-probe", a refusal for licence, terms or shape stays refused with the checker's words.
+# The Gray 1918 plates take their donor per figure; the draughtsman's death year decides their licence (PD).
+MCS = ["mc%d" % i for i in range(1, 6)]
+MAL_INC_STA = ["malleus", "incus", "stapes"]
+HAND_PHAL = HANDP
+CARP_RA = CARP + ["radius", "ulna"]
+PD_LIC = "PD"
+CC0 = "CC0-1.0"
+BY4 = "CC-BY-4.0"
+UPSTREAM_VH = {"status": "stated", "ids": ["Visible Human Project (U.S. National Library of Medicine)"]}
+UNCLEAR = {"status": "unclear", "ids": []}
+VH_HELD = "one donor one vote: the Visible Human votes as its CT row"
+NOANON = "no anonymous fetch: the Sketchfab download needs an account token (the API answers 401 without one)"
+GRAY_HELD_CLASS = "filed under Gray; to be judged in its class"
+BIG = [
+    # ---- hand
+    src("ct-mayo-wrist-4dct-stl", "ct", CARP + MCS + ["radius", "ulna"], "andreassen-wrist:p1+andreassen-wrist:p2", 2,
+        reason="two participants on one record (Participant_1_R and Participant_2_R); the phalanx labels Fp, Sp and Tp are not explained, so no phalanx is listed", lic=BY4),
+    src("ct-morphosource-kuleuven-hand-project", "ct", None, "kuleuven-morphosource:project", None, status="held",
+        reason="download: an anti-bot proof-of-work page (HTTP 200, HTML) instead of the project; re-probe"),
+    src("ct-brown-carpal-db-simtk", "ct", CARP_RA, "brown-carpal:90wrists", 90, status="held",
+        reason="custom licence; the owner decides"),
+    src("ct-tani-2025-cbct-hand-fig2", "ct", None, "tani-cbct:2volunteers", 2, status="refused",
+        reason="no shape: one 2D coronal image of two volunteers, carpal bones not labelled, no scale"),
+    src("gray-219-hand-volar", "gray", HAND, "gray1918:fig219", 1, merged=["gray1918-pl219-hand-palmar"], view="palmar",
+        fig=219, lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on three attempts for the image of the merged copy (gray1918-pl219-hand-palmar); the image was not viewed; re-probe; one plate (fig 219): the fifth-metacarpal copy is merged here, the same plate highlighted"),
+    src("gray-213-forearm-anterior", "gray", ["radius", "ulna"], "gray1918:fig213", 1, view="anterior", fig=213, lic=PD_LIC),
+    src("gray-214-forearm-posterior", "gray", ["radius", "ulna"], "gray1918:fig214", 1, view="posterior", fig=214, lic=PD_LIC),
+    src("gray-221-navicular-carpal", "gray", ["scaphoid"], "gray1918:fig221", 1, view="standard views", fig=221, lic=PD_LIC,
+        reason="the id says navicular; the verdict's description says scaphoid, so the shape follows the description"),
+    src("gray-222-lunate", "gray", ["lunate"], "gray1918:fig222", 1, view="standard views", fig=222, lic=PD_LIC),
+    src("gray-223-triangular", "gray", ["triquetral"], "gray1918:fig223", 1, view="standard views", fig=223, lic=PD_LIC),
+    src("gray-224-pisiform", "gray", ["pisiform"], "gray1918:fig224", 1, view="standard views", fig=224, lic=PD_LIC),
+    src("gray-225-greater-multangular", "gray", ["trapezium"], "gray1918:fig225", 1, view="standard views", fig=225, lic=PD_LIC),
+    src("gray-226-lesser-multangular", "gray", ["trapezoid"], "gray1918:fig226", 1, view="standard views", fig=226, lic=PD_LIC),
+    src("gray-227-capitate", "gray", ["capitate"], "gray1918:fig227", 1, view="standard views", fig=227, lic=PD_LIC),
+    src("gray-228-hamate", "gray", ["hamate"], "gray1918:fig228", 1, view="standard views", fig=228, lic=PD_LIC),
+    src("gray-229-first-metacarpal", "gray", ["mc1"], "gray1918:fig229", 1, view="standard views", fig=229, lic=PD_LIC),
+    src("gray-230-second-metacarpal", "gray", ["mc2"], "gray1918:fig230", 1, view="standard views", fig=230, lic=PD_LIC),
+    src("gray-231-third-metacarpal", "gray", ["mc3"], "gray1918:fig231", 1, view="standard views", fig=231, lic=PD_LIC),
+    src("gray-232-fourth-metacarpal", "gray", ["mc4"], "gray1918:fig232", 1, view="standard views", fig=232, lic=PD_LIC,
+        status="held", reason="download: HTTP 429 on three HEAD attempts; re-probe"),
+    src("gray-233-fifth-metacarpal", "gray", ["mc5"], "gray1918:fig233", 1, view="standard views", fig=233, lic=PD_LIC),
+    src("gray-218-radius-epiphyses", "gray", ["radius"], "gray1918:fig218", 1, view="anterior", fig=218, lic=PD_LIC),
+    src("gray-220-hand-dorsal", "gray", HAND, "gray1918:fig220", 1, merged=["gray1918-pl220-hand-volar"], view="dorsal",
+        fig=220, lic=PD_LIC, reason="one plate (fig 220): the Commons caption says volar; the labels show dorsal"),
+    src("usc-hand-mri-4subjects", "radiology", None, "usc-hand-mri:4subjects", 4,
+        merged=["usc-hand-mri-4-subjects", "usc-hand-mri-dataset", "rad-usc-hand-mri-multipose"], status="refused",
+        reason="All rights reserved (the site footer), against the CC BY 4.0 statement on the download page; the four copies are one row; voxel MRI with no segmentation, so no shape"),
+    src("gray1918-pl422-wrist-transverse", "gray", None, "gray1918:fig422", None, view="transverse section", status="held",
+        reason="download: HTTP 429 on repeated attempts, so the image could not be read; re-probe; checker: Refused on shape: the claimed structures (wrist carpal bones and distal radius and ulna in section) could not be verified from the image, the Commons category says 'plates of muscles', and the image could not be fetched (429). Licence is not the problem."),
+    src("gray1918-text-hand-skeleton", "gray", None, "gray1918:text-hand", None, status="refused",
+        reason="no shape: prose only (measures and names); no licence on the item"),
+    src("nih-3dpx-017249-hand-wrist-gpl", "mesh", None, "nih3d-017249:hand-template", None, status="held",
+        reason=GRAY_HELD_CLASS + "; the entry is GPLv3 (copyleft) and derived from a template"),
+    src("commons-Wrist-dorsal", "images", None, "wrist-dorsal-illu:uploader", None, status="held",
+        reason="download: HTTP 429 on four tries; re-probe"),
+    src("commons-Carpals", "images", None, "carpals-jpg:uploader", None),
+    src("commons-Pisiform", "images", None, "pisiform-jpg:uploader", None),
+    src("wellcome-f66t4dd4", "images", None, "wellcome:f66t4dd4", 1),
+    src("wellcome-amfjvg2v", "images", HAND, "wellcome:amfjvg2v", 1, merged=["wellcome-lairesse-1739-hand-plate"],
+        lic=PD_LIC, reason="engraver credited as G. de Lairesse (1739); the radiology-search copy of the same item is merged here"),
+    src("wellcome-jw68bhcf", "images", CARP_RA, "wellcome:jw68bhcf", 1, lic=PD_LIC),
+    src("wellcome-rfk9n678", "images", HAND, "wellcome:rfk9n678", 1, lic=PD_LIC),
+    src("wellcome-u4262c5h", "images", HAND, "wellcome:u4262c5h", 1, lic=PD_LIC),
+    src("wellcome-rcgfhc24", "images", ARM + HAND, "wellcome:rcgfhc24", 1, lic=PD_LIC),
+    src("wellcome-akvk9az3", "images", None, "wellcome:akvk9az3", None),
+    src("wellcome-kmmdm6f6", "images", None, "wellcome:kmmdm6f6", None),
+    src("wellcome-txa5xa7u", "images", None, "wellcome:txa5xa7u", None),
+    src("wellcome-aeny9eze", "images", None, "wellcome:aeny9eze", None),
+    src("wellcome-agrby9sy", "images", None, "wellcome:agrby9sy", None),
+    src("wellcome-ufupwpny", "images", None, "wellcome:ufupwpny", None),
+    src("wellcome-kjt6sgvx", "images", None, "wellcome:kjt6sgvx", None),
+    src("zenodo-6614647-athens-long-bones", "mesh", ["ulna"], "athens-6614647:ulna", 1, lic=BY4),
+    src("zenodo-3728255-forearm-mesh", "mesh", CARP_RA, "hamze-forearm:3728255", 1,
+        merged=["zenodo-3728255-forearm-set", "zenodo-3728255-forearm-meshes"], lic=BY4,
+        reason="one record (3728255): the set and the radiology-search copy are merged here; the metacarpal in the set is not named, so none is listed"),
+    src("zenodo-5607291-febio-proximal-carpal-row", "mesh", ["scaphoid", "lunate", "capitate", "radius"], "febio-carpal:unknown", None,
+        status="held", lic=BY4, upstream=UNCLEAR,
+        reason="upstream unclear: the record does not say whose medical images the bones came from"),
+    src("sketchfab-b1458050-wrist-anatomy-mdct", "mesh", None, "sketchfab-b1458050:wrist", None, status="refused",
+        reason="no shape: the carpal bones are not named (the API gives no per-bone names); the model page returned 202 twice"),
+    src("nih-3dpx-008089-third-metacarpal-capitate", "mesh", ["mc3", "capitate"], "nih3d-008089:rgventer", 1, status="held",
+        lic=CC0, reason="download: 403 or HTML through this proxy; re-probe from a GitHub machine"),
+    src("nih-3dpx-017237-healthy-adult-hand-template", "mesh", None, "hegde-template:27mri", None,
+        merged=["nih-3dpx-017237-hand-template-mri"], reason=""),
+    src("nih-3dpx-000456-hand-anatomy-print-kit", "mesh", None, "nih3d-000456:construct", None,
+        merged=["nih-3dpx-000456-hand-print-kit"], reason=""),
+    src("sketchfab-333266-bones-of-the-hand", "mesh", None, "sketchfab-333266:uploader", None),
+    src("commons-accessory-bones-wrist-schematic", "radiology", None, "haggstrom:schematic-overlay", None),
+    src("commons-sesamoid-fingers-schematic", "radiology", None, "haggstrom:schematic-overlay", None),
+    src("commons-hand-dorsoplantar-31m", "radiology", MCS + HANDP + ["radius", "ulna"], "haggstrom:foot-31m", 1,
+        merged=["commons-hand-lateral-31m", "commons-hand-oblique-31m", "commons-wrist-lateral-31m-uncropped",
+                "commons-wrist-dorsoplantar-31m", "rad-commons-wrist-lateral-cc0"], lic=CC0, status="held",
+        reason="download: the Commons page answered 429 on the first attempt; re-probe; one donor (the same 31-year-old man's radiographs): five views of the hand and wrist are one row; the carpal bones overlap in projection and are not listed"),
+    src("mendeley-9kx5xp7h6d-v2-dynamic-wrist-mri", "radiology", CARP_RA, "sharafi-wrist-mri:cohort", None, lic=BY4,
+        reason="admitted on the item-level CC BY 4.0 licence; the site footer reserves text-and-data-mining rights, the item licence governs"),
+    src("commons-RightHumanAnteriorDistalRadiusUlnaCarpals", "images", CARP_RA, "goss-wrist-photo:1", 1, lic=PD_LIC,
+        reason="the uploader's own release into the public domain; no contrary evidence on the page"),
+    # ---- spine
+    src("ct-lumbar-lumbarsr-zenodo-30", "ct", LUMB, "lumbarsr:30-dry-specimens", 30, lic=BY4),
+    src("lumase-zenodo-7181338", "ct", LUMB, "lumase:one-hospital", None, merged=["ct-lumbar-lumase-zenodo-663"], lic=BY4,
+        reason="L1 to L5 crops from one hospital's clinical CT; cases with fractures, implants or tumours are excluded"),
+    src("medpelvis3d-zenodo-23290740", "ct", ["hip_bone", "sacrum"], "medpelvis3d:cohort", None, lic=BY4,
+        reason="no normality statement: the record does not say the subjects are normal"),
+    src("bonehub-vh-skeleton-ct", "ct", CERV + THOR + LUMB + ["sacrum"], "vhp:male+vhp:female", 2, status="held",
+        derived="vhp-nlm-ct-male-female", upstream=UPSTREAM_VH, lic=BY4,
+        reason="one donor one vote: the same two Visible Human cadavers vote as the direct ct row"),
+    src("zenodo-8378504-thoracic-ct", "ct", None, "zenodo-8378504:thoracic", None,
+        merged=["ct-thoracic-piorkowski-zenodo-8378504"], reason=""),
+    src("lumvbcanseg-zenodo-8181250", "ct", LUMB, "lumvbcanseg:unknown", None, status="refused",
+        reason="no shape: cancellous interior of L1 to L5 only; no cortical outline"),
+    src("ctpelvic1k-zenodo-4588403", "ct", ["sacrum"], "ctpelvic1k:unknown", None, reason=""),
+    src("dv-t12-landmarks-doi-10.7910-DVN-AJ3LGL", "ct", None, "dataverse-t12:landmarks", None, status="refused",
+        reason="no shape: sparse Procrustes-aligned landmarks, not a surface or volume"),
+    src("dv-l1-landmarks-doi-10.7910-DVN-TESZMN", "ct", None, "dataverse-l1:summary", None, status="refused",
+        reason="no shape: summary statistics only, no per-specimen surfaces or landmark sets"),
+    src("zenodo-8108354-thoracolumbar-meshes", "mesh", THOR + LUMB + ["sacrum", "hip_bone", "femur"], "rasouligandomani:42", 42,
+        merged=["sci-data-2024-thoracolumbar-fe-10.1038-s41597-024-03351-8"], status="held", lic=BY4,
+        reason="ethics and data-availability statement of the Sci Data 2024 article unread"),
+    src("hra-pelvis-vh-v1.3", "mesh", ["hip_bone", "sacrum", "coccyx"], "vhp:male", 1, status="held", derived="vhp-nlm-ct-male-female",
+        reason=VH_HELD + "; the purl answers 404 through this proxy"),
+    src("hra-intervertebral-disk-vh-v1.0", "mesh", None, "vhp:male", 1, status="held", derived="vhp-nlm-ct-male-female",
+        reason=VH_HELD + "; the purl answers 404 through this proxy; disks only"),
+    src("nih3d-000307-vh-l1", "mesh", ["l1"], "vhp:male", 1, status="held", derived="vhp-nlm-ct-male-female", lic=BY4,
+        reason=VH_HELD + "; the file is not located (the download route answers HTML)"),
+    src("osu-sketchfab-spine-set", "mesh", CERV + THOR + LUMB + ["sacrum", "coccyx"], "osu-ecampus:column", None,
+        reason=""),
+    src("uncg-l5", "mesh", ["l5"], "sketchfab-uncg:specimens", 1, status="held", lic=BY4,
+        reason=NOANON + "; specimen not stated: one key for the UNCG Imaging Lab"),
+    src("uncg-lumbar", "mesh", None, "sketchfab-uncg:specimens", 1, status="held", lic=BY4,
+        reason=NOANON + "; the level is not stated; specimen not stated: one key for the UNCG Imaging Lab"),
+    src("uncg-sacrum", "mesh", ["sacrum"], "sketchfab-uncg:specimens", 1, merged=["img-sacrum-stl-uncg"], status="held", lic=BY4,
+        reason=NOANON + "; specimen not stated: one key for the UNCG Imaging Lab"),
+    src("ebauer-sacrum", "mesh", ["sacrum"], "sketchfab-bauer:elon", 1, status="held", lic=BY4,
+        reason=NOANON + "; specimen not stated"),
+    src("ebauer-t5t6", "mesh", None, "sketchfab-bauer:elon", 1, status="held", lic=BY4,
+        reason=NOANON + "; the level is uncertain (T5 or T6); specimen not stated"),
+    src("img-thoracic-stl-bauer", "mesh", None, "sketchfab-bauer:elon", 1, status="held", lic=BY4,
+        reason="no anonymous fetch: the source profile answers 202 and the upload host 429; the level is not stated; specimen not stated"),
+    src("img-lumbar-stl-bauer", "mesh", None, "sketchfab-bauer:elon", 1, status="held", lic=BY4,
+        reason="no anonymous fetch: the source profile answers 202 and the upload host 429; the level is not stated; specimen not stated"),
+    src("sketchfab-kontny-t11", "mesh", ["t11"], "sketchfab-kontny:varna", None, lic=BY4,
+        reason="the licence is read from the item API; the file download needs an account token (401)"),
+    src("sketchfab-kontny-t12", "mesh", ["t12"], "sketchfab-kontny:varna", None, lic=BY4,
+        reason="the licence is read from the item API; the file download needs an account token (401)"),
+    src("sketchfab-kontny-thoracica", "mesh", None, "sketchfab-kontny:varna", None, lic=BY4,
+        reason="the licence is read from the item API; the level is not stated; the file download needs an account token (401)"),
+    src("sketchfab-kontny-sacrum", "mesh", ["sacrum"], "sketchfab-kontny:varna", None, lic=BY4,
+        reason="the licence is read from the item API; the file download needs an account token (401)"),
+    src("sketchfab-pelvis-lumbar-dicom", "mesh", LUMB + ["sacrum", "coccyx"], "ramon-gonzalez:pelvis-dicom", None, reason=""),
+    src("sketchfab-mri-pelvis-25f", "mesh", ["hip_bone", "sacrum", "coccyx"], "audreybyrd:25f", 1, lic=BY4,
+        reason="one subject, MRI; the lumbar vertebrae are not level-labelled, so none is listed"),
+    src("leeds-730-lumbar-input-stl", "mesh", LUMB, "leeds-730:14-lumbar", 14, lic=BY4,
+        merged=["ct-lumbar-leeds-microct-14"],
+        reason="donor terms not stated: the micro-CT donor terms are not on the record; the levels are not stated; the micro-CT copy (ct-lumbar-leeds-microct-14) is the same Zenodo record and donor, merged here"),
+    src("figshare-3493643-dried-lumbar-vertebrae-models", "mesh", LUMB, "bennani-dried-lumbar:86", None, lic=BY4, status="held",
+        addr="https://ndownloader.figshare.com/files/9438925",
+        reason="download: HEAD on the file answered 403, a ranged GET of bytes 0-1023 answered 206; re-probe; dried bones, lumbar only; the levels are not stated per file"),
+    src("zen-nhanes2-spine-xray-labels-10223910", "radiology", CERV + LUMB, "nhanes2:radiographs", None, reason=""),
+    src("ds005616-whole-spine-t1", "radiology", None, "ds005616:60", 60, reason=""),
+    src("gray-fig97-sacrum-coccyx-lateral", "gray", ["sacrum", "coccyx"], "gray1918:fig97", 1, view="lateral", fig=97, lic=PD_LIC,
+        status="held", reason="download: the Commons imageinfo API answered 429, so the licence was read from the file page HTML; re-probe"),
+    src("gray-fig95-sacrum-pelvic", "gray", ["sacrum"], "gray1918:fig95", 1, view="pelvic (anterior)", fig=95, lic=PD_LIC,
+        status="held",
+        reason="download: the Commons imageinfo API answered 429 (rate limited), so the licence was read from the file page; re-probe; the shape is read from the Commons title only, the image body not viewed"),
+    src("gray-fig96-sacrum-dorsal", "gray", ["sacrum"], "gray1918:fig96", 1, view="dorsal", fig=96, lic=PD_LIC),
+    src("gray-fig98-sacrum-base", "gray", ["sacrum"], "gray1918:fig98", 1, view="base", fig=98, lic=PD_LIC),
+    src("gray-fig100-coccyx", "gray", ["coccyx"], "gray1918:fig100", 1, view="standard views", fig=100, lic=PD_LIC),
+    src("gray-fig99-sacrum-median-section", "gray", ["sacrum"], "gray1918:fig99", 1, view="median section", fig=99, lic=PD_LIC,
+        status="held", reason="download: HTTP 429 on three attempts; re-probe"),
+    src("gray-fig111-vertebral-column-lateral", "gray", None, "gray1918:fig111", 1, view="lateral", fig=111, lic=PD_LIC,
+        status="probe",
+        reason="passes on its age (G5): no artist is named, so the plate's age decides; the checker refused it on the editor W. H. Lewis's death year, which G5 does not count (checker: 'The 1918 edition's editor, Warren Harmon Lewis (1870-1964, per Wikipedia), died 62 years ago, which fails the owner's 70-year test for authors')"),
+    src("gray-fig113-thorax-back", "gray", None, "gray1918:fig113", 1, view="back", fig=113, lic=PD_LIC,
+        status="held", reason="download: HTTP 429 on three attempts; re-probe; not viewed: its verdict does not confirm the vertebrae from the image (G6), so shapes are null"),
+    src("gray-text-vertebral-column-measures", "gray", None, "gray1918:text-vertebral", None, status="refused",
+        reason="no shape: text measures of lengths and curves, not a shape; no licence on the item"),
+    src("gray-text-sacrum-coccyx-sex", "gray", None, "gray1918:text-sacrum", None, status="refused",
+        reason="no shape: text on the sex differences of the sacrum and coccyx; no licence on the item"),
+    src("sketchfab-tcia-sacrum-unverified", "mesh", None, "tcia-sacrum:unverified", None, status="held",
+        reason=GRAY_HELD_CLASS + "; the model page answers 202 with an empty body"),
+    src("img-thor-lateral-cuni", "images", None, "cuni-collection:specimens", 1, merged=["img-thor-below-cuni", "img-thor-top-cuni"], lic=CC0,
+        status="held", reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; three views of one collection vertebra are one row; the level is not stated; specimen not stated: one key for the Charles University collection"),
+    src("img-lumb-superior-cuni", "images", None, "cuni-collection:specimens", 1, merged=["img-lumb-lateral-cuni"], lic=CC0,
+        status="held", reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; two views of one collection vertebra are one row; the level is not stated; specimen not stated: one key for the Charles University collection"),
+    src("img-sacrum-ant-cuni", "images", ["sacrum"], "cuni-collection:specimens", 1,
+        merged=["img-sacrum-caudal-cuni", "img-sacrum-lateral-cuni", "img-sacrum-post-cuni"], lic=CC0, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; four views of one collection sacrum are one row; specimen not stated: one key for the Charles University collection"),
+    src("img-gerrish-1902-137", "images", None, "gerrish-1902:fig137", 1, view="upper surface", lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; the level of the thoracic vertebra is not stated"),
+    src("img-dixon-1912-008", "images", None, "dixon-1912:fig008", 1, view="above and side", lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; the level of the thoracic vertebra is not stated"),
+    src("img-dixon-1912-002", "images", None, "dixon-1912:fig002", 1, view="above and side", lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; the level of the lumbar vertebra is not stated"),
+    src("img-dixon-1912-011", "images", None, "dixon-1912:fig011", 1, view="above and side", lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; the level of the lumbar vertebra is not stated"),
+    src("img-gerrish-1902-140", "images", None, "gerrish-1902:fig140", 1, view="above", lic=PD_LIC, status="held",
+        reason="download: HTTP 429 on the file (blocked, not confirmed); re-probe; the level of the lumbar vertebra is not stated"),
+    src("img-braus-1921-45", "images", None, "braus-1921:fig45", None, status="held",
+        reason="download: HTTP 429 on the file, so the image could not be read; re-probe; checker: Licence is public domain and would pass; refused because the structure claim could not be verified and the download was blocked by 429."),
+    src("img-720-sacrum-coccyx", "images", ["sacrum", "coccyx"], "openstax-720:sacrum", None, reason=""),
+    src("img-blausen-0618-lumbar", "images", None, "blausen-0618:lumbar", None, reason=""),
+    # ---- ossicles
+    src("ct-nlm-vhp-female-ct", "ct", ALL120, "vhp:female", 1, status="held", derived="vhp-nlm-ct-male-female",
+        reason=VH_HELD + " (the female is one of the two donors of vhp-nlm-ct-male-female, which votes); written agreement unread: the female README points to a written licence agreement, not to the NLM terms"),
+    src("openear-zenodo-1473724-mesh", "mesh", MAL_INC_STA, "openear:8", 8, derived="openear-temporal-bones",
+        look="openear-zenodo-1473724", status="held", lic=BY4,
+        reason="one donor one vote: the eight temporal bones of this record vote as openear-temporal-bones (head), the row it is derived from"),
+    src("figshare-22211893-microct-oct-cadaver", "ct", MAL_INC_STA, "farrell-oct:cadaver", 1, lic=BY4,
+        reason="one cadaveric middle ear; the ossicle segmentations are asserted by the item, not seen"),
+    src("figshare-26866924-oct-ct-fusion-scenes", "ct", ["malleus", "incus", "stapes"], "wang-oct-ct:case-I", 1, lic=BY4,
+        reason="case I (the healthy control) only; cases II and III are excluded"),
+    src("figshare-28800872-incus-landmarks", "ct", None, "millard-incus:53", 53, merged=["figshare28800872-incus-landmarks"],
+        status="refused", reason="no shape: landmark coordinates only (Slicer markups); no surface or volume"),
+    src("thiel-microct-jorl-2021-figures", "ct", None, "thiel-jorl:figures", None, status="refused",
+        reason="no shape: 2D figures only; no volume, mesh or scale"),
+    src("plos-one-2024-elephant-human-microct-fig2", "ct", None, "plos-elephant:fig2", None, status="refused",
+        reason="no shape: one 2D figure, and the elephant content is a species mix"),
+    src("mdpi-osteology-2023-microct-middle-ear", "ct", None, "mdpi-osteology:figs", None, status="refused",
+        reason="no shape: 2D figures only (renders), with no volume or mesh data"),
+    src("gray1918-p916-malleus", "gray", ["malleus"], "gray1918:fig916", 1, view="left malleus", fig=916, lic=PD_LIC),
+    src("gray1918-p917-incus", "gray", ["incus"], "gray1918:fig917", 1, view="left incus", fig=917, lic=PD_LIC,
+        status="held", reason="download: HEAD 429 (rate limit, text/html) on the Commons upload host, though a ranged GET of bytes 0-1023 returned 206; re-probe"),
+    src("gray1918-p918-stapes", "gray", ["stapes"], "gray1918:fig918", 1, view="left stapes", fig=918, lic=PD_LIC),
+    src("spalteholz-handatlas-1923-v3", "images", MAL_INC_STA, "spalteholz:1923-v3", None, lic=PD_LIC,
+        reason="the editor and translator (Barker) has no death year in the source: stated as unknown; Spalteholz d. 1940"),
+    src("sobotta-atlas-1914-ossicles-793-799", "images", MAL_INC_STA, "sobotta-1914:fig793-799", None, reason=""),
+    src("sobotta-1909-sobo-793", "images", ["malleus"], "sobotta-1909:fig793", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-794", "images", ["malleus"], "sobotta-1909:fig794", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-795", "images", ["malleus"], "sobotta-1909:fig795", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-796", "images", ["incus"], "sobotta-1909:fig796", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-797", "images", ["incus"], "sobotta-1909:fig797", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-798", "images", ["stapes"], "sobotta-1909:fig798", 1, merged=["sobotta-1909-commons-798-799"],
+        status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-799", "images", ["stapes"], "sobotta-1909:fig799", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("sobotta-1909-sobo-800", "images", MAL_INC_STA, "sobotta-1909:fig800", 1, status="held", lic=PD_LIC,
+        reason="download: HTTP 429 on the Commons file; re-probe; the illustrator is not named, so the plate's 1909 date decides"),
+    src("ingrassia-ingrassia-3", "images", MAL_INC_STA, "ingrassia:fig3", 1, merged=["commons-ingrassia-3"], status="held", lic=PD_LIC,
+        reason="download: Commons 429; re-probe"),
+    src("ingrassia-stapes", "images", ["stapes"], "ingrassia:stapes", 1, status="held", lic=PD_LIC,
+        reason="download: Commons 429; re-probe"),
+    src("illu-seer-ossicles-jpg", "images", MAL_INC_STA, "seer-illu:auditory", 1,
+        merged=["illu-seer-ossicles-svg", "commons-illu-auditory-ossicles"], reason="one Commons file (File:Illu_auditory_ossicles.jpg) and one donor: the SEER copy and the Commons copy are one row"),
+    src("blausen-0330-middle-ear", "images", None, "blausen-0330:middle-ear", None, status="refused",
+        reason="no shape: a stylised cartoon with no reliable 3D proportions; the site terms are unread"),
+    src("liverpool-malleus-flickr", "images", None, "liverpool-hls:malleus", None, reason=""),
+    src("sketchfab-jeb246-ossicles", "mesh", None, "sketchfab-jeb246:ossicles", None, reason=""),
+]
+
+
+ALLOWED_PROBE = {"PD", "CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "US-Gov-PD", "MIT"}
+MODALITY = {"gray": "drawing", "images": "picture", "radiology": "radiograph or MRI", "ct": "CT", "mesh": "surface mesh"}
+
+
+def hso_rows():
+    """Rows of the three regions. The status is the entry's own, else probe for an admitted licence and refused
+    otherwise; a refusal's reason is the checker's words; a probe is never admitted (no trace is committed)."""
+    out = []
+    for s in BIG:
+        vs = []
+        for i in [s["look"] or s["id"]] + s["merged"]:
+            vs += VER.get(i, [])
+        if not vs:
+            raise SystemExit("no verdict for " + s["id"])
+        regions = sorted({v["_reg"] for v in vs})
+        licence = s["lic"] or lic_of(vs)
+        adm = any(v.get("admitted") for v in vs)
+        status = s["status"] or ("probe" if adm and licence in ALLOWED_PROBE else "refused")
+        if status == "held" and not s["reason"]:
+            raise SystemExit("held without a reason: " + s["id"])
+        parts = []
+        if status == "probe":
+            parts.append("checker-admitted; file not yet fetched and hashed on a runner")
+        if s["reason"]:
+            parts.append(s["reason"])
+        if status == "refused" and not s["reason"]:
+            parts.append("checker: " + (vs[0].get("problems") or "refused")[:300])
+        addr = s["addr"] or (vs[0].get("evidence_url") or "").split(" ; ")[0].split(" (")[0].strip() or None
+        if addr and "commons.wikimedia.org/wiki/File:" in addr:
+            addr = "https://commons.wikimedia.org/wiki/Special:FilePath/" + addr.split("File:", 1)[1]
+        if status == "probe" and not addr:
+            status = "held"
+            parts.append("no address")
+        shapes = s["shapes"]
+        if shapes is not None:
+            shapes = sorted(set(shapes), key=lambda x: ALL120.index(x))
+        extra = {"licence": licence, "licence_url": LIC_URL.get(licence),
+                 "upstream": s["upstream"] or {"status": "none", "ids": []},
+                 "fetch": {"kind": "url", "address": addr} if addr else None,
+                 "view": s["view"], "modality": MODALITY[s["cls"]]}
+        if s["fig"] is not None:
+            extra["figure"] = str(s["fig"])
+        # every Gray 1918 plate and text is derived from the book's scan row, as the base's gray rows are (G3)
+        derived = s["derived"] or (GRAY_SCAN_ID if s["cls"] == "gray" else None)
+        out.append(make_source(s["id"], s["cls"], shapes, s["donor"], s["donors"], status, "; ".join(parts),
+                               list(s["merged"]), derived, regions, vs, extra))
+    return out
+
+
+# FOURTH CUT (G2, G3): a Sketchfab download needs an account token, so a source whose fetch address is on Sketchfab
+# is held with NOANON at the head of its reason (or refused). A probe or admitted row becomes held here.
+SKETCHFAB_FETCH = re.compile(r"^https?://(?:[\w-]+\.)?(?:sketchfab\.com|skfb\.ly)/", re.I)
+PROBE_NOTE = "checker-admitted; file not yet fetched and hashed on a runner"
+
+
+def sketchfab_holds(rows):
+    for r in rows:
+        if r["kind"] != "source" or not SKETCHFAB_FETCH.match(str((r.get("fetch") or {}).get("address") or "")):
+            continue
+        if r["status"] == "refused" or (r["status"] == "held" and "no anonymous fetch" in r["status_reason"]):
+            continue
+        reason = r["status_reason"].replace(PROBE_NOTE, "").strip("; ")
+        r["status"] = "held"
+        r["status_reason"] = NOANON + ("; " + reason if reason else "")
+    return rows
+
+
+# FOURTH CUT (G3, one source, one row): each pair is (the row that leaves the list, its host, what the two share).
+# The host keeps its id, status, class, donor key, fetch and derived_from; it gains the other id and that row's merged
+# list, its regions and its shapes (a Gray plate keeps its own shapes: its verdict viewed the plate). Its status_reason
+# is appended, and a held or refused other row's reason is quoted after the merge note.
+ONE_SOURCE = [
+    ("gray1918-occipital-parietal-frontal", "gray1918-fig129-130", "the Commons file Gray129.png"),
+    ("gray1918-temporal", "gray1918-fig137-138-141", "the Commons file Gray137.png"),
+    ("gray1918-sphenoid-ethmoid", "gray1918-fig145-146-147", "the Commons file Gray145.png"),
+    ("gray1918-nasal-lacrimal-zygomatic-palatine", "gray1918-fig155-156", "the Commons file Gray155.png"),
+    ("gray1918-maxilla-palate", "gray1918-fig157-158", "the Commons file Gray157.png"),
+    ("gray1918-tmj", "gray1918-fig309", "the Commons file Gray309.png"),
+    ("gray1918-muscles-mastication", "gray1918-fig382", "the Commons file Gray382.png"),
+    ("fig-tmj-subluxation-ceph", "figshare-tmj-pano-sancar", "the figshare record 28665539"),
+    ("fig-opg-3000", "figshare-pano3000", "the figshare record 32812913"),
+    ("fig-ufba425-opg", "figshare-ufba425", "one repository, the GitHub project IvisionLab/dental-image"),
+    ("sketchfab-jagake-full-skull", "sf-jagake-ct-cervical", "the Sketchfab model a69cb39385ae4cbbad7962a816fd8c06, one of the three the cervical row lists"),
+    ("nih3d-016835-spine-c1-c7", "nih3d-016835", "the NIH 3D entry 3DPX-016835"),
+    ("nih3d-016838-skeleton", "nih3d-016838", "the NIH 3D entry 3DPX-016838"),
+    ("gray1918-ia-fulltext", "gray1918-archive-scan", "the one archive.org item anatomyofhumanbo1918gray (its metadata)"),
+    ("gray1918-text-archive", "gray1918-archive-scan", "the one archive.org item anatomyofhumanbo1918gray (its metadata)"),
+    ("bonehub-vh-skeleton-ct", "bonehub-vh-skull-meshes", "one Hugging Face dataset, BoneHub/visible-human-3d-models"),
+]
+
+
+def united(a, b):
+    """The union of two shape lists, in the bones' order; null stays null when both are null."""
+    if a is None and b is None:
+        return None
+    return sorted(set(a or []) | set(b or []), key=lambda x: ALL120.index(x) if x in ALL120 else len(ALL120))
+
+
+def one_source_merges(rows):
+    idx = {r["id"]: r for r in rows}
+    for other, host, shared in ONE_SOURCE:
+        o, h = idx[other], idx[host]
+        h["merged"] = sorted(set(h.get("merged", []) + [other] + list(o.get("merged") or [])))
+        h["region"] = sorted(set(h.get("region") or []) | set(o.get("region") or []))
+        if not host.startswith("gray1918-fig"):
+            h["shapes"] = united(h["shapes"], o["shapes"])
+        note = "merged %s: one source (%s)" % (other, shared)
+        if o["status"] in ("held", "refused"):
+            note += "; " + (o["status_reason"] or "").rstrip(".")
+        base = (h["status_reason"] or "").rstrip(".")
+        h["status_reason"] = (base + "; " + note).strip("; ")
+    rows[:] = [r for r in rows if r["id"] not in {o for o, _, _ in ONE_SOURCE}]
+    return rows
+
+
+def hso_repairs(rows):
+    """Copies of earlier rows: the verdicts of the three regions that name a source already in the base ledger are
+    merged into that row (its id stays; merged, region and status_reason only grow)."""
+    idx = {r["id"]: r for r in rows}
+
+    def merge_into(host, ids):
+        r = idx[host]
+        r["merged"] = sorted(set(r.get("merged", []) + list(ids)))
+        regs = set(r.get("region") or [])
+        for i in ids:
+            regs |= {v["_reg"] for v in VER.get(i, [])}
+        r["region"] = sorted(regs)
+
+    merge_into("vhp-nlm-ct-male-female", ["ct-nlm-vhp-male-head-ct", "nlm-visible-human-ct-male-female"])
+    v = idx["vhp-nlm-ct-male-female"]
+    v["status_reason"] += ("; the checker's copyright doubt on nlm-visible-human-ct-male-female: 'Copyright status not "
+                           "confirmed as public domain for this item (NLM disclaims it)'; the ossicle and spine copies of "
+                           "the NLM CT are merged here")
+    # G3: the hand copy of the Gray 1918 archive (same archive.org item, same donor key) is one row with the base row
+    merge_into("gray1918-archive-scan", ["gray-1918-scan-archive"])
+    idx["gray1918-archive-scan"]["status_reason"] += ("; the hand copy gray-1918-scan-archive (same archive.org item, same "
+                                                      "donor key gray1918:archive-scan) is merged here")
+    # G3: the spine copy is the same Zenodo record (4299140) and donor as the base row
+    merge_into("spine-generic-multi-subject", ["spine-generic-multi-subject-mri"])
+    idx["spine-generic-multi-subject"]["status_reason"] += ("; the spine copy spine-generic-multi-subject-mri (the same Zenodo "
+                                                            "record 4299140, donor spine-generic:multi) is merged here; its verdict "
+                                                            "refused the zip for no usable shape, so this row's fetch is re-read")
+    # G3 (second cut): the ossicle copy is the same Zenodo record (1473724) and donor (openear:8) as the head row
+    merge_into("openear-temporal-bones", ["openear-zenodo-1473724"])
+    idx["openear-temporal-bones"]["status_reason"] += ("; the ossicle copy openear-zenodo-1473724 (the same Zenodo record "
+                                                       "1473724, donor openear:8) is merged here, so the eight temporal bones vote once")
+    # G3 (second cut): the hand search's NIH 3DPX files are files of the base row's address (016807 to 016815)
+    merge_into("nih3d-016807-016815-upper-limb", ["nih-3dpx-016807-upper-left-extremity", "nih-3dpx-016810-ulna-right",
+                                                  "nih-3dpx-016811-radius-right", "nih-3dpx-016814-hand-bone-files",
+                                                  "nih-3dpx-016815-wrist-bones-full-hand"])
+    idx["nih3d-016807-016815-upper-limb"]["status_reason"] += ("; the hand search's copies 3DPX-016807, -016810, -016811, "
+                                                               "-016814 and -016815 are files of this row's address (016807 "
+                                                               "to 016815) and are merged here; download: 403 AccessDenied "
+                                                               "through the proxy on those files; re-probe from a GitHub machine")
+    # G3 (third repair): one Wellcome work, one row. The hand search's copies of the same works are merged into the
+    # foot rows they share a work with (same works id, same donor); their hand shapes are added to the host row, and the
+    # verdict that refused a copy is quoted in the host's status_reason, never dropped.
+    def absorb(host, ids, shapes=()):
+        merge_into(host, ids)
+        r = idx[host]
+        if shapes:
+            r["shapes"] = sorted(set((r["shapes"] or []) + list(shapes)), key=lambda x: ALL120.index(x))
+    absorb("wellcome-bell-engraving", ["wellcome-wepudm58"], HAND)
+    idx["wellcome-bell-engraving"]["status_reason"] += ("; the hand search's copy wellcome-wepudm58 (the same Wellcome work, "
+                                                        "works/wepudm58, donor wellcome:wepudm58) is merged here: its hand "
+                                                        "shapes are added, one donor")
+    absorb("wellcome-zeller-1833", ["wellcome-xy2c6hpg"], HAND)
+    idx["wellcome-zeller-1833"]["status_reason"] += ("; the hand search's copy wellcome-xy2c6hpg (the same Wellcome work, "
+                                                     "works/xy2c6hpg, donor wellcome:xy2c6hpg) is merged here: its hand "
+                                                     "shapes are added, one donor")
+    absorb("wellcome-mongredien-1880", ["wellcome-fkt5hhmq"])
+    idx["wellcome-mongredien-1880"]["status_reason"] += ("; the hand search's copy wellcome-fkt5hhmq (the same Wellcome work, "
+                                                         "works/fkt5hhmq) is merged here; its verdict refused it, and the "
+                                                         "refusal stands quoted: 'checker: Refused. Date ca. 1880 is too recent "
+                                                         "for the term to be safe by the age argument, and the author's death "
+                                                         "year was not checked.' The admission above is the foot search's")
+    absorb("gray1918-thorax-spalteholz-112-114", ["gray-fig112-thorax-front"])
+    idx["gray1918-thorax-spalteholz-112-114"]["status_reason"] += ("; the spine search's copy gray-fig112-thorax-front (the same "
+                                                                   "Commons file Gray112.png, donor gray1918:fig112) is merged "
+                                                                   "here; its verdict refused it, quoted: 'checker: Refused: no "
+                                                                   "usable spine shape from the front. Licence and download are "
+                                                                   "otherwise fine. Image body not viewed.' Spine shapes are not "
+                                                                   "added to this row")
+    merge_into("ct-totalseg-v3", ["totalsegmentator-v3-zenodo22688904"])
+    merge_into("halle-microct-skull", ["zenodo-6108435-halle-skull-microct", "zenodo6108435-microct-skull"])
+    # FOURTH CUT: the Sketchfab holds first (the merges quote the reasons they hold), then one source, one row
+    sketchfab_holds(rows)
+    one_source_merges(rows)
+    return rows
+
+
+def mend(rows):
+    """Drops the full stop of '.;' and collapses ';;' in every status_reason (the two base rows that hold them)."""
+    for r in rows:
+        s = r.get("status_reason") or ""
+        while ".;" in s or ";;" in s:
+            s = s.replace(".;", ";").replace(";;", ";")
+        r["status_reason"] = s
+    return rows
+
+
+
+
 def build():
     rows = []
     used = set()
@@ -935,6 +1411,8 @@ def build():
         if status == "refused" and "upstream" in row and row["upstream"]["status"] == "unclear":
             pass
         rows.append(row)
+    # ---- hand, spine and ossicles rows (the decisions table BIG)
+    rows.extend(hso_rows())
     # ---- reference row: the Gray 1918 scan
     rows.append({
         "kind": "reference", "id": GRAY_SCAN_ID, "class": "gray", "shapes": [], "concerns": "the book the Gray plates derive from; no shape of its own",
@@ -1077,6 +1555,7 @@ def repairs(rows):
     b["status_reason"] = ("8.3 one donor one vote, identity unresolved: the verdict says this may be the same subject as the "
                           "Dryad arch-recoil set (dryad-arch-recoil-866t1g1vt, donor dryad-866t1g1vt:7subjects); "
                           "excluded from the vote until that is resolved (count once, or keep out)")
+    hso_repairs(rows)
     return rows
 
 
@@ -1084,7 +1563,7 @@ if __name__ == "__main__":
     if len(sys.argv) != 2:
         raise SystemExit("usage: python3 avg_ledger_build.py <output path>")
     OUT = sys.argv[1]
-    rows = repairs(build())
+    rows = mend(repairs(build()))
     # every verdict id is one row, or merged into one
     ids = set(VER)
     covered = set()
@@ -1094,7 +1573,7 @@ if __name__ == "__main__":
         covered.update(r.get("merged", []))
     missing = sorted(i for i in ids if i not in covered)
     print("verdict ids", len(ids), "rows", len(rows), "missing", missing)
-    doc = {"v": 1, "about": "Source ledger of the all-sources average (foot, head, whole). Built by tools/scratch_body build of the scratch directory from dev/consensus/inventory/*.verify.json and a decisions table; licence, evidence and credit are read from the verdicts. Gray plate rows are derived from the Gray 1918 scan reference row.", "rows": rows}
+    doc = {"v": 1, "about": "Source ledger of the all-sources average (regions foot, head, whole, hand, spine, ossicles). Built by dev/avg_ledger_build.py from dev/consensus/inventory/<region>/*.verify.json and the decisions tables in that file; licence, evidence and credit are read from the verdicts. Gray plate rows are derived from the Gray 1918 scan reference row.", "rows": rows}
     with open(OUT, "w") as f:
         f.write(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
     print("wrote", OUT, len(rows))
