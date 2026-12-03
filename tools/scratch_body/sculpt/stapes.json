@@ -1,0 +1,276 @@
+{
+ "bone": "stapes",
+ "side": "left",
+ "grid_mm": 0.25,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "ball",
+     "c": [
+      30.9,
+      1623.5,
+      0.0
+     ],
+     "r": 0.55,
+     "k": 0.2,
+     "note": "head"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      30.7,
+      1623.5,
+      0.0
+     ],
+     "b": [
+      30.2,
+      1623.5,
+      0.1
+     ],
+     "ra": 0.5,
+     "rb": 0.4,
+     "k": 0.2,
+     "note": "neck"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      30.2,
+      1623.5,
+      0.25
+     ],
+     "b": [
+      29.2,
+      1623.4,
+      0.95
+     ],
+     "ra": 0.5,
+     "rb": 0.28,
+     "k": 0.15,
+     "note": "anterior crus, thick at the neck"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      29.2,
+      1623.4,
+      0.95
+     ],
+     "b": [
+      28.5,
+      1623.4,
+      1.2
+     ],
+     "ra": 0.28,
+     "rb": 0.5,
+     "k": 0.15,
+     "note": "anterior crus, foot flaring onto the base"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      30.2,
+      1623.5,
+      -0.05
+     ],
+     "b": [
+      29.2,
+      1623.6,
+      -0.85
+     ],
+     "ra": 0.5,
+     "rb": 0.28,
+     "k": 0.15,
+     "note": "posterior crus, thick at the neck"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      29.2,
+      1623.6,
+      -0.85
+     ],
+     "b": [
+      28.5,
+      1623.6,
+      -1.1
+     ],
+     "ra": 0.28,
+     "rb": 0.5,
+     "k": 0.15,
+     "note": "posterior crus, foot flaring onto the base"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        28.05,
+        1622.41,
+        -0.38
+       ],
+       [
+        28.05,
+        1622.41,
+        -0.07
+       ],
+       [
+        28.05,
+        1622.41,
+        0.25
+       ],
+       [
+        28.05,
+        1622.41,
+        0.57
+       ],
+       [
+        28.05,
+        1622.41,
+        0.88
+       ]
+      ],
+      [
+       [
+        28.05,
+        1622.93,
+        -1.04
+       ],
+       [
+        28.05,
+        1622.93,
+        -0.4
+       ],
+       [
+        28.05,
+        1622.93,
+        0.25
+       ],
+       [
+        28.05,
+        1622.93,
+        0.9
+       ],
+       [
+        28.05,
+        1622.93,
+        1.54
+       ]
+      ],
+      [
+       [
+        28.05,
+        1623.45,
+        -1.2
+       ],
+       [
+        28.05,
+        1623.45,
+        -0.47
+       ],
+       [
+        28.05,
+        1623.45,
+        0.25
+       ],
+       [
+        28.05,
+        1623.45,
+        0.97
+       ],
+       [
+        28.05,
+        1623.45,
+        1.7
+       ]
+      ],
+      [
+       [
+        28.05,
+        1623.97,
+        -1.04
+       ],
+       [
+        28.05,
+        1623.97,
+        -0.4
+       ],
+       [
+        28.05,
+        1623.97,
+        0.25
+       ],
+       [
+        28.05,
+        1623.97,
+        0.9
+       ],
+       [
+        28.05,
+        1623.97,
+        1.54
+       ]
+      ],
+      [
+       [
+        28.05,
+        1624.49,
+        -0.38
+       ],
+       [
+        28.05,
+        1624.49,
+        -0.07
+       ],
+       [
+        28.05,
+        1624.49,
+        0.25
+       ],
+       [
+        28.05,
+        1624.49,
+        0.57
+       ],
+       [
+        28.05,
+        1624.49,
+        0.88
+       ]
+      ]
+     ],
+     "r": 0.28,
+     "k": 0.15,
+     "note": "base, a flattened oval plate"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      28.1,
+      1623.45,
+      0.25
+     ],
+     "r": 0.5,
+     "k": 0.1,
+     "note": "base, middle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      31.75,
+      1623.5,
+      0.0
+     ],
+     "r": 0.5,
+     "k": 0.15,
+     "press": true,
+     "note": "head, its shallow socket for the lenticular process"
+    }
+   ],
+   "note": "Looked at Fig. 918 (left stapes) and Fig. 919, and Gray p. 1045: head, neck, two crura and a base. Blocked in the head with its shallow socket for the lenticular process pressed in, the neck, the anterior crus (shorter and less curved) and the posterior crus, each thick at the neck and flaring where it meets the base, and the flattened oval base set in the fenestra vestibuli on the temporal's wall; beside Fig. 918 A the arch reads."
+  }
+ ]
+}

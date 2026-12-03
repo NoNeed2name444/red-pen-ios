@@ -1,0 +1,143 @@
+{
+ "bone": "malleus",
+ "side": "left",
+ "grid_mm": 0.25,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "ball",
+     "c": [
+      33.3,
+      1630.4,
+      3.7
+     ],
+     "r": 1.5,
+     "k": 0.4,
+     "note": "head"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      33.6,
+      1631.1,
+      3.9
+     ],
+     "r": 1.2,
+     "k": 0.4,
+     "note": "head, upper"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      33.5,
+      1629.4,
+      4.0
+     ],
+     "b": [
+      34.4,
+      1627.9,
+      4.3
+     ],
+     "ra": 1.0,
+     "rb": 0.8,
+     "k": 0.3,
+     "note": "neck"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.4,
+      1627.9,
+      4.3
+     ],
+     "b": [
+      35.3,
+      1625.3,
+      4.7
+     ],
+     "ra": 0.75,
+     "rb": 0.6,
+     "k": 0.3,
+     "note": "manubrium"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.3,
+      1625.3,
+      4.7
+     ],
+     "b": [
+      36.0,
+      1623.2,
+      5.1
+     ],
+     "ra": 0.6,
+     "rb": 0.45,
+     "k": 0.3,
+     "note": "manubrium, tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      35.2,
+      1627.9,
+      4.4
+     ],
+     "r": 0.6,
+     "k": 0.3,
+     "note": "lateral process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.4,
+      1627.9,
+      4.3
+     ],
+     "b": [
+      35.3,
+      1627.9,
+      4.4
+     ],
+     "ra": 0.55,
+     "rb": 0.35,
+     "k": 0.2,
+     "note": "lateral process, conical from the root"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.2,
+      1628.4,
+      4.6
+     ],
+     "b": [
+      34.6,
+      1628.6,
+      6.4
+     ],
+     "ra": 0.4,
+     "rb": 0.25,
+     "k": 0.2,
+     "note": "anterior process"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      33.2,
+      1628.9,
+      3.9
+     ],
+     "r": 0.8,
+     "k": 0.3,
+     "note": "eminence below the neck"
+    }
+   ],
+   "note": "Looked at Fig. 916 (left malleus from behind and from within) and Fig. 919, and Gray p. 1044: head, neck and three processes. Blocked in the oval head with its facet for the incus behind, the neck, the manubrium running down, medialward and back to a flattened tip, the conical lateral process at its root, drawn out from the manubrium and the slender anterior process, about 8 to 9 mm long in all."
+  }
+ ]
+}

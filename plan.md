@@ -5275,11 +5275,15 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           pass: the scapula's spine and coracoid are still rods; the
           radial head is 17 mm across and the clavicle's S-curve shallow,
           both held by the armature's boxes, which want widening first.
-        - [ ] Head: the second cut stopped on the frontal alone. It was a
-          solid cone, where Gray's frontal is a cockle-shell: a thin
-          squama curving up and back to the coronal suture, with
-          horizontal orbital plates below (Figs. 134, 135, 188). Third
-          cut running; the other eight skull and ear bones passed.
+        - [x] Head: done on the fourth cut. The second and third cuts
+          stopped on the frontal: first a solid cone, then a right
+          squama with its orbital plates built as rods. It is now Gray's
+          cockle-shell, a thin squama with two thin triangular orbital
+          plates either side of the ethmoidal notch (Figs. 134, 135). Two
+          faults in the check were fixed on the way: the incus sheet was
+          drawn mirrored, and the inner surfaces of the frontal and
+          occipital (Figs. 130, 135) were shown from the side. For the
+          fill pass: the frontal's zygomatic process is a rod.
         - [x] Thorax: done on the second cut, all seven checks green on
           the first attempt. The armature was left as it is: the first
           rib's front end has to sit just under the clavicle, which sets
