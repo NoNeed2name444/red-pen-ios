@@ -74,7 +74,7 @@
     {
      "fig": 102,
      "page": 112,
-     "caption": "Fig. 102.",
+     "caption": "Fig. 102. Ossification of a vertebra, by 3 secondary centers.",
      "view": "other",
      "shows": [
       "vertebra_general"
@@ -83,7 +83,7 @@
     {
      "fig": 103,
      "page": 112,
-     "caption": "Fig. 103",
+     "caption": "Fig. 103. Ossification of a vertebra, by 2 additional plates.",
      "view": "other",
      "shows": [
       "vertebra_general"
@@ -798,7 +798,7 @@
     {
      "fig": 105,
      "page": 112,
-     "caption": "Fig. 105.— Axis.",
+     "caption": "Fig. 105. Axis. Ossification, by 7 centers.",
      "view": "other",
      "shows": [
       "c2"
@@ -1731,7 +1731,7 @@
     {
      "fig": 106,
      "page": 112,
-     "caption": "Fig. 106. — Lumbar",
+     "caption": "Fig. 106. Lumbar vertebra. Ossification.",
      "view": "other",
      "shows": [
       "l1",
