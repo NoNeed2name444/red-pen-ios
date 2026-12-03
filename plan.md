@@ -4907,14 +4907,30 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         the hole fill singular and its value NaN, without an error.
         The phantom never hits it, but a real mesh with a stray vertex
         would, so T4b2 must guard it (a check plants such a point).
-        Next: T4c1, the refit by level and the shape warp, checks
-        written and proved on a reference and on planted faults; and,
-        on the data side, T5b, the probe of the foot's real 3D sources
-        on a runner (what each address answers and holds, measured). CONSENSUS 4.5 step 2 redistances the warped bone with
+        T4c1, the refit by level and the shape warp (avg_warp.py):
+        accepted 3 Dec, built in one attempt, five checks green and
+        both checkers agreeing. The combined displacement is refitted
+        one lattice at a time, each weighted by its own presence
+        (coefficients equal to the supervisor's); the map is judged on
+        each bone's 4 mm band (det of I + grad u in [0.5, 2], largest
+        singular value under 0.7) and a map outside that is never used;
+        each bone is warped and redistanced to the exact distance from
+        its own warped surface (|D(W(p))| p95 0.09 and 0.12 mm; row a
+        in all 78 s, 915 MB). CONSENSUS 4.5 step 2 redistances with
         tarsus._true_distance; at 1 mm that moves the surface 0.4 to
-        0.5 mm at p95, so T4c1 takes the exact signed distance to the
-        warped field's own surface instead (p95 0.10 and 0.13 mm at
-        the warped template points, the warp's own error included).
+        0.5 mm at p95, which is why the exact distance is used. The
+        facet clause of A7 is T4c2's.
+        Next: T5b, the probe of the foot's real 3D sources on a runner
+        (what each address answers and holds, measured; a reference
+        run of it is on a runner now), and T5c, which keeps a record's
+        or an archive's list of measured files in its ledger row so
+        avg_fetch can fetch the row by that list (59 MRI bones sit in
+        one record, 27 tali in one archive). Then T6, registration,
+        cut in three: T6a the similarity, side test and per-bone
+        posture (avg_register.py); T6b the non-rigid fit with the vote
+        weights and gates; T6c the runner role. The feature terms of
+        3.3 wait for T2c2r, which waits on question 14; T6 starts
+        without them, and they come in as their own task.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
