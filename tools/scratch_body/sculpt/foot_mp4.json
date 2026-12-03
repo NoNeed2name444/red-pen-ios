@@ -1,0 +1,205 @@
+{
+ "bone": "foot_mp4",
+ "side": "left",
+ "grid_mm": 0.4,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      58.0,
+      9.043,
+      131.573
+     ],
+     "half": [
+      1.32,
+      4.14,
+      2.96
+     ],
+     "turn": [
+      -61.722,
+      -61.722,
+      -73.799
+     ],
+     "round": 1.214,
+     "k": 1.5,
+     "note": "base, broader than the first row"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      56.82,
+      8.91,
+      132.313
+     ],
+     "b": [
+      57.2,
+      9.238,
+      134.104
+     ],
+     "ra": 2.96,
+     "rb": 2.8,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      59.18,
+      8.91,
+      132.313
+     ],
+     "b": [
+      58.8,
+      9.238,
+      134.104
+     ],
+     "ra": 2.96,
+     "rb": 2.8,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      57.2,
+      9.238,
+      134.104
+     ],
+     "b": [
+      57.67,
+      9.302,
+      135.558
+     ],
+     "ra": 2.8,
+     "rb": 2.64,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      58.8,
+      9.238,
+      134.104
+     ],
+     "b": [
+      58.33,
+      9.302,
+      135.558
+     ],
+     "ra": 2.8,
+     "rb": 2.64,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      57.67,
+      9.302,
+      135.558
+     ],
+     "b": [
+      57.24,
+      8.421,
+      136.842
+     ],
+     "ra": 2.64,
+     "rb": 2.48,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      58.33,
+      9.302,
+      135.558
+     ],
+     "b": [
+      58.76,
+      8.421,
+      136.842
+     ],
+     "ra": 2.64,
+     "rb": 2.48,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      57.24,
+      8.421,
+      136.842
+     ],
+     "b": [
+      56.82,
+      7.669,
+      137.861
+     ],
+     "ra": 2.48,
+     "rb": 2.24,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      58.76,
+      8.421,
+      136.842
+     ],
+     "b": [
+      59.18,
+      7.669,
+      137.861
+     ],
+     "ra": 2.48,
+     "rb": 2.24,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      56.29,
+      7.204,
+      138.642
+     ],
+     "r": 1.389,
+     "k": 1.0,
+     "note": "head, medial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      59.71,
+      7.204,
+      138.642
+     ],
+     "r": 1.389,
+     "k": 1.0,
+     "note": "head, lateral condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      58.0,
+      9.096,
+      126.381
+     ],
+     "r": 4.4,
+     "k": 0.6,
+     "press": true,
+     "note": "concave base"
+    }
+   ],
+   "note": "Fig. 268 and Fig. 269: the fourth toe's middle phalanx is about as long as it is wide (11 by 9 mm), a small block in the toe's lateral curve; Fig. 291 shows it squat from the side. Blocked in its two-hollowed base, a very short body and condyles where the armature puts the joint with the ungual phalanx."
+  }
+ ]
+}

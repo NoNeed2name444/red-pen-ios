@@ -1,0 +1,251 @@
+{
+ "bone": "foot_dp1",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      20.4,
+      12.521,
+      143.848
+     ],
+     "half": [
+      2.71,
+      8.0,
+      5.04
+     ],
+     "turn": [
+      -61.708,
+      -61.708,
+      -73.807
+     ],
+     "round": 2.493,
+     "k": 1.5,
+     "note": "broad base"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.44,
+      12.376,
+      144.653
+     ],
+     "b": [
+      18.24,
+      11.176,
+      150.643
+     ],
+     "ra": 5.04,
+     "rb": 3.84,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.36,
+      12.376,
+      144.653
+     ],
+     "b": [
+      22.56,
+      11.176,
+      150.643
+     ],
+     "ra": 5.04,
+     "rb": 3.84,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      18.24,
+      11.176,
+      150.643
+     ],
+     "b": [
+      18.48,
+      9.267,
+      156.505
+     ],
+     "ra": 3.84,
+     "rb": 2.88,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      22.56,
+      11.176,
+      150.643
+     ],
+     "b": [
+      22.32,
+      9.267,
+      156.505
+     ],
+     "ra": 3.84,
+     "rb": 2.88,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      18.48,
+      9.267,
+      156.505
+     ],
+     "b": [
+      17.08,
+      7.421,
+      161.343
+     ],
+     "ra": 2.88,
+     "rb": 2.28,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      20.4,
+      9.267,
+      156.505
+     ],
+     "b": [
+      20.4,
+      7.421,
+      161.343
+     ],
+     "ra": 2.88,
+     "rb": 2.28,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      22.32,
+      9.267,
+      156.505
+     ],
+     "b": [
+      23.72,
+      7.421,
+      161.343
+     ],
+     "ra": 2.88,
+     "rb": 2.28,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.08,
+      7.421,
+      161.343
+     ],
+     "b": [
+      17.52,
+      6.526,
+      164.285
+     ],
+     "ra": 2.28,
+     "rb": 1.92,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      19.293,
+      7.421,
+      161.343
+     ],
+     "b": [
+      19.44,
+      6.526,
+      164.285
+     ],
+     "ra": 2.28,
+     "rb": 1.92,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      21.507,
+      7.421,
+      161.343
+     ],
+     "b": [
+      21.36,
+      6.526,
+      164.285
+     ],
+     "ra": 2.28,
+     "rb": 1.92,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      23.72,
+      7.421,
+      161.343
+     ],
+     "b": [
+      23.28,
+      6.526,
+      164.285
+     ],
+     "ra": 2.28,
+     "rb": 1.92,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.2,
+      6.586,
+      159.884
+     ],
+     "b": [
+      23.6,
+      6.586,
+      159.884
+     ],
+     "ra": 1.56,
+     "rb": 1.56,
+     "k": 1.2,
+     "note": "horseshoe tuberosity under the tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      20.4,
+      12.915,
+      134.968
+     ],
+     "r": 6.6,
+     "k": 0.6,
+     "press": true,
+     "note": "concave base, for the head of the first phalanx"
+    }
+   ],
+   "note": "Fig. 268 and Fig. 269: the great toe's ungual phalanx is the largest of the third row (about 27 by 20 mm), flattened from above downward (Gray p. 275); Fig. 290 shows its back sloping to the tip. Blocked in the broad base for the first phalanx's trochlea, a flat body narrowing in plan and a rounded tip with its plantar tuberosity."
+  }
+ ]
+}

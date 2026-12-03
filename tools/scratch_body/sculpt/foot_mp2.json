@@ -1,0 +1,205 @@
+{
+ "bone": "foot_mp2",
+ "side": "left",
+ "grid_mm": 0.4,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      35.0,
+      9.113,
+      148.73
+     ],
+     "half": [
+      1.56,
+      4.14,
+      2.96
+     ],
+     "turn": [
+      -61.737,
+      -61.737,
+      -73.791
+     ],
+     "round": 1.435,
+     "k": 1.5,
+     "note": "base, broader than the first row"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      33.82,
+      9.023,
+      149.234
+     ],
+     "b": [
+      34.2,
+      9.246,
+      151.615
+     ],
+     "ra": 2.96,
+     "rb": 2.8,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      36.18,
+      9.023,
+      149.234
+     ],
+     "b": [
+      35.8,
+      9.246,
+      151.615
+     ],
+     "ra": 2.96,
+     "rb": 2.8,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.2,
+      9.246,
+      151.615
+     ],
+     "b": [
+      34.67,
+      9.222,
+      153.561
+     ],
+     "ra": 2.8,
+     "rb": 2.64,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.8,
+      9.246,
+      151.615
+     ],
+     "b": [
+      35.33,
+      9.222,
+      153.561
+     ],
+     "ra": 2.8,
+     "rb": 2.64,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.67,
+      9.222,
+      153.561
+     ],
+     "b": [
+      34.24,
+      8.254,
+      155.338
+     ],
+     "ra": 2.64,
+     "rb": 2.48,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.33,
+      9.222,
+      153.561
+     ],
+     "b": [
+      35.76,
+      8.254,
+      155.338
+     ],
+     "ra": 2.64,
+     "rb": 2.48,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.24,
+      8.254,
+      155.338
+     ],
+     "b": [
+      33.82,
+      7.431,
+      156.751
+     ],
+     "ra": 2.48,
+     "rb": 2.24,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.76,
+      8.254,
+      155.338
+     ],
+     "b": [
+      36.18,
+      7.431,
+      156.751
+     ],
+     "ra": 2.48,
+     "rb": 2.24,
+     "k": 0.9,
+     "note": "short body, waisted at the sides"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      33.29,
+      6.966,
+      157.533
+     ],
+     "r": 1.389,
+     "k": 1.0,
+     "note": "head, medial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.71,
+      6.966,
+      157.533
+     ],
+     "r": 1.389,
+     "k": 1.0,
+     "note": "head, lateral condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      35.0,
+      9.204,
+      143.3
+     ],
+     "r": 4.4,
+     "k": 0.6,
+     "press": true,
+     "note": "concave base"
+    }
+   ],
+   "note": "Fig. 268 and Fig. 269: the second toe's middle phalanx is the longest of its row yet only about 13 mm, 'remarkably small and short, but rather broader' than the first row (Gray p. 275). Blocked in a squat block: a base of two shallow hollows for the trochlea, a short waist and two small condyles."
+  }
+ ]
+}

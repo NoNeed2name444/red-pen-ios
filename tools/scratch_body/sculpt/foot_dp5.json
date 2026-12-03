@@ -1,0 +1,234 @@
+{
+ "bone": "foot_dp5",
+ "side": "left",
+ "grid_mm": 0.4,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      72.0,
+      7.829,
+      131.671
+     ],
+     "half": [
+      1.01,
+      3.6,
+      2.59
+     ],
+     "turn": [
+      -61.752,
+      -61.752,
+      -73.782
+     ],
+     "round": 0.929,
+     "k": 1.5,
+     "note": "broad base"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      70.99,
+      7.687,
+      132.461
+     ],
+     "b": [
+      71.45,
+      7.515,
+      134.22
+     ],
+     "ra": 2.59,
+     "rb": 2.17,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      73.01,
+      7.687,
+      132.461
+     ],
+     "b": [
+      72.55,
+      7.515,
+      134.22
+     ],
+     "ra": 2.59,
+     "rb": 2.17,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      71.45,
+      7.515,
+      134.22
+     ],
+     "b": [
+      71.6,
+      6.791,
+      135.88
+     ],
+     "ra": 2.17,
+     "rb": 1.68,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      72.55,
+      7.515,
+      134.22
+     ],
+     "b": [
+      72.4,
+      6.791,
+      135.88
+     ],
+     "ra": 2.17,
+     "rb": 1.68,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      71.6,
+      6.791,
+      135.88
+     ],
+     "b": [
+      70.93,
+      5.981,
+      137.226
+     ],
+     "ra": 1.68,
+     "rb": 1.33,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      72.0,
+      6.791,
+      135.88
+     ],
+     "b": [
+      72.0,
+      5.981,
+      137.226
+     ],
+     "ra": 1.68,
+     "rb": 1.33,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      72.4,
+      6.791,
+      135.88
+     ],
+     "b": [
+      73.07,
+      5.981,
+      137.226
+     ],
+     "ra": 1.68,
+     "rb": 1.33,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      70.93,
+      5.981,
+      137.226
+     ],
+     "b": [
+      71.04,
+      5.62,
+      138.056
+     ],
+     "ra": 1.33,
+     "rb": 1.12,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      72.0,
+      5.981,
+      137.226
+     ],
+     "b": [
+      72.0,
+      5.62,
+      138.056
+     ],
+     "ra": 1.33,
+     "rb": 1.12,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      73.07,
+      5.981,
+      137.226
+     ],
+     "b": [
+      72.96,
+      5.62,
+      138.056
+     ],
+     "ra": 1.33,
+     "rb": 1.12,
+     "k": 0.9,
+     "note": "body flattened from above, to the tip"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      70.72,
+      5.453,
+      136.602
+     ],
+     "b": [
+      73.28,
+      5.453,
+      136.602
+     ],
+     "ra": 0.91,
+     "rb": 0.91,
+     "k": 1.2,
+     "note": "horseshoe tuberosity under the tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      72.0,
+      7.503,
+      127.183
+     ],
+     "r": 3.85,
+     "k": 0.6,
+     "press": true,
+     "note": "concave base, for the head of the middle phalanx"
+    }
+   ],
+   "note": "Fig. 268 and Fig. 269: the little toe's ungual (third-row) phalanx is a small rounded cap of about 10 by 8 mm, turned in with the toe; Fig. 291 shows it low and blunt. Blocked in a base as broad as the middle phalanx, a very short flat body and a blunt tip with its small tuberosity below."
+  }
+ ]
+}

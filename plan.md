@@ -5249,6 +5249,34 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         other's bones: head, thorax, the lumbar column and leg, the
         carpus and the toes; then the face, the upper column, the arm,
         the fingers and the tarsus.
+      - Clay, wave 1 (3 Dec):
+        - [x] Toes: done on the second cut. All seven checks green, and
+          both checkers green. The first cut's eye check had read the
+          middle phalanges as metatarsals, so the packets now carry a
+          short glossary of the bone names and Gray's words on the toes.
+        - [ ] Carpus and head: both stopped on the same blind spot in
+          the check. Gray drew the wrist's lone bones and the ear bones
+          from no named side, and the check skipped every such plate:
+          it compared none of the wrist's bones and drew no sheet for
+          the ear bones. The repaired check compares these plates from
+          each side where the sculpt shows its broad face (end-on, a
+          stick looks like a disc). It fails a region where a bone gets
+          no sheet, and adds the hand's and the metatarsals' lone-bone
+          plates. It is proven on the real wrist sculpts (8 of 13 bones
+          scored, 0.75 to 0.94) and on a planted stick-shaped pisiform
+          (0.34, caught). It goes in between runs, then both regions
+          are re-cut. The lunate also needs reworking as Gray's crescent
+          with a deeply hollowed underside (p. 224, Fig. 222).
+        - [ ] Thorax: stopped on the first rib. Its sculpt has to follow
+          the armature, which drops the first rib's front end too steeply
+          (about 57° below level from head to front end, where Gray's
+          first rib is the least oblique of all, about 40 to 50°). The
+          front end also sits below its own notch on the sternum. Next:
+          a small armature repair (T9b2) with a check for that angle,
+          then re-cut the thorax with Gray's lone-rib plates (Figs.
+          124 to 128) and a distinct note per rib (ribs 3 to 9 shared
+          one copied note).
+        - [ ] Lumbar column and leg: running.
 
 ### Waiting on the owner
 

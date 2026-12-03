@@ -1,0 +1,273 @@
+{
+ "bone": "foot_pp2",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "slab",
+     "c": [
+      35.0,
+      14.72,
+      119.302
+     ],
+     "half": [
+      2.107,
+      4.5,
+      4.2
+     ],
+     "turn": [
+      -61.709,
+      -61.709,
+      -73.806
+     ],
+     "round": 1.791,
+     "k": 1.2,
+     "note": "base, broad and oval"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.7,
+      14.647,
+      119.708
+     ],
+     "b": [
+      34.8,
+      14.507,
+      123.308
+     ],
+     "ra": 4.2,
+     "rb": 3.8,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.3,
+      14.647,
+      119.708
+     ],
+     "b": [
+      35.2,
+      14.507,
+      123.308
+     ],
+     "ra": 4.2,
+     "rb": 3.8,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      34.8,
+      14.507,
+      123.308
+     ],
+     "b": [
+      35.0,
+      13.763,
+      128.007
+     ],
+     "ra": 3.8,
+     "rb": 2.8,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.2,
+      14.507,
+      123.308
+     ],
+     "b": [
+      35.0,
+      14.551,
+      128.148
+     ],
+     "ra": 3.8,
+     "rb": 2.8,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      13.763,
+      128.007
+     ],
+     "b": [
+      35.0,
+      13.118,
+      132.724
+     ],
+     "ra": 2.8,
+     "rb": 2.6,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      14.551,
+      128.148
+     ],
+     "b": [
+      35.0,
+      13.905,
+      132.865
+     ],
+     "ra": 2.8,
+     "rb": 2.6,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      13.118,
+      132.724
+     ],
+     "b": [
+      35.0,
+      11.854,
+      138.054
+     ],
+     "ra": 2.6,
+     "rb": 2.9,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      13.905,
+      132.865
+     ],
+     "b": [
+      35.0,
+      11.854,
+      138.054
+     ],
+     "ra": 2.6,
+     "rb": 2.9,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      11.854,
+      138.054
+     ],
+     "b": [
+      34.1,
+      9.943,
+      143.026
+     ],
+     "ra": 2.9,
+     "rb": 2.7,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      35.0,
+      11.854,
+      138.054
+     ],
+     "b": [
+      35.9,
+      9.943,
+      143.026
+     ],
+     "ra": 2.9,
+     "rb": 2.7,
+     "k": 1.2,
+     "note": "body: compressed side to side, convex above, concave below"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      32.0,
+      12.36,
+      119.997
+     ],
+     "r": 1.5,
+     "k": 1.0,
+     "note": "plantar tubercle, medial"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      38.0,
+      12.36,
+      119.997
+     ],
+     "r": 1.5,
+     "k": 1.0,
+     "note": "plantar tubercle, lateral"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      33.02,
+      8.611,
+      143.829
+     ],
+     "r": 1.674,
+     "k": 1.2,
+     "note": "head, medial condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      36.98,
+      8.611,
+      143.829
+     ],
+     "r": 1.674,
+     "k": 1.2,
+     "note": "head, lateral condyle"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      35.0,
+      14.286,
+      113.425
+     ],
+     "r": 4.5,
+     "k": 0.5,
+     "press": true,
+     "note": "concave base"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      35.0,
+      8.253,
+      145.821
+     ],
+     "r": 0.9,
+     "k": 0.4,
+     "press": true,
+     "note": "trochlear groove between the condyles"
+    }
+   ],
+   "note": "Fig. 268 (dorsal) and Fig. 269 (plantar): the second toe's first phalanx is the longest of the lesser row (about 30 mm), a slender rod reaching furthest forward, past the great toe's; Gray p. 275, compressed side to side, convex above, concave below. Blocked in a concave oval base, a long arched body and a small trochlear head."
+  }
+ ]
+}
