@@ -4951,6 +4951,20 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         From 3 Dec the builder is the model the owner named that day;
         checkers and relays are unchanged. T6a was the last task the
         earlier builder built.
+        Ruled after T6a (CONSENSUS 3.4): every length R-a and R-b judge
+        by is in the template's mm, so g1's rms and coverage, the side
+        test and R-b's view are each scaled by the fitted s; R-a refuses,
+        with a ValueError that names the cause, a value that is not
+        finite, a shared bone with fewer than 3 points, and a scale that
+        is not finite or below 1e-6. T6b carries this as its item 11,
+        with checks that fail on T6a's code as it stands (6 cases) and
+        pass on the supervisor's reference.
+        T5c (a record's or an archive's file list in its ledger row)
+        built both its files with all six checks green, then stopped
+        because a check file was added to the loop's check folder while
+        it ran (the loop fingerprints that folder). Re-cut as T5c4 from
+        those files; check files now go in before any task starts, never
+        during a run.
         Next: the real probe of the foot's rows on a runner, and
         T5c, which keeps a record's
         or an archive's list of measured files in its ledger row so
@@ -5127,8 +5141,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
     outlines, and against the sources' average once a bone has one: the
     difference is shown as colour on the turn, never mixed into the
     average.
-  - S1, the clay kit (clay.py, built by the loop): strokes to field, mesh
-    and turn. S2, the first sculpts: talus and calcaneus, the two bones
+  - S1, the clay kit (clay.py, built by the loop as task T9a, seven
+    checks: the call shapes, each stroke's distance against the checks'
+    own formulas, the field against a brute-force one, the pass rules
+    with 34 wrong sculpts refused, a closed outward mesh, the 24-view
+    turn sheet, and a 1,115-stroke sculpt within time and memory):
+    strokes to field, mesh and turn. S2, the first sculpts: talus and calcaneus, the two bones
     the owner judged by eye before, shown to the owner pass by pass. S3,
     the rest of the 206 (one side sculpted, its pair mirrored; about 121
     distinct shapes), all at once once S2 shows the method holds.

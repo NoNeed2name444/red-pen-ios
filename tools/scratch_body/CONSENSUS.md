@@ -532,6 +532,16 @@ g2's two-way residual a template point counts where the nearest source point of 
 source does not show is not counted), and every source point counts; both are point-to-plane, the template side on the
 source's normal and the source side on the warped template's normal.
 
+**Ruled after T6a (3 Dec).** Every length R-a and R-b judge by is in the template's mm, not the source's: the fitted
+scale s carries a source in other units (2.3: where the units are not stated the scale is fitted), so g1's rms is the
+trimmed rms divided by s and its coverage counts a template point covered when the source's bone is within 2 s source
+units; g5 compares the two fits' medians each divided by its own s; R-b's view coverage counts within 3 s. So a source
+in metres is judged as the same source in mm, and a source collapsed to one point fails g1 (its residuals shrink with s
+but divided by s they are the template's own spread). R-a also refuses, with a ValueError that names it, a source whose
+points or normals hold a value that is not finite, a bone the source shares with the template that has fewer than 3
+points, and a fitted s that is not finite or below 1e-6. Found by T6a's hostile checker: a one-point source passed g1
+at s 0, and a one-point bone raised numpy's own error.
+
 ---
 
 ## 4. What is averaged, with which weights
