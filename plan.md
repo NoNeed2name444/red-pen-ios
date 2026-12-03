@@ -4898,12 +4898,19 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         An earlier build had passed too, but a checker found the seed
         check would pass a module that ignored its seed; the check was
         fixed and shown to fail two planted faults, and the module was
-        rebuilt from the packet. Next: T4b1, round 0 of the combine
-        (one donor one vote, each class's mean with its presence, the
-        level-by-level mean across classes), checks ready and proved on
-        the phantom; T4c1, the refit by level and the shape warp, beside
-        it, checks written and proved on a reference and on planted
-        faults. CONSENSUS 4.5 step 2 redistances the warped bone with
+        rebuilt from the packet. T4b1, round 0 of the combine (one
+        donor one vote, each class's mean with its presence, the
+        level-by-level mean across classes): accepted 3 Dec, built in
+        one attempt, six checks green, matching the supervisor's own
+        numbers to 1e-14 mm. A checker found one gap no check covers:
+        a point with no neighbour within 2.6 mm and no coverage makes
+        the hole fill singular and its value NaN, without an error.
+        The phantom never hits it, but a real mesh with a stray vertex
+        would, so T4b2 must guard it (a check plants such a point).
+        Next: T4c1, the refit by level and the shape warp, checks
+        written and proved on a reference and on planted faults; and,
+        on the data side, T5b, the probe of the foot's real 3D sources
+        on a runner (what each address answers and holds, measured). CONSENSUS 4.5 step 2 redistances the warped bone with
         tarsus._true_distance; at 1 mm that moves the surface 0.4 to
         0.5 mm at p95, so T4c1 takes the exact signed distance to the
         warped field's own surface instead (p95 0.10 and 0.13 mm at
