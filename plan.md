@@ -5283,9 +5283,11 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         - [ ] Face (wave 2): all nine bones built with every check green
           but one: the maxilla and lacrimal meet 4.5 mm inside the
           head's ethmoid, which was too wide in front (landmarks.py puts
-          the dacryon 11.5 mm from the midline). A one-file repair of the
-          ethmoid brings its front in to 12 mm; it waits on a repair mode
-          for the check, then the face is rerun on its files.
+          the dacryon 11.5 mm from the midline). The ethmoid was
+          repaired on its own (its front now 12 mm from the midline, the
+          face's two points 2 mm outside it), with a new repair mode in
+          the check: a repair may change the named shape's pass only and
+          no other shape. The face is rerun on its files.
         - [x] Head: done on the fourth cut. The second and third cuts
           stopped on the frontal: first a solid cone, then a right
           squama with its orbital plates built as rods. It is now Gray's
