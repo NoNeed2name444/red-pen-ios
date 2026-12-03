@@ -153,6 +153,12 @@ checked-out branch, which holds for every file of the scope exactly the bytes th
 left unchanged as the base has it) and changes nothing outside the scope but the plan and the scratch-body notes,
 each judge unit named as green by the supervisor, and for a wide or unclean run, the supervisor's own reading.
 
+Before a task lands, the supervisor also reads which model each agent of the run was served, from the run's
+transcripts: the builder (build and repair) must have run on the model the owner named for building, and every
+relay and checker on the one he named for the other workers (3 Dec). A script-level guard refuses a baked script
+whose calls name the wrong model, but a text scan of JavaScript can always be got round on purpose; the transcripts
+are what count.
+
 ## Lessons
 
 A rule proved by a finished task goes into LESSONS.md with the files it applies to: accepted, blocked or failed,
