@@ -1,0 +1,3529 @@
+{
+ "ssm-tarsal-spharm-pmc5282805": {
+  "file": {
+   "status": 206,
+   "final_host": "static-content.springer.com",
+   "content_type": "application/octet-stream",
+   "content_range": "bytes 0-0/130048",
+   "content_length": "1",
+   "accept_ranges": "bytes",
+   "seconds": 0.52
+  }
+ },
+ "zenodo-talocrural-ssm-4274217": {
+  "record": {
+   "status": 200,
+   "final_host": "zenodo.org",
+   "content_type": "application/json",
+   "content_range": "",
+   "content_length": "3932",
+   "accept_ranges": null,
+   "body_bytes": 3932,
+   "seconds": 0.47,
+   "files": [
+    {
+     "name": "Lenz-Lab/TalocruralShapeModeling-v1.0.zip",
+     "size": 311557474,
+     "checksum": "md5:51382089aff4f7e79c335ac9d57c62f2",
+     "link": "https://zenodo.org/api/records/4274217/files/Lenz-Lab/TalocruralShapeModeling-v1.0.zip/content"
+    }
+   ],
+   "n_files": 1
+  },
+  "zip": {
+   "archive_bytes": 311557474,
+   "n_members": 902,
+   "by_ext": {
+    "": 5,
+    "ply": 81,
+    "m": 15,
+    "mat": 6,
+    "xlsx": 6,
+    "k": 136,
+    "xplt": 324,
+    "txt": 1,
+    "pts": 2,
+    "md": 1,
+    "dcm": 325
+   },
+   "transferred": 187027,
+   "members": [
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_fibula.ply",
+     "usize": 1386590,
+     "csize": 407048,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_talus.ply",
+     "usize": 1399075,
+     "csize": 428581,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_01_tibia.ply",
+     "usize": 1396646,
+     "csize": 429776,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_fibula.ply",
+     "usize": 1387601,
+     "csize": 413085,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_talus.ply",
+     "usize": 1402457,
+     "csize": 434409,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_02_tibia.ply",
+     "usize": 1400317,
+     "csize": 433512,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_fibula.ply",
+     "usize": 1387662,
+     "csize": 412059,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_talus.ply",
+     "usize": 1397150,
+     "csize": 434229,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_03_tibia.ply",
+     "usize": 1395846,
+     "csize": 437623,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_fibula.ply",
+     "usize": 1387612,
+     "csize": 412090,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_talus.ply",
+     "usize": 1402066,
+     "csize": 436049,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_04_tibia.ply",
+     "usize": 1401867,
+     "csize": 434493,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_fibula.ply",
+     "usize": 1387338,
+     "csize": 411250,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_talus.ply",
+     "usize": 1402250,
+     "csize": 435791,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_05_tibia.ply",
+     "usize": 1398884,
+     "csize": 432779,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_fibula.ply",
+     "usize": 1387493,
+     "csize": 405406,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_talus.ply",
+     "usize": 1400030,
+     "csize": 433287,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_06_tibia.ply",
+     "usize": 1399659,
+     "csize": 430694,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_fibula.ply",
+     "usize": 1385222,
+     "csize": 413563,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_talus.ply",
+     "usize": 1399838,
+     "csize": 432727,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_07_tibia.ply",
+     "usize": 1397436,
+     "csize": 432591,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_fibula.ply",
+     "usize": 1387393,
+     "csize": 404449,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_talus.ply",
+     "usize": 1398157,
+     "csize": 433093,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_08_tibia.ply",
+     "usize": 1395715,
+     "csize": 429096,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_fibula.ply",
+     "usize": 1387491,
+     "csize": 410238,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_talus.ply",
+     "usize": 1403783,
+     "csize": 429325,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_09_tibia.ply",
+     "usize": 1400639,
+     "csize": 430349,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_fibula.ply",
+     "usize": 1389231,
+     "csize": 420545,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_talus.ply",
+     "usize": 1405155,
+     "csize": 432908,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_10_tibia.ply",
+     "usize": 1404439,
+     "csize": 434770,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_fibula.ply",
+     "usize": 1387511,
+     "csize": 408586,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_talus.ply",
+     "usize": 1400882,
+     "csize": 430743,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_11_tibia.ply",
+     "usize": 1397248,
+     "csize": 432131,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_fibula.ply",
+     "usize": 1387355,
+     "csize": 411574,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_talus.ply",
+     "usize": 1402224,
+     "csize": 434026,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_12_tibia.ply",
+     "usize": 1398309,
+     "csize": 432945,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_fibula.ply",
+     "usize": 1388256,
+     "csize": 414100,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_talus.ply",
+     "usize": 1406625,
+     "csize": 432322,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_L_13_tibia.ply",
+     "usize": 1406124,
+     "csize": 429991,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_fibula.ply",
+     "usize": 1407492,
+     "csize": 411656,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_talus.ply",
+     "usize": 1401386,
+     "csize": 434785,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_01_tibia.ply",
+     "usize": 1398547,
+     "csize": 427506,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_fibula.ply",
+     "usize": 1406900,
+     "csize": 417535,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_talus.ply",
+     "usize": 1399287,
+     "csize": 437476,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_02_tibia.ply",
+     "usize": 1394849,
+     "csize": 427324,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_fibula.ply",
+     "usize": 1407486,
+     "csize": 416964,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_talus.ply",
+     "usize": 1395713,
+     "csize": 433577,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_03_tibia.ply",
+     "usize": 1394709,
+     "csize": 435396,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_fibula.ply",
+     "usize": 1407265,
+     "csize": 414576,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_talus.ply",
+     "usize": 1396320,
+     "csize": 435068,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_04_tibia.ply",
+     "usize": 1394793,
+     "csize": 433799,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_fibula.ply",
+     "usize": 1407556,
+     "csize": 413284,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_talus.ply",
+     "usize": 1391628,
+     "csize": 430425,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_05_tibia.ply",
+     "usize": 1391726,
+     "csize": 429454,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_fibula.ply",
+     "usize": 1407595,
+     "csize": 415697,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_talus.ply",
+     "usize": 1393530,
+     "csize": 434894,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_06_tibia.ply",
+     "usize": 1392311,
+     "csize": 431925,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_fibula.ply",
+     "usize": 1407350,
+     "csize": 409750,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_talus.ply",
+     "usize": 1394198,
+     "csize": 432091,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_07_tibia.ply",
+     "usize": 1394653,
+     "csize": 429054,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_fibula.ply",
+     "usize": 1407355,
+     "csize": 418926,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_talus.ply",
+     "usize": 1394837,
+     "csize": 432663,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_08_tibia.ply",
+     "usize": 1395109,
+     "csize": 433307,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_fibula.ply",
+     "usize": 1401787,
+     "csize": 419066,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_talus.ply",
+     "usize": 1397113,
+     "csize": 434798,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_09_tibia.ply",
+     "usize": 1396957,
+     "csize": 435049,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_fibula.ply",
+     "usize": 1407510,
+     "csize": 410126,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_talus.ply",
+     "usize": 1395780,
+     "csize": 433258,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_10_tibia.ply",
+     "usize": 1395608,
+     "csize": 430229,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_fibula.ply",
+     "usize": 1406321,
+     "csize": 418706,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_talus.ply",
+     "usize": 1398377,
+     "csize": 437967,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_11_tibia.ply",
+     "usize": 1395824,
+     "csize": 428427,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_fibula.ply",
+     "usize": 1407350,
+     "csize": 409230,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_talus.ply",
+     "usize": 1396935,
+     "csize": 430800,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_12_tibia.ply",
+     "usize": 1397364,
+     "csize": 429522,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_fibula.ply",
+     "usize": 1407379,
+     "csize": 411251,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_talus.ply",
+     "usize": 1394210,
+     "csize": 432888,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_13_tibia.ply",
+     "usize": 1394387,
+     "csize": 431628,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_fibula.ply",
+     "usize": 1407584,
+     "csize": 415496,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_talus.ply",
+     "usize": 1400318,
+     "csize": 434307,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Bone_Meshes/KSBL_R_14_tibia.ply",
+     "usize": 1402446,
+     "csize": 434074,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/ColorMapPlot3.m",
+     "usize": 3206,
+     "csize": 825,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Common_Corrospondence_TT_Github.m",
+     "usize": 7788,
+     "csize": 1674,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Common_Corrospondence_TaF_Github.m",
+     "usize": 7853,
+     "csize": 1671,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Common_Corrospondence_TiF_Github.m",
+     "usize": 10082,
+     "csize": 1905,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Congruency_Tolerances.mat",
+     "usize": 3132,
+     "csize": 3074,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Congruency_Tolerances_TT.mat",
+     "usize": 3132,
+     "csize": 3074,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Congruency_Tolerances_TaF.mat",
+     "usize": 3283,
+     "csize": 3229,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Congruency_Tolerances_TiF.mat",
+     "usize": 3469,
+     "csize": 3405,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Curvature_Data_TT_Github.xlsx",
+     "usize": 220640,
+     "csize": 215715,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Curvature_Data_TaF_Github.xlsx",
+     "usize": 93902,
+     "csize": 88489,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Curvature_Data_TiF_Github.xlsx",
+     "usize": 126368,
+     "csize": 121529,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Distance_Corrospondence_TT_Github.m",
+     "usize": 21080,
+     "csize": 3835,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Distance_Corrospondence_TaF_Github.m",
+     "usize": 21896,
+     "csize": 3945,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Distance_Corrospondence_TiF_Github.m",
+     "usize": 23184,
+     "csize": 4094,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/FindNear - Copy.m",
+     "usize": 11455,
+     "csize": 1694,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/FindNear.m",
+     "usize": 11946,
+     "csize": 1650,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/FindROI.m",
+     "usize": 43595,
+     "csize": 1832,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Joint_Space_Tolerances.mat",
+     "usize": 4646924,
+     "csize": 4600164,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Joint_Space_Tolerances_TiF.mat",
+     "usize": 2733,
+     "csize": 2660,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Fibula.k",
+     "usize": 3100149,
+     "csize": 689620,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150621,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146651,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159082,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 171503,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Talus.k",
+     "usize": 3100149,
+     "csize": 706132,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149662,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146784,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibia.k",
+     "usize": 3100149,
+     "csize": 708211,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2099883,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150461,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146956,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2303894,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159920,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 182572,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171115,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L01_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197713,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Fibula.k",
+     "usize": 3100149,
+     "csize": 697697,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150269,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146169,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159460,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 176814,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Talus.k",
+     "usize": 3100149,
+     "csize": 716180,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149704,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146531,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibia.k",
+     "usize": 3100149,
+     "csize": 714953,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2125576,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150599,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146848,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2320785,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160166,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 185184,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171033,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L02_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 196607,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Fibula.k",
+     "usize": 3100149,
+     "csize": 694253,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150460,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145695,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159452,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 175452,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Talus.k",
+     "usize": 3100149,
+     "csize": 714240,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149986,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146329,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibia.k",
+     "usize": 3100149,
+     "csize": 719026,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2124086,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150624,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 147003,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2319138,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160361,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 186622,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171165,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L03_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 196336,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Fibula.k",
+     "usize": 3100149,
+     "csize": 692646,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150221,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145931,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159453,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 176146,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Talus.k",
+     "usize": 3100149,
+     "csize": 717074,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150039,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146692,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibia.k",
+     "usize": 3100149,
+     "csize": 715576,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2122506,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150805,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146793,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2317909,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160407,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 186308,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171241,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L04_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197137,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Fibula.k",
+     "usize": 3100149,
+     "csize": 695385,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150150,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146128,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159450,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 174074,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talus (2).k",
+     "usize": 3100149,
+     "csize": 717205,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talus.k",
+     "usize": 3100149,
+     "csize": 717205,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150043,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146437,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibia.k",
+     "usize": 3100149,
+     "csize": 714922,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2124504,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150628,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146901,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2323672,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160146,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 185523,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171173,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L05_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197705,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Fibula.k",
+     "usize": 3100149,
+     "csize": 688590,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150274,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145636,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159285,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 175176,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Talus.k",
+     "usize": 3100149,
+     "csize": 714270,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149589,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146236,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibia.k",
+     "usize": 3100149,
+     "csize": 711516,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2110310,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 151121,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146830,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2312472,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160295,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 185712,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171460,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L06_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197992,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Fibula.k",
+     "usize": 3100149,
+     "csize": 689548,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149676,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145930,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159864,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 177558,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Talus.k",
+     "usize": 3100149,
+     "csize": 711817,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149714,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146352,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibia.k",
+     "usize": 3100149,
+     "csize": 710676,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2109081,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150795,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146814,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2313148,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160199,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 185753,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171473,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L07_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 200102,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Fibula.k",
+     "usize": 3100149,
+     "csize": 686778,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150596,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145877,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 158965,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 166975,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Talus.k",
+     "usize": 3100149,
+     "csize": 712797,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150207,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146808,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibia.k",
+     "usize": 3100149,
+     "csize": 709608,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2106504,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150580,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146659,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2314868,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160285,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 185934,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171134,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L08_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 198075,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Fibula.k",
+     "usize": 3100149,
+     "csize": 692101,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150025,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145815,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159397,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 176660,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Talus.k",
+     "usize": 3100149,
+     "csize": 706867,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149941,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146310,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibia.k",
+     "usize": 3100149,
+     "csize": 711113,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2106965,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150535,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146372,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2304849,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160281,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 186164,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171355,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L09_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197817,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Fibula.k",
+     "usize": 3100149,
+     "csize": 695913,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149353,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145185,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159470,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 174050,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Talus.k",
+     "usize": 3100149,
+     "csize": 715436,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149791,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146330,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibia.k",
+     "usize": 3100149,
+     "csize": 716297,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2124177,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150635,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146988,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2321780,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160285,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 184983,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171164,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L10_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197131,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Fibula.k",
+     "usize": 3100149,
+     "csize": 692329,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150051,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145619,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159380,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 173987,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Talus.k",
+     "usize": 3100149,
+     "csize": 708615,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149646,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146201,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibia.k",
+     "usize": 3100149,
+     "csize": 713603,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2111105,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150749,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146561,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2307961,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160409,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 184365,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171335,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L11_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197501,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Fibula.k",
+     "usize": 3100149,
+     "csize": 696122,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150770,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146590,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159568,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 174603,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Talus.k",
+     "usize": 3100149,
+     "csize": 716370,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150447,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146952,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibia.k",
+     "usize": 3100149,
+     "csize": 715535,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2124334,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 151122,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 147121,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2324563,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160380,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 187561,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171485,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L12_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 200980,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Fibula.k",
+     "usize": 3100149,
+     "csize": 694656,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150856,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146173,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159784,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 180333,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Talus.k",
+     "usize": 3100149,
+     "csize": 713967,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150106,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146426,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibia.k",
+     "usize": 3100149,
+     "csize": 712118,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2117471,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150349,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145955,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2318990,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160103,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 181130,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171520,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/L13_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 200265,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/LoadDataFile.m",
+     "usize": 1035,
+     "csize": 447,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/LoadKFile.m",
+     "usize": 380,
+     "csize": 229,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Nodal_Data_TT_Github.xlsx",
+     "usize": 129739,
+     "csize": 124051,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Nodal_Data_TaF_Github.xlsx",
+     "usize": 63406,
+     "csize": 58231,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/Nodal_Data_TiF_Github.xlsx",
+     "usize": 83937,
+     "csize": 78396,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Fibula.k",
+     "usize": 3100149,
+     "csize": 691314,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150349,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145955,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159714,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 177645,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Talus.k",
+     "usize": 3100149,
+     "csize": 714407,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150146,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146798,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibia.k",
+     "usize": 3100149,
+     "csize": 706960,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2108561,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149946,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146137,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2318357,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160174,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 187113,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171301,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R01_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 200077,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Fibula.k",
+     "usize": 3100149,
+     "csize": 700409,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150430,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146382,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159840,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 179250,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Talus.k",
+     "usize": 3100149,
+     "csize": 719433,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150156,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146524,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibia.k",
+     "usize": 3100149,
+     "csize": 706789,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2123694,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149426,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145442,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2327963,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159903,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 184336,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 170897,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R02_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 197070,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Fibula.k",
+     "usize": 3100149,
+     "csize": 698331,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149726,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 145883,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159564,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 176789,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Talus.k",
+     "usize": 3100149,
+     "csize": 715917,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149991,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146557,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibia.k",
+     "usize": 3100149,
+     "csize": 717394,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2127835,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150659,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146509,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2327865,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160486,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 189298,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171199,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R03_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 198917,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Fibula.k",
+     "usize": 3100149,
+     "csize": 695615,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150610,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Fibula_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146279,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Talofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 159369,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Talofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 177056,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Talus.k",
+     "usize": 3100149,
+     "csize": 715498,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Talus_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149937,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Talus_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146547,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibia.k",
+     "usize": 3100149,
+     "csize": 714951,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibia_Fibula_Talus.k",
+     "usize": 9300377,
+     "csize": 2123292,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibia_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 150673,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibia_MeanCurvature.xplt",
+     "usize": 500104,
+     "csize": 146678,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibia_Talus_Calcaneus.k",
+     "usize": 10075377,
+     "csize": 2324309,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibiofibular_Nodal.xplt",
+     "usize": 1500204,
+     "csize": 160184,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibiofibular_Space.xplt",
+     "usize": 1500204,
+     "csize": 189709,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibiotalar_Nodal.xplt",
+     "usize": 1625204,
+     "csize": 171226,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R04_Tibiotalar_Space.xplt",
+     "usize": 1625204,
+     "csize": 198969,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R05_Fibula.k",
+     "usize": 3100149,
+     "csize": 691334,
+     "method": 8
+    },
+    {
+     "name": "Lenz-Lab-TalocruralShapeModeling-be24950/Joint_Analysis/R05_Fibula_GaussianCurvature.xplt",
+     "usize": 500104,
+     "csize": 149712,
+     "method": 8
+    }
+   ],
+   "n_shown": 400,
+   "n_selected": 577,
+   "seconds": 1.82
+  }
+ },
+ "dryad-arch-recoil-866t1g1vt": {
+  "https://datadryad.org/api/v2/files/2235063/download": {
+   "error": "FetchRefused: HTTP 401",
+   "seconds": 0.45
+  },
+  "https://datadryad.org/api/v2/files/2235063": {
+   "status": 200,
+   "final_host": "datadryad.org",
+   "content_type": "application/json; charset=utf-8",
+   "content_range": "",
+   "content_length": "618",
+   "accept_ranges": null,
+   "body_bytes": 618,
+   "seconds": 0.45,
+   "keys": [
+    "_links",
+    "digest",
+    "digestType",
+    "mimeType",
+    "path",
+    "size",
+    "status"
+   ],
+   "links": {
+    "self": {
+     "href": "/api/v2/files/2235063"
+    },
+    "stash:dataset": {
+     "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.866t1g1vt"
+    },
+    "stash:version": {
+     "href": "/api/v2/versions/230331"
+    },
+    "stash:files": {
+     "href": "/api/v2/versions/230331/files"
+    },
+    "stash:download": {
+     "href": "/api/v2/files/2235063/download"
+    },
+    "curies": [
+     {
+      "name": "stash",
+      "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+      "templated": "true"
+     }
+    ]
+   }
+  },
+  "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.866t1g1vt": {
+   "status": 200,
+   "final_host": "datadryad.org",
+   "content_type": "application/json; charset=utf-8",
+   "content_range": "",
+   "content_length": "11178",
+   "accept_ranges": null,
+   "body_bytes": 11178,
+   "seconds": 0.39,
+   "keys": [
+    "_links",
+    "abstract",
+    "authors",
+    "changedFields",
+    "curationStatus",
+    "fieldOfScience",
+    "funders",
+    "id",
+    "identifier",
+    "keywords",
+    "lastModificationDate",
+    "license",
+    "methods",
+    "metrics",
+    "publicationDate",
+    "relatedPublicationISSN",
+    "relatedWorks",
+    "sharingLink",
+    "storageSize",
+    "title",
+    "usageNotes",
+    "versionChanges",
+    "versionNumber",
+    "versionStatus",
+    "visibility"
+   ],
+   "links": {
+    "self": {
+     "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.866t1g1vt"
+    },
+    "stash:versions": {
+     "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.866t1g1vt/versions"
+    },
+    "stash:version": {
+     "href": "/api/v2/versions/230331"
+    },
+    "stash:download": {
+     "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.866t1g1vt/download"
+    },
+    "curies": [
+     {
+      "name": "stash",
+      "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+      "templated": "true"
+     }
+    ]
+   }
+  },
+  "https://datadryad.org/stash/downloads/file_stream/2235063": {
+   "error": "FetchRefused: HTTP 403",
+   "seconds": 0.72
+  },
+  "https://datadryad.org/downloads/file_stream/2235063": {
+   "error": "FetchRefused: HTTP 403",
+   "seconds": 0.47
+  }
+ },
+ "ct-franciosa-cad-foot": {
+  "record": {
+   "status": 200,
+   "final_host": "zenodo.org",
+   "content_type": "application/json",
+   "content_range": "",
+   "content_length": "5920",
+   "accept_ranges": null,
+   "body_bytes": 5920,
+   "seconds": 0.43,
+   "files": [
+    {
+     "name": "Human foot model.zip",
+     "size": 166672066,
+     "checksum": "md5:7d8c751338f0093a4a3cbf061ad2bce4",
+     "link": "https://zenodo.org/api/records/5192130/files/Human%20foot%20model.zip/content"
+    },
+    {
+     "name": "Human foot model.tif",
+     "size": 2691662,
+     "checksum": "md5:2854c41b3d2f576f52acc95c2a5f4e18",
+     "link": "https://zenodo.org/api/records/5192130/files/Human%20foot%20model.tif/content"
+    }
+   ],
+   "n_files": 2
+  },
+  "zip:Human foot model.zip": {
+   "archive_bytes": 166672066,
+   "n_members": 16,
+   "by_ext": {
+    "": 4,
+    "x_t": 1,
+    "sat": 1,
+    "sldprt": 8,
+    "sldasm": 1,
+    "step": 1
+   },
+   "transferred": 67057,
+   "members": [
+    {
+     "name": "Human foot model/PARASOLID/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Human foot model/PARASOLID/foot+footwear+ground.x_t",
+     "usize": 35820112,
+     "csize": 15878785,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SAT/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Human foot model/SAT/foot+footwear+ground.SAT",
+     "usize": 48740676,
+     "csize": 21441032,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/STEP/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Human foot model/STEP/foot+footwear+ground.STEP",
+     "usize": 76813028,
+     "csize": 26767676,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    },
+    {
+     "name": "Human foot model/SolidWorks/calzatura.SLDPRT",
+     "usize": 27132416,
+     "csize": 24365636,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/foot+footwear+ground.SLDASM",
+     "usize": 7355392,
+     "csize": 7185166,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/foot_bone+muscle.SLDPRT",
+     "usize": 40684544,
+     "csize": 39761157,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/gruppo_falangi.SLDPRT",
+     "usize": 2892288,
+     "csize": 2611599,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/gruppo_metatarso.SLDPRT",
+     "usize": 4284928,
+     "csize": 3792902,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/gruppo_tarso_01.SLDPRT",
+     "usize": 5022208,
+     "csize": 4482406,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/gruppo_tarso_02.SLDPRT",
+     "usize": 3924992,
+     "csize": 3127114,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/ossatura_cartilagine.SLDPRT",
+     "usize": 13780480,
+     "csize": 13193702,
+     "method": 8
+    },
+    {
+     "name": "Human foot model/SolidWorks/skin+.SLDPRT",
+     "usize": 5268480,
+     "csize": 4062281,
+     "method": 8
+    }
+   ],
+   "n_shown": 16,
+   "n_selected": 16,
+   "seconds": 1.28
+  }
+ },
+ "nih3d-3dpx-009391-talus": {
+  "file": {
+   "status": 200,
+   "final_host": "3d.nih.gov",
+   "content_type": "",
+   "content_range": "",
+   "content_length": null,
+   "accept_ranges": null,
+   "seconds": 0.29
+  }
+ },
+ "mri-foot-ssm-grant-zenodo-3464747": {
+  "record": {
+   "status": 200,
+   "final_host": "zenodo.org",
+   "content_type": "application/json",
+   "content_range": "",
+   "content_length": "33851",
+   "accept_ranges": null,
+   "body_bytes": 33851,
+   "seconds": 0.88,
+   "files": [
+    {
+     "name": "A17_R_Talus.stl",
+     "size": 572684,
+     "checksum": "md5:5ae9a1fec3c3b7a28cd48b6f4b45fd44",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_R_Talus.stl/content"
+    },
+    {
+     "name": "A17_R_Midfoot.stl",
+     "size": 6981084,
+     "checksum": "md5:3255b0afa659450dc97f86f59a4c92de",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_R_Midfoot.stl/content"
+    },
+    {
+     "name": "A17_R_Calc.stl",
+     "size": 3253680,
+     "checksum": "md5:da555e7dc60ecafebc898b5ca4b5f266",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_R_Calc.stl/content"
+    },
+    {
+     "name": "M02_L_1Met.stl",
+     "size": 905006,
+     "checksum": "md5:ac8e163c0074e730d445f65ad7caca6b",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_L_1Met.stl/content"
+    },
+    {
+     "name": "M05_R_Talus.stl",
+     "size": 407684,
+     "checksum": "md5:611df14a81091489e173aa731711bb45",
+     "link": "https://zenodo.org/api/records/3464747/files/M05_R_Talus.stl/content"
+    },
+    {
+     "name": "M01_R_Midfoot.stl",
+     "size": 6013456,
+     "checksum": "md5:1c74b9bdcf87479c02d37e28e485cefc",
+     "link": "https://zenodo.org/api/records/3464747/files/M01_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M01_R_1Met.stl",
+     "size": 955982,
+     "checksum": "md5:62f611c9c4da12215e408581c626fe20",
+     "link": "https://zenodo.org/api/records/3464747/files/M01_R_1Met.stl/content"
+    },
+    {
+     "name": "M01_L_Midfoot.stl",
+     "size": 6067376,
+     "checksum": "md5:138ee9942495f38b1904f9a52e8332b3",
+     "link": "https://zenodo.org/api/records/3464747/files/M01_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M05_R_Midfoot.stl",
+     "size": 5038844,
+     "checksum": "md5:1111af771d0c3a6fb2b5feec789a9125",
+     "link": "https://zenodo.org/api/records/3464747/files/M05_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M01_L_Calc.stl",
+     "size": 2029165,
+     "checksum": "md5:190986aba781c7b642dd7e8039a62a21",
+     "link": "https://zenodo.org/api/records/3464747/files/M01_L_Calc.stl/content"
+    },
+    {
+     "name": "M01_L_1Met.stl",
+     "size": 1079520,
+     "checksum": "md5:b8d04bc29cb5022d93e4ff85840944a8",
+     "link": "https://zenodo.org/api/records/3464747/files/M01_L_1Met.stl/content"
+    },
+    {
+     "name": "A17_L_Midfoot.stl",
+     "size": 6755626,
+     "checksum": "md5:f3089cb431b24a654c89298dc45091e9",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_L_Midfoot.stl/content"
+    },
+    {
+     "name": "FirstMetatarsalData.txt",
+     "size": 633,
+     "checksum": "md5:3589c70a7c5082456416a31c68d1bd9b",
+     "link": "https://zenodo.org/api/records/3464747/files/FirstMetatarsalData.txt/content"
+    },
+    {
+     "name": "CalcaneusData.txt",
+     "size": 594,
+     "checksum": "md5:204c0aafbe0f20b55383c6ef55fb10df",
+     "link": "https://zenodo.org/api/records/3464747/files/CalcaneusData.txt/content"
+    },
+    {
+     "name": "A20_R_Talus.stl",
+     "size": 681784,
+     "checksum": "md5:d39fd2c8186955f78d218180eb9752aa",
+     "link": "https://zenodo.org/api/records/3464747/files/A20_R_Talus.stl/content"
+    },
+    {
+     "name": "A20_L_Talus.stl",
+     "size": 687184,
+     "checksum": "md5:77122445e1ab7ab79d3055afe9168e50",
+     "link": "https://zenodo.org/api/records/3464747/files/A20_L_Talus.stl/content"
+    },
+    {
+     "name": "A20_L_1Met.stl",
+     "size": 1897548,
+     "checksum": "md5:964bb7ee4b677b72856382f33a5aeae1",
+     "link": "https://zenodo.org/api/records/3464747/files/A20_L_1Met.stl/content"
+    },
+    {
+     "name": "A17_L_Calc.stl",
+     "size": 868384,
+     "checksum": "md5:6695789d2ac8ec7dd80302ef84d8ecb6",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_L_Calc.stl/content"
+    },
+    {
+     "name": "A17_L_1Met.stl",
+     "size": 1384312,
+     "checksum": "md5:6db6f5345c507e12d1e50e7113aebfdb",
+     "link": "https://zenodo.org/api/records/3464747/files/A17_L_1Met.stl/content"
+    },
+    {
+     "name": "A14_R_Midfoot.stl",
+     "size": 13031393,
+     "checksum": "md5:6c7a82edc6a4334942dcb4d86fd0f6d4",
+     "link": "https://zenodo.org/api/records/3464747/files/A14_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M05_R_Calc.stl",
+     "size": 2378101,
+     "checksum": "md5:e6edb066eb0983a05710ed08789dbfb4",
+     "link": "https://zenodo.org/api/records/3464747/files/M05_R_Calc.stl/content"
+    },
+    {
+     "name": "A14_L_Talus.stl",
+     "size": 928884,
+     "checksum": "md5:5afa14881d1b52bb91aef58e463b24cb",
+     "link": "https://zenodo.org/api/records/3464747/files/A14_L_Talus.stl/content"
+    },
+    {
+     "name": "A14_L_Midfoot.stl",
+     "size": 12536677,
+     "checksum": "md5:99865517af8eeeda2481a3d0e7bf09f7",
+     "link": "https://zenodo.org/api/records/3464747/files/A14_L_Midfoot.stl/content"
+    },
+    {
+     "name": "A14_L_Calc.stl",
+     "size": 5493509,
+     "checksum": "md5:1afcd500f068c8931ca2630d1e416472",
+     "link": "https://zenodo.org/api/records/3464747/files/A14_L_Calc.stl/content"
+    },
+    {
+     "name": "A11_R_Talus.stl",
+     "size": 704684,
+     "checksum": "md5:caaa654a5b6fe21a6c612f0647b97bd0",
+     "link": "https://zenodo.org/api/records/3464747/files/A11_R_Talus.stl/content"
+    },
+    {
+     "name": "A11_R_Midfoot.stl",
+     "size": 10001272,
+     "checksum": "md5:b395d9fdb0632da575fab73038002a4b",
+     "link": "https://zenodo.org/api/records/3464747/files/A11_R_Midfoot.stl/content"
+    },
+    {
+     "name": "A11_L_Midfoot.stl",
+     "size": 9934407,
+     "checksum": "md5:39cc75a536e6d9fc1a4d192f35b14f37",
+     "link": "https://zenodo.org/api/records/3464747/files/A11_L_Midfoot.stl/content"
+    },
+    {
+     "name": "A11_L_Calc.stl",
+     "size": 1092584,
+     "checksum": "md5:99393e8e44f105d27a2aac155498030e",
+     "link": "https://zenodo.org/api/records/3464747/files/A11_L_Calc.stl/content"
+    },
+    {
+     "name": "A11_L_1Met.stl",
+     "size": 1868866,
+     "checksum": "md5:fd1e20d7d55e03a22224fded91cff5fb",
+     "link": "https://zenodo.org/api/records/3464747/files/A11_L_1Met.stl/content"
+    },
+    {
+     "name": "A10_R_Talus.stl",
+     "size": 766684,
+     "checksum": "md5:0676644b0ae882e9b35391192e76a5b7",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_R_Talus.stl/content"
+    },
+    {
+     "name": "A10_R_Midfoot.stl",
+     "size": 9872938,
+     "checksum": "md5:844ee8776a4d08159a55cba00297a6c7",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_R_Midfoot.stl/content"
+    },
+    {
+     "name": "A10_L_Talus.stl",
+     "size": 737484,
+     "checksum": "md5:061b1b8f1865185666690c9eb5d987e7",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_L_Talus.stl/content"
+    },
+    {
+     "name": "A10_L_Midfoot.stl",
+     "size": 9642617,
+     "checksum": "md5:371965edff003b17f9613da93b8889c5",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_L_Midfoot.stl/content"
+    },
+    {
+     "name": "A10_L_Calc.stl",
+     "size": 4060212,
+     "checksum": "md5:7aeee62366ce619c0c5468cd7faf9a7f",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_L_Calc.stl/content"
+    },
+    {
+     "name": "A10_L_1Met.stl",
+     "size": 1803460,
+     "checksum": "md5:7e106197476d17779d6e3b8e30585d47",
+     "link": "https://zenodo.org/api/records/3464747/files/A10_L_1Met.stl/content"
+    },
+    {
+     "name": "A09_R_Talus.stl",
+     "size": 893784,
+     "checksum": "md5:16d5f9ea732bb87f933af7c4129c3182",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_R_Talus.stl/content"
+    },
+    {
+     "name": "A09_R_Midfoot.stl",
+     "size": 10362321,
+     "checksum": "md5:0ea0a18a34a5371d4c018950c60f7cdb",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_R_Midfoot.stl/content"
+    },
+    {
+     "name": "A09_R_1Met.stl",
+     "size": 2068316,
+     "checksum": "md5:4c7f85d6e16637bdcb883d58b1363da7",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_R_1Met.stl/content"
+    },
+    {
+     "name": "A09_L_Talus.stl",
+     "size": 865784,
+     "checksum": "md5:29b035176a889bf41a476d0f1fd672e3",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_L_Talus.stl/content"
+    },
+    {
+     "name": "A09_L_Midfoot.stl",
+     "size": 10368766,
+     "checksum": "md5:342a8649d555a4bcf1ec4c1feaab0ac4",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_L_Midfoot.stl/content"
+    },
+    {
+     "name": "A09_L_Calc.stl",
+     "size": 4669492,
+     "checksum": "md5:bead5e9009324cd603c9f1f347a57faf",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_L_Calc.stl/content"
+    },
+    {
+     "name": "A09_L_1Met.stl",
+     "size": 1999776,
+     "checksum": "md5:993097ff728ade30ea7c128e0af8851d",
+     "link": "https://zenodo.org/api/records/3464747/files/A09_L_1Met.stl/content"
+    },
+    {
+     "name": "A01_L_Talus.stl",
+     "size": 4108198,
+     "checksum": "md5:d46aae73c7be7bd0eb9a9ce514179a4a",
+     "link": "https://zenodo.org/api/records/3464747/files/A01_L_Talus.stl/content"
+    },
+    {
+     "name": "A01_L_Calc.stl",
+     "size": 1599784,
+     "checksum": "md5:d0221dd94de0bdf72d20205da23ffa5f",
+     "link": "https://zenodo.org/api/records/3464747/files/A01_L_Calc.stl/content"
+    },
+    {
+     "name": "M08_L_Calc.stl",
+     "size": 2348480,
+     "checksum": "md5:934acd6e1d8df536ca4c158a1af23b50",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_L_Calc.stl/content"
+    },
+    {
+     "name": "M08_L_Midfoot.stl",
+     "size": 7558675,
+     "checksum": "md5:c46cb8ceea629e24c3e46867c55da86c",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M03_R_Talus.stl",
+     "size": 469884,
+     "checksum": "md5:b7227567e52ad624c58afd314fcb8811",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_R_Talus.stl/content"
+    },
+    {
+     "name": "M08_L_Talus.stl",
+     "size": 449384,
+     "checksum": "md5:b2dfb776e18ba2ffccf4c8c89f781fef",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_L_Talus.stl/content"
+    },
+    {
+     "name": "M04_L_Calc.stl",
+     "size": 2226513,
+     "checksum": "md5:56bac084665b40bc9b5edf88b5848adc",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_L_Calc.stl/content"
+    },
+    {
+     "name": "M04_L_Midfoot.stl",
+     "size": 5999921,
+     "checksum": "md5:1ec2e769bdf16f2b998b3e720f841749",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M08_R_1Met.stl",
+     "size": 1058682,
+     "checksum": "md5:2b44b0f899b2d22a9aa8ff340392e2e8",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_R_1Met.stl/content"
+    },
+    {
+     "name": "M08_R_Midfoot.stl",
+     "size": 7258071,
+     "checksum": "md5:b10046b6da51a745d0fafe790829d822",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M08_R_Talus.stl",
+     "size": 446984,
+     "checksum": "md5:1b78064f86daa5ca789cc25d760c6b1c",
+     "link": "https://zenodo.org/api/records/3464747/files/M08_R_Talus.stl/content"
+    },
+    {
+     "name": "TalusData.txt",
+     "size": 734,
+     "checksum": "md5:dad1b06a831b3aae45feecea508bf4e2",
+     "link": "https://zenodo.org/api/records/3464747/files/TalusData.txt/content"
+    },
+    {
+     "name": "M09_L_Calc.stl",
+     "size": 1794364,
+     "checksum": "md5:eac4859224fa2e70e38f6c4c7bf77367",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_L_Calc.stl/content"
+    },
+    {
+     "name": "M04_L_Talus.stl",
+     "size": 431784,
+     "checksum": "md5:c3b9e168883d22a85bef6d9d6d4d9ead",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_L_Talus.stl/content"
+    },
+    {
+     "name": "M09_L_Midfoot.stl",
+     "size": 5311811,
+     "checksum": "md5:5b07d1aa49793100b6c6a04dcaa4fa42",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M09_L_Talus.stl",
+     "size": 314484,
+     "checksum": "md5:478d8f3eb790ea7d4735adbf62ce3f92",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_L_Talus.stl/content"
+    },
+    {
+     "name": "A12_L_Calc.stl",
+     "size": 1137984,
+     "checksum": "md5:b25827a9843e9a90f5e23a03549037ac",
+     "link": "https://zenodo.org/api/records/3464747/files/A12_L_Calc.stl/content"
+    },
+    {
+     "name": "A18_R_Talus.stl",
+     "size": 794484,
+     "checksum": "md5:a3bac597fcad28e6bf3cf251dd6bc02a",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_R_Talus.stl/content"
+    },
+    {
+     "name": "A19_L_Calc.stl",
+     "size": 843584,
+     "checksum": "md5:63211ddb7f4da8049ceab72efad78e7b",
+     "link": "https://zenodo.org/api/records/3464747/files/A19_L_Calc.stl/content"
+    },
+    {
+     "name": "M03_R_1Met.stl",
+     "size": 948488,
+     "checksum": "md5:0f61ca2ea966afee511f05e59977c7e4",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_R_1Met.stl/content"
+    },
+    {
+     "name": "M03_L_Talus.stl",
+     "size": 477184,
+     "checksum": "md5:4432437dad72234771c5e89ddb44a490",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_L_Talus.stl/content"
+    },
+    {
+     "name": "M03_L_Midfoot.stl",
+     "size": 5774999,
+     "checksum": "md5:6d9bf53294f2cb73a20db9c5394e15ea",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M03_L_Calc.stl",
+     "size": 2304814,
+     "checksum": "md5:a10ed5e5d37bdb75746fd477de25211f",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_L_Calc.stl/content"
+    },
+    {
+     "name": "M03_L_1Met.stl",
+     "size": 936601,
+     "checksum": "md5:b44e1ac1e01204a798a73dbb901cdce2",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_L_1Met.stl/content"
+    },
+    {
+     "name": "M06_R_Midfoot.stl",
+     "size": 7360756,
+     "checksum": "md5:6810b35fbf15f0e5241c879bd2c3c13b",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M06_R_Talus.stl",
+     "size": 476884,
+     "checksum": "md5:e71427e6c0dfe885888182c71023cf36",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_R_Talus.stl/content"
+    },
+    {
+     "name": "M07_L_Midfoot.stl",
+     "size": 8519050,
+     "checksum": "md5:ae0f5f8621cccef3ddc45004e59837b0",
+     "link": "https://zenodo.org/api/records/3464747/files/M07_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M07_R_1Met.stl",
+     "size": 1061023,
+     "checksum": "md5:b9ccf02d43672d23f21b2b7ab721d69a",
+     "link": "https://zenodo.org/api/records/3464747/files/M07_R_1Met.stl/content"
+    },
+    {
+     "name": "A18_R_Midfoot.stl",
+     "size": 11076304,
+     "checksum": "md5:2ea356e6f54b974b635869fb24a959b4",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M07_R_Midfoot.stl",
+     "size": 8109476,
+     "checksum": "md5:a1d42482b95fae3defa39c0ddfb8b6ad",
+     "link": "https://zenodo.org/api/records/3464747/files/M07_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M02_R_Talus.stl",
+     "size": 340684,
+     "checksum": "md5:31c59cc07179f1fe53cea8190a636996",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_R_Talus.stl/content"
+    },
+    {
+     "name": "M02_R_Midfoot.stl",
+     "size": 5608434,
+     "checksum": "md5:b0e42cd67c81bf37124ba70242b83836",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M02_R_Calc.stl",
+     "size": 1969159,
+     "checksum": "md5:85aeaf163cd250671e5380581e34f483",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_R_Calc.stl/content"
+    },
+    {
+     "name": "A18_L_Talus.stl",
+     "size": 745084,
+     "checksum": "md5:2eabf624a1fc76d00fb5a105946cfd9d",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_L_Talus.stl/content"
+    },
+    {
+     "name": "A18_L_Midfoot.stl",
+     "size": 10692087,
+     "checksum": "md5:77fff2bd59d304fca5c0e1b99960f1c4",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M02_R_1Met.stl",
+     "size": 919293,
+     "checksum": "md5:91aa1ad373623ab8461c498381a96cd7",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_R_1Met.stl/content"
+    },
+    {
+     "name": "M02_L_Talus.stl",
+     "size": 352384,
+     "checksum": "md5:e49c4194fc06785f736b018b2af2a478",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_L_Talus.stl/content"
+    },
+    {
+     "name": "A18_L_Calc.stl",
+     "size": 1226884,
+     "checksum": "md5:037b9604d157add6b73e63d11ae9bcf1",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_L_Calc.stl/content"
+    },
+    {
+     "name": "M06_L_Talus.stl",
+     "size": 462684,
+     "checksum": "md5:fbceb68f3e22e51f65e9cbaa2727bfca",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_L_Talus.stl/content"
+    },
+    {
+     "name": "M06_L_Midfoot.stl",
+     "size": 8664692,
+     "checksum": "md5:4f095aaaa59013936a99ba9d98acd81b",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M02_L_Midfoot.stl",
+     "size": 5924969,
+     "checksum": "md5:f8c75bb81f1b368a6522f78e7b2830e4",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M02_L_Calc.stl",
+     "size": 2231321,
+     "checksum": "md5:05b20c0bbec766e4d7ee942114b5d402",
+     "link": "https://zenodo.org/api/records/3464747/files/M02_L_Calc.stl/content"
+    },
+    {
+     "name": "M06_L_Calc.stl",
+     "size": 2731323,
+     "checksum": "md5:2c7afdeb4f5fb7e055e0c8e9af112424",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_L_Calc.stl/content"
+    },
+    {
+     "name": "A18_L_1Met.stl",
+     "size": 2026916,
+     "checksum": "md5:a7206cd4009cd12c034ad888e0eb4b41",
+     "link": "https://zenodo.org/api/records/3464747/files/A18_L_1Met.stl/content"
+    },
+    {
+     "name": "M14_R_Talus.stl",
+     "size": 129984,
+     "checksum": "md5:988bc9e6f4b183c6607931d71f94b165",
+     "link": "https://zenodo.org/api/records/3464747/files/M14_R_Talus.stl/content"
+    },
+    {
+     "name": "M11_L_Talus.stl",
+     "size": 261684,
+     "checksum": "md5:e4946abf9a97497762cef093275e85b7",
+     "link": "https://zenodo.org/api/records/3464747/files/M11_L_Talus.stl/content"
+    },
+    {
+     "name": "M14_R_Calc.stl",
+     "size": 734172,
+     "checksum": "md5:0243c871bda057ac8bbd35aad32c1b8e",
+     "link": "https://zenodo.org/api/records/3464747/files/M14_R_Calc.stl/content"
+    },
+    {
+     "name": "M03_R_Midfoot.stl",
+     "size": 5872735,
+     "checksum": "md5:bc0681dac8b12d73ca2997250a26ffc7",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M11_R_1Met.stl",
+     "size": 651455,
+     "checksum": "md5:fd35358f7d0f067dab745a347f584c92",
+     "link": "https://zenodo.org/api/records/3464747/files/M11_R_1Met.stl/content"
+    },
+    {
+     "name": "M11_R_Talus.stl",
+     "size": 265384,
+     "checksum": "md5:2ca9fdd62b2d9b10b6c7234e0c6f1847",
+     "link": "https://zenodo.org/api/records/3464747/files/M11_R_Talus.stl/content"
+    },
+    {
+     "name": "M12_L_1Met.stl",
+     "size": 664741,
+     "checksum": "md5:40b994521a480fe89b26daab3aabce7a",
+     "link": "https://zenodo.org/api/records/3464747/files/M12_L_1Met.stl/content"
+    },
+    {
+     "name": "M04_R_Midfoot.stl",
+     "size": 5746291,
+     "checksum": "md5:320c8210c0686eedb5d07ff29ab2102c",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M14_R_1Met.stl",
+     "size": 697991,
+     "checksum": "md5:66a719e8518b17a8477b0e4b4d7e2796",
+     "link": "https://zenodo.org/api/records/3464747/files/M14_R_1Met.stl/content"
+    },
+    {
+     "name": "M04_R_1Met.stl",
+     "size": 973891,
+     "checksum": "md5:595f5e9e5cdcef1b69c2c55176b4b600",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_R_1Met.stl/content"
+    },
+    {
+     "name": "M12_L_Talus.stl",
+     "size": 139784,
+     "checksum": "md5:5aac30d07ed27970c4c24e96e64ee819",
+     "link": "https://zenodo.org/api/records/3464747/files/M12_L_Talus.stl/content"
+    },
+    {
+     "name": "M03_R_Calc.stl",
+     "size": 2241591,
+     "checksum": "md5:e93834ca273f1b1e4bc1ca5d96a93fd4",
+     "link": "https://zenodo.org/api/records/3464747/files/M03_R_Calc.stl/content"
+    },
+    {
+     "name": "M14_L_Calc.stl",
+     "size": 767572,
+     "checksum": "md5:11bb8849219f8239df7fb64d3c74684c",
+     "link": "https://zenodo.org/api/records/3464747/files/M14_L_Calc.stl/content"
+    },
+    {
+     "name": "M12_R_1Met.stl",
+     "size": 664897,
+     "checksum": "md5:910be28297390a03016720b91e9e2128",
+     "link": "https://zenodo.org/api/records/3464747/files/M12_R_1Met.stl/content"
+    },
+    {
+     "name": "M12_R_Talus.stl",
+     "size": 129684,
+     "checksum": "md5:fd87602bf545b03d529671c4d80b9e8a",
+     "link": "https://zenodo.org/api/records/3464747/files/M12_R_Talus.stl/content"
+    },
+    {
+     "name": "M13_L_1Met.stl",
+     "size": 718591,
+     "checksum": "md5:9f16095aefa9d00096fa301d32aea2b6",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_L_1Met.stl/content"
+    },
+    {
+     "name": "M04_R_Talus.stl",
+     "size": 449284,
+     "checksum": "md5:e8c922a503c286c290d3fa5f3deae4d4",
+     "link": "https://zenodo.org/api/records/3464747/files/M04_R_Talus.stl/content"
+    },
+    {
+     "name": "M13_L_Calc.stl",
+     "size": 710148,
+     "checksum": "md5:cad45d00bac5eebb32c1d24a082af792",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_L_Calc.stl/content"
+    },
+    {
+     "name": "M13_L_Midfoot.stl",
+     "size": 1924548,
+     "checksum": "md5:20306098d008c83e9890d2077546111b",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M06_R_1Met.stl",
+     "size": 1329529,
+     "checksum": "md5:08d2224f4949b83612767f20547ee892",
+     "link": "https://zenodo.org/api/records/3464747/files/M06_R_1Met.stl/content"
+    },
+    {
+     "name": "M13_R_1Met.stl",
+     "size": 687055,
+     "checksum": "md5:76cf25f083a830074a4a264ebe2c42e0",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_R_1Met.stl/content"
+    },
+    {
+     "name": "M13_R_Calc.stl",
+     "size": 732891,
+     "checksum": "md5:f9ec9e8e72d49375dd4820860f33cf96",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_R_Calc.stl/content"
+    },
+    {
+     "name": "M13_R_Midfoot.stl",
+     "size": 2088683,
+     "checksum": "md5:0246057349fe2ff44adc5edf2397f5a7",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M13_R_Talus.stl",
+     "size": 129084,
+     "checksum": "md5:b8c456f0bfdd94c241fa5bb546d2e859",
+     "link": "https://zenodo.org/api/records/3464747/files/M13_R_Talus.stl/content"
+    },
+    {
+     "name": "M14_L_1Met.stl",
+     "size": 663453,
+     "checksum": "md5:37d69e48ef846d42fcbd91589b000371",
+     "link": "https://zenodo.org/api/records/3464747/files/M14_L_1Met.stl/content"
+    },
+    {
+     "name": "M05_R_1Met.stl",
+     "size": 1026628,
+     "checksum": "md5:a39cbfa2b5d248e00ca1c179b00c7dc2",
+     "link": "https://zenodo.org/api/records/3464747/files/M05_R_1Met.stl/content"
+    },
+    {
+     "name": "M09_R_1Met.stl",
+     "size": 869871,
+     "checksum": "md5:493ecc687780d03d531c944ab0f424d6",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_R_1Met.stl/content"
+    },
+    {
+     "name": "M09_R_Midfoot.stl",
+     "size": 5560210,
+     "checksum": "md5:407a43a90564df9e0fa442f2ddf8344d",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M09_R_Talus.stl",
+     "size": 323284,
+     "checksum": "md5:b1643bfedced444742dca8ecf7915ac8",
+     "link": "https://zenodo.org/api/records/3464747/files/M09_R_Talus.stl/content"
+    },
+    {
+     "name": "M10_L_1Met.stl",
+     "size": 942687,
+     "checksum": "md5:ff381d6b2e1e22343e0c344756be1921",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_L_1Met.stl/content"
+    },
+    {
+     "name": "M10_L_Calc.stl",
+     "size": 567923,
+     "checksum": "md5:ac9a29726f03f8e4ee5c2b86b60d3abc",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_L_Calc.stl/content"
+    },
+    {
+     "name": "M10_L_Midfoot.stl",
+     "size": 6256490,
+     "checksum": "md5:a3e1b7dabaae63cf880f9593c05b2394",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_L_Midfoot.stl/content"
+    },
+    {
+     "name": "M10_L_Talus.stl",
+     "size": 107884,
+     "checksum": "md5:2d68c4ac9af0d132177e67dd62982e69",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_L_Talus.stl/content"
+    },
+    {
+     "name": "M10_R_1Met.stl",
+     "size": 849787,
+     "checksum": "md5:1f93402eb9f0924f91b81df5809e1cc0",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_R_1Met.stl/content"
+    },
+    {
+     "name": "M10_R_Midfoot.stl",
+     "size": 6372660,
+     "checksum": "md5:d895843763321b1700bdc3ab67571115",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_R_Midfoot.stl/content"
+    },
+    {
+     "name": "M10_R_Talus.stl",
+     "size": 360284,
+     "checksum": "md5:608339e5a334ec05b7198fd9a38fd3c1",
+     "link": "https://zenodo.org/api/records/3464747/files/M10_R_Talus.stl/content"
+    },
+    {
+     "name": "M11_L_1Met.stl",
+     "size": 670452,
+     "checksum": "md5:e7f8867310dae4464e91337fcad3e208",
+     "link": "https://zenodo.org/api/records/3464747/files/M11_L_1Met.stl/content"
+    },
+    {
+     "name": "M11_L_Calc.stl",
+     "size": 1665435,
+     "checksum": "md5:c58775cccbed5801407521e44a0397f2",
+     "link": "https://zenodo.org/api/records/3464747/files/M11_L_Calc.stl/content"
+    },
+    {
+     "name": "MidfootData.txt",
+     "size": 898,
+     "checksum": "md5:75addab1c3cd41ff05b449bea412c730",
+     "link": "https://zenodo.org/api/records/3464747/files/MidfootData.txt/content"
+    }
+   ],
+   "n_files": 125
+  },
+  "first_file": {
+   "status": 206,
+   "final_host": "zenodo.org",
+   "content_type": "application/octet-stream",
+   "content_range": "bytes 0-0/572684",
+   "content_length": "1",
+   "accept_ranges": "bytes",
+   "seconds": 0.36
+  }
+ },
+ "bodyparts3d-2025-cc-by": {
+  "file": {
+   "status": 206,
+   "final_host": "dbarchive.biosciencedbc.jp",
+   "content_type": "application/zip",
+   "content_range": "bytes 0-0/142717267",
+   "content_length": "1",
+   "accept_ranges": "bytes",
+   "seconds": 0.66
+  },
+  "zip": {
+   "archive_bytes": 142717267,
+   "n_members": 2235,
+   "by_ext": {
+    "": 1,
+    "obj": 2234
+   },
+   "transferred": 289366,
+   "members": [
+    {
+     "name": "isa_BP3D_4.0_obj_99/",
+     "usize": 0,
+     "csize": 0,
+     "method": 0
+    }
+   ],
+   "n_shown": 1,
+   "n_selected": 1,
+   "seconds": 3.0
+  }
+ }
+}

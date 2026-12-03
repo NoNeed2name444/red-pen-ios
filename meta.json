@@ -1,0 +1,10 @@
+{
+ "name": "recon-foot3d-1",
+ "sha": "26f5e8328d853c18b1f2659dfd0a3ee89e557cf4",
+ "run_id": "47105381231",
+ "exit_code": 0,
+ "seconds": 13,
+ "patch_applied": true,
+ "cores": 4,
+ "memory_mb": 15983
+}
