@@ -9,6 +9,7 @@ refused. Commands:
   python3 avg_ledger.py counts [--silent]     rows by class and status, per bone region and per shape
   python3 avg_ledger.py add-verdicts DIR      take in further verdict files (*.verify.json, optional decisions.json)
   python3 avg_ledger.py merge-probe FILE      move probed rows to admitted, writing sha256, bytes and the address
+                                              (and, for a record or an archive, the list of files measured)
   python3 avg_ledger.py credits GROUP USED    write AVG_CREDITS.md for the ids in USED (a JSON list)
   python3 avg_ledger.py sha                   print the sha256 of avg_ledger.json
   python3 avg_ledger.py check                 acceptance check A1 on the ids of a spec file given as --spec
@@ -21,6 +22,8 @@ import json
 import os
 import re
 import sys
+import tempfile
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEDGER = os.path.join(HERE, "avg_ledger.json")
@@ -344,9 +347,31 @@ def _verdicts_in(dirpath):
 
 
 def _write(doc, path=None):
-    text = json.dumps(doc, indent=1, ensure_ascii=False) + "\n"
-    with open(path or LEDGER, "w", encoding="utf-8") as f:
-        f.write(text)
+    """Write the ledger whole or not at all. The document is encoded first, so a value JSON or UTF-8 cannot write
+    raises before any file is touched; the bytes then go to a new file beside the ledger and are moved over it in one
+    step. A failed write or move leaves the ledger as it was and removes the new file. A ledger reached through a
+    symlink is written where the link points, as an open() for writing wrote it, so the link stays a link."""
+    path = os.path.realpath(path or LEDGER)
+    data = (json.dumps(doc, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
+    folder = os.path.dirname(path)
+    try:
+        mode = os.stat(path).st_mode & 0o777      # the new file takes the ledger's own permissions
+    except OSError:
+        mode = 0o644
+    fd, tmp = tempfile.mkstemp(prefix=".ledger-", suffix=".new", dir=folder)
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(tmp, mode)
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def _append_reason(old, new):
@@ -474,6 +499,32 @@ def add_verdicts(dirpath, path=None):
 SHA_RE = re.compile(r"[0-9a-f]{64}")
 
 
+def _utf8_ok(s):
+    """A str UTF-8 can write. JSON's \\ud800 reads into a lone surrogate, which no encoder accepts."""
+    if not isinstance(s, str):
+        return False
+    try:
+        s.encode("utf-8")
+    except UnicodeEncodeError:
+        return False
+    return True
+
+
+def _https_ok(a):
+    """An address the fetcher can request: text UTF-8 can write, starting https://, that urllib.parse.urlsplit reads
+    with a host. 'https://[' makes urlsplit raise ValueError and 'https:///x' has no host; both are refusals here, so
+    a row is never admitted with an address its fetch would refuse. The port is read too, as the fetch reads it, and
+    an address carrying a user or password is refused as the fetch refuses it: the ledger is public."""
+    if not _utf8_ok(a) or not a.startswith("https://"):
+        return False
+    try:
+        p = urllib.parse.urlsplit(a)
+        p.port          # a port that is not a number from 0 to 65535 raises ValueError here
+        return bool(p.hostname) and not (p.username or p.password)
+    except ValueError:
+        return False
+
+
 def probe_entry_faults(res):
     """Why a successful probe entry may not be written into the ledger (empty list when it may)."""
     faults = []
@@ -482,12 +533,89 @@ def probe_entry_faults(res):
     b = res.get("bytes")
     if not isinstance(b, int) or isinstance(b, bool) or b < 0:
         faults.append("bytes is not a non-negative integer")
-    a = res.get("address")
-    if not isinstance(a, str) or not a.startswith("https://"):
-        faults.append("address does not start with https://")
+    if not _https_ok(res.get("address")):
+        faults.append("address is not an https address with a host")
     return faults
 
 
+def _member_ok(name):
+    """A member name that stays inside a folder (the rule of avg_fetch._member_ok, copied: the ledger does not
+    import the fetcher): 1 to 1024 characters, no backslash, colon or NUL, not absolute, no part '', '.' or '..'."""
+    if not isinstance(name, str) or not (0 < len(name) <= 1024):
+        return False
+    if any(c in name for c in "\\:\x00") or name.startswith("/"):
+        return False
+    return all(part not in ("", ".", "..") for part in name.split("/"))
+
+
+def manifest_sha256(files):
+    """The sha256 that stands for a list of files: one line 'member or name<TAB>bytes<TAB>sha256' per file, the
+    files sorted by (name, member or ''), as UTF-8. The probe computes the same digest over what it measured, so a
+    list that was cut, extended or edited on the way no longer gives the entry's sha256."""
+    lines = ["%s\t%d\t%s\n" % (f.get("member") or f["name"], f["bytes"], f["sha256"])
+             for f in sorted(files, key=lambda f: (f["name"], f.get("member") or ""))]
+    return hashlib.sha256("".join(lines).encode("utf-8")).hexdigest()
+
+
+def probe_files(res):
+    """The file list of a record's or an archive's probe entry, as the ledger keeps it: (files, None), or
+    (None, reason) when the list is malformed. Each file keeps name, address, bytes, sha256, its member when it has
+    one, and the bones and sides its surfaces were read as; counts, extents and surfaces are not copied. The reasons
+    name a position and a field, never the value, so a value that cannot be printed is never printed."""
+    try:
+        src = res.get("files")
+        if not isinstance(src, list):
+            return None, "files is not a list"
+        if not src:
+            return None, "the file list is empty"
+        out = []
+        for n, e in enumerate(src):
+            at = "file %d: " % n
+            if not isinstance(e, dict):
+                return None, at + "not a mapping"
+            name, addr, b, sha = e.get("name"), e.get("address"), e.get("bytes"), e.get("sha256")
+            if not isinstance(name, str) or not name or not _utf8_ok(name):
+                return None, at + "name is not a non-empty string UTF-8 can write"
+            if not _https_ok(addr):
+                return None, at + "address is not an https address with a host, as text UTF-8 can write"
+            if not isinstance(b, int) or isinstance(b, bool) or b < 0:
+                return None, at + "bytes is not a non-negative integer"
+            if not isinstance(sha, str) or SHA_RE.fullmatch(sha) is None:
+                return None, at + "sha256 is not 64 lowercase hex characters"
+            f = {"name": name, "address": addr, "bytes": b, "sha256": sha}
+            if "member" in e:
+                if not _member_ok(e["member"]) or not _utf8_ok(e["member"]):
+                    return None, at + "member is not a name that stays inside the folder"
+                f["member"] = e["member"]
+            surfaces = e.get("surfaces")
+            if surfaces is None:
+                surfaces = []
+            if not isinstance(surfaces, list):
+                return None, at + "surfaces is not a list"
+            bones, sides = set(), set()
+            for s in surfaces:
+                if not isinstance(s, dict):
+                    continue
+                bone, side = s.get("bone"), s.get("side")
+                if bone is not None:
+                    if not isinstance(bone, str) or not bone or not _utf8_ok(bone):
+                        return None, at + "a bone is not a non-empty string UTF-8 can write"
+                    bones.add(bone)
+                if isinstance(side, str) and side in ("L", "R"):
+                    sides.add(side)
+            f["bones"], f["sides"] = sorted(bones), sorted(sides)
+            out.append(f)
+        if manifest_sha256(out) != res.get("sha256"):
+            return None, "the file list does not give the entry's sha256 (its manifest differs)"
+        total, whole = sum(f["bytes"] for f in out), res.get("bytes")
+        if not isinstance(whole, int) or isinstance(whole, bool) or whole != total:
+            return None, "the entry's bytes is not the sum of its files' bytes"
+        return out, None
+    except Exception as e:      # a list this odd is refused like any other; merge-probe must not stop on it
+        return None, "the file list could not be read (%s)" % type(e).__name__
+
+
+REASON_UNWRITABLE = "the probe's reason is not writable as UTF-8"
 PROBE_PENDING = "checker-admitted; file not yet fetched and hashed on a runner"
 
 
@@ -496,7 +624,10 @@ def merge_probe(probe_path, path=None):
     (or a plain list). A held or refused row is never moved; a failed probe leaves the row as probe with its reason.
     The outcome is appended to status_reason, never written over it, so the doubts a ruling names (vhp-nlm-ct-male-female
     ruling 2; the share-alike wording of bodyparts3d-2025-cc-by) stay. A successful entry with a malformed sha256, bytes
-    or address is refused and printed, and changes nothing."""
+    or address is refused and printed, and changes nothing. A row whose licence is not in ALLOW is never moved or
+    changed (every path that writes a row passes the licence gate). An entry measured as a record or an archive also
+    writes the list of files it measured into the row's fetch (probe_files), which is what avg_fetch fetches by; a
+    malformed list refuses the entry and changes nothing."""
     doc = load(path)
     idx = _index(doc)
     for r in doc["rows"]:
@@ -507,7 +638,14 @@ def merge_probe(probe_path, path=None):
     results = pd["results"] if isinstance(pd, dict) else pd
     merged = 0
     for res in results:
+        # an entry that cannot name a row is passed over; its id is not printed, because it may not be printable
+        if not isinstance(res, dict):
+            print("  not moved: a probe entry is not a mapping")
+            continue
         rid = res.get("id")
+        if not _utf8_ok(rid):
+            print("  not moved: a probe entry's id is not a string UTF-8 can write")
+            continue
         r = idx.get(rid)
         if r is None:
             print("  not moved %s: not in the ledger" % rid)
@@ -521,16 +659,30 @@ def merge_probe(probe_path, path=None):
         if r["status"] == "admitted":
             print("  already admitted %s" % rid)
             continue
+        lic = r.get("licence")
+        if not isinstance(lic, str) or lic not in ALLOW:
+            # the licence gate of every path that writes a row: nothing of the row changes, not even its reason
+            print("  not moved %s: licence %s is not in the allow-set" % (rid, lic if _utf8_ok(lic) else ascii(lic)))
+            continue
         if res.get("ok") and res.get("sha256"):
             faults = probe_entry_faults(res)
             if faults:
                 print("  refused probe entry %s: %s" % (rid, "; ".join(faults)))
                 continue
+            files = None
+            if res.get("kind") in ("record", "archive"):
+                # many files behind one sha256: the list is checked whole before anything of the row is written
+                files, why = probe_files(res)
+                if files is None:
+                    print("  refused probe entry %s: %s" % (rid, why))
+                    continue
             r["status"] = "admitted"
             r["sha256"] = res["sha256"]
             r["bytes"] = res.get("bytes")
             if res.get("address"):
                 r["fetch"] = dict(r.get("fetch") or {}, address=res["address"])
+            if files is not None:
+                r["fetch"] = dict(r.get("fetch") or {}, address=res["address"], files=files)
             # the pending clause is now false; every other clause (the doubts) is kept
             old = (r.get("status_reason") or "").replace(PROBE_PENDING, "").strip("; ")
             r["status_reason"] = _append_reason(old, "probed on a runner: sha256 and bytes written by merge-probe")
@@ -538,6 +690,9 @@ def merge_probe(probe_path, path=None):
             print("  admitted %s sha256 %s bytes %s" % (rid, res["sha256"][:16], res.get("bytes")))
         else:
             why = res.get("reason") or "no sha256 returned"
+            if not _utf8_ok(why):
+                # a reason the ledger could not hold (a lone surrogate, or not text) would stop the write
+                why = REASON_UNWRITABLE
             r["status_reason"] = _append_reason(r.get("status_reason"), "probe failed: " + why)
             print("  probe failed %s: %s (stays probe)" % (rid, why))
     changed = json.dumps(doc, sort_keys=True) != json.dumps(load(path), sort_keys=True)

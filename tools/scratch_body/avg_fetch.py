@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """avg_fetch.py: fetch the admitted sources of the average, and read their files (CONSENSUS.md 2.3, 13.1).
 
-  fetch(id, work, rows=None) -> [local path, ...]        files land in <work>/raw/<id>/, a fresh folder
+  fetch(id, work, rows=None, names=None) -> [local path, ...]   files land in <work>/raw/<id>/, a fresh folder
   read_surface(path, kind=None) -> [(name, points, faces), ...]
       points float32 (n, 3) in the file's own units; faces int32 (m, 3) or None
 
@@ -18,6 +18,14 @@ a member's CRC is always checked. A zip member is read by its exact name from th
 directory, over HTTP range requests: the end of the archive (plus the zip64 record when present),
 the directory, then the member's own bytes. Nothing is extracted. A member name that would leave
 the folder (a "..", an absolute path, a backslash, a drive letter or an empty part) is refused.
+
+A row measured as many files (a record, or an archive read member by member) carries their list in
+fetch.files: name, address, bytes, sha256 and, for an archive's file, its member. Such a row is fetched
+by that list, all of it or the files named in `names`, and only when it is admitted. The list must give
+the row's own sha256 (the sha256 of its manifest), each file is checked against its own sha256 and bytes, and
+all the files share the row's byte limit. An archive's size is asked past its end, so no byte of a member that
+is not asked for is requested outside the directory reads at the archive's end. A refusal or a read error
+says how many bytes had been transferred (its `transferred`).
 
 Reading. read_surface() reads: STL (ascii and binary), OBJ, PLY (ascii and binary), Open Inventor
 ascii (.iv), MATLAB .mat (v5 through scipy, v7.3 through h5py) and the spherical-harmonic coefficient
@@ -54,10 +62,12 @@ REDIRECTS = (301, 302, 303, 307, 308)
 
 class FetchRefused(RuntimeError):
     """A fetch that the rules do not allow, or that the server did not answer as asked."""
+    transferred = 0     # bytes moved before the refusal; fetch() sets it once a transfer has begun
 
 
 class ReadError(ValueError):
     """A file that cannot be read: truncated, malformed, or larger than the reader allows."""
+    transferred = 0     # as FetchRefused: a failed fetch still spent these bytes of the site's and the runner's
 
 
 # ---------------------------------------------------------------- rows and folders
@@ -146,13 +156,27 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None   # redirects are followed by _request, one checked hop at a time
 
+    def http_error_302(self, req, fp, code, msg, headers):
+        # The base handler parses the Location before it asks redirect_request, so a Location such as 'https://['
+        # escaped as a ValueError; the answer goes on as an HTTPError and _request reads the Location itself.
+        return None
+
+    http_error_301 = http_error_303 = http_error_307 = http_error_308 = http_error_302
+
 
 _OPENER = urllib.request.build_opener(_NoRedirect)
 
 
 def _check_address(url, allow_loopback):
-    p = urllib.parse.urlsplit(url)
-    host = p.hostname or ""
+    # An address the parser cannot read (an unclosed '[', a bad port, bytes that are not ASCII, a value that is
+    # not text), or whose host cannot be read, is a refusal like any other, so a caller that catches refusals
+    # never meets a bare ValueError from a ledger row's text.
+    try:
+        p = urllib.parse.urlsplit(url)
+        host = p.hostname or ""
+        p.port
+    except Exception:
+        raise FetchRefused("address does not parse")
     if p.username or p.password:
         raise FetchRefused("an address that carries credentials is refused")
     if p.scheme == "https" and host:
@@ -162,8 +186,9 @@ def _check_address(url, allow_loopback):
     raise FetchRefused("address is not https")
 
 
-def _request(url, headers, allow_loopback):
-    """GET url (with optional headers); returns (response, final url). Redirects only to https."""
+def _request(url, headers, allow_loopback, keep=()):
+    """GET url (with optional headers); returns (response, final url). Redirects only to https. An error answer
+    whose status is in `keep` is returned as the response (its status, headers and close() work alike)."""
     cur = url
     for hop in range(MAX_HOPS + 1):
         try:
@@ -177,12 +202,17 @@ def _request(url, headers, allow_loopback):
         try:
             return _OPENER.open(urllib.request.Request(cur, headers=h), timeout=TIMEOUT), cur
         except urllib.error.HTTPError as e:
+            if e.code in keep:
+                return e, cur
             if e.code in REDIRECTS:
                 loc = e.headers.get("Location")
                 e.close()
                 if not loc:
                     raise FetchRefused("redirect without a location")
-                cur = urllib.parse.urljoin(cur, loc)
+                try:
+                    cur = urllib.parse.urljoin(cur, loc)
+                except ValueError:      # a Location such as 'https://[' is the server's text: a refusal, not a crash
+                    raise FetchRefused("redirect to an address that does not parse")
                 continue
             code = e.code
             e.close()
@@ -203,12 +233,22 @@ class _Budget:
         self.used += n
 
 
-class _RangeFile:
-    """A read-only file over HTTP byte ranges (the signed address is resolved once)."""
+PAST_END = 1 << 46     # a byte offset past the end of any archive read here (64 TiB)
 
-    def __init__(self, url, budget, allow_loopback):
+
+class _RangeFile:
+    """A read-only file over HTTP byte ranges (the signed address is resolved once).
+
+    The size is asked with byte 0, or, with past_end=True (a row fetched by its list), with a range past the end,
+    because byte 0 is the first member's local header and that member may be one the list does not ask for."""
+
+    def __init__(self, url, budget, allow_loopback, past_end=False):
         self.budget = budget
         self.allow = allow_loopback
+        if past_end:
+            self.size, self.url = self._size_past_end(url)
+            self.pos = 0
+            return
         resp, final = _request(url, {"Range": "bytes=0-0"}, allow_loopback)
         try:
             if resp.status != 206:
@@ -223,6 +263,39 @@ class _RangeFile:
         budget.take(1)
         self.url = final
         self.pos = 0
+
+    def _size_past_end(self, url):
+        """(size, final url) without asking for a byte of the archive: a range past its end is answered 416 with
+        'bytes */<size>' (RFC 9110 15.5.17), or by a server that clamps it with an empty 206 that still names the
+        size. A 416 that names no size is followed by the archive's last byte (bytes=-1), which lies in the end
+        record the directory reads read anyway. A 200 is a server that ignores ranges, refused as with byte 0."""
+        resp, final = _request(url, {"Range": "bytes=%d-%d" % (PAST_END, PAST_END)}, self.allow, keep=(416,))
+        try:
+            if resp.status not in (206, 416):
+                raise FetchRefused("server does not answer byte ranges")
+            m = re.match(r"bytes (?:\*|\d+-\d+)/(\d+)$", resp.headers.get("Content-Range", ""))
+            data = resp.read(1) if resp.status == 206 else b""
+        finally:
+            resp.close()
+        self.budget.take(len(data))
+        if m:
+            if data or int(m.group(1)) > PAST_END:
+                raise FetchRefused("a range past the archive's end was answered with its bytes")
+            return int(m.group(1)), final
+        resp, final = _request(final, {"Range": "bytes=-1"}, self.allow)
+        try:
+            if resp.status != 206:
+                raise FetchRefused("server does not answer byte ranges")
+            m = re.match(r"bytes (\d+)-(\d+)/(\d+)$", resp.headers.get("Content-Range", ""))
+            if not m or not int(m.group(1)) == int(m.group(2)) == int(m.group(3)) - 1:
+                raise FetchRefused("no total size in the range answer")
+            data = resp.read(2)
+        finally:
+            resp.close()
+        self.budget.take(len(data))
+        if len(data) != 1:
+            raise FetchRefused("short range answer")
+        return int(m.group(3)), final
 
     def seek(self, pos, whence=0):
         self.pos = pos if whence == 0 else (self.pos + pos if whence == 1 else self.size + pos)
@@ -345,7 +418,10 @@ def _read_member(rf, ent):
     if ent["method"] == 0:
         data = raw
     elif ent["method"] == 8:
-        data = zlib.decompressobj(-15).decompress(raw, ent["usize"] + 1)
+        try:
+            data = zlib.decompressobj(-15).decompress(raw, ent["usize"] + 1)
+        except zlib.error:
+            raise ReadError("member data does not inflate")
     else:
         raise FetchRefused("member compression method %d is not read" % ent["method"])
     if len(data) != ent["usize"]:
@@ -450,7 +526,7 @@ def _archive_address(f, budget, allow_loopback):
     return "%s://%s/api/access/datafile/%d" % (parts.scheme, parts.netloc, int(hits[0]["id"]))
 
 
-def _fetch_member(id, row, f, dest, budget, rows, allow_probe, allow_loopback):
+def _fetch_member(id, row, f, dest, budget, rows, allow_probe, allow_loopback, past_end=False):
     member = f.get("member")
     if not member:
         raise FetchRefused("row names no member")
@@ -466,7 +542,7 @@ def _fetch_member(id, row, f, dest, budget, rows, allow_probe, allow_loopback):
         addr = addr or _archive_address(pf, budget, allow_loopback)
     if not addr:
         raise FetchRefused("no archive address for this member")
-    rf = _RangeFile(addr, budget, allow_loopback)
+    rf = _RangeFile(addr, budget, allow_loopback, past_end)
     entries = _zip_directory(rf)
     ent = entries.get(member)
     if ent is None:
@@ -479,29 +555,133 @@ def _fetch_member(id, row, f, dest, budget, rows, allow_probe, allow_loopback):
     return [path]
 
 
-def fetch(id, work=None, rows=None, allow_probe=False, allow_loopback=False):
-    """Fetch one row into <work>/raw/<id>/ and return the local paths. Refusals raise FetchRefused."""
+# ---------------------------------------------------------------- a row with a list of files
+
+SHA_RE = re.compile(r"[0-9a-f]{64}")
+
+
+def _utf8_ok(s):
+    """A str UTF-8 can write: a lone surrogate (JSON's \\ud800 reads into one) is refused, never encoded."""
+    if not isinstance(s, str):
+        return False
+    try:
+        s.encode("utf-8")
+    except UnicodeEncodeError:
+        return False
+    return True
+
+
+def _manifest_sha256(files):
+    """The sha256 standing for a list of files, as the probe and the ledger compute it: one line
+    'member or name<TAB>bytes<TAB>sha256' per file, sorted by (name, member or ''), as UTF-8."""
+    lines = ["%s\t%d\t%s\n" % (e.get("member") or e["name"], e["bytes"], e["sha256"])
+             for e in sorted(files, key=lambda e: (e["name"], e.get("member") or ""))]
+    return hashlib.sha256("".join(lines).encode("utf-8")).hexdigest()
+
+
+def _listed(row, files, names, limit, allow_loopback):
+    """The entries of a row's file list to fetch, in list order. Every test is made here, before a folder
+    exists and before any request, so a list that is wrong in any place costs the site nothing."""
+    if row.get("status") != "admitted":
+        raise FetchRefused("a row with a file list is fetched only when it is admitted")
+    if not isinstance(files, list) or not files:
+        raise FetchRefused("the row's file list is not a non-empty list")
+    for n, e in enumerate(files):
+        at = "listed file %d: " % n
+        if not isinstance(e, dict):
+            raise FetchRefused(at + "not a mapping")
+        name, addr, b, sha = e.get("name"), e.get("address"), e.get("bytes"), e.get("sha256")
+        if not isinstance(name, str) or not name or not _utf8_ok(name):
+            raise FetchRefused(at + "name is not a non-empty string UTF-8 can write")
+        if not _utf8_ok(addr):
+            raise FetchRefused(at + "address is not a string UTF-8 can write")
+        _check_address(addr, allow_loopback)    # every listed address, chosen or not: the list is refused whole
+        if not isinstance(b, int) or isinstance(b, bool) or b < 0:
+            raise FetchRefused(at + "bytes is not a non-negative integer")
+        if not isinstance(sha, str) or SHA_RE.fullmatch(sha) is None:
+            raise FetchRefused(at + "sha256 is not 64 lowercase hex characters")
+        if "member" in e and not (_member_ok(e["member"]) and _utf8_ok(e["member"])):
+            raise FetchRefused(at + "member name would leave the folder; refused")
+    # the list is trusted only as far as the row's sha256 reaches: a file added, dropped or edited changes it
+    if _manifest_sha256(files) != str(row.get("sha256") or "").lower():
+        raise FetchRefused("the file list does not give the row's sha256")
+    if names is None:
+        chosen = list(files)
+    else:
+        # a str is a sequence of its letters and a set has no order, so only a list or a tuple is read as names
+        if not isinstance(names, (list, tuple)) or not names or not all(isinstance(x, str) for x in names):
+            raise FetchRefused("names is not a non-empty list of file names")
+        have = {e["name"] for e in files}
+        for x in names:
+            if x not in have:
+                raise FetchRefused("a named file is not in the row's list")
+        want = set(names)
+        chosen = [e for e in files if e["name"] in want]
+    local = [_out_name(e["member"] if "member" in e else e["name"]) for e in chosen]
+    if len(set(local)) != len(local):
+        raise FetchRefused("two listed files would be written under one local name")
+    if any(x.endswith(".part") for x in local):
+        raise FetchRefused("a listed file's local name ends in .part, the name of an unfinished download")
+    if sum(e["bytes"] for e in chosen) > limit:
+        raise FetchRefused("the listed files are larger than the row's byte limit")
+    return chosen
+
+
+def _fetch_listed(id, chosen, dest, budget, rows, allow_probe, allow_loopback):
+    """Fetch the chosen entries with the paths single-file rows use, each entry's own sha256 standing where the
+    row's would: an archive's file by its member over byte ranges, any other whole from its address."""
+    paths = []
+    for e in chosen:
+        own = {"sha256": e["sha256"]}
+        if "member" in e:
+            # the size is asked past the archive's end: its byte 0 belongs to a member the list may not ask for
+            got = _fetch_member(id, own, {"archive": e["address"], "member": e["member"]}, dest, budget,
+                                rows, allow_probe, allow_loopback, past_end=True)
+        else:
+            got = _fetch_file(id, own, {"url": e["address"], "filename": e["name"]}, dest, budget,
+                              allow_loopback)
+        # the sha256 has matched, so a count that differs is a list the probe did not measure: refused, not returned
+        if os.path.getsize(got[0]) != e["bytes"]:
+            raise FetchRefused("a fetched file does not hold its listed number of bytes")
+        paths += got
+    return paths
+
+
+def fetch(id, work=None, rows=None, allow_probe=False, allow_loopback=False, names=None):
+    """Fetch one row into <work>/raw/<id>/ and return the local paths. Refusals raise FetchRefused.
+
+    A row whose fetch holds a list of files is fetched by that list (all of it, or the files in `names`, in
+    list order); `names` is refused for any other row."""
     work = work or os.environ.get("SCRATCH_OUT")
     if not work:
         raise FetchRefused("no work folder (pass work or set SCRATCH_OUT)")
     row = _lookup(id, rows, allow_probe)
     f = row.get("fetch") or {}
+    by_list = isinstance(f, dict) and "files" in f
+    if names is not None and not by_list:
+        raise FetchRefused("names were given for a row that has no file list")
     kind = f.get("kind", "file")
     limit = int(row.get("max_bytes", ROW_LIMIT))
     if limit <= 0:
         raise FetchRefused("row byte limit is not positive")
-    if kind not in ("file", "byte_range", "zip_member"):
+    if by_list:
+        chosen = _listed(row, f["files"], names, limit, allow_loopback)
+    elif kind not in ("file", "byte_range", "zip_member"):
         raise FetchRefused("fetch kind is not supported")
     dest = _fresh_dest(work, id)
+    budget = _Budget(limit)
     try:
-        budget = _Budget(limit)
+        if by_list:
+            return _fetch_listed(id, chosen, dest, budget, rows, allow_probe, allow_loopback)
         if kind == "file":
             return _fetch_file(id, row, f, dest, budget, allow_loopback)
         if kind == "byte_range":
             return _fetch_byte_range(id, row, f, dest, budget, allow_loopback)
         return _fetch_member(id, row, f, dest, budget, rows, allow_probe, allow_loopback)
-    except BaseException:
+    except BaseException as e:
         shutil.rmtree(dest, ignore_errors=True)
+        if isinstance(e, (FetchRefused, ReadError)):
+            e.transferred = budget.used     # what the failed fetch moved, for whoever accounts for the runner's bytes
         raise
 
 
