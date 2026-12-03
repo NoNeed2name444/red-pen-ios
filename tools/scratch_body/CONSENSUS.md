@@ -522,6 +522,16 @@ a_i^L(v) = 1 when all of these hold, else 0:
 The 0/1 mask is then eroded by 1 mm on the surface (kNN graph of p_v) and smoothed with a 1 mm Gaussian, so a vote
 fades in and out instead of switching. A weight of 0 is R1's "does not vote there", source by source.
 
+**Ruled with T6b (3 Dec).** Every level is fitted for every source; 3.2 limits only the vote (the weight at a level
+the source may not vote at is 0). The source points of a bone that is out of view (R-b) are dropped before R-c. "Within
+1.5 mm along n_v" is read as a cylinder: a source point of the same bone within 1.5 mm along n_v and within 1.0 mm
+across it. The erosion radius is, per bone, the larger of 1 mm and the median spacing of the template's sample points
+(about 1.7 mm in the pilot), so it removes at least one ring; a point keeps 1 only if every sample point of its bone
+within that radius is 1. The Gaussian runs over the same bone's sample points within 3 mm, its weights normalised. In
+g2's two-way residual a template point counts where the nearest source point of its bone is within 3 mm (a part the
+source does not show is not counted), and every source point counts; both are point-to-plane, the template side on the
+source's normal and the source side on the warped template's normal.
+
 ---
 
 ## 4. What is averaged, with which weights
