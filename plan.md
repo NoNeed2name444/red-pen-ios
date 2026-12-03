@@ -4880,6 +4880,34 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         v3.4 (c05db36) all 30 of the fourth round, each with a case
         that fails on the old version. One attacker wrote four probe
         files into the repository; moved out before the commit.
+        3 Dec, the owner: the builder that writes and repairs a task's
+        code runs on the model he named for building; the relays and
+        the two checkers stay on the one he named for every other
+        worker, so the builder is never judged by its own model. A
+        baked script is refused unless its build and repair calls name
+        the builder's model and every other call the workers' (a guard
+        outside the repository, attacked by three agents: 27 ways past
+        an early version, all now refused), and before a task lands
+        the model each agent was actually served is read from the
+        run's transcripts.
+    [ ] A, running: the averaging engine (CONSENSUS.md task T4), task by
+        task on the build loop. T4a, the phantom population (nine rows,
+        each testing one rule of the combine against a known truth):
+        accepted 3 Dec on its own commit, built in one attempt by the
+        builder model, every check green and both checkers agreeing.
+        An earlier build had passed too, but a checker found the seed
+        check would pass a module that ignored its seed; the check was
+        fixed and shown to fail two planted faults, and the module was
+        rebuilt from the packet. Next: T4b1, round 0 of the combine
+        (one donor one vote, each class's mean with its presence, the
+        level-by-level mean across classes), checks ready and proved on
+        the phantom; T4c1, the refit by level and the shape warp, beside
+        it, checks written and proved on a reference and on planted
+        faults. CONSENSUS 4.5 step 2 redistances the warped bone with
+        tarsus._true_distance; at 1 mm that moves the surface 0.4 to
+        0.5 mm at p95, so T4c1 takes the exact signed distance to the
+        warped field's own surface instead (p95 0.10 and 0.13 mm at
+        the warped template points, the warp's own error included).
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
