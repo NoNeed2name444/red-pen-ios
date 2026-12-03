@@ -5270,6 +5270,11 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           green. For the fill pass: the distal phalanges' tips are as
           wide as their bases; Gray's are flat spades with a horseshoe
           tuberosity (p. 230).
+        - [x] Arm (wave 2): clavicle, scapula, humerus, radius and ulna,
+          done on the first cut, all seven checks green. For the fill
+          pass: the scapula's spine and coracoid are still rods; the
+          radial head is 17 mm across and the clavicle's S-curve shallow,
+          both held by the armature's boxes, which want widening first.
         - [ ] Head: the second cut stopped on the frontal alone. It was a
           solid cone, where Gray's frontal is a cockle-shell: a thin
           squama curving up and back to the coronal suture, with

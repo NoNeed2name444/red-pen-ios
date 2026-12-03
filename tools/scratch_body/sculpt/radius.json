@@ -1,0 +1,996 @@
+{
+ "bone": "radius",
+ "side": "left",
+ "grid_mm": 1.0,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        219.59,
+        1090.46,
+        -24.09
+       ],
+       [
+        219.52,
+        1090.48,
+        -23.71
+       ],
+       [
+        219.31,
+        1090.47,
+        -23.38
+       ],
+       [
+        218.98,
+        1090.43,
+        -23.16
+       ],
+       [
+        218.61,
+        1090.38,
+        -23.08
+       ],
+       [
+        218.23,
+        1090.32,
+        -23.15
+       ],
+       [
+        217.91,
+        1090.25,
+        -23.37
+       ],
+       [
+        217.69,
+        1090.2,
+        -23.69
+       ],
+       [
+        217.62,
+        1090.16,
+        -24.07
+       ],
+       [
+        217.69,
+        1090.14,
+        -24.45
+       ],
+       [
+        217.91,
+        1090.15,
+        -24.78
+       ],
+       [
+        218.23,
+        1090.19,
+        -25.0
+       ],
+       [
+        218.61,
+        1090.24,
+        -25.08
+       ],
+       [
+        218.98,
+        1090.3,
+        -25.0
+       ],
+       [
+        219.31,
+        1090.37,
+        -24.79
+       ],
+       [
+        219.52,
+        1090.42,
+        -24.47
+       ],
+       [
+        219.59,
+        1090.46,
+        -24.09
+       ]
+      ],
+      [
+       [
+        222.56,
+        1090.92,
+        -24.12
+       ],
+       [
+        222.26,
+        1090.98,
+        -22.59
+       ],
+       [
+        221.4,
+        1090.94,
+        -21.29
+       ],
+       [
+        220.12,
+        1090.81,
+        -20.41
+       ],
+       [
+        218.61,
+        1090.6,
+        -20.09
+       ],
+       [
+        217.09,
+        1090.34,
+        -20.38
+       ],
+       [
+        215.81,
+        1090.08,
+        -21.23
+       ],
+       [
+        214.95,
+        1089.86,
+        -22.51
+       ],
+       [
+        214.65,
+        1089.7,
+        -24.03
+       ],
+       [
+        214.95,
+        1089.64,
+        -25.56
+       ],
+       [
+        215.81,
+        1089.68,
+        -26.87
+       ],
+       [
+        217.09,
+        1089.81,
+        -27.75
+       ],
+       [
+        218.61,
+        1090.03,
+        -28.07
+       ],
+       [
+        220.12,
+        1090.28,
+        -27.78
+       ],
+       [
+        221.4,
+        1090.54,
+        -26.93
+       ],
+       [
+        222.26,
+        1090.76,
+        -25.65
+       ],
+       [
+        222.56,
+        1090.92,
+        -24.12
+       ]
+      ]
+     ],
+     "r": 4.5,
+     "k": 1.0,
+     "note": "head, a thick disc with a rounded rim"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      213.99,
+      1106.72,
+      -29.82
+     ],
+     "r": 13.0,
+     "k": 0.5,
+     "note": "shallow cup on the head for the capitulum",
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      218.2,
+      1086.41,
+      -23.8
+     ],
+     "b": [
+      217.78,
+      1079.27,
+      -23.54
+     ],
+     "ra": 6.0,
+     "rb": 6.1,
+     "k": 1.5,
+     "note": "neck, constricted below the head 1"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      217.78,
+      1079.27,
+      -23.54
+     ],
+     "b": [
+      217.37,
+      1072.12,
+      -23.28
+     ],
+     "ra": 6.1,
+     "rb": 6.2,
+     "k": 0.3,
+     "note": "neck, constricted below the head 2"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      211.82,
+      1075.44,
+      -21.51
+     ],
+     "b": [
+      213.8,
+      1062.63,
+      -20.6
+     ],
+     "ra": 5.0,
+     "rb": 4.5,
+     "k": 2.5,
+     "note": "radial tuberosity, oval, medial and in front"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      217.37,
+      1072.08,
+      -23.78
+     ],
+     "b": [
+      218.64,
+      1065.3,
+      -23.44
+     ],
+     "ra": 6.5,
+     "rb": 6.58,
+     "k": 1.5,
+     "note": "body, prismatic, bowed lateralward 1"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      218.64,
+      1065.3,
+      -23.44
+     ],
+     "b": [
+      219.92,
+      1058.52,
+      -23.11
+     ],
+     "ra": 6.58,
+     "rb": 6.65,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 2"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      219.92,
+      1058.52,
+      -23.11
+     ],
+     "b": [
+      221.19,
+      1051.75,
+      -22.78
+     ],
+     "ra": 6.65,
+     "rb": 6.73,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 3"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      221.19,
+      1051.75,
+      -22.78
+     ],
+     "b": [
+      222.47,
+      1044.97,
+      -22.44
+     ],
+     "ra": 6.73,
+     "rb": 6.8,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 4"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      222.47,
+      1044.97,
+      -22.44
+     ],
+     "b": [
+      223.75,
+      1038.19,
+      -22.11
+     ],
+     "ra": 6.8,
+     "rb": 6.88,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 5"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      223.75,
+      1038.19,
+      -22.11
+     ],
+     "b": [
+      225.02,
+      1031.41,
+      -21.78
+     ],
+     "ra": 6.88,
+     "rb": 6.95,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 6"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      225.02,
+      1031.41,
+      -21.78
+     ],
+     "b": [
+      226.24,
+      1024.62,
+      -21.41
+     ],
+     "ra": 6.95,
+     "rb": 7.04,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 7"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      226.24,
+      1024.62,
+      -21.41
+     ],
+     "b": [
+      227.37,
+      1017.82,
+      -21.0
+     ],
+     "ra": 7.04,
+     "rb": 7.15,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 8"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      227.37,
+      1017.82,
+      -21.0
+     ],
+     "b": [
+      228.49,
+      1011.02,
+      -20.58
+     ],
+     "ra": 7.15,
+     "rb": 7.26,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 9"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      228.49,
+      1011.02,
+      -20.58
+     ],
+     "b": [
+      229.61,
+      1004.21,
+      -20.16
+     ],
+     "ra": 7.26,
+     "rb": 7.37,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 10"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      229.61,
+      1004.21,
+      -20.16
+     ],
+     "b": [
+      230.73,
+      997.41,
+      -19.75
+     ],
+     "ra": 7.37,
+     "rb": 7.48,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 11"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      230.73,
+      997.41,
+      -19.75
+     ],
+     "b": [
+      231.85,
+      990.61,
+      -19.33
+     ],
+     "ra": 7.48,
+     "rb": 7.59,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 12"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      231.85,
+      990.61,
+      -19.33
+     ],
+     "b": [
+      232.98,
+      983.81,
+      -18.91
+     ],
+     "ra": 7.59,
+     "rb": 7.7,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 13"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      232.98,
+      983.81,
+      -18.91
+     ],
+     "b": [
+      234.05,
+      977.0,
+      -18.49
+     ],
+     "ra": 7.7,
+     "rb": 7.81,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 14"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      234.05,
+      977.0,
+      -18.49
+     ],
+     "b": [
+      234.69,
+      970.14,
+      -18.0
+     ],
+     "ra": 7.81,
+     "rb": 7.91,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 15"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      234.69,
+      970.14,
+      -18.0
+     ],
+     "b": [
+      235.34,
+      963.28,
+      -17.51
+     ],
+     "ra": 7.91,
+     "rb": 8.0,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 16"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      235.34,
+      963.28,
+      -17.51
+     ],
+     "b": [
+      235.98,
+      956.42,
+      -17.02
+     ],
+     "ra": 8.0,
+     "rb": 8.1,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 17"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      235.98,
+      956.42,
+      -17.02
+     ],
+     "b": [
+      236.62,
+      949.56,
+      -16.53
+     ],
+     "ra": 8.1,
+     "rb": 8.2,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 18"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      236.62,
+      949.56,
+      -16.53
+     ],
+     "b": [
+      237.27,
+      942.71,
+      -16.04
+     ],
+     "ra": 8.2,
+     "rb": 8.29,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 19"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      237.27,
+      942.71,
+      -16.04
+     ],
+     "b": [
+      237.91,
+      935.85,
+      -15.55
+     ],
+     "ra": 8.29,
+     "rb": 8.39,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 20"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      237.91,
+      935.85,
+      -15.55
+     ],
+     "b": [
+      238.55,
+      928.99,
+      -15.06
+     ],
+     "ra": 8.39,
+     "rb": 8.48,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 21"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.55,
+      928.99,
+      -15.06
+     ],
+     "b": [
+      238.68,
+      922.1,
+      -14.57
+     ],
+     "ra": 8.48,
+     "rb": 8.72,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 22"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.68,
+      922.1,
+      -14.57
+     ],
+     "b": [
+      238.71,
+      915.21,
+      -14.08
+     ],
+     "ra": 8.72,
+     "rb": 8.97,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 23"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.71,
+      915.21,
+      -14.08
+     ],
+     "b": [
+      238.74,
+      908.33,
+      -13.59
+     ],
+     "ra": 8.97,
+     "rb": 9.23,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 24"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.74,
+      908.33,
+      -13.59
+     ],
+     "b": [
+      238.77,
+      901.44,
+      -13.09
+     ],
+     "ra": 9.23,
+     "rb": 9.48,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 25"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.77,
+      901.44,
+      -13.09
+     ],
+     "b": [
+      238.8,
+      894.55,
+      -12.6
+     ],
+     "ra": 9.48,
+     "rb": 9.74,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 26"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.8,
+      894.55,
+      -12.6
+     ],
+     "b": [
+      238.83,
+      887.66,
+      -12.11
+     ],
+     "ra": 9.74,
+     "rb": 10.0,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 27"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.83,
+      887.66,
+      -12.11
+     ],
+     "b": [
+      238.2,
+      880.8,
+      -11.62
+     ],
+     "ra": 10.0,
+     "rb": 10.16,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 28"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      238.2,
+      880.8,
+      -11.62
+     ],
+     "b": [
+      237.57,
+      873.94,
+      -11.13
+     ],
+     "ra": 10.16,
+     "rb": 10.33,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 29"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      237.57,
+      873.94,
+      -11.13
+     ],
+     "b": [
+      236.94,
+      867.08,
+      -10.64
+     ],
+     "ra": 10.33,
+     "rb": 10.5,
+     "k": 0.3,
+     "note": "body, prismatic, bowed lateralward 30"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        214.87,
+        1055.51,
+        -23.1
+       ],
+       [
+        219.33,
+        1029.17,
+        -21.6
+       ],
+       [
+        223.79,
+        1002.82,
+        -20.1
+       ],
+       [
+        227.21,
+        976.37,
+        -18.45
+       ],
+       [
+        228.97,
+        949.73,
+        -16.54
+       ],
+       [
+        230.74,
+        923.1,
+        -14.64
+       ],
+       [
+        230.02,
+        896.58,
+        -13.02
+       ],
+       [
+        225.3,
+        870.26,
+        -11.87
+       ]
+      ],
+      [
+       [
+        214.87,
+        1055.59,
+        -22.1
+       ],
+       [
+        219.33,
+        1029.24,
+        -20.6
+       ],
+       [
+        223.79,
+        1002.9,
+        -19.1
+       ],
+       [
+        227.21,
+        976.44,
+        -17.45
+       ],
+       [
+        228.97,
+        949.8,
+        -15.55
+       ],
+       [
+        230.74,
+        923.17,
+        -13.64
+       ],
+       [
+        230.02,
+        896.65,
+        -12.03
+       ],
+       [
+        225.3,
+        870.33,
+        -10.87
+       ]
+      ]
+     ],
+     "r": 2.5,
+     "k": 2.0,
+     "note": "interosseous crest on the medial side"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      235.04,
+      859.72,
+      -10.11
+     ],
+     "half": [
+      11.5,
+      18,
+      11
+     ],
+     "turn": [
+      -3.38,
+      -2.9,
+      -81.19
+     ],
+     "k": 2.0,
+     "note": "lower end, large and quadrilateral",
+     "round": 6
+    },
+    {
+     "kind": "coil",
+     "a": [
+      250.32,
+      859.12,
+      -9.07
+     ],
+     "b": [
+      255.19,
+      847.24,
+      -8.42
+     ],
+     "ra": 6.5,
+     "rb": 4.5,
+     "k": 1.5,
+     "note": "styloid process from the lateral border"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      251.99,
+      861.04,
+      -14.22
+     ],
+     "b": [
+      254.51,
+      851.48,
+      -11.53
+     ],
+     "ra": 4,
+     "rb": 3.5,
+     "k": 1.5,
+     "note": "lateral surface, grooves for abductor and extensor of the thumb"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      236.4,
+      876.45,
+      -20.33
+     ],
+     "b": [
+      238.84,
+      860.6,
+      -20.2
+     ],
+     "ra": 3.0,
+     "rb": 3.5,
+     "k": 2.0,
+     "note": "dorsal tubercle on the back of the lower end"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      209.54,
+      856.14,
+      -13.93
+     ],
+     "r": 11.0,
+     "k": 0.5,
+     "note": "ulnar notch, hollowed for the head of the ulna",
+     "press": true
+    },
+    {
+     "kind": "coil",
+     "a": [
+      222.8,
+      854.37,
+      -1.71
+     ],
+     "b": [
+      249.49,
+      858.48,
+      -2.0
+     ],
+     "ra": 3.5,
+     "rb": 3.5,
+     "k": 2.0,
+     "note": "anterior lip of the carpal surface, prominent"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      222.8,
+      853.23,
+      -17.67
+     ],
+     "b": [
+      247.51,
+      857.04,
+      -17.94
+     ],
+     "ra": 3.5,
+     "rb": 3.5,
+     "k": 2.0,
+     "note": "posterior lip of the carpal surface"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      225.46,
+      869.99,
+      -1.82
+     ],
+     "b": [
+      226.68,
+      862.17,
+      -0.26
+     ],
+     "ra": 3.0,
+     "rb": 3.5,
+     "k": 2.0,
+     "note": "pronator ridge on the front of the lower end"
+    }
+   ],
+   "note": "Looked at Fig. 214 (bones of the left forearm, posterior aspect) with Fig. 218 and the forearm plates, and read Gray on the radius: blocked in the disc-shaped head with its shallow cup pressed round the capitulum and its rim on the joint point at the radial notch of the ulna, the constricted neck, the radial tuberosity in front and medially, the prismatic body bowed lateralward with its interosseous crest toward the ulna, and the broad quadrilateral lower end with the ulnar notch, the carpal surface on the scaphoid and lunate joint points, the dorsal tubercle behind and the styloid process at the lateral border."
+  }
+ ]
+}
