@@ -22,8 +22,8 @@
     {
      "fig": 130,
      "page": 130,
-     "caption": "Occipital bone.",
-     "view": "medial",
+     "caption": "Occipital bone. Inner surface.",
+     "view": "anterior",
      "shows": [
       "occipital"
      ]
@@ -1259,8 +1259,8 @@
     {
      "fig": 135,
      "page": 137,
-     "caption": "Frontal bone.",
-     "view": "medial",
+     "caption": "Frontal bone. Inner surface.",
+     "view": "posterior",
      "shows": [
       "frontal"
      ]
