@@ -5001,6 +5001,12 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
         local outlier patch (8.2) is left out on purpose: it needs the
         previous round's class centre, so it comes with the shard role
         (T6c), from round 1.
+        Second cut done 3 Dec: all seven checks green on the first
+        attempt, both checkers green; metres and mm now agree to 1e-14
+        with outliers, and a shuffled source to 1e-14. T6a's own API
+        and ROBUST checks no longer pass, by design: T6b adds the
+        spline import, and g1's coverage is now counted at 2 mm of the
+        template (2 s in the source), which T6b's API checks instead.
     [ ] C, running: T2c named details (talus, calcaneus), first half
         (table, tags, masks). Table and tags built (25 of 28 features;
         3 missing with reasons); masks stopped on two questions, now
