@@ -1,0 +1,115 @@
+egg fitted to 79 traced points: rms miss 2.01 mm; y0 35.0 z0 -5.1 sx 71.8 up 78.0 down 83.9 fore 106.9 back 76.2 px 2.5 py 2.0 pz 2.0
+  round 0: outlines off by at most 8.43 mm
+  round 1: outlines off by at most 2.48 mm
+  round 2: outlines off by at most 2.00 mm
+  round 3: outlines off by at most 1.65 mm
+  round 4: outlines off by at most 1.40 mm
+  round 5: outlines off by at most 1.23 mm
+  round 6: outlines off by at most 1.28 mm
+  round 7: outlines off by at most 1.12 mm
+face relief through 162 points: off by rms 0.28, worst 2.27 mm
+cheek relief through 132 points: off by rms 0.28, worst 1.21 mm
+front of the temporal fossa: taken back to the braincase behind the cheek bone's hind border and the crest (up to 14.1 mm of the pillar's back, a hollow of up to 2.5 mm), running out to nothing above, behind and below
+underside relief through 94 points (79 on the rim): off by rms 0.06, worst 0.25 mm
+mastoid process: a cone from plan outlines at 12 levels, its tip at (53.6, -33.5, -15.6): 33.5 mm below the Frankfurt plane, 15.6 behind the ear hole's upper edge; outer face out to x 61.3
+condyle: facet 27.0 mm long, 12.2 wide, from x 7.5 to 23.1 and z -19.9 to 5.4; it stands 6.0 mm out of the base, lowest at y -29.1
+occiput: semispinalis capitis             x 3 to 42, y -18 to -1, z -73 to -53; hollow 1.2 mm
+occiput: rectus capitis posterior minor   x 3 to 19, y -28 to -19, z -51 to -36; hollow 0.7 mm
+occiput: rectus capitis posterior major   x 20 to 29, y -28 to -22, z -49 to -23; hollow 0.6 mm
+occiput: obliquus capitis superior        x 28 to 39, y -28 to -19, z -50 to -23; hollow 0.6 mm
+occiput: relief from -1.29 to 2.87 mm pressed into the surface (protuberance at [0.0, 3.9, -76.5])
+juga: 5 mm out 0.6 proud up to y -36; 11 mm out 0.4 proud up to y -36; 16 mm out 1.2 proud up to y -31; 20 mm out 0.5 proud up to y -36; incisive fossa at x 8.4 y -34.2, about 0.7 mm deep
+sphenoid's body: the saddle's floor 10.2 mm above the Frankfurt plane at z 23.0, the dorsum's top 18.6, the tuberculum 17.6 at z 29.5; the fossa 11.0 mm long at the tuberculum's height, 7.3 deep under it, 7.9 under the line from it to the dorsum's top
+olfactory cleft: 3.3 mm to either side of the middle plane, up to 17 mm above the Frankfurt plane, from 48 to 83 mm forward
+palate: roof 12.7 mm above the gum at the first molar, 5.5 behind the canines; hind edge at z 38.2 6 mm out, spine at z 35.6
+palate: plate 2.4 mm thick in the middle of each half at the first molar, 5.0 on the midline; incisive fossa 3.9 by 7.5 mm
+ear opening: canal 7.1 mm from front to back, 9.4 high at its mouth; the tympanic part's rough border stands at x 53.4 to 56.9 and reaches 19.4 mm below the Frankfurt plane
+opening: great opening 38.9 mm long, 26.7 wide (widest at z -19.1), 12.5 wide 6 mm behind its front
+opening: oval foramen             middle x 26.3 z 21.3, 6.6 by 5.8 mm, 17 mm up from y -12.2, shut at y -8.5 until through()
+opening: spinous foramen          middle x 33.7 z 15.7, 1.9 by 1.8 mm, 18 mm up from y -14.7, shut at y -8.5 until through()
+opening: ragged hole (lacerum)    middle x 16.6 z 16.8, 5.1 by 4.2 mm, 13 mm up from y -11.6, shut at y -8.0 until through()
+opening: carotid canal            middle x 26.2 z 7.4, 5.3 by 5.3 mm, 8 mm up from y -17.7, shut at y -8.0 until through()
+opening: carotid canal bends at y -9.1, its inner orifice at x 18.2 y -7.6 z 16.2
+opening: jugular hollow           middle x 30.4 z -1.1, 11.6 by 7.0 mm, 7 mm up from y -18.6
+opening: jugular foramen          middle x 24.4 z -0.2, 7.5 by 6.8 mm, 17 mm up from y -20.0, shut at y -16.5 until through()
+opening: stylomastoid foramen     middle x 40.6 z -5.3, 2.3 by 2.8 mm, 9 mm up from y -17.3
+opening: condylar canal           middle x 19.8 z -22.2, 2.1 by 2.6 mm, 14 mm up from y -23.4
+opening: hypoglossal canal        mouth at x 19.2 z 4.9
+base: relief from -1.37 to 1.58 mm pressed into the under surface (7 mouths' lips sunk)
+septum: a sheet 1.5 mm thick, bowed 1.3 mm to the left; its front edge lies 24 mm behind the nasal spine at the gap's corner
+pterygoid: outer plate 15 mm front to back behind the wall at its root and 8 below, turned out from 23 to 29 mm; inner plate 14 mm out, its hook's tip 43 mm below the Frankfurt plane; each 1.8 mm thick
+palate: lesser palatine foramina at (16.1, -36.6, 41.2), (18.1, -37.3, 39.7)
+inferior concha: 40 mm long, 8.6 high in the middle, bellied 6.0 mm from the wall (wall at x 13.5 there)
+middle concha: 30 mm long, 9.8 high in the middle, bellied 4.0 mm from the wall (wall at x 7.7 there)
+styloid process: 25 mm long, its tip 35.3 mm below the Frankfurt plane
+sutures laid out, each side with its own teeth, to be cut in the whole head: coronal, lambdoid, occipitomastoid, parietomastoid, sagittal, sphenofrontal, sphenoparietal, sphenosquamosal, squamosal
+orbit marks: superior and inferior orbital fissures (Fig. 190), foramen rotundum, lacrimal fossa and crests, nasolacrimal canal, infratemporal crest
+inner surface of the skull:
+  floor of the middle hollow (left): the wall thinned from within by up to 5.1 mm (it was 7.3 mm thick there, half of it more, half less)
+  floor of the middle hollow (right): the wall thinned from within by up to 4.8 mm (it was 7.3 mm thick there, half of it more, half less)
+  side wall of the middle hollow (left): the wall thinned from within by up to 9.3 mm (it was 9.4 mm thick there, half of it more, half less)
+  side wall of the middle hollow (right): the wall thinned from within by up to 10.0 mm (it was 9.4 mm thick there, half of it more, half less)
+  petrous part (left): edge 60 mm along its chord, 16.2 mm above the Frankfurt plane at the arcuate eminence, 3.8 at the tip; meatus at [29.1, 6.1, 1.9]
+  petrous part (right): edge 60 mm along its chord, 15.9 mm above the Frankfurt plane at the arcuate eminence, 3.8 at the tip; meatus at [-29.1, 7.2, 1.9]
+  occipital fossae: the wall thinned from within by up to 10.4 mm (it was 7.7 mm thick there, half of it more, half less)
+  transverse groove (left): 8 mm wide, 1.5 deep, from the protuberance to x 52 y 13 z -26; the sigmoid groove 3.0 deep, down to [27.0, -11.0, -9.0]
+  transverse groove (right): 10 mm wide, 2.0 deep, from the protuberance to x -52 y 13 z -26; the sigmoid groove 4.0 deep, down to [-27.0, -11.0, -9.0]
+  internal occipital protuberance at [0.0, 8.9, -69.4] (the outer one 5.0 mm lower)
+  jugular tubercle (left) at [14.2, -7.8, -0.5], 2 mm proud; hypoglossal canal under it open; inferior petrosal groove 19 mm long, 0.6 deep
+  jugular tubercle (right) at [-14.2, -7.8, -0.5], 2 mm proud; hypoglossal canal under it open; inferior petrosal groove 18 mm long, 0.8 deep
+  groove for the sagittal sinus: 213 mm long, 10.5 mm wide behind and 4.5 in front; the frontal crest 54 mm long
+  pits of the arachnoid granulations: 9 clusters beside the sagittal groove
+  grooves for the middle meningeal vessels (left): 18, 653 mm in all, 2.7 mm wide at the trunk to 1.0 at the twigs' ends
+  grooves for the middle meningeal vessels (right): 17, 631 mm in all, 2.7 mm wide at the trunk to 1.0 at the twigs' ends
+  crista galli: 23 mm long, 10.7 mm above the cribriform plate (plate at 21.8 mm)
+  olfactory groove (left): 1.0 to 4.8 mm wide, 36 mm long, let down up to 1.6 mm, the floor outside raised up to 6.7 mm; 18 foramina 1.0 to 1.7 mm across
+  olfactory foramina (left): [(2.1, 26.57, np.float64(80.02), -3.6, 13.0), (2.61, 20.39, 57.54, 1.31, 5.78, 1.72, 15.52, 56.97), (3.61, 20.63, 60.76, 0.98, 5.98, 1.73, 15.76, 60.94), (3.25, 20.19, 54.78, 1.1, 6.09, 1.86, 15.07, 54.87), (2.46, 20.37, 52.92, 1.66, 6.29, 1.7, 14.93, 52.58), (4.66, 21.31, 63.96, 1.02, 7.25, 2.48, 15.2, 63.7), (3.09, 24.29, 77.05, 1.11, 10.0, 1.86, 15.16, 76.87), (4.96, 23.4, 71.36, 1.49, 9.44, 2.7, 15.05, 70.78), (3.48, 21.32, 66.63, 1.02, 6.93, 1.77, 15.41, 66.29), (2.84, 20.98, 64.62, 1.19, 6.28, 1.7, 15.61, 64.15), (3.19, 22.31, 71.56, 0.97, 7.95, 1.7, 15.31, 71.11), (2.97, 22.91, 73.3, 1.16, 8.3, 1.88, 15.48, 73.22), (4.1, 24.1, 75.33, 0.97, 9.93, 2.01, 15.2, 75.19), (2.39, 20.59, 59.47, 1.07, 5.75, 1.7, 15.69, 59.21), (2.6, 21.03, 50.08, 1.04, 6.95, 1.7, 14.96, 49.56), (4.29, 21.22, 62.29, 1.0, 7.2, 2.49, 15.05, 61.92), (4.36, 21.41, 57.6, 1.14, 7.27, 2.28, 15.25, 57.85), (4.31, 21.99, 67.96, 1.25, 7.79, 2.29, 15.28, 67.52)]
+  olfactory groove (right): 1.0 to 4.8 mm wide, 36 mm long, let down up to 1.6 mm, the floor outside raised up to 6.5 mm; 19 foramina 0.9 to 1.8 mm across
+  olfactory foramina (right): [(-2.1, 26.74, np.float64(79.19), -3.6, 13.11), (-4.13, 21.25, 62.15, 0.99, 7.22, -2.54, 15.01, 62.29), (-4.59, 23.48, 73.43, 1.0, 9.39, -2.42, 15.14, 73.33), (-5.37, 23.55, 71.22, 1.31, 9.81, -2.7, 14.93, 70.65), (-3.41, 21.16, 55.65, 1.7, 7.06, -1.87, 15.07, 55.94), (-2.49, 21.19, 57.14, 1.03, 6.55, -1.7, 15.49, 57.27), (-2.41, 21.0, 51.52, 1.48, 6.89, -1.7, 14.94, 51.59), (-4.41, 21.57, 60.13, 1.45, 7.75, -2.51, 14.87, 59.67), (-4.93, 25.62, 76.46, 1.35, 11.81, -2.7, 14.83, 76.68), (-2.79, 21.11, 64.27, 1.67, 6.4, -1.7, 15.61, 64.43), (-2.87, 21.08, 59.24, 1.05, 6.36, -1.7, 15.64, 59.51), (-2.32, 21.19, 49.52, 1.01, 7.06, -1.7, 14.96, 49.53), (-2.94, 21.34, 66.18, 0.95, 6.02, -1.7, 16.26, 66.41), (-2.91, 21.6, 68.84, 1.46, 6.75, -1.7, 15.76, 68.6), (-2.48, 22.28, 72.15, 1.49, 7.64, -1.7, 15.49, 71.83), (-2.89, 23.4, 74.75, 1.67, 8.85, -1.7, 15.43, 74.96), (-4.73, 22.05, 67.37, 1.77, 7.93, -2.7, 15.19, 67.36), (-3.35, 21.23, 53.43, 1.04, 7.29, -1.7, 14.93, 53.03), (-5.11, 22.29, 64.9, 1.27, 8.66, -2.58, 14.82, 64.43)]
+  impressions of the convolutions: up to 1.1 mm on the orbital plates, 0.9 in the middle hollow, 0.4 on the vault
+base openings carried through into the cavity: oval foramen (left) from y -11.0 up to -6.8; oval foramen (right) from y -11.0 up to -6.0; spinous foramen (left) from y -11.0 up to -4.2; spinous foramen (right) from y -11.0 up to -2.5; ragged hole (lacerum) (left) from y -10.5 up to 4.0; ragged hole (lacerum) (right) from y -10.5 up to 5.8; jugular foramen (left): upper mouth the plate's outline x0.95, from y -14.5 up to 0.5, 17 points of its margin rounded; jugular foramen (right): upper mouth the plate's outline x1.03, from y -14.5 up to 0.5, 17 points of its margin rounded; condylar canal (right) from y -26.4 up to -9.4; 12 mouths given a lip of their own side
+maxillary sinus, left: 16.0 cm3; 35 mm high, 29 across, 34 from front to back; opens by a passage 4 by 3 mm into the middle meatus
+maxillary sinus, right: 15.1 cm3; 34 mm high, 28 across, 31 from front to back; opens by a passage 4 by 3 mm into the middle meatus
+frontal sinus, left: 3.7 cm3; 24 mm high, 20 across, 17 from front to back; its duct runs down through the labyrinth's front into the middle meatus
+frontal sinus, right: 2.2 cm3; 18 mm high, 14 across, 18 from front to back; its duct runs down through the labyrinth's front into the middle meatus
+sphenoidal sinus, left: 3.4 cm3; 27 mm high, 15 across, 27 from front to back; opens forward by an aperture high in its front wall
+sphenoidal sinus, right: 0.25 mm3 of loose bone removed
+sphenoidal sinus, right: 4.5 cm3; 24 mm high, 18 across, 27 from front to back; opens forward by an aperture high in its front wall
+ethmoidal cells, left: 5 in front, 3 in the middle, 3 behind; 3.3 cm3 together, in a labyrinth 36 mm long and 26 high; partitions 1.5 mm
+ethmoidal cells, right: 4 in front, 4 in the middle, 4 behind; 3.0 cm3 together, in a labyrinth 36 mm long and 26 high; partitions 1.5 mm
+sinuses: every hollow opens to the outside; 0.05 cm3 of shut-off pockets filled again
+temporal lines: the crest on the frontal bone and the two lines over the parietal pressed in on 2 side(s), -1.16 to 1.05 mm
+side of the head: crest, triangle, fissure, artery's groove and the mastoid's roughness pressed in on 2 side(s), -0.68 to 0.90 mm
+zygomatic arches: each side's own unevenness and the masseter's roughness pressed in
+surface: 16 voxel(s) of new shut air pockets given back to the bone
+surface: grain 0.004 to 0.030 mm (nothing finer than 1.10 mm), 1122 pits on about 1467 cm2 (0.76 per cm2), 1.0 to 2.0 mm long, aspect 1.3 to 2.3
+mesh 2498364 pieces [2498364, 16, 16, 16, 16] in 98 s
+teeth 16 in 115 s
+upper teeth against the skull's bone: least clearance 0.07 mm (negative = a tooth inside bone), 0 points inside
+upper central incisor: nearest the midline x = 0.03 mm
+jaw sheet: to clear the roots the cheek-side face is lifted by up to 2.0 mm and the tongue-side by up to 1.1
+jaw sheet: third molar ends at s 58.2; behind it the tongue-side face bends at most 0.07 mm from one half-millimetre row to the next
+jaw sheet: body faces through 294 and 238 traced points, ramus thickness through 33
+jaw: condylar process lofted through 21 sections from y -4.5 to -21.0
+jaw: mental foramen at [26.4, -72.9, 79.2], 11.6 mm below the margin and 11.6 above the lower border; joint head 18 by 8 mm at [51.5, -5.9, 9.5]
+jaw marks, left side: ridges up to 0.43 mm outside and 0.62 inside, grooves to 0.53; the field moved by -0.59 to 0.52
+jaw marks, right side: ridges up to 0.52 mm outside and 0.63 inside, grooves to 0.51; the field moved by -0.61 to 0.51
+jaw marks: 1 loose voxel(s) of bone removed
+surface: grain 0.005 to 0.029 mm (nothing finer than 1.10 mm), 114 pits on about 157 cm2 (0.73 per cm2), 1.1 to 2.0 mm long, aspect 1.3 to 2.3
+jaw 268310 pieces [268310] in 141 s
+lower teeth against the jaw's bone: least clearance 0.08 mm, 0 points inside
+lower jaw against the skull: least clearance 1.06 mm at [-45.4, -4.4, 9.3]
+skull exit 0
+/home/runner/work/_temp/build/look/skull30_face.jpg
+/home/runner/work/_temp/build/look/skull30_jaw.jpg
+/home/runner/work/_temp/build/look/skull30_base.jpg
+/home/runner/work/_temp/build/look/skull30_sutures.jpg
+total 1228
+drwxr-xr-x 2 runner runner   4096 Dec  4 11:07 .
+drwxr-xr-x 8 runner runner   4096 Dec  4 10:59 ..
+-rw-r--r-- 1 runner runner  13690 Dec  4 11:07 run.log
+-rw-r--r-- 1 runner runner 126892 Dec  4 11:07 skull30.jpg
+-rw-r--r-- 1 runner runner 272855 Dec  4 11:07 skull30_base.jpg
+-rw-r--r-- 1 runner runner 248967 Dec  4 11:07 skull30_face.jpg
+-rw-r--r-- 1 runner runner 252344 Dec  4 11:07 skull30_jaw.jpg
+-rw-r--r-- 1 runner runner 323620 Dec  4 11:07 skull30_sutures.jpg

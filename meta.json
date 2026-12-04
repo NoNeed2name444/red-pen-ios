@@ -1,0 +1,10 @@
+{
+ "name": "skull-nov-full",
+ "sha": "0be1377fd77c355c6f7a9d1b0e32245a82441d04",
+ "run_id": "47321010129",
+ "exit_code": 0,
+ "seconds": 459,
+ "patch_applied": true,
+ "cores": 4,
+ "memory_mb": 15983
+}
