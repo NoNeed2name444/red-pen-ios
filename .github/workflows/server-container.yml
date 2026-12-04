@@ -1,0 +1,30 @@
+name: Server container smoke test
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main, android-kotlin]
+    paths:
+      - Server/**
+      - ci/test-server-container.sh
+      - .github/workflows/server-container.yml
+  push:
+    branches: [main, android-kotlin]
+    paths:
+      - Server/**
+      - ci/test-server-container.sh
+      - .github/workflows/server-container.yml
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Start the packaged server and check its draft route
+        run: bash ci/test-server-container.sh

@@ -1,0 +1,13 @@
+{
+  "name": "stethoscore-study-api",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test *.test.mjs",
+    "test:live": "node test-live-api.mjs"
+  }
+}

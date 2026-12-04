@@ -1,0 +1,71 @@
+name: iPhone build and screenshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      visual_suite:
+        description: Capture the current launch, library, and study screens
+        type: boolean
+        default: false
+      walkthrough:
+        description: Exercise the complete live walkthrough in both appearances
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - Widget/**
+      - Shared/**
+      - App/**
+      - Server/**
+      - UITests/**
+      - Tests/**
+      - ci/**
+      - Stethoscore.xcodeproj/**
+      - .github/workflows/ios-screenshots.yml
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: xcode-27
+    timeout-minutes: 35
+    env:
+      STUDY_API_BASE_URL: ${{ vars.STUDY_API_BASE_URL }}
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      STUDY_CLASSIC_PREVIEW: ${{ inputs.walkthrough && 'tour' || inputs.visual_suite && 'changes' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the provider request and server responses
+        run: npm --prefix Server test
+      - name: Verify the offline study and accuracy rules
+        run: ci/test-study-core.sh
+      - name: Round-trip native Anki packages
+        run: ci/test-library-portability.sh
+      - name: Build, exercise the app and capture both appearances
+        id: simulator
+        run: ci/ios-screenshots.sh "$RUNNER_TEMP/stethoscore-output"
+      - name: Upload screenshots and simulator build
+        uses: actions/upload-artifact@v4
+        with:
+          name: stethoscore-iphone
+          path: ${{ runner.temp }}/stethoscore-output/
+          if-no-files-found: error
+          compression-level: 0
+      - name: Upload the compiled simulator build if verification fails
+        if: failure() && steps.simulator.outputs.build_created == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: stethoscore-simulator
+          path: ${{ runner.temp }}/stethoscore-output/Stethoscore-simulator.zip
+          if-no-files-found: error
+          compression-level: 0
+      - name: Upload Xcode diagnostics on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcode-diagnostics
+          path: ${{ runner.temp }}/stethoscore-diagnostics/
