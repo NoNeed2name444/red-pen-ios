@@ -1,6 +1,6 @@
 # The proof ladder
 
-Updated 2026-12-03T01:04:48.547Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
+Updated 2026-12-04T03:35:18.430Z. Live Worker, every item checked once, half with a distractor keyed (a Verified distractor is an error).
 
 | checked | Verified | errors among Verified | proven accuracy of Verified (95%, one-sided) |
 |---|---|---|---|
