@@ -984,7 +984,7 @@
      "fig": 123,
      "page": 125,
      "caption": "A central rib of the left side, viewed from behind.",
-     "view": "posterior",
+     "view": "other",
      "shows": [
       "rib3",
       "rib4",
@@ -993,7 +993,8 @@
       "rib7",
       "rib8",
       "rib9"
-     ]
+     ],
+     "view_note": "drawn turned to show the back of the rib, not as it sits in the body; judged from the side that fits best"
     },
     {
      "fig": 115,
