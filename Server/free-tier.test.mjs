@@ -325,3 +325,68 @@ test("durable background generation jobs support the free tier", async t => {
   assert.equal(state.result.model, "gemini-4-hydrogen");
   assert.equal(state.result.reviewModel, "@cf/nvidia/nemotron-3-120b-a12b");
 });
+
+test("free tier supports Firebase AI Logic Gemini with optional App Check and Workers AI review", async t => {
+  const calls = [];
+  const send = async (url, request) => {
+    if (url.startsWith("https://firebaseappcheck.googleapis.com/")) {
+      calls.push({ kind: "appcheck", url });
+      assert.equal(request.headers["x-goog-api-key"], "fb-api-key");
+      return Response.json({ token: "appcheck-jwt-token", ttl: "3600s" });
+    }
+    if (url.startsWith("https://firebasevertexai.googleapis.com/v1beta/projects/stetho-proj/models/")) {
+      const model = decodeURIComponent(url.match(/\/models\/([^:]+):generateContent/)?.[1] ?? "");
+      calls.push({ kind: "firebase", model });
+      assert.equal(request.headers["x-goog-api-key"], "fb-api-key");
+      assert.equal(request.headers["x-firebase-appcheck"], "appcheck-jwt-token");
+      const body = JSON.parse(request.body);
+      const userText = body.contents[0].parts.map(p => p.text).join("\n");
+      const result = freeResponseFor(body.generationConfig?.responseJsonSchema?.properties, userText);
+      return Response.json({
+        modelVersion: model,
+        candidates: [{ finishReason: "STOP", content: { parts: [{ text: JSON.stringify(result) }] } }]
+      });
+    }
+    if (url.startsWith("https://api.cloudflare.com/client/v4/accounts/cf-acct-123/ai/run/")) {
+      const model = url.match(/\/ai\/run\/(.+)$/)?.[1] ?? "";
+      calls.push({ kind: "workers-ai", model });
+      const body = JSON.parse(request.body);
+      const result = freeResponseFor(body.response_format?.json_schema?.properties, body.messages[1].content);
+      return Response.json({ success: true, result: { response: result } });
+    }
+    assert.fail(`Unexpected URL: ${url}`);
+  };
+  const server = createStudyServer({
+    freeProviders: {
+      firebaseApiKey: "fb-api-key",
+      firebaseProjectId: "stetho-proj",
+      firebaseAppId: "1:123456:ios:abcdef",
+      appCheckDebugToken: "debug-tok",
+      firebaseModels: ["gemini-3.5-flash"],
+      cloudflareAccountId: "cf-acct-123",
+      cloudflareApiToken: "cf-token-456",
+      cloudflareModels: ["@cf/nvidia/nemotron-3-120b-a12b"]
+    },
+    send
+  });
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  t.after(() => server.close());
+
+  const res = await fetch(`http://127.0.0.1:${server.address().port}/v1/study`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-study-tier": "free" },
+    body: JSON.stringify({
+      task: "generate",
+      mode: "mcq",
+      input: "The right ventricle pumps blood into the pulmonary trunk."
+    })
+  });
+  assert.equal(res.status, 200);
+  const payload = await res.json();
+  assert.equal(payload.tier, "free");
+  assert.equal(payload.model, "gemini-3.5-flash");
+  assert.equal(payload.reviewModel, "@cf/nvidia/nemotron-3-120b-a12b");
+  assert.equal(calls[0].kind, "appcheck");
+  assert.equal(calls[1].kind, "firebase");
+  assert.deepEqual(calls.slice(2).map(c => c.kind), ["workers-ai", "workers-ai"]);
+});

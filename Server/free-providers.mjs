@@ -1,6 +1,8 @@
 // Free-tier cloud provider chain for Stethoscore:
-//   1. Google Gemini Developer API (multimodal + native JSON schema)
-//   2. Cloudflare Workers AI (10,000 free Neurons/day; cross-family fallback & reviewer)
+//   1. Google Gemini via AI Studio (GEMINI_API_KEY) or Firebase AI Logic
+//      (FIREBASE_API_KEY + FIREBASE_PROJECT_ID, optional App Check) — multimodal + JSON
+//   2. Cloudflare Workers AI (CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN) —
+//      10,000 free Neurons/day; cross-family fallback & reviewer
 //
 // Providers are tried in priority order with automatic fallback on 429/404/5xx
 // or malformed responses. During post-generation review, providers from a
@@ -10,12 +12,24 @@ import { StudyError } from "./opus.mjs";
 import { familyOf } from "./verification/accuracy-model.js";
 
 export const DEFAULT_FREE_MODELS = Object.freeze({
-  gemini: ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash-preview"],
+  gemini: [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash-preview",
+    "gemma-4-31b-it"
+  ],
   workersAI: ["@cf/nvidia/nemotron-3-120b-a12b", "@cf/mistralai/mistral-small-3.1-24b-instruct"]
 });
 
 const GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
+const FIREBASE_BASE = "https://firebasevertexai.googleapis.com/v1beta/projects";
+const APPCHECK_BASE = "https://firebaseappcheck.googleapis.com/v1/projects";
 const CLOUDFLARE_BASE = "https://api.cloudflare.com/client/v4/accounts";
+
+let appCheckCache = { key: "", token: "", until: 0 };
 
 function parseModelList(value, fallback) {
   if (Array.isArray(value)) {
@@ -33,6 +47,11 @@ export function freeConfigFromEnv(env = process.env) {
   return {
     geminiApiKey: env.GEMINI_API_KEY?.trim() || "",
     geminiModels: parseModelList(env.GEMINI_FREE_MODELS, DEFAULT_FREE_MODELS.gemini),
+    firebaseApiKey: env.FIREBASE_API_KEY?.trim() || "",
+    firebaseProjectId: env.FIREBASE_PROJECT_ID?.trim() || "",
+    firebaseAppId: env.FIREBASE_APP_ID?.trim() || "",
+    appCheckDebugToken: env.APPCHECK_DEBUG_TOKEN?.trim() || "",
+    firebaseModels: parseModelList(env.FIREBASE_FREE_MODELS || env.GEMINI_FREE_MODELS, DEFAULT_FREE_MODELS.gemini),
     cloudflareAccountId: env.CLOUDFLARE_ACCOUNT_ID?.trim() || "",
     cloudflareApiToken: env.CLOUDFLARE_API_TOKEN?.trim() || "",
     cloudflareModels: parseModelList(env.CLOUDFLARE_FREE_MODELS, DEFAULT_FREE_MODELS.workersAI)
@@ -47,10 +66,27 @@ export function configuredFreeProviders(config) {
     for (const model of models) {
       entries.push({
         kind: "gemini",
+        transport: "aistudio",
         model,
         family: familyOf(model),
         supportsVision: true,
         apiKey: config.geminiApiKey.trim()
+      });
+    }
+  }
+  if (config.firebaseApiKey?.trim() && config.firebaseProjectId?.trim()) {
+    const models = parseModelList(config.firebaseModels || config.geminiModels, DEFAULT_FREE_MODELS.gemini);
+    for (const model of models) {
+      entries.push({
+        kind: "gemini",
+        transport: "firebase",
+        model,
+        family: familyOf(model),
+        supportsVision: true,
+        apiKey: config.firebaseApiKey.trim(),
+        projectId: config.firebaseProjectId.trim(),
+        appId: config.firebaseAppId?.trim() || "",
+        appCheckDebugToken: config.appCheckDebugToken?.trim() || ""
       });
     }
   }
@@ -59,6 +95,7 @@ export function configuredFreeProviders(config) {
     for (const model of models) {
       entries.push({
         kind: "workers-ai",
+        transport: "cloudflare",
         model,
         family: familyOf(model),
         supportsVision: false,
@@ -107,25 +144,70 @@ function parseJsonPayload(raw) {
   }
 }
 
-async function callGemini(entry, { system, input, schema, maxTokens }, { send, signal }) {
-  const url = `${GEMINI_BASE}/${encodeURIComponent(entry.model)}:generateContent`;
+async function resolveAppCheckToken(entry, { send, signal }) {
+  if (!entry.appCheckDebugToken || !entry.appId || !entry.apiKey) return "";
+  const cacheKey = `${entry.appId}:${entry.projectId}`;
+  if (appCheckCache.key === cacheKey && appCheckCache.token && appCheckCache.until > Date.now()) {
+    return appCheckCache.token;
+  }
+  const project = entry.appId.split(":")[1] || entry.projectId;
+  const url = `${APPCHECK_BASE}/${encodeURIComponent(project)}/apps/${encodeURIComponent(entry.appId)}:exchangeDebugToken`;
   const response = await send(url, {
     method: "POST",
-    headers: {
-      "content-type": "application/json",
-      "x-goog-api-key": entry.apiKey
-    },
+    headers: { "content-type": "application/json", "x-goog-api-key": entry.apiKey },
     signal,
-    body: JSON.stringify({
-      system_instruction: { parts: [{ text: system }] },
-      contents: [{ role: "user", parts: geminiParts(input) }],
-      generationConfig: {
-        responseMimeType: "application/json",
-        responseJsonSchema: schema,
-        maxOutputTokens: maxTokens
-      }
-    })
+    body: JSON.stringify({ debugToken: entry.appCheckDebugToken })
   });
+  if (!response.ok) return "";
+  const body = await response.json();
+  const seconds = parseInt(String(body.ttl || "3600"), 10) || 3600;
+  appCheckCache = {
+    key: cacheKey,
+    token: body.token || "",
+    until: Date.now() + Math.max(60, seconds - 300) * 1000
+  };
+  return appCheckCache.token;
+}
+
+async function callGemini(entry, { system, input, schema, maxTokens }, { send, signal }) {
+  const url = entry.transport === "firebase"
+    ? `${FIREBASE_BASE}/${encodeURIComponent(entry.projectId)}/models/${encodeURIComponent(entry.model)}:generateContent`
+    : `${GEMINI_BASE}/${encodeURIComponent(entry.model)}:generateContent`;
+  const appCheck = entry.transport === "firebase"
+    ? await resolveAppCheckToken(entry, { send, signal }).catch(() => "")
+    : "";
+  const headers = {
+    "content-type": "application/json",
+    "x-goog-api-key": entry.apiKey,
+    ...(appCheck ? { "x-firebase-appcheck": appCheck } : {})
+  };
+  const parts = geminiParts(input);
+
+  const buildBody = (useSchema) => {
+    const generationConfig = {
+      responseMimeType: "application/json",
+      maxOutputTokens: /^gemini-3/.test(entry.model) ? Math.max(maxTokens * 2, 1024) : maxTokens,
+      ...(useSchema ? { responseJsonSchema: schema } : {})
+    };
+    if (entry.model.startsWith("gemma")) {
+      generationConfig.thinkingConfig = { thinkingLevel: "minimal" };
+    } else if (/^gemini-3/.test(entry.model) && maxTokens <= 1000) {
+      generationConfig.thinkingConfig = { thinkingLevel: "low" };
+    }
+    const instructionText = useSchema
+      ? system
+      : `${system} Return strictly valid JSON matching this JSON Schema: ${JSON.stringify(schema)}`;
+    return {
+      systemInstruction: { parts: [{ text: instructionText }] },
+      contents: [{ role: "user", parts }],
+      generationConfig
+    };
+  };
+
+  let response = await send(url, { method: "POST", headers, signal, body: JSON.stringify(buildBody(true)) });
+  if (response.status === 400) {
+    response = await send(url, { method: "POST", headers, signal, body: JSON.stringify(buildBody(false)) });
+  }
   if (!response.ok) return { ok: false, status: response.status };
   const body = await response.json();
   if (body.promptFeedback?.blockReason) return { ok: false, refusal: true };

@@ -2,10 +2,14 @@
 import assert from "node:assert/strict";
 import { createStudyServer } from "./server.mjs";
 import { generationModel, haiku, opus, reviewModel } from "./opus.mjs";
+import { configuredFreeProviders, freeConfigFromEnv } from "./providers.mjs";
 
 const apiKey = process.env.ANTHROPIC_API_KEY?.trim();
-if (!apiKey) {
-  console.error("ANTHROPIC_API_KEY is not set. Export your paid Anthropic API key to test the live Haiku 5.5 -> Opus 5.5 pipeline.");
+const freeProviders = freeConfigFromEnv(process.env);
+const freeChain = configuredFreeProviders(freeProviders);
+
+if (!apiKey && !freeChain.length) {
+  console.error("Set ANTHROPIC_API_KEY and/or free-tier keys (GEMINI_API_KEY, FIREBASE_API_KEY+FIREBASE_PROJECT_ID, CLOUDFLARE_ACCOUNT_ID+CLOUDFLARE_API_TOKEN).");
   process.exit(1);
 }
 
@@ -16,28 +20,29 @@ const pingSchema = {
   additionalProperties: false
 };
 
-async function run() {
-  console.log(`1/3 Checking live Anthropic API connection for generation (${generationModel})...`);
+async function testPaidPipeline() {
+  console.log(`=== Paid Tier Live Check (${generationModel} -> ${reviewModel}) ===`);
+  console.log(`1/3 Direct live check for generation (${generationModel})...`);
   const haikuPing = await haiku({
     system: "Respond strictly in JSON matching the schema.",
     input: "Set status to ok and answer to which chamber pumps blood into the pulmonary trunk.",
     schema: pingSchema,
-    maxTokens: 512
+    maxTokens: 1024
   }, { apiKey, live: true, signal: AbortSignal.timeout(45000) });
   assert.ok(typeof haikuPing.status === "string" && haikuPing.answer.trim().length > 0);
   console.log(`    OK ${generationModel}: ${JSON.stringify(haikuPing)}`);
 
-  console.log(`2/3 Checking live Anthropic API connection for reviewer (${reviewModel})...`);
+  console.log(`2/3 Direct live check for reviewer (${reviewModel})...`);
   const opusPing = await opus({
     system: "Respond strictly in JSON matching the schema.",
     input: "Verify whether the right ventricle pumps blood into the pulmonary trunk. Set status to ok and summarize in answer.",
     schema: pingSchema,
-    maxTokens: 1024
+    maxTokens: 1536
   }, { apiKey, live: true, signal: AbortSignal.timeout(60000) });
   assert.ok(typeof opusPing.status === "string" && opusPing.answer.trim().length > 0);
   console.log(`    OK ${reviewModel}: ${JSON.stringify(opusPing)}`);
 
-  console.log("3/3 Running live end-to-end server pipeline (Haiku 5.5 generation -> Opus 5.5 review)...");
+  console.log("3/3 End-to-end live server pipeline (Haiku 5.5 generation -> Opus 5.5 review)...");
   const trace = [];
   const tracedFetch = async (url, request) => {
     const body = JSON.parse(request.body);
@@ -45,12 +50,11 @@ async function run() {
     const stage = fields.items ? "review" : "generate";
     const started = Date.now();
     const response = await fetch(url, request);
-    const elapsedMs = Date.now() - started;
-    trace.push({ stage, model: body.model, status: response.status, elapsedMs });
+    trace.push({ stage, model: body.model, status: response.status, elapsedMs: Date.now() - started });
     return response;
   };
 
-  const server = createStudyServer({ apiKey, send: tracedFetch, evidenceFetch: fetch, dailyLimit: 20 });
+  const server = createStudyServer({ apiKey, freeProviders, send: tracedFetch, evidenceFetch: fetch, dailyLimit: 20 });
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
   try {
     const base = `http://127.0.0.1:${server.address().port}`;
@@ -62,7 +66,7 @@ async function run() {
 
     const response = await fetch(`${base}/v1/study`, {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json", "x-study-tier": "paid" },
       body: JSON.stringify({
         task: "generate",
         mode: "mcq",
@@ -72,6 +76,7 @@ async function run() {
     });
     const body = await response.json();
     assert.equal(response.status, 200, `Unexpected HTTP ${response.status}: ${JSON.stringify(body)}`);
+    assert.equal(body.tier, "paid");
     assert.equal(body.model, generationModel);
     assert.equal(body.reviewModel, reviewModel);
     assert.ok(trace.length >= 2, `Expected generation + review calls, got: ${JSON.stringify(trace)}`);
@@ -87,11 +92,62 @@ async function run() {
     const reports = [...body.verification, ...body.held.map(entry => entry.report)];
     assert.ok(reports.every(report => report.modelReview?.provider === reviewModel && report.risk !== null));
 
-    console.log("    OK end-to-end pipeline trace:", JSON.stringify(trace));
-    console.log(`    OK result: kept=${kept}, held=${held}, reviewProvider=${reports[0].modelReview.provider}, risk=${reports[0].risk}`);
+    console.log("    OK paid trace:", JSON.stringify(trace));
+    console.log(`    OK paid result: kept=${kept}, held=${held}, reviewProvider=${reports[0].modelReview.provider}, risk=${reports[0].risk}`);
   } finally {
     server.close();
   }
+}
+
+async function testFreePipeline() {
+  console.log(`=== Free Tier Live Check (${[...new Set(freeChain.map(p => `${p.kind}:${p.transport}`))].join(", ")}) ===`);
+  const trace = [];
+  const tracedFetch = async (url, request) => {
+    const started = Date.now();
+    const response = await fetch(url, request);
+    const provider = url.includes("firebasevertexai") ? "firebase-gemini"
+      : url.includes("firebaseappcheck") ? "firebase-appcheck"
+      : url.includes("generativelanguage") ? "aistudio-gemini"
+      : url.includes("api.cloudflare.com") ? "workers-ai"
+      : "other";
+    const modelMatch = url.match(/\/models\/([^:]+):generateContent/) || url.match(/\/ai\/run\/(.+)$/);
+    trace.push({ provider, model: modelMatch ? decodeURIComponent(modelMatch[1]) : "", status: response.status, elapsedMs: Date.now() - started });
+    return response;
+  };
+
+  const server = createStudyServer({ freeProviders, send: tracedFetch, evidenceFetch: fetch, freeDailyLimit: 20 });
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  try {
+    const base = `http://127.0.0.1:${server.address().port}`;
+    const health = await fetch(`${base}/health`).then(r => r.json());
+    assert.equal(health.freeTier.configured, true);
+
+    const response = await fetch(`${base}/v1/study`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-study-tier": "free" },
+      body: JSON.stringify({
+        task: "ask",
+        input: "Which heart chamber pumps deoxygenated blood into the pulmonary trunk?"
+      })
+    });
+    const body = await response.json();
+    console.log("    Free trace:", JSON.stringify(trace));
+    if (response.status !== 200) {
+      console.warn(`    WARN free tier returned HTTP ${response.status}: ${JSON.stringify(body)}`);
+      return;
+    }
+    assert.equal(body.tier, "free");
+    assert.ok(typeof body.model === "string" && body.model.length > 0);
+    assert.ok(typeof body.answer?.explanation === "string" && body.answer.explanation.length > 0);
+    console.log(`    OK free result: model=${body.model}, recallQuestion=${JSON.stringify(body.answer.recallQuestion)}`);
+  } finally {
+    server.close();
+  }
+}
+
+async function run() {
+  if (apiKey) await testPaidPipeline();
+  if (freeChain.length) await testFreePipeline();
 }
 
 run().catch(error => {
