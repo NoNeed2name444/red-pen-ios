@@ -1,0 +1,351 @@
+{
+ "bone": "lacrimal",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        16.4,
+        1648.6,
+        76.6
+       ],
+       [
+        15.0,
+        1648.6,
+        78.4
+       ],
+       [
+        14.2,
+        1648.6,
+        80.5
+       ]
+      ],
+      [
+       [
+        16.4,
+        1641.0,
+        76.6
+       ],
+       [
+        15.0,
+        1641.0,
+        78.4
+       ],
+       [
+        14.2,
+        1641.0,
+        80.5
+       ]
+      ]
+     ],
+     "r": 0.75,
+     "k": 0.5,
+     "note": "smooth part behind the crest, upper half"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        16.4,
+        1641.0,
+        76.6
+       ],
+       [
+        15.0,
+        1641.0,
+        78.4
+       ],
+       [
+        14.2,
+        1641.0,
+        80.5
+       ]
+      ],
+      [
+       [
+        16.4,
+        1634.0,
+        76.6
+       ],
+       [
+        15.0,
+        1634.0,
+        78.4
+       ],
+       [
+        14.2,
+        1634.0,
+        80.5
+       ]
+      ],
+      [
+       [
+        16.4,
+        1627.5,
+        76.6
+       ],
+       [
+        15.0,
+        1627.5,
+        78.4
+       ],
+       [
+        14.2,
+        1627.5,
+        80.5
+       ]
+      ]
+     ],
+     "r": 0.75,
+     "k": 0.5,
+     "note": "smooth part behind the crest, lower half"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        14.2,
+        1648.6,
+        80.5
+       ],
+       [
+        13.45,
+        1648.6,
+        82.5
+       ],
+       [
+        13.6,
+        1648.6,
+        84.4
+       ]
+      ],
+      [
+       [
+        14.2,
+        1641.0,
+        80.5
+       ],
+       [
+        13.45,
+        1641.0,
+        82.5
+       ],
+       [
+        13.6,
+        1641.0,
+        84.4
+       ]
+      ],
+      [
+       [
+        14.2,
+        1634.0,
+        80.5
+       ],
+       [
+        13.45,
+        1634.0,
+        82.5
+       ],
+       [
+        13.6,
+        1634.0,
+        84.4
+       ]
+      ],
+      [
+       [
+        14.2,
+        1627.5,
+        80.5
+       ],
+       [
+        13.45,
+        1627.5,
+        82.5
+       ],
+       [
+        13.6,
+        1627.5,
+        84.4
+       ]
+      ]
+     ],
+     "r": 0.75,
+     "k": 0.5,
+     "note": "lacrimal groove in front of the crest"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        14.75,
+        1647.5,
+        80.0
+       ],
+       [
+        14.75,
+        1647.5,
+        81.0
+       ]
+      ],
+      [
+       [
+        14.8,
+        1639.0,
+        80.0
+       ],
+       [
+        14.8,
+        1639.0,
+        81.0
+       ]
+      ]
+     ],
+     "r": 0.5,
+     "k": 0.5,
+     "note": "posterior lacrimal crest, upper part, a low ridge"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        14.8,
+        1639.0,
+        80.0
+       ],
+       [
+        14.8,
+        1639.0,
+        81.0
+       ]
+      ],
+      [
+       [
+        14.85,
+        1631.0,
+        80.0
+       ],
+       [
+        14.85,
+        1631.0,
+        81.0
+       ]
+      ]
+     ],
+     "r": 0.5,
+     "k": 0.5,
+     "note": "posterior lacrimal crest, lower part"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        14.6,
+        1631.5,
+        79.8
+       ],
+       [
+        14.6,
+        1631.5,
+        81.2
+       ]
+      ],
+      [
+       [
+        15.4,
+        1629.2,
+        81.6
+       ],
+       [
+        15.6,
+        1629.4,
+        83.0
+       ]
+      ]
+     ],
+     "r": 0.55,
+     "k": 0.5,
+     "note": "lacrimal hamulus, a small hook curving forward"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        13.3,
+        1627.5,
+        79.0
+       ],
+       [
+        13.6,
+        1627.5,
+        83.5
+       ]
+      ],
+      [
+       [
+        14.6,
+        1624.3,
+        78.2
+       ],
+       [
+        14.7,
+        1624.3,
+        81.8
+       ]
+      ]
+     ],
+     "r": 0.75,
+     "k": 0.5,
+     "note": "descending process, to the lacrimal process of the concha"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        16.4,
+        1636.0,
+        76.6
+       ],
+       [
+        15.6,
+        1636.0,
+        77.4
+       ]
+      ],
+      [
+       [
+        16.4,
+        1628.0,
+        76.7
+       ],
+       [
+        15.6,
+        1628.0,
+        77.4
+       ]
+      ]
+     ],
+     "r": 0.75,
+     "k": 0.5,
+     "note": "posterior border, lower, with the orbital plate of the ethmoid"
+    }
+   ],
+   "note": "Looked at Fig. 163 (left lacrimal, lateral surface) and Fig. 154 and Fig. 192 (in the medial wall of the orbit), and Gray p. 163: the smallest and most fragile bone of the face, two surfaces and four borders, the posterior lacrimal crest dividing the lateral surface, ending below in the hamulus. Blocked in a thin plate laid on the front of the ethmoid's labyrinth, its back strip following the labyrinth's bevel to the lamina papyracea, the crest down its middle with the lacrimal sulcus in front of it, the descending process below the front part reaching to the lacrimal process of the inferior concha, and the hamulus curving forward from the crest's lower end. Its anterior border meets the frontal process of the maxilla where Fig. 163 writes 'articulates with maxilla', in front of the ethmoid as Fig. 192 shows the medial wall."
+  }
+ ]
+}

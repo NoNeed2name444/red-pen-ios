@@ -1,0 +1,343 @@
+{
+ "bone": "hyoid",
+ "side": "mid",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "coil",
+     "a": [
+      0.0,
+      1544.6,
+      41.0
+     ],
+     "b": [
+      0.0,
+      1550.5,
+      40.0
+     ],
+     "ra": 0.7,
+     "rb": 0.7,
+     "k": 1.0,
+     "note": "vertical median ridge"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        0.0,
+        1543.6,
+        40.0
+       ],
+       [
+        5.0,
+        1544.1,
+        39.2
+       ],
+       [
+        9.5,
+        1545.5,
+        37.0
+       ],
+       [
+        13.0,
+        1547.6,
+        34.0
+       ]
+      ],
+      [
+       [
+        0.0,
+        1550.6,
+        38.4
+       ],
+       [
+        5.0,
+        1550.7,
+        37.6
+       ],
+       [
+        9.5,
+        1551.2,
+        35.4
+       ],
+       [
+        13.0,
+        1552.0,
+        32.4
+       ]
+      ]
+     ],
+     "r": 1.7,
+     "k": 1.5,
+     "note": "body, a curved quadrilateral plate arched below, its front facing forward and up"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        11.6,
+        1546.6,
+        34.8
+       ],
+       [
+        14.4,
+        1549.4,
+        29.0
+       ],
+       [
+        17.0,
+        1551.8,
+        23.0
+       ]
+      ],
+      [
+       [
+        13.6,
+        1550.8,
+        32.8
+       ],
+       [
+        16.0,
+        1552.6,
+        27.4
+       ],
+       [
+        18.4,
+        1554.0,
+        22.0
+       ]
+      ]
+     ],
+     "r": 1.2,
+     "k": 1.5,
+     "note": "greater cornu, root, a flattened band rising back and up from the end of the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      17.8,
+      1553.0,
+      22.5
+     ],
+     "b": [
+      21.6,
+      1555.7,
+      10.2
+     ],
+     "ra": 1.15,
+     "rb": 0.8,
+     "k": 1.5,
+     "note": "greater cornu, shaft, rising and narrowing to the tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      21.8,
+      1555.7,
+      9.8
+     ],
+     "r": 1.05,
+     "k": 0.8,
+     "note": "small tubercle at the tip of the greater cornu"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      12.0,
+      1551.2,
+      33.6
+     ],
+     "b": [
+      12.8,
+      1554.6,
+      32.0
+     ],
+     "ra": 1.6,
+     "rb": 1.0,
+     "k": 1.0,
+     "note": "lesser cornu, small and conical"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      0.5,
+      1548.6,
+      41.0
+     ],
+     "b": [
+      9.0,
+      1548.9,
+      38.0
+     ],
+     "ra": 0.8,
+     "rb": 0.8,
+     "k": 1.0,
+     "note": "transverse ridge of the anterior surface"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        -0.0,
+        1543.6,
+        40.0
+       ],
+       [
+        -5.0,
+        1544.1,
+        39.2
+       ],
+       [
+        -9.5,
+        1545.5,
+        37.0
+       ],
+       [
+        -13.0,
+        1547.6,
+        34.0
+       ]
+      ],
+      [
+       [
+        -0.0,
+        1550.6,
+        38.4
+       ],
+       [
+        -5.0,
+        1550.7,
+        37.6
+       ],
+       [
+        -9.5,
+        1551.2,
+        35.4
+       ],
+       [
+        -13.0,
+        1552.0,
+        32.4
+       ]
+      ]
+     ],
+     "r": 1.7,
+     "k": 1.5,
+     "note": "body, a curved quadrilateral plate arched below, its front facing forward and up"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        -11.6,
+        1546.6,
+        34.8
+       ],
+       [
+        -14.4,
+        1549.4,
+        29.0
+       ],
+       [
+        -17.0,
+        1551.8,
+        23.0
+       ]
+      ],
+      [
+       [
+        -13.6,
+        1550.8,
+        32.8
+       ],
+       [
+        -16.0,
+        1552.6,
+        27.4
+       ],
+       [
+        -18.4,
+        1554.0,
+        22.0
+       ]
+      ]
+     ],
+     "r": 1.2,
+     "k": 1.5,
+     "note": "greater cornu, root, a flattened band rising back and up from the end of the body"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -17.8,
+      1553.0,
+      22.5
+     ],
+     "b": [
+      -21.6,
+      1555.7,
+      10.2
+     ],
+     "ra": 1.15,
+     "rb": 0.8,
+     "k": 1.5,
+     "note": "greater cornu, shaft, rising and narrowing to the tip"
+    },
+    {
+     "kind": "ball",
+     "c": [
+      -21.8,
+      1555.7,
+      9.8
+     ],
+     "r": 1.05,
+     "k": 0.8,
+     "note": "small tubercle at the tip of the greater cornu"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -12.0,
+      1551.2,
+      33.6
+     ],
+     "b": [
+      -12.8,
+      1554.6,
+      32.0
+     ],
+     "ra": 1.6,
+     "rb": 1.0,
+     "k": 1.0,
+     "note": "lesser cornu, small and conical"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      -0.5,
+      1548.6,
+      41.0
+     ],
+     "b": [
+      -9.0,
+      1548.9,
+      38.0
+     ],
+     "ra": 0.8,
+     "rb": 0.8,
+     "k": 1.0,
+     "note": "transverse ridge of the anterior surface"
+    }
+   ],
+   "note": "Looked at Fig. 186 (anterior surface, seen from in front and a little above) and Gray p. 177-178: horseshoe-shaped, five segments, a body, two greater and two lesser cornua; the body quadrilateral, its anterior surface convex and directed forward and upward, crossed by a transverse ridge; the greater cornua project backward from the lateral borders of the body, flattened from above downward, diminishing backward, each ending in a tubercle; the lesser cornua small and conical at the angles of junction. Blocked in the body as a curved plate arched below and tilted back at its top, each greater cornu a flattened band rising from the end of the body backward and upward, narrowing to a short knob of a tubercle, so from the front the horseshoe opens upward as in the plate; the lesser cornua small cones on the ridge line."
+  }
+ ]
+}

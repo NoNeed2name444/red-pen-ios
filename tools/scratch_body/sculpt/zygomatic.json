@@ -1,0 +1,354 @@
+{
+ "bone": "zygomatic",
+ "side": "left",
+ "grid_mm": 0.75,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        66.6,
+        1626.2,
+        28.5
+       ],
+       [
+        65.1,
+        1624.8,
+        40.0
+       ],
+       [
+        61.1,
+        1620.5,
+        50.0
+       ],
+       [
+        55.6,
+        1617.8,
+        60.0
+       ],
+       [
+        50.6,
+        1619.0,
+        68.0
+       ],
+       [
+        46.1,
+        1622.5,
+        76.0
+       ],
+       [
+        42.4,
+        1626.5,
+        82.0
+       ]
+      ],
+      [
+       [
+        66.0,
+        1629.6,
+        28.5
+       ],
+       [
+        64.5,
+        1629.8,
+        40.0
+       ],
+       [
+        60.5,
+        1629.0,
+        50.0
+       ],
+       [
+        55.0,
+        1628.5,
+        60.0
+       ],
+       [
+        50.0,
+        1628.0,
+        68.0
+       ],
+       [
+        45.5,
+        1628.0,
+        76.0
+       ],
+       [
+        41.8,
+        1629.0,
+        82.0
+       ]
+      ],
+      [
+       [
+        65.6,
+        1633.0,
+        28.5
+       ],
+       [
+        64.1,
+        1634.0,
+        40.0
+       ],
+       [
+        60.1,
+        1635.5,
+        50.0
+       ],
+       [
+        54.6,
+        1638.5,
+        60.0
+       ],
+       [
+        49.6,
+        1641.0,
+        68.0
+       ],
+       [
+        45.1,
+        1638.0,
+        76.0
+       ],
+       [
+        41.4,
+        1631.5,
+        82.0
+       ]
+      ]
+     ],
+     "r": 2.0,
+     "k": 1.5,
+     "note": "the plate: body, temporal process behind, maxillary process in front"
+    },
+    {
+     "kind": "slab",
+     "c": [
+      52.0,
+      1628.0,
+      65.5
+     ],
+     "half": [
+      1.9,
+      5.0,
+      6.5
+     ],
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "k": 3.0,
+     "round": 1.8,
+     "note": "body, the malar eminence, broad and low"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        52.0,
+        1636.0,
+        65.5
+       ],
+       [
+        51.0,
+        1636.0,
+        76.0
+       ]
+      ],
+      [
+       [
+        51.5,
+        1651.5,
+        69.0
+       ],
+       [
+        51.0,
+        1651.5,
+        73.5
+       ]
+      ]
+     ],
+     "r": 2.0,
+     "k": 2.5,
+     "note": "frontosphenoidal process"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        48.0,
+        1636.0,
+        73.0
+       ],
+       [
+        48.0,
+        1648.0,
+        70.5
+       ]
+      ],
+      [
+       [
+        45.0,
+        1636.0,
+        65.0
+       ],
+       [
+        45.5,
+        1645.5,
+        64.0
+       ]
+      ]
+     ],
+     "r": 1.1,
+     "k": 1.0,
+     "note": "orbital process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      50.5,
+      1650.5,
+      74.5
+     ],
+     "b": [
+      45.5,
+      1636.0,
+      79.5
+     ],
+     "ra": 1.9,
+     "rb": 2.0,
+     "k": 1.0,
+     "note": "orbital margin, lateral part, concave"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      45.5,
+      1636.0,
+      79.5
+     ],
+     "b": [
+      41.0,
+      1630.5,
+      81.5
+     ],
+     "ra": 2.0,
+     "rb": 1.7,
+     "k": 1.0,
+     "note": "orbital margin, inferior part"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      64.5,
+      1625.5,
+      40.0
+     ],
+     "b": [
+      55.0,
+      1619.0,
+      60.0
+     ],
+     "ra": 1.8,
+     "rb": 2.0,
+     "k": 1.0,
+     "note": "inferior border for the Masseter, to the lowest angle"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      55.0,
+      1619.0,
+      60.0
+     ],
+     "b": [
+      43.5,
+      1624.5,
+      77.0
+     ],
+     "ra": 2.0,
+     "rb": 1.8,
+     "k": 1.0,
+     "note": "maxillary border, rough for the maxilla"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      64.5,
+      1634.0,
+      40.0
+     ],
+     "b": [
+      57.0,
+      1636.5,
+      55.0
+     ],
+     "ra": 1.4,
+     "rb": 1.6,
+     "k": 1.0,
+     "note": "temporal border, back, from the temporal process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      45.0,
+      1623.5,
+      75.0
+     ],
+     "b": [
+      42.4,
+      1624.6,
+      73.2
+     ],
+     "ra": 1.7,
+     "rb": 1.5,
+     "k": 1.0,
+     "note": "maxillary process, its end on the maxilla"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      57.0,
+      1636.5,
+      55.0
+     ],
+     "b": [
+      52.5,
+      1640.0,
+      65.5
+     ],
+     "ra": 1.6,
+     "rb": 1.8,
+     "k": 1.0,
+     "note": "temporal border, concave, to the frontal process"
+    },
+    {
+     "kind": "coil",
+     "a": [
+      64.3,
+      1633.0,
+      40.0
+     ],
+     "b": [
+      66.0,
+      1632.5,
+      29.5
+     ],
+     "ra": 1.4,
+     "rb": 1.2,
+     "k": 1.0,
+     "note": "upper border of the temporal process"
+    }
+   ],
+   "note": "Looked at Fig. 165 (malar surface) and Fig. 166 (temporal surface) of the left zygomatic, with Fig. 164 in situ, and Gray p. 164-165: a malar and a temporal surface, four processes (frontosphenoidal, orbital, maxillary, temporal) and four borders. Blocked in the bone as one broad plate, malar surface outward: the body with a low malar eminence, the frontosphenoidal process rising to the frontal, the orbital process turned in behind the orbital margin toward the great wing of the sphenoid, the temporal process running back to the temporal's zygomatic process, and the maxillary process with its rough border on the maxilla; the masseteric lower border and the concave temporal border between the processes."
+  }
+ ]
+}

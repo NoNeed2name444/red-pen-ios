@@ -1,0 +1,443 @@
+{
+ "bone": "palatine",
+ "side": "left",
+ "grid_mm": 0.5,
+ "passes": [
+  {
+   "name": "clay",
+   "kind": "clay",
+   "strokes": [
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        0.6,
+        1599.0,
+        45.6
+       ],
+       [
+        5.0,
+        1599.0,
+        46.6
+       ],
+       [
+        9.5,
+        1599.0,
+        47.1
+       ],
+       [
+        14.0,
+        1599.0,
+        46.6
+       ],
+       [
+        17.9,
+        1599.0,
+        45.8
+       ]
+      ],
+      [
+       [
+        0.6,
+        1599.0,
+        50.9
+       ],
+       [
+        5.0,
+        1599.0,
+        51.4
+       ],
+       [
+        9.5,
+        1599.0,
+        51.65
+       ],
+       [
+        14.0,
+        1599.0,
+        51.4
+       ],
+       [
+        17.9,
+        1599.0,
+        51.0
+       ]
+      ],
+      [
+       [
+        0.6,
+        1599.0,
+        56.2
+       ],
+       [
+        5.0,
+        1599.0,
+        56.2
+       ],
+       [
+        9.5,
+        1599.0,
+        56.2
+       ],
+       [
+        14.0,
+        1599.0,
+        56.2
+       ],
+       [
+        17.9,
+        1599.0,
+        56.2
+       ]
+      ]
+     ],
+     "r": 1.0,
+     "k": 1.0,
+     "note": "horizontal part, a thin plate, posterior border concave"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        0.4,
+        1599.0,
+        44.2
+       ],
+       [
+        2.6,
+        1599.0,
+        45.6
+       ]
+      ],
+      [
+       [
+        0.4,
+        1599.0,
+        47.0
+       ],
+       [
+        2.6,
+        1599.0,
+        47.0
+       ]
+      ]
+     ],
+     "r": 0.8,
+     "k": 0.5,
+     "note": "posterior nasal spine"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        1.2,
+        1599.4,
+        46.0
+       ],
+       [
+        1.2,
+        1599.4,
+        56.0
+       ]
+      ],
+      [
+       [
+        1.2,
+        1600.6,
+        46.5
+       ],
+       [
+        1.2,
+        1600.6,
+        55.5
+       ]
+      ]
+     ],
+     "r": 0.5,
+     "k": 0.5,
+     "note": "nasal crest on the medial border, for the vomer"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        18.6,
+        1599.0,
+        44.5
+       ],
+       [
+        18.6,
+        1599.0,
+        48.5
+       ],
+       [
+        18.6,
+        1599.0,
+        52.5
+       ],
+       [
+        18.6,
+        1599.0,
+        56.5
+       ]
+      ],
+      [
+       [
+        18.6,
+        1611.0,
+        44.5
+       ],
+       [
+        18.6,
+        1611.0,
+        48.5
+       ],
+       [
+        18.6,
+        1611.0,
+        52.5
+       ],
+       [
+        18.6,
+        1611.0,
+        57.0
+       ]
+      ],
+      [
+       [
+        18.6,
+        1622.0,
+        44.5
+       ],
+       [
+        18.6,
+        1620.2,
+        48.5
+       ],
+       [
+        18.6,
+        1627.5,
+        52.5
+       ],
+       [
+        18.6,
+        1626.5,
+        56.5
+       ]
+      ]
+     ],
+     "r": 0.9,
+     "k": 1.0,
+     "note": "vertical part, a thin plate, nasal surface medial"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        18.7,
+        1606.0,
+        56.5
+       ],
+       [
+        18.7,
+        1607.0,
+        62.5
+       ]
+      ],
+      [
+       [
+        18.7,
+        1617.0,
+        56.5
+       ],
+       [
+        18.7,
+        1616.0,
+        62.0
+       ]
+      ]
+     ],
+     "r": 0.8,
+     "k": 1.0,
+     "note": "maxillary process"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        19.2,
+        1626.4,
+        50.6
+       ],
+       [
+        19.2,
+        1626.4,
+        57.2
+       ]
+      ],
+      [
+       [
+        20.6,
+        1632.0,
+        51.0
+       ],
+       [
+        20.6,
+        1632.0,
+        56.8
+       ]
+      ]
+     ],
+     "r": 1.1,
+     "k": 1.0,
+     "note": "orbital process, up and lateralward"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        18.4,
+        1619.6,
+        45.5
+       ],
+       [
+        16.4,
+        1619.6,
+        43.8
+       ],
+       [
+        14.6,
+        1619.6,
+        42.9
+       ]
+      ],
+      [
+       [
+        18.4,
+        1622.4,
+        45.5
+       ],
+       [
+        16.4,
+        1622.4,
+        43.8
+       ],
+       [
+        14.6,
+        1622.4,
+        42.9
+       ]
+      ]
+     ],
+     "r": 0.7,
+     "k": 1.0,
+     "note": "sphenoidal process, curved medially"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        17.4,
+        1599.0,
+        44.2
+       ],
+       [
+        18.4,
+        1599.0,
+        47.0
+       ]
+      ],
+      [
+       [
+        19.3,
+        1591.8,
+        41.8
+       ],
+       [
+        19.4,
+        1591.8,
+        43.6
+       ]
+      ]
+     ],
+     "r": 1.6,
+     "k": 1.5,
+     "note": "pyramidal process, back, down and out from the angle"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        18.6,
+        1613.5,
+        46.0
+       ],
+       [
+        18.6,
+        1613.5,
+        58.0
+       ]
+      ],
+      [
+       [
+        17.7,
+        1613.3,
+        46.0
+       ],
+       [
+        17.7,
+        1613.3,
+        58.0
+       ]
+      ]
+     ],
+     "r": 0.5,
+     "k": 0.5,
+     "note": "conchal crest"
+    },
+    {
+     "kind": "sheet",
+     "points": [
+      [
+       [
+        18.5,
+        1625.0,
+        50.0
+       ],
+       [
+        18.5,
+        1625.0,
+        56.0
+       ]
+      ],
+      [
+       [
+        17.7,
+        1624.9,
+        50.0
+       ],
+       [
+        17.7,
+        1624.9,
+        56.0
+       ]
+      ]
+     ],
+     "r": 0.5,
+     "k": 0.5,
+     "note": "ethmoidal crest"
+    }
+   ],
+   "note": "Looked at Fig. 168 (left palatine, nasal aspect) and Fig. 169 (posterior aspect), and Gray p. 166-169: a horizontal and a vertical part, an L in Fig. 169, with three outstanding processes, the pyramidal, orbital and sphenoidal. Blocked in the horizontal part as a thin plate forming the back of the hard palate, with the posterior nasal spine at the midline; the vertical part as a thin plate against the maxilla behind the sinus, with the conchal and ethmoidal crests on its nasal surface and the maxillary process forward; above, the orbital process in front, set outside the ethmoid's labyrinth on which it rests, and the sphenoidal process curling medially behind, the sphenopalatine notch between them; below, the pyramidal process down, back and out between the pterygoid plates."
+  }
+ ]
+}

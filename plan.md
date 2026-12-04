@@ -5280,14 +5280,21 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           the ribs already sculpted. For the fill pass: the cervical
           pillars are square from above and the thoracic bodies plain
           cylinders.
-        - [ ] Face (wave 2): all nine bones built with every check green
-          but one: the maxilla and lacrimal meet 4.5 mm inside the
-          head's ethmoid, which was too wide in front (landmarks.py puts
-          the dacryon 11.5 mm from the midline). The ethmoid was
-          repaired on its own (its front now 12 mm from the midline, the
-          face's two points 2 mm outside it), with a new repair mode in
-          the check: a repair may change the named shape's pass only and
-          no other shape. The face is rerun on its files.
+        - [x] Face (wave 2): mandible, maxilla, zygomatic, nasal,
+          lacrimal, palatine, vomer, inferior concha and hyoid, done on
+          the fourth cut, all seven checks green. The ethmoid was first
+          repaired on its own (its front now 12 mm from the midline),
+          with a new repair mode in the check: a repair may change the
+          named shape's pass only and no other shape. The second and
+          third cuts stopped on the look of the thin bones; the fourth
+          gave them numeric limits and printed their thickness (lacrimal
+          about 1.5 mm, nasal 1.8 to 2.9, palatine and vomer 2.0,
+          inferior concha 1.1 to 1.7). For the fill pass: the lacrimal is
+          a flat slab with a rod for its crest; the nasal is a plain
+          tapering plate; the hyoid's greater cornua rise only about 9 mm
+          over 25 mm (Fig. 186 has them higher), held by the armature's
+          horn tip; measure a plate's thickness along its known normal,
+          not with a ball, which reads about 1 mm thick.
         - [x] Head: done on the fourth cut. The second and third cuts
           stopped on the frontal: first a solid cone, then a right
           squama with its orbital plates built as rods. It is now Gray's
