@@ -5319,6 +5319,24 @@ Free-for-commercial-use sources only, as everywhere in the atlas.
           pass: the femur's shaft is too thin (about 1:25 length to
           breadth, against about 1:16).
 
+      - Fill (the owner, 4 Dec: "now with accuracy and seamlessness"):
+        two new rules hold from the fill passes on. SEAM reads every
+        joint of the armature over its contact patch: the gap between
+        the two bones within a tolerance of the joint's cartilage or
+        suture space, and the two surfaces following each other (the
+        spread of the patch's gaps). The tolerance tightens pass by pass,
+        1.5 and 4 mm at fill1 to 0.5 and 2 mm at paint; at clay 180 of
+        331 joints were within 1 mm and the median spread was 2.9 mm.
+        LIKE now also asks each outline to match its plate better than
+        a plain ellipse of the plate's spread (20 of 70 shapes did not
+        at clay). The clavicle's box was widened to 40 mm front to back,
+        its S-curve as Gray's Fig. 200 draws it (0.28 of its length).
+        After each pass the whole skeleton's joints are read again, and a
+        joint between two regions that slipped is repaired on its own.
+        - [ ] Fill1, wave 1: head, thorax, lumbar column and leg,
+          carpus, toes.
+        - [ ] Fill1, wave 2: face, upper column, arm, fingers, tarsus.
+
 ### Waiting on the owner
 
 - The marks on the latest screens.

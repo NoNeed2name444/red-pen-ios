@@ -621,12 +621,13 @@ for _i in range(1, 13):
     LONG["rib%d" % _i] = ("angle", "anterior_end", (0, 1, 0))
 
 # Gray's (or the textbook's) whole size of each bone along its axes, mm. A long bone: length, breadth, depth.
+# The clavicle's depth is its S-curve seen from above: Gray's Fig. 200 draws it 0.28 of the length front to back.
 NOMINAL = {
     "frontal": (125, 115, 100), "parietal": (75, 115, 130), "occipital": (120, 100, 90), "temporal": (60, 75, 85),
     "sphenoid": (110, 60, 60), "ethmoid": (30, 45, 50), "malleus": (4, 9, 5), "incus": (4, 7, 7), "stapes": (3.5, 3, 3),
     "mandible": (105, 100, 100), "vomer": (6, 40, 50), "hyoid": (50, 15, 35), "maxilla": (45, 60, 60),
     "zygomatic": (25, 45, 45), "nasal": (10, 25, 15), "lacrimal": (5, 25, 12), "palatine": (20, 50, 30),
-    "inferior_concha": (12, 15, 40), "sternum": (172, 50, 25), "clavicle": (150, 25, 20), "scapula": (160, 105, 60),
+    "inferior_concha": (12, 15, 40), "sternum": (172, 50, 25), "clavicle": (150, 25, 40), "scapula": (160, 105, 60),
     "humerus": (335, 60, 50), "radius": (255, 50, 30), "ulna": (275, 40, 45), "hip_bone": (140, 200, 140),
     "femur": (485, 100, 60), "patella": (50, 45, 22), "tibia": (405, 75, 60), "fibula": (410, 25, 25),
     "calcaneus": (85, 45, 40), "talus": (60, 35, 45), "navicular": (40, 25, 20), "cuboid": (30, 25, 35),
