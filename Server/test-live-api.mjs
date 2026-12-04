@@ -20,6 +20,17 @@ const pingSchema = {
   additionalProperties: false
 };
 
+async function loggingFetch(url, request) {
+  const response = await fetch(url, request);
+  if (!response.ok) {
+    const clone = response.clone();
+    const snippet = (await clone.text().catch(() => "")).slice(0, 400);
+    const safeUrl = url.split("?")[0].replace(/\/projects\/[^/]+\//, "/projects/<project>/").replace(/\/accounts\/[^/]+\//, "/accounts/<account>/");
+    console.error(`    [HTTP ${response.status}] ${safeUrl}: ${snippet}`);
+  }
+  return response;
+}
+
 async function testPaidPipeline() {
   console.log(`=== Paid Tier Live Check (${generationModel} -> ${reviewModel}) ===`);
   console.log(`1/3 Direct live check for generation (${generationModel})...`);
@@ -28,7 +39,7 @@ async function testPaidPipeline() {
     input: "Set status to ok and answer to which chamber pumps blood into the pulmonary trunk.",
     schema: pingSchema,
     maxTokens: 1024
-  }, { apiKey, live: true, signal: AbortSignal.timeout(45000) });
+  }, { apiKey, send: loggingFetch, live: true, signal: AbortSignal.timeout(45000) });
   assert.ok(typeof haikuPing.status === "string" && haikuPing.answer.trim().length > 0);
   console.log(`    OK ${generationModel}: ${JSON.stringify(haikuPing)}`);
 
@@ -38,7 +49,7 @@ async function testPaidPipeline() {
     input: "Verify whether the right ventricle pumps blood into the pulmonary trunk. Set status to ok and summarize in answer.",
     schema: pingSchema,
     maxTokens: 1536
-  }, { apiKey, live: true, signal: AbortSignal.timeout(60000) });
+  }, { apiKey, send: loggingFetch, live: true, signal: AbortSignal.timeout(60000) });
   assert.ok(typeof opusPing.status === "string" && opusPing.answer.trim().length > 0);
   console.log(`    OK ${reviewModel}: ${JSON.stringify(opusPing)}`);
 
@@ -49,7 +60,7 @@ async function testPaidPipeline() {
     const fields = body.output_config?.format?.schema?.properties ?? {};
     const stage = fields.items ? "review" : "generate";
     const started = Date.now();
-    const response = await fetch(url, request);
+    const response = await loggingFetch(url, request);
     trace.push({ stage, model: body.model, status: response.status, elapsedMs: Date.now() - started });
     return response;
   };
@@ -104,7 +115,7 @@ async function testFreePipeline() {
   const trace = [];
   const tracedFetch = async (url, request) => {
     const started = Date.now();
-    const response = await fetch(url, request);
+    const response = await loggingFetch(url, request);
     const provider = url.includes("firebasevertexai") ? "firebase-gemini"
       : url.includes("firebaseappcheck") ? "firebase-appcheck"
       : url.includes("generativelanguage") ? "aistudio-gemini"
@@ -132,10 +143,7 @@ async function testFreePipeline() {
     });
     const body = await response.json();
     console.log("    Free trace:", JSON.stringify(trace));
-    if (response.status !== 200) {
-      console.warn(`    WARN free tier returned HTTP ${response.status}: ${JSON.stringify(body)}`);
-      return;
-    }
+    assert.equal(response.status, 200, `Free tier failed HTTP ${response.status}: ${JSON.stringify(body)}`);
     assert.equal(body.tier, "free");
     assert.ok(typeof body.model === "string" && body.model.length > 0);
     assert.ok(typeof body.answer?.explanation === "string" && body.answer.explanation.length > 0);
@@ -146,11 +154,24 @@ async function testFreePipeline() {
 }
 
 async function run() {
-  if (apiKey) await testPaidPipeline();
-  if (freeChain.length) await testFreePipeline();
+  let failed = false;
+  if (apiKey) {
+    try {
+      await testPaidPipeline();
+    } catch (error) {
+      console.error("Paid pipeline failed:", error);
+      failed = true;
+    }
+  }
+  if (freeChain.length) {
+    try {
+      await testFreePipeline();
+    } catch (error) {
+      console.error("Free pipeline failed:", error);
+      failed = true;
+    }
+  }
+  if (failed) process.exit(1);
 }
 
-run().catch(error => {
-  console.error("Live API pipeline test failed:", error);
-  process.exit(1);
-});
+run();
