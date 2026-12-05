@@ -6,7 +6,7 @@ on:
       medgemma_quant:
         description: Unsloth MedGemma 2 E4B GGUF quantization filename
         type: string
-        default: medgemma-2-E4B-it-UD-IQ3_XXS.gguf
+        default: medgemma-2-E4B-it-UD-IQ2_M.gguf
 
 permissions:
   contents: read
@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 35
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
-      MEDGEMMA_GGUF_FILE: ${{ inputs.medgemma_quant || 'medgemma-2-E4B-it-UD-IQ3_XXS.gguf' }}
+      MEDGEMMA_GGUF_FILE: ${{ inputs.medgemma_quant || 'medgemma-2-E4B-it-UD-IQ2_M.gguf' }}
     steps:
       - uses: actions/checkout@v4
         with:

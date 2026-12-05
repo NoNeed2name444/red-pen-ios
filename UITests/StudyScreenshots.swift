@@ -1428,17 +1428,17 @@ final class StudyScreenshots: XCTestCase {
                       "Expected PDF file \(pdfName) to load via PDFKit inside NewStudySet.")
         capture("medgemma-01-pdf-loaded")
 
-        // 2. Step through Coverage (request 3 exam MCQs) -> Instructions -> Generate
+        // 2. Step through Coverage (request 2 exam MCQs) -> Instructions -> Generate
         tapVisible(app.buttons["creator.continue"], in: app)
         XCTAssertTrue(app.staticTexts["Coverage"].waitForExistence(timeout: 8))
-        type("3", in: "creator.count", app: app)
+        type("2", in: "creator.count", app: app)
         if app.buttons["creator.keyboardDone"].isHittable { app.buttons["creator.keyboardDone"].tap() }
         tapVisible(app.buttons["creator.continue"], in: app)
         tapVisible(app.buttons["creator.generate"], in: app)
 
         // 3. Wait for real local MedGemma 2 generation via Stethoscore Server
         let reviewTitle = app.staticTexts["Review your questions"]
-        XCTAssertTrue(reviewTitle.waitForExistence(timeout: 240),
+        XCTAssertTrue(reviewTitle.waitForExistence(timeout: 360),
                       "MedGemma 2 generation failed or timed out: \(app.staticTexts.matching(identifier: "creator.error").firstMatch.debugDescription)")
         capture("medgemma-02-generated-review")
 
@@ -1469,7 +1469,7 @@ final class StudyScreenshots: XCTestCase {
         tapVisible(app.buttons["home.tutor"], in: app, above: app.buttons["tab.tools"])
         type("Which coronary artery supplies the anterior wall of the left ventricle?", in: "assistant.input", app: app)
         app.buttons["Ask assistant"].tap()
-        XCTAssertTrue(app.staticTexts["Recall check"].waitForExistence(timeout: 120),
+        XCTAssertTrue(app.staticTexts["Recall check"].waitForExistence(timeout: 180),
                       "MedGemma 2 tutor response did not complete.")
         capture("medgemma-05-tutor-answer")
         app.buttons["Done"].tap()

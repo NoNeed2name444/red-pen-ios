@@ -10,7 +10,7 @@ diagnostics="${RUNNER_TEMP:-$work}/stethoscore-medgemma-diagnostics"
 mkdir -p "$diagnostics"
 
 medgemma_model=${MEDGEMMA_MODEL:-medgemma2}
-gguf_file=${MEDGEMMA_GGUF_FILE:-medgemma-2-E4B-it-UD-IQ3_XXS.gguf}
+gguf_file=${MEDGEMMA_GGUF_FILE:-medgemma-2-E4B-it-UD-IQ2_M.gguf}
 gguf_url=${MEDGEMMA_GGUF_URL:-"https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF/resolve/main/${gguf_file}"}
 gguf_path="$work/$gguf_file"
 pdf_path="/tmp/stethoscore-medgemma-lecture.pdf"
@@ -111,14 +111,17 @@ start_llama() {
         --alias "$medgemma_model" \
         --host 127.0.0.1 \
         --port 11434 \
-        --ctx-size 4096 \
+        --ctx-size 2048 \
+        --batch-size 256 \
+        --ubatch-size 256 \
         --parallel 1 \
         --threads "$threads" \
         --gpu-layers 0 \
         --no-repack \
         --no-warmup \
-        --cache-type-k q8_0 \
-        --cache-type-v q8_0 \
+        --flash-attn on \
+        --cache-type-k q4_0 \
+        --cache-type-v q4_0 \
         --jinja \
         --reasoning off \
         > "$diagnostics/llama-server.log" 2>&1 &
@@ -133,12 +136,18 @@ start_llama() {
     printf '\n'
 }
 
-# Fail-fast verify MedGemma 2 loads and responds before spending ~10 min on xcodebuild.
+json_warmup() {
+    local label=$1
+    local reply
+    reply=$(curl --silent --show-error --fail http://127.0.0.1:11434/v1/chat/completions \
+        -H "Content-Type: application/json" \
+        -d "{\"model\":\"$medgemma_model\",\"temperature\":0,\"max_tokens\":24,\"response_format\":{\"type\":\"json_schema\",\"json_schema\":{\"name\":\"ping\",\"strict\":true,\"schema\":{\"type\":\"object\",\"properties\":{\"status\":{\"type\":\"string\"}},\"required\":[\"status\"],\"additionalProperties\":false}}},\"messages\":[{\"role\":\"user\",\"content\":\"Reply with status READY.\"}]}")
+    printf 'MedGemma 2 %s reply: %s\n' "$label" "$reply"
+}
+
+# Fail-fast verify MedGemma 2 loads and handles JSON schema output before spending ~10 min on xcodebuild.
 start_llama
-warmup=$(curl --silent --show-error --fail http://127.0.0.1:11434/v1/chat/completions \
-    -H "Content-Type: application/json" \
-    -d "{\"model\":\"$medgemma_model\",\"temperature\":0,\"max_tokens\":16,\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the single word READY.\"}]}")
-printf 'MedGemma 2 pre-build warmup reply: %s\n' "$warmup"
+json_warmup "pre-build"
 kill "$llama_pid" 2>/dev/null || true
 wait "$llama_pid" 2>/dev/null || true
 llama_pid=''
@@ -153,6 +162,10 @@ args=(-project Stethoscore.xcodeproj -scheme Stethoscore -configuration Debug
 xcodebuild "${args[@]}" build-for-testing STUDY_API_BASE_URL="" | tee "$diagnostics/build.log"
 app="$work/DerivedData/Build/Products/Debug-iphonesimulator/Stethoscore.app"
 
+# Reclaim Swift compiler intermediates and macOS file-cache RAM before booting Simulator + MedGemma 2.
+rm -rf "$work/DerivedData/Build/Intermediates.noindex" "$work/DerivedData/Index.noindex" "$work/DerivedData/ModuleCache.noindex" || true
+sudo purge 2>/dev/null || purge 2>/dev/null || true
+
 xcrun simctl boot "$device"
 xcrun simctl bootstatus "$device" -b
 xcrun simctl status_bar "$device" override --time '9:41' --batteryState charged --batteryLevel 100 || true
@@ -162,8 +175,11 @@ xcrun simctl launch "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
 sleep 6
 xcrun simctl terminate "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
 
-# 4. Restart local MedGemma 2 E4B via llama-server (warm mmap page cache) alongside the booted iOS Simulator.
+vm_stat | head -n 12 || true
+
+# 4. Restart local MedGemma 2 E4B via llama-server alongside the booted iOS Simulator.
 start_llama
+json_warmup "with-simulator"
 
 # 5. Start the REAL Stethoscore Server wired to local MedGemma 2 (free instant tier).
 PORT=18764 \
