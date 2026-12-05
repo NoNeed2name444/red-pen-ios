@@ -104,9 +104,8 @@ echo "Downloading MedGemma 2 E4B GGUF ($gguf_file)..."
 curl -fSL --retry 3 --retry-delay 2 -o "$gguf_path" "$gguf_url"
 ls -lh "$gguf_path"
 
-# 3. Build Stethoscore.app while the full 7 GiB VM RAM is available to Swift/Xcode.
+# 3. Build Stethoscore.app while the full 7 GiB VM RAM is available to Swift/Xcode (boot Simulator after build).
 device=$(xcrun simctl create "Stethoscore MedGemma E2E" "$device_type" "$runtime")
-xcrun simctl boot "$device"
 
 args=(-project Stethoscore.xcodeproj -scheme Stethoscore -configuration Debug
       -sdk "$simulator_sdk"
@@ -115,12 +114,13 @@ args=(-project Stethoscore.xcodeproj -scheme Stethoscore -configuration Debug
 xcodebuild "${args[@]}" build-for-testing STUDY_API_BASE_URL="" | tee "$diagnostics/build.log"
 app="$work/DerivedData/Build/Products/Debug-iphonesimulator/Stethoscore.app"
 
+xcrun simctl boot "$device"
 xcrun simctl bootstatus "$device" -b
-xcrun simctl status_bar "$device" override --time '9:41' --batteryState charged --batteryLevel 100
-xcrun simctl ui "$device" appearance light
+xcrun simctl status_bar "$device" override --time '9:41' --batteryState charged --batteryLevel 100 || true
+xcrun simctl ui "$device" appearance light || true
 xcrun simctl install "$device" "$app"
 xcrun simctl launch "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
-sleep 8
+sleep 6
 xcrun simctl terminate "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
 
 # 4. Start local MedGemma 2 E4B via llama-server (OpenAI-compatible /v1/chat/completions + GBNF JSON schema).
