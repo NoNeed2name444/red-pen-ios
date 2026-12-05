@@ -10,6 +10,9 @@ diagnostics="${RUNNER_TEMP:-$work}/stethoscore-medgemma-diagnostics"
 mkdir -p "$diagnostics"
 
 medgemma_model=${MEDGEMMA_MODEL:-medgemma2}
+gguf_file=${MEDGEMMA_GGUF_FILE:-medgemma-2-E4B-it-UD-IQ3_XXS.gguf}
+gguf_url=${MEDGEMMA_GGUF_URL:-"https://huggingface.co/unsloth/medgemma-2-E4B-it-GGUF/resolve/main/${gguf_file}"}
+gguf_path="$work/$gguf_file"
 pdf_path="/tmp/stethoscore-medgemma-lecture.pdf"
 sdk_version=${STUDY_IOS_SDK_VERSION:-27.2}
 simulator_sdk="iphonesimulator$sdk_version"
@@ -24,7 +27,7 @@ for platform in iphoneos iphonesimulator; do
     fi
 done
 xcodebuild -version
-sysctl -n machdep.cpu.brand_string hw.memsize || true
+sysctl -n machdep.cpu.brand_string hw.memsize hw.ncpu || true
 
 # 1. Generate a real medical lecture PDF to import via PDFKit inside the iOS app.
 python3 - "$pdf_path" <<'PY'
@@ -83,12 +86,12 @@ with open(out_path, "wb") as f:
 print(f"Created real PDF at {out_path} ({len(pdf)} bytes)")
 PY
 
-ollama_pid=''
+llama_pid=''
 study_pid=''
 device=''
 cleanup() {
     if [[ -n "$study_pid" ]]; then kill "$study_pid" 2>/dev/null || true; fi
-    if [[ -n "$ollama_pid" ]]; then kill "$ollama_pid" 2>/dev/null || true; fi
+    if [[ -n "$llama_pid" ]]; then kill "$llama_pid" 2>/dev/null || true; fi
     if [[ -n "$device" ]]; then
         xcrun simctl shutdown "$device" >/dev/null 2>&1 || true
         xcrun simctl delete "$device" >/dev/null 2>&1 || true
@@ -96,17 +99,63 @@ cleanup() {
 }
 trap cleanup EXIT
 
-# 2. Start local Ollama (Apple Silicon Metal GPU) and pull MedGemma 2.
-if ! curl --silent --fail http://127.0.0.1:11434/api/tags >/dev/null 2>&1; then
-    OLLAMA_KEEP_ALIVE="30m" OLLAMA_NUM_PARALLEL="2" OLLAMA_CONTEXT_LENGTH="8192" \
-        ollama serve > "$diagnostics/ollama.log" 2>&1 &
-    ollama_pid=$!
-    curl --silent --show-error --fail --retry 20 --retry-delay 1 --retry-connrefused http://127.0.0.1:11434/api/tags >/dev/null
-fi
-ollama pull "$medgemma_model"
-ollama list | tee "$diagnostics/ollama-models.txt"
+# 2. Download genuine MedGemma 2 E4B GGUF (3-bit Unsloth Dynamic imatrix, 3.76 GB — fits inside 7 GiB free macOS runner).
+echo "Downloading MedGemma 2 E4B GGUF ($gguf_file)..."
+curl -fSL --retry 3 --retry-delay 2 -o "$gguf_path" "$gguf_url"
+ls -lh "$gguf_path"
 
-# 3. Start the REAL Stethoscore Server wired to local MedGemma 2 (free instant tier).
+# 3. Build Stethoscore.app while the full 7 GiB VM RAM is available to Swift/Xcode.
+device=$(xcrun simctl create "Stethoscore MedGemma E2E" "$device_type" "$runtime")
+xcrun simctl boot "$device"
+
+args=(-project Stethoscore.xcodeproj -scheme Stethoscore -configuration Debug
+      -sdk "$simulator_sdk"
+      -destination "platform=iOS Simulator,id=$device" -derivedDataPath "$work/DerivedData"
+      -parallel-testing-enabled NO ONLY_ACTIVE_ARCH=YES)
+xcodebuild "${args[@]}" build-for-testing STUDY_API_BASE_URL="" | tee "$diagnostics/build.log"
+app="$work/DerivedData/Build/Products/Debug-iphonesimulator/Stethoscore.app"
+
+xcrun simctl bootstatus "$device" -b
+xcrun simctl status_bar "$device" override --time '9:41' --batteryState charged --batteryLevel 100
+xcrun simctl ui "$device" appearance light
+xcrun simctl install "$device" "$app"
+xcrun simctl launch "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
+sleep 8
+xcrun simctl terminate "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
+
+# 4. Start local MedGemma 2 E4B via llama-server (OpenAI-compatible /v1/chat/completions + GBNF JSON schema).
+threads=$(sysctl -n hw.ncpu 2>/dev/null || echo 3)
+llama-server \
+    -m "$gguf_path" \
+    --alias "$medgemma_model" \
+    --host 127.0.0.1 \
+    --port 11434 \
+    --ctx-size 4096 \
+    --parallel 1 \
+    --threads "$threads" \
+    --gpu-layers 0 \
+    --cache-type-k q8_0 \
+    --cache-type-v q8_0 \
+    --jinja \
+    --chat-template-kwargs '{"enable_thinking":false}' \
+    > "$diagnostics/llama-server.log" 2>&1 &
+llama_pid=$!
+
+if ! curl --silent --show-error --fail --retry 60 --retry-delay 2 --retry-connrefused --retry-all-errors \
+    http://127.0.0.1:11434/health; then
+    echo "llama-server failed to become healthy:" >&2
+    tail -n 60 "$diagnostics/llama-server.log" >&2 || true
+    exit 1
+fi
+printf '\n'
+
+# Warm up MedGemma 2 with a 1-line JSON check before launching the UI test.
+warmup=$(curl --silent --show-error --fail http://127.0.0.1:11434/v1/chat/completions \
+    -H "Content-Type: application/json" \
+    -d "{\"model\":\"$medgemma_model\",\"temperature\":0,\"max_tokens\":32,\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the single word READY.\"}]}")
+printf 'MedGemma 2 warmup reply: %s\n' "$warmup"
+
+# 5. Start the REAL Stethoscore Server wired to local MedGemma 2 (free instant tier).
 PORT=18764 \
 LOCAL_LLM_BASE_URL="http://127.0.0.1:11434/v1" \
 LOCAL_LLM_MODELS="$medgemma_model" \
@@ -127,25 +176,7 @@ if (!h.freeTier?.configured || !h.freeTier?.instant || !h.freeTier?.providers?.i
 if (h.freeTier.limits.questions !== 40 || h.freeTier.limits.cards !== 40 || h.freeTier.limits.cases !== 10) process.exit(1);
 '
 
-# 4. Boot fresh iPhone 17 Simulator, build Stethoscore.app, and run the live MedGemma PDF UI test.
-device=$(xcrun simctl create "Stethoscore MedGemma E2E" "$device_type" "$runtime")
-xcrun simctl boot "$device"
-
-args=(-project Stethoscore.xcodeproj -scheme Stethoscore -configuration Debug
-      -sdk "$simulator_sdk"
-      -destination "platform=iOS Simulator,id=$device" -derivedDataPath "$work/DerivedData"
-      -parallel-testing-enabled NO ONLY_ACTIVE_ARCH=YES)
-xcodebuild "${args[@]}" build-for-testing STUDY_API_BASE_URL="" | tee "$diagnostics/build.log"
-app="$work/DerivedData/Build/Products/Debug-iphonesimulator/Stethoscore.app"
-
-xcrun simctl bootstatus "$device" -b
-xcrun simctl status_bar "$device" override --time '9:41' --batteryState charged --batteryLevel 100
-xcrun simctl ui "$device" appearance light
-xcrun simctl install "$device" "$app"
-xcrun simctl launch "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
-sleep 8
-xcrun simctl terminate "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
-
+# 6. Run the live MedGemma 2 PDF pipeline inside Stethoscore.app on iPhone 17 Simulator.
 result="$diagnostics/medgemma-e2e.xcresult"
 status=0
 if ! STUDY_TEST_PDF_PATH="$pdf_path" xcodebuild "${args[@]}" test-without-building \
@@ -165,11 +196,11 @@ for root, _, files in os.walk(src):
             shutil.copy2(os.path.join(root, f), os.path.join(dst, f))
 print("Exported screenshots:", sorted(os.listdir(dst)))
 PY
-cp "$diagnostics/study-server.log" "$diagnostics/ollama.log" "$output/" 2>/dev/null || true
+cp "$diagnostics/study-server.log" "$diagnostics/llama-server.log" "$output/" 2>/dev/null || true
 echo "=== Stethoscore Server Log ==="
 cat "$diagnostics/study-server.log" 2>/dev/null || true
-echo "=== Ollama Inference Log (tail) ==="
-grep -E "POST /v1/|GIN|medgemma|error|WARN" "$diagnostics/ollama.log" 2>/dev/null | tail -n 40 || true
+echo "=== llama-server MedGemma 2 Log (tail) ==="
+tail -n 60 "$diagnostics/llama-server.log" 2>/dev/null || true
 echo "=== Generated Job Payloads ==="
 python3 - "$work/generation-jobs" <<'PY'
 import glob, json, os, sys

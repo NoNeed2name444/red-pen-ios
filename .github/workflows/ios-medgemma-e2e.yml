@@ -3,10 +3,10 @@ name: iOS Live MedGemma 2 PDF Pipeline E2E
 on:
   workflow_dispatch:
     inputs:
-      medgemma_model:
-        description: Ollama MedGemma 2 model tag
+      medgemma_quant:
+        description: Unsloth MedGemma 2 E4B GGUF quantization filename
         type: string
-        default: medgemma2
+        default: medgemma-2-E4B-it-UD-IQ3_XXS.gguf
 
 permissions:
   contents: read
@@ -17,18 +17,18 @@ jobs:
     timeout-minutes: 35
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
-      MEDGEMMA_MODEL: ${{ inputs.medgemma_model || 'medgemma2' }}
+      MEDGEMMA_GGUF_FILE: ${{ inputs.medgemma_quant || 'medgemma-2-E4B-it-UD-IQ3_XXS.gguf' }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
 
-      - name: Install Ollama on macOS Apple Silicon runner
+      - name: Install llama.cpp on macOS Apple Silicon runner
         run: |
-          if ! command -v ollama >/dev/null 2>&1; then
-            brew install ollama
+          if ! command -v llama-server >/dev/null 2>&1; then
+            brew install llama.cpp
           fi
-          ollama --version
+          llama-server --version
 
       - name: Run Server unit tests
         run: npm --prefix Server test
