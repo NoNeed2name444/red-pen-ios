@@ -32,20 +32,24 @@ import sys
 
 out_path = sys.argv[1]
 lines = [
-    "Stethoscore Cardiology Lecture Notes: Acute Coronary Syndromes and Heart Failure",
-    "1. Coronary Anatomy: The left anterior descending (LAD) artery supplies the anterior wall",
-    "   of the left ventricle and the anterior two-thirds of the interventricular septum.",
-    "   Occlusion of the right coronary artery (RCA) causes inferior wall STEMI with ST",
-    "   elevations in leads II, III, and aVF and frequently impairs the AV node.",
-    "2. Cardiac Biomarkers: High-sensitivity cardiac troponin I and T rise within 2 to 3 hours",
-    "   of myocardial necrosis, peak around 24 hours, and remain elevated for 7 to 10 days.",
-    "   CK-MB returns to baseline within 48 to 72 hours, making it useful to detect reinfarction.",
-    "3. Heart Failure (HFrEF): Left ventricular ejection fraction <= 40 percent.",
-    "   Loop diuretics (furosemide) relieve congestion but do not reduce mortality.",
-    "4. Post-MI Complications: Free wall rupture occurs 3 to 7 days after transmural MI and",
-    "   presents with sudden cardiogenic shock, muffled heart sounds, and PEA (cardiac tamponade).",
-    "   Dressler syndrome is autoimmune fibrinous pericarditis occurring 2 to 6 weeks post-MI",
-    "   with pleuritic chest pain relieved by leaning forward and diffuse ST elevations."
+    "Stethoscore Cardiology Lecture Notes: Cardiovascular Anatomy and Physiology",
+    "1. Coronary Artery Territories: The left anterior descending (LAD) artery supplies",
+    "   the anterior wall of the left ventricle and the anterior two-thirds of the",
+    "   interventricular septum. The left circumflex (LCx) artery supplies the lateral wall.",
+    "   The right coronary artery (RCA) supplies the right ventricle, the inferior wall",
+    "   of the left ventricle, and the SA and AV nodes in most right-dominant hearts.",
+    "2. Cardiac Valves and Heart Sounds: The mitral (bicuspid) valve separates the left",
+    "   atrium from the left ventricle, and the tricuspid valve separates the right atrium",
+    "   from the right ventricle. Closure of the mitral and tricuspid valves produces S1",
+    "   at the onset of ventricular systole. Closure of the aortic and pulmonary semilunar",
+    "   valves produces S2 at the onset of ventricular diastole.",
+    "3. Cardiac Conduction System: The sinoatrial (SA) node in the upper right atrium",
+    "   is the primary pacemaker. The atrioventricular (AV) node introduces a physiological",
+    "   delay allowing atrial contraction to complete ventricular filling before impulses",
+    "   conduct rapidly through the bundle of His, bundle branches, and Purkinje fibers.",
+    "4. Frank-Starling Mechanism: Increasing ventricular preload (end-diastolic volume)",
+    "   stretches cardiac myocytes toward optimal sarcomere overlap, increasing stroke",
+    "   volume and cardiac output."
 ]
 
 def esc(s):
@@ -162,4 +166,26 @@ for root, _, files in os.walk(src):
 print("Exported screenshots:", sorted(os.listdir(dst)))
 PY
 cp "$diagnostics/study-server.log" "$diagnostics/ollama.log" "$output/" 2>/dev/null || true
+echo "=== Stethoscore Server Log ==="
+cat "$diagnostics/study-server.log" 2>/dev/null || true
+echo "=== Ollama Inference Log (tail) ==="
+grep -E "POST /v1/|GIN|medgemma|error|WARN" "$diagnostics/ollama.log" 2>/dev/null | tail -n 40 || true
+echo "=== Generated Job Payloads ==="
+python3 - "$work/generation-jobs" <<'PY'
+import glob, json, os, sys
+root = sys.argv[1]
+for path in sorted(glob.glob(os.path.join(root, "**", "*.json"), recursive=True)):
+    try:
+        with open(path) as f:
+            data = json.load(f)
+        if isinstance(data, dict) and data.get("status"):
+            res = data.get("result") or {}
+            qs = res.get("questions") or []
+            print(f"Job {os.path.basename(path)}: status={data.get('status')} kept={len(qs)} held={len(res.get('held') or [])} provider={res.get('provider') or data.get('provider')}")
+            for i, q in enumerate(qs[:5], 1):
+                print(f"  Q{i}: {q.get('stem', '')[:160]}")
+                print(f"      Answer: {q.get('options', [''])[q.get('correctIndex', 0)] if isinstance(q.get('options'), list) and q.get('options') else ''}")
+    except Exception as e:
+        print(f"Skipping {path}: {e}")
+PY
 exit "$status"

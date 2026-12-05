@@ -1421,7 +1421,7 @@ final class StudyScreenshots: XCTestCase {
         XCTAssertTrue(home.waitForExistence(timeout: 15), "Home screen did not appear.")
 
         // 1. Open Questions shelf and launch Generate MCQs creator with real PDF imported via PDFKit
-        app.buttons["mode.mcq"].tap()
+        openTourMode("mcq", in: app)
         tapVisible(app.buttons["library.create"], in: app)
         XCTAssertTrue(app.navigationBars["Generate MCQs"].waitForExistence(timeout: 8))
         XCTAssertTrue(app.staticTexts[pdfName].waitForExistence(timeout: 10),
@@ -1432,6 +1432,7 @@ final class StudyScreenshots: XCTestCase {
         tapVisible(app.buttons["creator.continue"], in: app)
         XCTAssertTrue(app.staticTexts["Coverage"].waitForExistence(timeout: 8))
         type("3", in: "creator.count", app: app)
+        if app.buttons["creator.keyboardDone"].isHittable { app.buttons["creator.keyboardDone"].tap() }
         tapVisible(app.buttons["creator.continue"], in: app)
         tapVisible(app.buttons["creator.generate"], in: app)
 
@@ -1445,16 +1446,32 @@ final class StudyScreenshots: XCTestCase {
         tapVisible(app.buttons["Save question set"], in: app)
         XCTAssertTrue(app.buttons["library.create"].waitForExistence(timeout: 15),
                       "Expected return to Questions shelf after saving generated set.")
+        let savedSet = app.buttons.containing(NSPredicate(format: "label CONTAINS[c] %@", "stethoscore-medgemma-lecture")).firstMatch
+        XCTAssertTrue(savedSet.waitForExistence(timeout: 10),
+                      "Expected saved MedGemma 2 question set to appear on the Questions shelf.")
         capture("medgemma-03-saved-shelf")
 
-        // 5. Verify instant live MedGemma 2 Study Assistant tutoring inside the iOS app
+        // 5. Open the saved MedGemma 2 set and answer a live generated question in the Quiz UI
+        tapVisible(savedSet, in: app, above: app.buttons["library.create"])
+        let firstOption = app.buttons["quiz.option.0"]
+        XCTAssertTrue(firstOption.waitForExistence(timeout: 10),
+                      "Expected MedGemma 2 quiz question options to appear.")
+        firstOption.tap()
+        app.buttons["Check answer"].tap()
+        XCTAssertTrue(app.buttons["Next question"].waitForExistence(timeout: 8) || app.buttons["See results"].exists,
+                      "Expected checked answer feedback after answering MedGemma 2 question.")
+        capture("medgemma-04-quiz-live")
+        app.navigationBars.buttons.firstMatch.tap()
+
+        // 6. Verify instant live MedGemma 2 Study Assistant tutoring inside the iOS app
+        XCTAssertTrue(home.waitForExistence(timeout: 10), "Expected Home dock button after returning from Quiz.")
         home.tap()
-        tapVisible(app.buttons["home.tutor"], in: app)
+        tapVisible(app.buttons["home.tutor"], in: app, above: app.buttons["tab.tools"])
         type("Which coronary artery supplies the anterior wall of the left ventricle?", in: "assistant.input", app: app)
         app.buttons["Ask assistant"].tap()
         XCTAssertTrue(app.staticTexts["Recall check"].waitForExistence(timeout: 120),
                       "MedGemma 2 tutor response did not complete.")
-        capture("medgemma-04-tutor-answer")
+        capture("medgemma-05-tutor-answer")
         app.buttons["Done"].tap()
     }
 
