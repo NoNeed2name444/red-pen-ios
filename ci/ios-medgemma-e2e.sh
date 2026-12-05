@@ -104,6 +104,45 @@ echo "Downloading MedGemma 2 E4B GGUF ($gguf_file)..."
 curl -fSL --retry 3 --retry-delay 2 -o "$gguf_path" "$gguf_url"
 ls -lh "$gguf_path"
 
+threads=$(sysctl -n hw.ncpu 2>/dev/null || echo 3)
+start_llama() {
+    llama-server \
+        -m "$gguf_path" \
+        --alias "$medgemma_model" \
+        --host 127.0.0.1 \
+        --port 11434 \
+        --ctx-size 4096 \
+        --parallel 1 \
+        --threads "$threads" \
+        --gpu-layers 0 \
+        --no-repack \
+        --no-warmup \
+        --cache-type-k q8_0 \
+        --cache-type-v q8_0 \
+        --jinja \
+        --reasoning off \
+        > "$diagnostics/llama-server.log" 2>&1 &
+    llama_pid=$!
+
+    if ! curl --silent --show-error --fail --retry 90 --retry-delay 2 --retry-connrefused --retry-all-errors \
+        http://127.0.0.1:11434/health; then
+        echo "llama-server failed to become healthy:" >&2
+        tail -n 80 "$diagnostics/llama-server.log" >&2 || true
+        exit 1
+    fi
+    printf '\n'
+}
+
+# Fail-fast verify MedGemma 2 loads and responds before spending ~10 min on xcodebuild.
+start_llama
+warmup=$(curl --silent --show-error --fail http://127.0.0.1:11434/v1/chat/completions \
+    -H "Content-Type: application/json" \
+    -d "{\"model\":\"$medgemma_model\",\"temperature\":0,\"max_tokens\":16,\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the single word READY.\"}]}")
+printf 'MedGemma 2 pre-build warmup reply: %s\n' "$warmup"
+kill "$llama_pid" 2>/dev/null || true
+wait "$llama_pid" 2>/dev/null || true
+llama_pid=''
+
 # 3. Build Stethoscore.app while the full 7 GiB VM RAM is available to Swift/Xcode (boot Simulator after build).
 device=$(xcrun simctl create "Stethoscore MedGemma E2E" "$device_type" "$runtime")
 
@@ -123,37 +162,8 @@ xcrun simctl launch "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
 sleep 6
 xcrun simctl terminate "$device" app.stethoscore.rebuild >/dev/null 2>&1 || true
 
-# 4. Start local MedGemma 2 E4B via llama-server (OpenAI-compatible /v1/chat/completions + GBNF JSON schema).
-threads=$(sysctl -n hw.ncpu 2>/dev/null || echo 3)
-llama-server \
-    -m "$gguf_path" \
-    --alias "$medgemma_model" \
-    --host 127.0.0.1 \
-    --port 11434 \
-    --ctx-size 4096 \
-    --parallel 1 \
-    --threads "$threads" \
-    --gpu-layers 0 \
-    --cache-type-k q8_0 \
-    --cache-type-v q8_0 \
-    --jinja \
-    --chat-template-kwargs '{"enable_thinking":false}' \
-    > "$diagnostics/llama-server.log" 2>&1 &
-llama_pid=$!
-
-if ! curl --silent --show-error --fail --retry 60 --retry-delay 2 --retry-connrefused --retry-all-errors \
-    http://127.0.0.1:11434/health; then
-    echo "llama-server failed to become healthy:" >&2
-    tail -n 60 "$diagnostics/llama-server.log" >&2 || true
-    exit 1
-fi
-printf '\n'
-
-# Warm up MedGemma 2 with a 1-line JSON check before launching the UI test.
-warmup=$(curl --silent --show-error --fail http://127.0.0.1:11434/v1/chat/completions \
-    -H "Content-Type: application/json" \
-    -d "{\"model\":\"$medgemma_model\",\"temperature\":0,\"max_tokens\":32,\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the single word READY.\"}]}")
-printf 'MedGemma 2 warmup reply: %s\n' "$warmup"
+# 4. Restart local MedGemma 2 E4B via llama-server (warm mmap page cache) alongside the booted iOS Simulator.
+start_llama
 
 # 5. Start the REAL Stethoscore Server wired to local MedGemma 2 (free instant tier).
 PORT=18764 \
