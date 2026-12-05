@@ -1,6 +1,6 @@
 FROM node:24-alpine
 WORKDIR /app
-COPY server.mjs generation.mjs generation-jobs.mjs opus.mjs study.mjs account.mjs release-pages.mjs voice.mjs clinical-study.mjs question-coaching.mjs package.json ./
+COPY server.mjs generation.mjs generation-jobs.mjs opus.mjs paid-gemini.mjs providers.mjs free-providers.mjs study.mjs account.mjs release-pages.mjs voice.mjs clinical-study.mjs question-coaching.mjs package.json ./
 COPY verification/ ./verification/
 ENV STUDY_JOB_DIRECTORY=/var/lib/stethoscore/generation-jobs
 RUN chmod -R a+rX /app \

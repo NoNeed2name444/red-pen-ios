@@ -60,11 +60,12 @@ export async function coachQuestion({ task, question, picked, reason }, options,
       new Set(item.options.map(o => o.trim().toLowerCase())).size !== 5 || tooClose(item.stem, stem)) {
     throw new StudyError(422, "The draft needs a clearer, different scenario. Try writing it again.");
   }
+  const runRemoteReview = verifyGenerated && !(tier === "free" && options.freeInstantMode);
   const [verification] = await verifyItems([item], { ...options, writer: usedModel,
     signal: AbortSignal.any([AbortSignal.timeout(90000), ...(options.signal ? [options.signal] : [])]),
-    ...(verifyGenerated ? {} : { apiKey: undefined, freeProviders: undefined, evidenceFetch: undefined }) });
+    ...(runRemoteReview ? {} : { apiKey: undefined, paidGemini: undefined, freeProviders: undefined, evidenceFetch: undefined }) });
   if (verification.holdDraft) throw new StudyError(422, "The accuracy checks held this draft. You can try writing it again.");
-  const reviewer = verification.modelReview?.provider ?? (tier === "free" ? null : reviewModel);
+  const reviewer = runRemoteReview ? (verification.modelReview?.provider ?? (tier === "free" ? null : reviewModel)) : null;
   return { model: usedModel, tier, ...(reviewer ? { reviewModel: reviewer } : {}), question: { id: randomUUID(), stem: item.stem, options: item.options, key: item.key,
     explanation: item.explanation }, verification };
 }

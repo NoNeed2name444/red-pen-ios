@@ -33,8 +33,10 @@ try {
     expectDraftRoute(),
     expect("/health", async response => {
       const status = await response.json();
-      return status.configured === true && status.model === "claude-haiku-5-5" &&
-        status.generationModel === "claude-haiku-5-5" && status.reviewModel === "claude-opus-5-5";
+      return status.configured === true && status.model === "gemini-3.5-flash-lite" &&
+        status.generationModel === "gemini-3.5-flash-lite" &&
+        status.orchestratorModel === "gemini-4-neon" &&
+        status.reviewModel === "gemini-4-neon";
     }),
     expect("/v1/account/config", async response => {
       const config = await response.json();

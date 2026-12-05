@@ -18,7 +18,7 @@ health=$(curl --silent --show-error --fail --retry 6 --retry-all-errors --retry-
 printf '%s\n' "$health"
 echo "$health" | node -e '
 const health = JSON.parse(require("node:fs").readFileSync(0, "utf8"));
-if (health.model !== "claude-haiku-5-5" || health.generationModel !== "claude-haiku-5-5" || health.reviewModel !== "claude-opus-5-5" || health.configured !== false) process.exit(1);'
+if (health.model !== "gemini-3.5-flash-lite" || health.generationModel !== "gemini-3.5-flash-lite" || health.orchestratorModel !== "gemini-4-neon" || health.reviewModel !== "gemini-4-neon" || health.configured !== false) process.exit(1);'
 
 draft=$(curl --silent --show-error --max-time 5 --write-out '\n%{http_code}' \
     "http://$address/v1/generation-jobs/00000000-0000-0000-0000-000000000000")

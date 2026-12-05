@@ -1,20 +1,21 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { generateVoice, validateVoice } from "./voice.mjs";
+import { extractGeminiRequest, geminiJsonResponse } from "../ci/study-test-server.mjs";
 
 const sample = { topic: "Pulmonary circulation", transcript: "Blood travels to the lungs from the right ventricle." };
 const resultFor = async (body, result) => generateVoice(validateVoice(body), {
   apiKey: "fixture",
-  send: async (_url, req) => {
-    const sent = JSON.parse(req.body);
-    assert.equal(sent.model, "claude-haiku-5-5");
-    assert.match(sent.system, /fictional medical study exercise/);
-    assert.equal(JSON.parse(sent.messages[0].content).topic, sample.topic);
-    return Response.json({ model: sent.model, stop_reason: "end_turn", content: [{ type: "text", text: JSON.stringify(result) }] });
+  send: async (url, req) => {
+    const { model, system, text } = extractGeminiRequest(url, req);
+    assert.equal(model, "gemini-3.5-flash-lite");
+    assert.match(system, /fictional medical study exercise/);
+    assert.equal(JSON.parse(text).topic, sample.topic);
+    return geminiJsonResponse(model, result);
   }
 });
 
-test("voice exercises use Opus and validate scores, roles, and checklist indices", async () => {
+test("voice exercises use Gemini 3.5 Flash-Lite and validate scores, roles, and checklist indices", async () => {
   const report = { score: 85, feedback: "Accurate core route.", strengths: ["Right ventricle"], gaps: ["Pulmonary valve"],
     nextPractice: "Add the valve to your explanation.", reviewCards: [{ front: "Which valve?", back: "Pulmonary", why: "It guards the ventricular outflow." }] };
   const explanation = { ...sample, task: "explain" };

@@ -22,9 +22,9 @@ jobs:
       - name: Run unit and pipeline tests
         run: npm --prefix Server test
 
-      - name: Run live Haiku 5.5 -> Opus 5.5 and free-tier API connection tests
+      - name: Run live Gemini 4 Neon / parallel 3.5 Flash-Lite and free-tier API tests
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PAID_GEMINI_API_KEY: ${{ secrets.PAID_GEMINI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIREBASE_API_KEY: ${{ secrets.FIREBASE_API_KEY }}
           FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}

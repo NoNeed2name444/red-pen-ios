@@ -123,7 +123,8 @@ export async function generateClinicalStudy(input, options, verifyGenerated = tr
 }
 
 function clinicalReports(items, writer, options, verifyGenerated) {
+  const runRemoteReview = verifyGenerated && !(options.tier === "free" && options.freeInstantMode);
   return verifyItems(items.map(checkItem), { ...options, writer,
     signal: AbortSignal.any([AbortSignal.timeout(90000), ...(options.signal ? [options.signal] : [])]),
-    ...(verifyGenerated ? {} : { apiKey: undefined, freeProviders: undefined, evidenceFetch: undefined }) });
+    ...(runRemoteReview ? {} : { apiKey: undefined, paidGemini: undefined, freeProviders: undefined, evidenceFetch: undefined }) });
 }

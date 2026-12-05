@@ -5,7 +5,7 @@ import { checkItem, verifyItems, verificationKey } from "./verification/check.mj
 import { ruleHits } from "./verification/accuracy-rules.js";
 import { claimGate } from "./verification/claims.js";
 import { createStudyServer } from "./server.mjs";
-import { providerFixture } from "../ci/study-test-server.mjs";
+import { extractGeminiRequest, geminiJsonResponse, providerFixture } from "../ci/study-test-server.mjs";
 
 test("preserves the upstream numerical, medical notation and distractor regressions", () => {
   const vectors = JSON.parse(readFileSync(new URL("./verification/rule-vectors.json", import.meta.url)));
@@ -28,10 +28,10 @@ const question = checkItem({
   source: "The right ventricle pumps blood into the pulmonary trunk."
 });
 
-test("blinds the Opus solve and keeps a same-family review below Verified", async () => {
+test("blinds the Gemini 4 Neon solve and keeps a same-family review below Verified", async () => {
   const [report] = await verifyItems([question], { apiKey: "only-a-fixture", send(url, request) {
-    const body = JSON.parse(request.body);
-    const input = JSON.parse(body.messages[0].content);
+    const { text } = extractGeminiRequest(url, request);
+    const input = JSON.parse(text);
     if (input.questions) assert.deepEqual(input.questions, [{ i: 0, stem: question.stem, options: question.options }]);
     return providerFixture(url, request);
   } });
@@ -40,7 +40,7 @@ test("blinds the Opus solve and keeps a same-family review below Verified", asyn
   assert.equal(report.fromLecture, true);
   assert.equal(report.complete, true);
   assert.deepEqual(report.modelReview, {
-    provider: "claude-opus-5-5", independentFamilies: 1, requiredFamilies: 3, writerFamilyExcluded: false
+    provider: "gemini-4-neon", independentFamilies: 1, requiredFamilies: 3, writerFamilyExcluded: false
   });
   assert.ok(report.layers.some(stage => stage.detail === "Agreed with the key"));
   assert.notEqual(verificationKey(question), verificationKey({ ...question, key: 1 }));
@@ -57,7 +57,7 @@ test("holds incomplete higher-risk checks even without a model response", async 
 
 test("holds a generated question when the blind solver disputes the key", async () => {
   const [report] = await verifyItems([{ ...question, key: 1 }], {
-    apiKey: "fixture-only", writer: "claude-opus-5-5", send: providerFixture
+    apiKey: "fixture-only", writer: "gemini-3.5-flash-lite", send: providerFixture
   });
   assert.equal(report.holdDraft, true);
   assert.ok(report.issues.some(issue => issue.layer === "Blind answer"));
@@ -94,12 +94,12 @@ test("applies the original clinical proof, and keeps a single model family below
   assert.match(stale.layers.find(layer => layer.name === "Clinical-vignette proof").detail, /another version/);
 });
 
-test("the Opus high-stakes signal can add a verification requirement", async () => {
+test("the Neon high-stakes signal can add a verification requirement", async () => {
   const [report] = await verifyItems([{ kind: "fact", text: "The material lists a management sequence.", source: "" }], {
     apiKey: "fixture-only",
-    send: () => Response.json({ model: "claude-opus-5-5", stop_reason: "end_turn", content: [
-      { type: "text", text: JSON.stringify({ items: [{ i: 0, risk: 1, issues: [], evidence: "none", citations: [], highStakes: true }] }) }
-    ] })
+    send: () => geminiJsonResponse("gemini-4-neon", {
+      items: [{ i: 0, risk: 1, issues: [], evidence: "none", citations: [], highStakes: true }]
+    })
   });
   assert.match(report.layers.find(layer => layer.name === "High-stakes claim check").detail, /needs stronger evidence/);
   assert.equal(report.grade, "check");
@@ -164,7 +164,7 @@ test("batch reviews share lookups without assigning unrelated references to an i
       return Promise.resolve(new Response(`<nlmSearchResult><document url="https://medlineplus.gov/${topic}.html"><content name="title">${topic}</content><content name="FullSummary">&lt;p&gt;Information on ${topic}.&lt;/p&gt;</content></document></nlmSearchResult>`));
     },
     send(url, request) {
-      const input = JSON.parse(JSON.parse(request.body).messages[0].content);
+      const input = JSON.parse(extractGeminiRequest(url, request).text);
       assert.deepEqual(input.items.map(item => item.evidence.map(ref => ref.title)), [["asthma"], ["migraine"], ["asthma"]]);
       return providerFixture(url, request);
     }
@@ -176,15 +176,18 @@ test("batch reviews share lookups without assigning unrelated references to an i
 test("withholds flagged generated questions and deduplicates repeated manual calls", async t => {
   let checkerCalls = 0;
   const send = async (url, request) => {
-    const body = JSON.parse(request.body);
-    const input = body.output_config.format.schema.properties.items && JSON.parse(body.messages[0].content);
+    const { fields, text, model: used } = extractGeminiRequest(url, request);
+    const input = fields.items && JSON.parse(text);
     if (input) checkerCalls++;
-    if (input?.items?.length === 3) return Response.json({
-      model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ type: "text", text: JSON.stringify({
-        items: input.items.map(({i}) => ({ i, risk: i === 1 ? 4 : 1,
-          issues: i === 1 ? ["The stated key conflicts with the study source."] : [], evidence: "none", citations: [], highStakes: false }))
-      }) }]
-    });
+    if (input?.items?.length === 3) {
+      return geminiJsonResponse(used, {
+        items: input.items.map(({ i }) => ({
+          i, risk: i === 1 ? 4 : 1,
+          issues: i === 1 ? ["The stated key conflicts with the study source."] : [],
+          evidence: "none", citations: [], highStakes: false
+        }))
+      });
+    }
     return providerFixture(url, request);
   };
   const server = createStudyServer({ apiKey: "fixture-only", send });

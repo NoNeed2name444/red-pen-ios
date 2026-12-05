@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { configuredFreeProviders, reviewModel as defaultReviewModel, reviewWithTier, StudyError } from "../providers.mjs";
+import { configuredFreeProviders, isPaidGeminiConfigured, reviewModel as defaultReviewModel, reviewWithTier, StudyError } from "../providers.mjs";
 import { assertedText, DRUGS, ruleHits, itemText, sourceMatch } from "./accuracy-rules.js";
 import { claimGate, MAX_WORK } from "./claims.js";
 import { fullyProven, PROOF_CHARS, prove } from "./proof.js";
@@ -142,13 +142,14 @@ function indexRows(result, expected, valid) {
 
 async function tryPass(system, data, schema, options) {
   const isFree = options.tier === "free";
-  if (isFree ? configuredFreeProviders(options.freeProviders).length === 0 : !options.apiKey) return null;
+  if (isFree ? configuredFreeProviders(options.freeProviders).length === 0 : !isPaidGeminiConfigured(options)) return null;
+  const count = data?.items?.length ?? data?.questions?.length ?? 1;
   try {
     return await reviewWithTier({
       system,
       input: JSON.stringify(data),
       schema,
-      maxTokens: 6000,
+      maxTokens: Math.min(16000, Math.max(6000, count * 400)),
       writerModel: options.writer
     }, options);
   } catch {
@@ -193,8 +194,8 @@ export async function verifyItems(items, options) {
   const blind = blindPass?.data ?? null;
   const reviewerModel = reviewPass?.model ?? blindPass?.model ??
     (options.tier === "free" ? configuredFreeProviders(options.freeProviders)[0]?.model ?? "free-tier" : defaultReviewModel);
-  const isOpusReviewer = /^claude-opus/i.test(reviewerModel);
-  const reviewerName = isOpusReviewer ? "Opus" : reviewerModel;
+  const isNeonReviewer = /^gemini-4-neon/i.test(reviewerModel);
+  const reviewerName = isNeonReviewer ? "Gemini 4 Neon" : reviewerModel;
   const votes = indexRows(review, new Set(items.map((_, i) => i)), row =>
     Number.isInteger(row.risk) && row.risk >= 1 && row.risk <= 4 && Array.isArray(row.issues) &&
     row.issues.every(issue => typeof issue === "string") && (row.risk < 3 || row.issues.some(issue => issue.trim())) &&
@@ -250,7 +251,7 @@ export async function verifyItems(items, options) {
       ...rules.map(rule => ({ layer: "Rules", severity: rule.severity, detail: rule.detail })),
       ...claims.hard.map(f => ({ layer: "Source comparison", severity: "conflict", detail: `${f.code}: “${f.claim}” conflicts with “${f.source}”.` })),
       ...claims.soft.map(f => ({ layer: "Source comparison", detail: `Review ${f.code}: “${f.claim}”.` })),
-      ...(vote?.issues ?? []).filter(Boolean).map(detail => ({ layer: isOpusReviewer ? "Opus review" : "Model review", detail: detail.slice(0, 420) })),
+      ...(vote?.issues ?? []).filter(Boolean).map(detail => ({ layer: isNeonReviewer ? "Neon review" : "Model review", detail: detail.slice(0, 420) })),
       ...holds.map(hold => ({ layer: "Provenance", detail: HOLD_REASONS[hold.code] ?? hold.detail }))
     ].slice(0, 24);
     const reasons = ballot.length ? reasonsFor(grade, score, f, DEFAULT_WEIGHTS, oath)
@@ -276,9 +277,9 @@ export async function verifyItems(items, options) {
             : clinical ? VIGNETTE_REASONS[clinical.why] ?? VIGNETTE_REASONS.error : "No matching proof from the reviewed criteria registry." }] : []),
         { name: "Provenance", detail: `${chain?.witnesses ?? 0} independent source origins · ${holds.length} evidence holds` },
         { name: "High-stakes claim check", detail: oath ? "A dose, diagnosis, treatment or safety claim needs stronger evidence" : "No higher-evidence requirement detected" },
-        { name: isOpusReviewer ? "Opus review" : "Model review", detail: vote ? (isOpusReviewer ? `Risk ${vote.risk} of 4` : `${reviewerModel} · Risk ${vote.risk} of 4`) : "Model pass unavailable" },
+        { name: isNeonReviewer ? "Neon review" : "Model review", detail: vote ? `${reviewerModel} · Risk ${vote.risk} of 4` : "Model pass unavailable" },
         ...(item.kind === "mcq" ? [{ name: "Blind answer", detail: choice ? disagreement ? "Answer differs or was uncertain" : "Agreed with the key" : "Pass unavailable" }] : []),
-        { name: "Original verdict", detail: `${f.families} of ${MIN_VERIFY_VOTERS} independent model families passed. ${sameWriterFamily ? "The writer’s family is excluded." : isOpusReviewer ? "One Opus family is configured." : `Reviewed by ${reviewerModel}.`}` }
+        { name: "Original verdict", detail: `${f.families} of ${MIN_VERIFY_VOTERS} independent model families passed. ${sameWriterFamily ? "The writer’s family is excluded." : `Reviewed by ${reviewerModel}.`}` }
       ],
       references: evidence.map(({ id, title, url }) => ({ title, url, cited: cites.includes(id) || proof.quotes?.some(quote => quote.url === url) === true }))
     };

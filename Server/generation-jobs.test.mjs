@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { randomUUID } from "node:crypto";
 import { GenerationJobs } from "./generation-jobs.mjs";
 import { createStudyServer } from "./server.mjs";
-import { providerFixture } from "../ci/study-test-server.mjs";
+import { extractGeminiRequest, providerFixture } from "../ci/study-test-server.mjs";
 
 const auth = () => "Bearer " + randomUUID() + randomUUID();
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -24,7 +24,7 @@ test("a detached study request completes verification once and only its owner ca
   let finish;
   const gate = new Promise(resolve => { finish = resolve; });
   const server = createStudyServer({ apiKey: "fixture-only", verifyGenerated: false, send: async (url, request) => {
-    if (JSON.parse(request.body).output_config.format.schema.properties.cards) { calls++; await gate; }
+    if (extractGeminiRequest(url, request).fields.cards) { calls++; await gate; }
     return providerFixture(url, request);
   } });
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
@@ -42,8 +42,9 @@ test("a detached study request completes verification once and only its owner ca
   assert.equal((await state()).state, "writing");
   finish();
   const { result } = await until(state, row => row.state === "ready");
-  assert.equal(result.model, "claude-haiku-5-5");
-  assert.equal(result.reviewModel, "claude-opus-5-5");
+  assert.equal(result.model, "gemini-3.5-flash-lite");
+  assert.equal(result.orchestratorModel, "gemini-4-neon");
+  assert.equal(result.reviewModel, "gemini-4-neon");
   assert.ok(result.verification.length > 0);
   assert.equal(result.draft.cards.length, result.verification.length);
   assert.equal(calls, 1);

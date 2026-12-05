@@ -2,16 +2,16 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { createStudyServer } from "./server.mjs";
 import { validateClinicalStudy, generateClinicalStudy } from "./clinical-study.mjs";
-import { providerFixture } from "../ci/study-test-server.mjs";
+import { extractGeminiRequest, providerFixture } from "../ci/study-test-server.mjs";
 
 const lens = { task: "lens", type: "mcq", material: "Which chamber pumps into the pulmonary trunk?",
   options: ["Right ventricle", "Left atrium", "Left ventricle"] };
 
-test("clinical study uses Opus and only sends the chosen question text", async t => {
+test("clinical study uses Gemini 3.5 Flash-Lite and only sends the chosen question text", async t => {
   const server = createStudyServer({ apiKey: "fixture-only", verifyGenerated: false, send(url, request) {
-    const payload = JSON.parse(request.body);
-    assert.equal(payload.model, "claude-haiku-5-5");
-    assert.deepEqual(JSON.parse(payload.messages[0].content), {
+    const { model, text } = extractGeminiRequest(url, request);
+    assert.equal(model, "gemini-3.5-flash-lite");
+    assert.deepEqual(JSON.parse(text), {
       questionType: "mcq", question: lens.material, options: lens.options
     });
     return providerFixture(url, request);
@@ -44,7 +44,7 @@ test("reasoning drafts are structured, checked and get stable identities for sav
   for (const task of ["duels", "scripts"]) {
     const result = await generateClinicalStudy(validateClinicalStudy({ task, material: "Compare two inguinal hernias." }),
       { apiKey: "fixture-only", send: providerFixture }, false);
-    assert.equal(result.model, "claude-haiku-5-5");
+    assert.equal(result.model, "gemini-3.5-flash-lite");
     assert.match(result[task][0].id, /^[0-9a-f-]{36}$/);
     assert.equal(result[task].length, result.verification.length);
     if (task === "duels") assert.deepEqual(result.duels[0].features.map(feature => feature.side), ["a", "b", "both"]);

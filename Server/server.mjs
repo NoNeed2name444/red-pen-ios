@@ -8,10 +8,25 @@ import { releasePages } from "./release-pages.mjs";
 import { validateVoice, generateVoice } from "./voice.mjs";
 import { generation } from "./generation.mjs";
 import { checkItem, draftItems, verificationKey, verifyItems } from "./verification/check.mjs";
-import { configuredFreeProviders, freeConfigFromEnv } from "./providers.mjs";
+import {
+  configuredFreeProviders,
+  freeConfigFromEnv,
+  isPaidGeminiConfigured,
+  orchestratorModel,
+  paidGeminiConfigFromEnv,
+  resolvePaidGeminiConfig
+} from "./providers.mjs";
 import http from "node:http";
 import { pathToFileURL } from "node:url";
-import { generateStudy, generationModel, model, reviewModel, StudyError, validateInput } from "./study.mjs";
+import {
+  FREE_TIER_LIMITS,
+  generateStudy,
+  generationModel,
+  model,
+  reviewModel,
+  StudyError,
+  validateInput
+} from "./study.mjs";
 
 function reply(res, status, value) {
   if (res.destroyed) return;
@@ -68,12 +83,35 @@ function hasValidProToken(req, tokenDigests) {
   return false;
 }
 
+function positiveInt(value, fallback) {
+  const parsed = Number.parseInt(String(value ?? ""), 10);
+  return Number.isInteger(parsed) && parsed >= 1 ? parsed : fallback;
+}
+
+function freeQuotaBucket(input) {
+  if (input?.task === "quiz" || (input?.task === "generate" && input?.mode === "mcq")) return "questions";
+  if (input?.task === "generate" && input?.mode === "anki") return "cards";
+  if (input?.task === "generate" && input?.mode === "cases") return "cases";
+  return null;
+}
+
+function generatedItemCount(input, result) {
+  const bucket = freeQuotaBucket(input);
+  if (bucket === "questions") return (result.draft?.questions ?? result.quiz?.questions ?? []).length;
+  if (bucket === "cards") return (result.draft?.cards ?? []).length;
+  if (bucket === "cases") return (result.draft?.patients ?? []).length;
+  return 0;
+}
+
 export function createStudyServer({
   apiKey,
+  paidGemini = null,
   freeProviders = null,
-  dailyLimit = 100,
+  dailyLimit = 500,
   freeDailyLimit = 40,
   freeGlobalDailyLimit = 1000,
+  freeLimits = FREE_TIER_LIMITS,
+  freeInstantMode = true,
   proAccessTokens = null,
   send = fetch,
   evidenceFetch,
@@ -88,9 +126,15 @@ export function createStudyServer({
   if (!Number.isInteger(dailyLimit) || dailyLimit < 1) throw new Error("DAILY_REQUEST_LIMIT must be a positive integer.");
   if (!Number.isInteger(freeDailyLimit) || freeDailyLimit < 1) throw new Error("FREE_DAILY_REQUEST_LIMIT must be a positive integer.");
   if (!Number.isInteger(freeGlobalDailyLimit) || freeGlobalDailyLimit < 1) throw new Error("FREE_GLOBAL_DAILY_LIMIT must be a positive integer.");
+  const normalizedFreeLimits = Object.freeze({
+    questions: positiveInt(freeLimits?.questions, FREE_TIER_LIMITS.questions),
+    cards: positiveInt(freeLimits?.cards, FREE_TIER_LIMITS.cards),
+    cases: positiveInt(freeLimits?.cases, FREE_TIER_LIMITS.cases)
+  });
   const live = send === fetch;
+  const paidConfig = resolvePaidGeminiConfig({ apiKey, paidGemini });
   const freeChain = configuredFreeProviders(freeProviders);
-  const hasPaid = Boolean(apiKey);
+  const hasPaid = isPaidGeminiConfigured({ apiKey, paidGemini });
   const hasFree = freeChain.length > 0;
   const proTokens = parseTokens(proAccessTokens);
   const handleAccount = createAccountHandler(account);
@@ -102,9 +146,46 @@ export function createStudyServer({
   const checking = new Map();
   const intake = new Map();
   const freeClientUsage = new Map();
+  const freeItemUsage = new Map();
 
   function clientKey(req) {
     return req.socket?.remoteAddress ?? "unknown";
+  }
+
+  function currentFreeItems(address) {
+    const day = new Date().toISOString().slice(0, 10);
+    if (freeItemUsage.size >= 4096) {
+      for (const [key, entry] of freeItemUsage) if (entry.day !== day) freeItemUsage.delete(key);
+      if (!freeItemUsage.has(address) && freeItemUsage.size >= 4096) {
+        freeItemUsage.delete(freeItemUsage.keys().next().value);
+      }
+    }
+    const existing = freeItemUsage.get(address);
+    if (existing?.day === day) return existing;
+    const fresh = { day, questions: 0, cards: 0, cases: 0 };
+    freeItemUsage.set(address, fresh);
+    return fresh;
+  }
+
+  function remainingFreeItems(address, bucket) {
+    if (!bucket) return undefined;
+    const used = currentFreeItems(address)[bucket] ?? 0;
+    return Math.max(0, normalizedFreeLimits[bucket] - used);
+  }
+
+  function recordFreeItems(address, bucket, delta) {
+    if (!bucket || !Number.isInteger(delta) || delta <= 0) return;
+    const entry = currentFreeItems(address);
+    entry[bucket] = Math.min(normalizedFreeLimits[bucket], (entry[bucket] ?? 0) + delta);
+  }
+
+  function snapshotFreeQuota(address) {
+    const used = currentFreeItems(address);
+    return {
+      questions: { used: used.questions, limit: normalizedFreeLimits.questions },
+      cards: { used: used.cards, limit: normalizedFreeLimits.cards },
+      cases: { used: used.cases, limit: normalizedFreeLimits.cases }
+    };
   }
 
   function admit(req) {
@@ -132,7 +213,7 @@ export function createStudyServer({
       const entitled = hasValidProToken(req, proTokens);
       if (!entitled) {
         if (requested === "paid") {
-          throw new StudyError(402, "An active Stethoscore Pro subscription is required for Claude Haiku 5.5 and Opus 5.5.");
+          throw new StudyError(402, "An active Stethoscore Pro subscription is required for Gemini 4 Neon orchestrated parallel generation.");
         }
         return "free";
       }
@@ -205,44 +286,63 @@ export function createStudyServer({
   }
 
   async function reviewGeneratedItems(items, writer, options, batchSize) {
+    const runRemoteReview = verifyGenerated && !(options.tier === "free" && freeInstantMode);
+    const reviewConcurrency = options.tier === "paid"
+      ? Math.min(20, Math.max(paidConfig.parallelWorkers, Math.ceil(items.length / batchSize)))
+      : 2;
     const reports = [];
-    for (let start = 0; start < items.length; start += batchSize * 2) {
+    for (let start = 0; start < items.length; start += batchSize * reviewConcurrency) {
       options.signal.throwIfAborted();
       const groups = [];
-      for (let offset = start; offset < Math.min(start + batchSize * 2, items.length); offset += batchSize) {
+      for (let offset = start; offset < Math.min(start + batchSize * reviewConcurrency, items.length); offset += batchSize) {
         const signal = AbortSignal.any([options.signal, AbortSignal.timeout(90000)]);
-        groups.push(verifyItems(items.slice(offset, offset + batchSize), { ...options, signal, writer,
-          ...(verifyGenerated ? {} : { apiKey: undefined, freeProviders: undefined, evidenceFetch: undefined }) }));
+        groups.push(verifyItems(items.slice(offset, offset + batchSize), {
+          ...options, signal, writer,
+          ...(runRemoteReview ? {} : { apiKey: undefined, paidGemini: undefined, freeProviders: undefined, evidenceFetch: undefined })
+        }));
       }
       reports.push(...(await Promise.all(groups)).flat());
     }
-    return reports;
+    return { reports, runRemoteReview };
   }
 
   async function verifiedStudy(input, options, checkingDraft) {
-    const result = await generateStudy(input, options);
+    const bucket = options.tier === "free" ? freeQuotaBucket(input) : null;
+    const address = options.clientAddress ?? "default";
+    const freeRemaining = bucket ? remainingFreeItems(address, bucket) : undefined;
+    const result = await generateStudy(input, {
+      ...options,
+      freeLimits: normalizedFreeLimits,
+      freeRemaining
+    });
+
+    if (bucket) {
+      recordFreeItems(address, bucket, generatedItemCount(input, result));
+      result.freeQuota = snapshotFreeQuota(address);
+    }
+
     if (result.draft) {
       checkingDraft?.();
       const mode = generation(input.mode);
       const original = result.draft[mode.key];
       const items = draftItems(input.mode, result.draft, input.input);
-      const batchSize = input.mcq?.conceptCoverage || input.cardFormat ? 10 : Math.max(1, items.length);
-      const reports = await reviewGeneratedItems(items, result.model, options, batchSize);
+      const batchSize = items.length >= 40 ? 20 : (input.mcq?.conceptCoverage || input.cardFormat ? 10 : Math.max(1, items.length));
+      const { reports, runRemoteReview } = await reviewGeneratedItems(items, result.model, options, batchSize);
       result.held = reports.flatMap((report, i) => report.holdDraft ? [{ position: i + 1, report }] : []);
       result.verification = reports.filter(report => !report.holdDraft);
       result.draft[mode.key] = original.filter((_, i) => !reports[i].holdDraft);
-      const reviewer = reports.find(report => report.modelReview?.provider)?.modelReview.provider;
-      result.reviewModel = reviewer ?? (options.tier === "free" ? null : reviewModel);
+      const reviewer = runRemoteReview ? reports.find(report => report.modelReview?.provider)?.modelReview.provider : null;
+      result.reviewModel = reviewer ?? (options.tier === "free" ? null : paidConfig.reviewModel);
     } else if (result.quiz) {
       checkingDraft?.();
       const original = result.quiz.questions;
       const items = draftItems("mcq", result.quiz, input.input);
-      const reports = await reviewGeneratedItems(items, result.model, options, Math.max(1, items.length));
+      const { reports, runRemoteReview } = await reviewGeneratedItems(items, result.model, options, Math.max(1, items.length));
       result.held = reports.flatMap((report, i) => report.holdDraft ? [{ position: i + 1, report }] : []);
       result.verification = reports.filter(report => !report.holdDraft);
       result.quiz.questions = original.filter((_, i) => !reports[i].holdDraft);
-      const reviewer = reports.find(report => report.modelReview?.provider)?.modelReview.provider;
-      result.reviewModel = reviewer ?? (options.tier === "free" ? null : reviewModel);
+      const reviewer = runRemoteReview ? reports.find(report => report.modelReview?.provider)?.modelReview.provider : null;
+      result.reviewModel = reviewer ?? (options.tier === "free" ? null : paidConfig.reviewModel);
     }
     return result;
   }
@@ -263,7 +363,16 @@ export function createStudyServer({
             : budgetedSend(url, { ...request, signal });
         }
         return await verifiedStudy(jobInput, {
-          apiKey, freeProviders, tier, evidenceFetch, signal: cancellation, send: sendDraftCall, live
+          apiKey,
+          paidGemini,
+          freeProviders,
+          freeInstantMode,
+          clientAddress: address,
+          tier,
+          evidenceFetch,
+          signal: cancellation,
+          send: sendDraftCall,
+          live
         }, checkingDraft);
       } finally { active--; }
     }
@@ -272,14 +381,18 @@ export function createStudyServer({
   const server = http.createServer({ requestTimeout: 610000, headersTimeout: 10000 }, async (req, res) => {
     if (req.method === "GET" && req.url === "/health") {
       return reply(res, 200, {
-        model,
-        generationModel,
-        reviewModel,
+        model: paidConfig.workerModel || model,
+        generationModel: paidConfig.workerModel || generationModel,
+        orchestratorModel: paidConfig.orchestratorModel || orchestratorModel,
+        reviewModel: paidConfig.reviewModel || reviewModel,
+        parallelWorkers: paidConfig.parallelWorkers,
         configured: hasPaid,
         freeTier: {
           configured: hasFree,
+          instant: freeInstantMode,
           providers: [...new Set(freeChain.map(entry => entry.kind))],
-          models: freeChain.map(entry => entry.model)
+          models: freeChain.map(entry => entry.model),
+          limits: normalizedFreeLimits
         }
       });
     }
@@ -299,6 +412,13 @@ export function createStudyServer({
           if (input.task !== "generate") throw new StudyError(400, "Choose a study generation mode.");
           if (tier === "paid" && !hasPaid) throw new StudyError(503, "The study server is waiting for its AI connection.");
           if (tier === "free" && !hasFree) throw new StudyError(503, "The free AI tier is not configured on this server.");
+          if (tier === "free") {
+            const bucket = freeQuotaBucket(input);
+            const remaining = remainingFreeItems(input.clientAddress, bucket);
+            if (bucket && remaining <= 0) {
+              throw new StudyError(429, `You have reached the free tier limit of ${normalizedFreeLimits[bucket]} generated ${bucket} today. Upgrade to Pro for more.`);
+            }
+          }
         }
         return reply(res, req.method === "PUT" ? 202 : 200, jobs.handle(job[1].toLowerCase(), req.headers.authorization, req.method, input));
       } catch (error) {
@@ -332,11 +452,16 @@ export function createStudyServer({
       if (batch) scanning = true;
       const controller = new AbortController();
       res.on("close", () => controller.abort());
-      const timeout = setTimeout(() => controller.abort(), input.mcq?.conceptCoverage || input.images?.length ? 600000 : 180000);
+      const hasLocalFree = tier === "free" && freeChain.some(entry => entry.kind === "local");
+      const timeoutMs = input.mcq?.conceptCoverage || input.images?.length ? 600000 : hasLocalFree ? 300000 : 180000;
+      const timeout = setTimeout(() => controller.abort(), timeoutMs);
       const address = clientKey(req);
       const options = {
         apiKey,
+        paidGemini,
         freeProviders,
+        freeInstantMode,
+        clientAddress: address,
         tier,
         send: (url, request) => tier === "free"
           ? freeBudgetedSend(url, request, address)
@@ -351,13 +476,16 @@ export function createStudyServer({
         if (voice) {
           const result = await generateVoice(input, options);
           if (result.reviewCards?.length) {
-            const reportOptions = verifyGenerated ? options : { ...options, apiKey: undefined, freeProviders: undefined, evidenceFetch: undefined };
+            const runRemoteReview = verifyGenerated && !(tier === "free" && freeInstantMode);
+            const reportOptions = runRemoteReview
+              ? options
+              : { ...options, apiKey: undefined, paidGemini: undefined, freeProviders: undefined, evidenceFetch: undefined };
             const items = draftItems("anki", { cards: result.reviewCards }, input.material);
             const reports = await verifyItems(items, { ...reportOptions, writer: result.model,
               signal: AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]) });
             result.reviewCards = result.reviewCards.filter((_, i) => !reports[i].holdDraft);
-            const reviewer = reports.find(report => report.modelReview?.provider)?.modelReview.provider;
-            result.reviewModel = reviewer ?? (tier === "free" ? null : reviewModel);
+            const reviewer = runRemoteReview ? reports.find(report => report.modelReview?.provider)?.modelReview.provider : null;
+            result.reviewModel = reviewer ?? (tier === "free" ? null : paidConfig.reviewModel);
           }
           return reply(res, 200, result);
         }
@@ -390,13 +518,19 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       apple: { clientId: process.env.APPLE_CLIENT_ID, teamId: process.env.APPLE_TEAM_ID,
         keyId: process.env.APPLE_KEY_ID, privateKey: process.env.APPLE_PRIVATE_KEY },
     },
-    apiKey: process.env.ANTHROPIC_API_KEY,
+    paidGemini: paidGeminiConfigFromEnv(process.env),
     freeProviders: freeConfigFromEnv(process.env),
+    freeInstantMode: process.env.FREE_INSTANT_MODE !== "off",
+    freeLimits: {
+      questions: positiveInt(process.env.FREE_MAX_QUESTIONS, FREE_TIER_LIMITS.questions),
+      cards: positiveInt(process.env.FREE_MAX_CARDS, FREE_TIER_LIMITS.cards),
+      cases: positiveInt(process.env.FREE_MAX_CASES, FREE_TIER_LIMITS.cases)
+    },
     proAccessTokens: process.env.STUDY_PRO_ACCESS_TOKENS,
     evidenceFetch: fetch,
     supportEmail: process.env.STUDY_SUPPORT_EMAIL,
     verifyGenerated: process.env.VERIFY_GENERATED !== "off",
-    dailyLimit: Number(process.env.DAILY_REQUEST_LIMIT ?? 100),
+    dailyLimit: Number(process.env.DAILY_REQUEST_LIMIT ?? 500),
     freeDailyLimit: Number(process.env.FREE_DAILY_REQUEST_LIMIT ?? 40),
     freeGlobalDailyLimit: Number(process.env.FREE_GLOBAL_DAILY_LIMIT ?? 1000)
   }).listen(Number(process.env.PORT ?? 8080), "0.0.0.0");

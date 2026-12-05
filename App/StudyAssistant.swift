@@ -34,6 +34,7 @@ struct TutorAnswer: Decodable {
 struct StudyReply: Decodable {
     let model: String
     let tier: String?
+    let orchestratorModel: String?
     let reviewModel: String?
     let answer: TutorAnswer?
     let draft: GeneratedDraft?
@@ -181,24 +182,25 @@ enum StudyAITier: String, CaseIterable, Identifiable {
     var title: String {
         switch self {
         case .auto: "Automatic"
-        case .free: "Free (Gemini · Workers AI)"
-        case .paid: "Pro (Haiku 5.5 · Opus 5.5)"
+        case .free: "Free (Instant MedGemma 2)"
+        case .paid: "Pro (Neon · Parallel 3.5 Flash-Lite)"
         }
     }
 
     var detail: String {
         switch self {
-        case .auto: "Uses Pro when available and falls back to the free tier automatically."
-        case .free: "Routes requests through Google Gemini with Cloudflare Workers AI fallback."
-        case .paid: "Uses Claude Haiku 5.5 for generation with Claude Opus 5.5 review."
+        case .auto: "Uses Pro when available and falls back to the instant free tier automatically."
+        case .free: "Runs local MedGemma 2 instantly with up to 40 questions, 40 cards, or 10 cases."
+        case .paid: "Gemini 4 Neon orchestrates parallel Gemini 3.5 Flash-Lite workers and reviews every draft."
         }
     }
 }
 
 enum StudyAssistant {
-    static let generationModel = "claude-haiku-5-5"
-    static let reviewModel = "claude-opus-5-5"
-    static let displayName = "Claude Haiku 5.5"
+    static let generationModel = "gemini-3.5-flash-lite"
+    static let orchestratorModel = "gemini-4-neon"
+    static let reviewModel = "gemini-4-neon"
+    static let displayName = "Gemini 4 Neon + 3.5 Flash-Lite"
     static let inputLimit = 16_000
     static let customServerOriginKey = "stethoscore.customServerOrigin"
     static let tierKey = "stethoscore.aiTier"
@@ -216,10 +218,9 @@ enum StudyAssistant {
     }
 
     static func isSupportedModel(_ model: String, tier: String?) -> Bool {
-        if model == generationModel { return true }
+        if model == generationModel || model == orchestratorModel { return true }
         guard tier == "free" else { return false }
-        let lower = model.lowercased()
-        return lower.hasPrefix("gemini-") || lower.hasPrefix("gemma-") || lower.hasPrefix("@cf/")
+        return !model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 
     struct Request: Codable {

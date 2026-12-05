@@ -1,17 +1,24 @@
-// Free-tier cloud provider chain for Stethoscore:
-//   1. Google Gemini via AI Studio (GEMINI_API_KEY) or Firebase AI Logic
+// Free-tier & local provider chain for Stethoscore:
+//   1. Local OpenAI-compatible server (LOCAL_LLM_BASE_URL) — e.g. MedGemma 2 via
+//      Ollama (http://127.0.0.1:11434/v1), llama.cpp server, vLLM, or LM Studio
+//   2. Google Gemini via AI Studio (GEMINI_API_KEY) or Firebase AI Logic
 //      (FIREBASE_API_KEY + FIREBASE_PROJECT_ID, optional App Check) — multimodal + JSON
-//   2. Cloudflare Workers AI (CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN) —
+//   3. Cloudflare Workers AI (CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN) —
 //      10,000 free Neurons/day; cross-family fallback & reviewer
 //
-// Providers are tried in priority order with automatic fallback on 429/404/5xx
-// or malformed responses. During post-generation review, providers from a
-// different model family than the writer are prioritized first.
+// Providers are tried in priority order with automatic fallback on 404/429/5xx,
+// connection errors, or malformed responses. During post-generation review,
+// providers from a different model family than the writer are prioritized first.
 
 import { StudyError } from "./opus.mjs";
 import { familyOf } from "./verification/accuracy-model.js";
 
 export const DEFAULT_FREE_MODELS = Object.freeze({
+  local: [
+    "medgemma2",
+    "google/medgemma-2-E4B-it",
+    "google/medgemma-2-26B-A4B-it"
+  ],
   gemini: [
     "gemini-4-hydrogen",
     "gemini-3.8-flash",
@@ -43,8 +50,31 @@ function parseModelList(value, fallback) {
   return fallback;
 }
 
+function parseBoolean(value, fallback = true) {
+  if (typeof value === "boolean") return value;
+  if (typeof value === "string") {
+    const normalized = value.trim().toLowerCase();
+    if (["false", "0", "no", "off"].includes(normalized)) return false;
+    if (["true", "1", "yes", "on"].includes(normalized)) return true;
+  }
+  return fallback;
+}
+
+export function localCompletionsUrl(baseUrl) {
+  const trimmed = String(baseUrl ?? "").trim().replace(/\/+$/, "");
+  if (!trimmed) return "";
+  if (trimmed.endsWith("/chat/completions")) return trimmed;
+  if (trimmed.endsWith("/v1")) return `${trimmed}/chat/completions`;
+  return `${trimmed}/v1/chat/completions`;
+}
+
 export function freeConfigFromEnv(env = process.env) {
   return {
+    localBaseUrl: env.LOCAL_LLM_BASE_URL?.trim() || "",
+    localApiKey: env.LOCAL_LLM_API_KEY?.trim() || "",
+    localModels: parseModelList(env.LOCAL_LLM_MODELS || env.LOCAL_LLM_MODEL, DEFAULT_FREE_MODELS.local),
+    localVision: parseBoolean(env.LOCAL_LLM_VISION, true),
+    localReasoningEffort: env.LOCAL_LLM_REASONING_EFFORT?.trim() ?? "none",
     geminiApiKey: env.GEMINI_API_KEY?.trim() || "",
     geminiModels: parseModelList(env.GEMINI_FREE_MODELS, DEFAULT_FREE_MODELS.gemini),
     firebaseApiKey: env.FIREBASE_API_KEY?.trim() || "",
@@ -61,6 +91,26 @@ export function freeConfigFromEnv(env = process.env) {
 export function configuredFreeProviders(config) {
   if (!config) return [];
   const entries = [];
+  if (config.localBaseUrl?.trim()) {
+    const models = parseModelList(config.localModels || config.localModel, DEFAULT_FREE_MODELS.local);
+    const supportsVision = parseBoolean(config.localVision, true);
+    const baseUrl = config.localBaseUrl.trim().replace(/\/+$/, "");
+    const apiKey = config.localApiKey?.trim() || "";
+    const rawEffort = config.localReasoningEffort === undefined ? "none" : String(config.localReasoningEffort).trim().toLowerCase();
+    const reasoningEffort = ["none", "low", "medium", "high"].includes(rawEffort) ? rawEffort : "";
+    for (const model of models) {
+      entries.push({
+        kind: "local",
+        transport: "openai-compatible",
+        model,
+        family: familyOf(model),
+        supportsVision,
+        baseUrl,
+        apiKey,
+        reasoningEffort
+      });
+    }
+  }
   if (config.geminiApiKey?.trim()) {
     const models = parseModelList(config.geminiModels, DEFAULT_FREE_MODELS.gemini);
     for (const model of models) {
@@ -117,6 +167,20 @@ function inputAsText(input) {
   return input.filter(block => block?.type === "text" && typeof block.text === "string").map(block => block.text).join("\n");
 }
 
+function openAIUserContent(input) {
+  if (!hasImages(input)) return inputAsText(input);
+  return input.flatMap(block => {
+    if (block?.type === "text" && typeof block.text === "string") {
+      return [{ type: "text", text: block.text }];
+    }
+    if (block?.type === "image" && block.source?.data) {
+      const mime = block.source.media_type || "image/jpeg";
+      return [{ type: "image_url", image_url: { url: `data:${mime};base64,${block.source.data}` } }];
+    }
+    return [];
+  });
+}
+
 function geminiParts(input) {
   if (typeof input === "string") return [{ text: input }];
   if (!Array.isArray(input)) return [{ text: String(input ?? "") }];
@@ -132,14 +196,27 @@ function geminiParts(input) {
 function parseJsonPayload(raw) {
   if (raw && typeof raw === "object" && !Array.isArray(raw)) return raw;
   if (typeof raw !== "string") return null;
-  const trimmed = raw.trim();
-  const unfenced = trimmed.startsWith("```")
-    ? trimmed.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "").trim()
-    : trimmed;
+  let cleaned = raw
+    .replace(/<(?:think|thought)>[\s\S]*?<\/(?:think|thought)>/gi, "")
+    .replace(/<\|thought\|>[\s\S]*?<\|\/thought\|>/gi, "")
+    .trim();
+  if (cleaned.startsWith("```")) {
+    cleaned = cleaned.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "").trim();
+  }
   try {
-    const parsed = JSON.parse(unfenced);
+    const parsed = JSON.parse(cleaned);
     return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : null;
   } catch {
+    const first = cleaned.indexOf("{");
+    const last = cleaned.lastIndexOf("}");
+    if (first >= 0 && last > first) {
+      try {
+        const parsed = JSON.parse(cleaned.slice(first, last + 1));
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : null;
+      } catch {
+        return null;
+      }
+    }
     return null;
   }
 }
@@ -272,9 +349,65 @@ async function callWorkersAI(entry, { system, input, schema, maxTokens }, { send
   return { ok: true, data, model: entry.model, provider: "workers-ai" };
 }
 
+async function callLocalLLM(entry, { system, input, schema, maxTokens }, { send, signal }) {
+  const url = localCompletionsUrl(entry.baseUrl);
+  const headers = {
+    "content-type": "application/json",
+    ...(entry.apiKey ? { authorization: `Bearer ${entry.apiKey}` } : {})
+  };
+  const userContent = openAIUserContent(input);
+  const sendMode = async (mode, includeEffort = true) => {
+    const systemPrompt = mode === "json_schema"
+      ? system
+      : `${system} Return strictly valid JSON matching this JSON Schema: ${JSON.stringify(schema)}`;
+    const payload = {
+      model: entry.model,
+      max_tokens: maxTokens,
+      stream: false,
+      ...(includeEffort && entry.reasoningEffort ? { reasoning_effort: entry.reasoningEffort } : {}),
+      messages: [
+        { role: "system", content: systemPrompt },
+        { role: "user", content: userContent }
+      ]
+    };
+    if (mode === "json_schema") {
+      payload.response_format = {
+        type: "json_schema",
+        json_schema: { name: "stethoscore_response", strict: true, schema }
+      };
+    } else if (mode === "json_object") {
+      payload.response_format = { type: "json_object" };
+    }
+    return send(url, { method: "POST", headers, signal, body: JSON.stringify(payload) });
+  };
+
+  let response = await sendMode("json_schema", true);
+  if (response.status === 400 || response.status === 422) {
+    response = await sendMode("json_object", true);
+  }
+  if (response.status === 400 || response.status === 422) {
+    response = await sendMode("plain", false);
+  }
+  if (!response.ok) return { ok: false, status: response.status };
+  const body = await response.json();
+  const choice = body.choices?.[0];
+  if (!choice) return { ok: false, status: 502 };
+  if (choice.finish_reason === "content_filter" || choice.message?.refusal) {
+    return { ok: false, refusal: true };
+  }
+  const content = choice.message?.content;
+  const raw = Array.isArray(content)
+    ? content.filter(part => part?.type === "text" && typeof part.text === "string").map(part => part.text).join("")
+    : content;
+  const data = parseJsonPayload(raw);
+  if (!data) return { ok: false, status: 502 };
+  return { ok: true, data, model: body.model || entry.model, provider: "local" };
+}
+
 async function runChain(entries, request, { send = fetch, signal }) {
   let sawRateLimit = false;
   let sawAuthError = false;
+  let sawConnectionError = false;
   for (const entry of entries) {
     if (signal?.aborted) {
       const error = new Error("Request aborted");
@@ -283,11 +416,14 @@ async function runChain(entries, request, { send = fetch, signal }) {
     }
     let outcome;
     try {
-      outcome = entry.kind === "gemini"
-        ? await callGemini(entry, request, { send, signal })
-        : await callWorkersAI(entry, request, { send, signal });
+      outcome = entry.kind === "local"
+        ? await callLocalLLM(entry, request, { send, signal })
+        : entry.kind === "gemini"
+          ? await callGemini(entry, request, { send, signal })
+          : await callWorkersAI(entry, request, { send, signal });
     } catch (error) {
       if (error instanceof StudyError || signal?.aborted || error?.name === "AbortError") throw error;
+      sawConnectionError = true;
       continue;
     }
     if (outcome.ok) return outcome;
@@ -301,6 +437,9 @@ async function runChain(entries, request, { send = fetch, signal }) {
   if (sawAuthError) {
     throw new StudyError(503, "The free AI providers could not authenticate. Check your free-tier API keys.");
   }
+  if (sawConnectionError && entries.every(entry => entry.kind === "local")) {
+    throw new StudyError(503, "Could not reach the local AI server (LOCAL_LLM_BASE_URL). Make sure Ollama or your local model server is running.");
+  }
   throw new StudyError(502, "The free AI tier could not finish the request. Try again.");
 }
 
@@ -312,7 +451,7 @@ export async function freeGenerate(request, options = {}) {
   const multimodal = hasImages(request.input);
   const eligible = multimodal ? all.filter(entry => entry.supportsVision) : all;
   if (!eligible.length) {
-    throw new StudyError(503, "Image study tools on the free tier require a vision-capable provider such as Gemini.");
+    throw new StudyError(503, "Image study tools on the free tier require a vision-capable provider such as MedGemma 2 (local) or Gemini.");
   }
   return runChain(eligible, request, options);
 }

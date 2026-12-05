@@ -1,0 +1,80 @@
+services:
+  medgemma:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:11434:11434"
+    environment:
+      # Keep MedGemma 2 warm in RAM/VRAM for instant free-tier responses
+      OLLAMA_KEEP_ALIVE: "${OLLAMA_KEEP_ALIVE:-30m}"
+      OLLAMA_NUM_PARALLEL: "${OLLAMA_NUM_PARALLEL:-2}"
+      OLLAMA_CONTEXT_LENGTH: "${OLLAMA_CONTEXT_LENGTH:-8192}"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    volumes:
+      - medgemma-ollama:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    # Uncomment for NVIDIA GPU acceleration on Linux:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+  medgemma-init:
+    image: ollama/ollama:latest
+    depends_on:
+      medgemma:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: "http://medgemma:11434"
+      MEDGEMMA_MODEL: "${MEDGEMMA_MODEL:-medgemma2}"
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        echo "Ensuring local MedGemma 2 model ($${MEDGEMMA_MODEL}) is pulled..."
+        ollama pull "$${MEDGEMMA_MODEL}"
+        echo "MedGemma 2 ($${MEDGEMMA_MODEL}) is ready."
+    restart: "no"
+
+  stethoscore:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      medgemma-init:
+        condition: service_completed_successfully
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      PORT: "8080"
+      # Free tier: instant local MedGemma 2 (40 questions, 40 cards, 10 cases)
+      LOCAL_LLM_BASE_URL: "http://medgemma:11434/v1"
+      LOCAL_LLM_MODELS: "${MEDGEMMA_MODEL:-medgemma2}"
+      LOCAL_LLM_VISION: "${LOCAL_LLM_VISION:-true}"
+      FREE_INSTANT_MODE: "${FREE_INSTANT_MODE:-on}"
+      FREE_MAX_QUESTIONS: "${FREE_MAX_QUESTIONS:-40}"
+      FREE_MAX_CARDS: "${FREE_MAX_CARDS:-40}"
+      FREE_MAX_CASES: "${FREE_MAX_CASES:-10}"
+      # Paid tier: Gemini 4 Neon orchestrator -> parallel Gemini 3.5 Flash-Lite workers -> Gemini 4 Neon reviewer
+      PAID_GEMINI_API_KEY: "${PAID_GEMINI_API_KEY:-${GEMINI_API_KEY:-}}"
+      PAID_ORCHESTRATOR_MODEL: "${PAID_ORCHESTRATOR_MODEL:-gemini-4-neon}"
+      PAID_WORKER_MODEL: "${PAID_WORKER_MODEL:-gemini-3.5-flash-lite}"
+      PAID_REVIEW_MODEL: "${PAID_REVIEW_MODEL:-gemini-4-neon}"
+      PAID_PARALLEL_WORKERS: "${PAID_PARALLEL_WORKERS:-12}"
+      NEON_ORCHESTRATOR_THINKING: "${NEON_ORCHESTRATOR_THINKING:-medium}"
+      PAID_WORKER_THINKING: "${PAID_WORKER_THINKING:-low}"
+      NEON_REVIEW_THINKING: "${NEON_REVIEW_THINKING:-high}"
+      STUDY_PRO_ACCESS_TOKENS: "${STUDY_PRO_ACCESS_TOKENS:-}"
+    volumes:
+      - stethoscore-data:/var/lib/stethoscore
+
+volumes:
+  medgemma-ollama:
+  stethoscore-data:
