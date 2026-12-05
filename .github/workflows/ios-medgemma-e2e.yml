@@ -1,0 +1,54 @@
+name: iOS Live MedGemma 2 PDF Pipeline E2E
+
+on:
+  workflow_dispatch:
+    inputs:
+      medgemma_model:
+        description: Ollama MedGemma 2 model tag
+        type: string
+        default: medgemma2
+
+permissions:
+  contents: read
+
+jobs:
+  ios-medgemma-e2e:
+    runs-on: xcode-27
+    timeout-minutes: 35
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      MEDGEMMA_MODEL: ${{ inputs.medgemma_model || 'medgemma2' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Ollama on macOS Apple Silicon runner
+        run: |
+          if ! command -v ollama >/dev/null 2>&1; then
+            brew install ollama
+          fi
+          ollama --version
+
+      - name: Run Server unit tests
+        run: npm --prefix Server test
+
+      - name: Run live PDF -> Stethoscore Server -> MedGemma 2 inside iOS Simulator app
+        run: ci/ios-medgemma-e2e.sh "$RUNNER_TEMP/stethoscore-medgemma-output"
+
+      - name: Upload iOS Simulator MedGemma screenshots and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stethoscore-ios-medgemma-e2e
+          path: ${{ runner.temp }}/stethoscore-medgemma-output/
+          if-no-files-found: warn
+          compression-level: 0
+
+      - name: Upload Xcode diagnostics on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stethoscore-ios-medgemma-diagnostics
+          path: ${{ runner.temp }}/stethoscore-medgemma-diagnostics/
+          if-no-files-found: warn

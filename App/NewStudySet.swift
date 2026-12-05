@@ -220,6 +220,13 @@ struct NewStudySet: View {
             }
         }
         .fileImporter(isPresented: $opening, allowedContentTypes: officeTypes + (supportsImages ? [.plainText, .pdf, .json, .image] : [.plainText, .pdf, .json, .data])) { load($0) }
+        .onAppear {
+            if input.isEmpty, source == nil,
+               let pdfPath = ProcessInfo.processInfo.environment["STUDY_TEST_PDF_PATH"],
+               !pdfPath.isEmpty {
+                load(.success(URL(fileURLWithPath: pdfPath)))
+            }
+        }
         .sheet(isPresented: $addingCards) {
             NavigationStack {
                 StudyPage(title: "Add cards", artwork: .cards, artPlacement: .active) { CardComposer(cards: $authoredCards, focus: $editing) }

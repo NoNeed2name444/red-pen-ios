@@ -326,7 +326,7 @@ async function generateInstantFreeMCQs(sourceNotes, mcq, examContext, maxRemaini
     const { data: result, model: batchModel } = await generateWithTier({
       system: studyPolicy + " " + contract.instruction +
         ` Use sourceNotes as reference only. Focus on batch ${index + 1} of ${batchSizes.length} (distinct non-overlapping slice of the notes). ` +
-        "Keep stems, options, and explanations concise, high-yield, and direct." +
+        "Keep title concise (2–6 words, under 60 characters). Prioritize clinical accuracy, clear discriminating clues, plausible distractors, and precise explanations." +
         (examContext ? examFormatting : ""),
       input: JSON.stringify({ sourceNotes, customInstructions, examContext, batch: index + 1, totalBatches: batchSizes.length }),
       schema: contract.schema,

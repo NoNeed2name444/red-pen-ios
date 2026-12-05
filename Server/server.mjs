@@ -357,7 +357,8 @@ export function createStudyServer({
         // A long source can require many writing and verification calls. Bound each
         // upstream call independently so healthy jobs can finish all their batches.
         function sendDraftCall(url, request) {
-          const signal = AbortSignal.any([request.signal ?? cancellation, AbortSignal.timeout(180000)]);
+          const perCallMs = tier === "free" && freeChain.some(entry => entry.kind === "local") ? 300000 : 180000;
+          const signal = AbortSignal.any([request.signal ?? cancellation, AbortSignal.timeout(perCallMs)]);
           return tier === "free"
             ? freeBudgetedSend(url, { ...request, signal }, address)
             : budgetedSend(url, { ...request, signal });

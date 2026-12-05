@@ -1400,6 +1400,65 @@ final class StudyScreenshots: XCTestCase {
     }
 
     @MainActor
+    func testLiveMedGemmaPDFPipeline() {
+        continueAfterFailure = false
+        let pdfPath = ProcessInfo.processInfo.environment["STUDY_TEST_PDF_PATH"] ?? "/tmp/stethoscore-medgemma-lecture.pdf"
+        let pdfName = URL(fileURLWithPath: pdfPath).lastPathComponent
+        let app = XCUIApplication()
+        app.launchArguments = [
+            "-AppleLanguages", "(en)",
+            "-AppleLocale", "en_US",
+            "-onboardingComplete", "YES",
+            "-study.ai-sharing.v1", "YES",
+            "-stethoscore.aiTier", "free"
+        ]
+        app.launchEnvironment["STUDY_TEST_SERVER"] = "http://127.0.0.1:18764"
+        app.launchEnvironment["STUDY_TEST_PDF_PATH"] = pdfPath
+        defer { app.terminate() }
+        app.launch()
+
+        let home = app.buttons["mode.home"]
+        XCTAssertTrue(home.waitForExistence(timeout: 15), "Home screen did not appear.")
+
+        // 1. Open Questions shelf and launch Generate MCQs creator with real PDF imported via PDFKit
+        app.buttons["mode.mcq"].tap()
+        tapVisible(app.buttons["library.create"], in: app)
+        XCTAssertTrue(app.navigationBars["Generate MCQs"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.staticTexts[pdfName].waitForExistence(timeout: 10),
+                      "Expected PDF file \(pdfName) to load via PDFKit inside NewStudySet.")
+        capture("medgemma-01-pdf-loaded")
+
+        // 2. Step through Coverage (request 3 exam MCQs) -> Instructions -> Generate
+        tapVisible(app.buttons["creator.continue"], in: app)
+        XCTAssertTrue(app.staticTexts["Coverage"].waitForExistence(timeout: 8))
+        type("3", in: "creator.count", app: app)
+        tapVisible(app.buttons["creator.continue"], in: app)
+        tapVisible(app.buttons["creator.generate"], in: app)
+
+        // 3. Wait for real local MedGemma 2 generation via Stethoscore Server
+        let reviewTitle = app.staticTexts["Review your questions"]
+        XCTAssertTrue(reviewTitle.waitForExistence(timeout: 240),
+                      "MedGemma 2 generation failed or timed out: \(app.staticTexts.matching(identifier: "creator.error").firstMatch.debugDescription)")
+        capture("medgemma-02-generated-review")
+
+        // 4. Save the MedGemma 2 generated question set inside the iOS app
+        tapVisible(app.buttons["Save question set"], in: app)
+        XCTAssertTrue(app.buttons["library.create"].waitForExistence(timeout: 15),
+                      "Expected return to Questions shelf after saving generated set.")
+        capture("medgemma-03-saved-shelf")
+
+        // 5. Verify instant live MedGemma 2 Study Assistant tutoring inside the iOS app
+        home.tap()
+        tapVisible(app.buttons["home.tutor"], in: app)
+        type("Which coronary artery supplies the anterior wall of the left ventricle?", in: "assistant.input", app: app)
+        app.buttons["Ask assistant"].tap()
+        XCTAssertTrue(app.staticTexts["Recall check"].waitForExistence(timeout: 120),
+                      "MedGemma 2 tutor response did not complete.")
+        capture("medgemma-04-tutor-answer")
+        app.buttons["Done"].tap()
+    }
+
+    @MainActor
     private func capture(_ name: String) {
         let attachment = XCTAttachment(data: XCUIScreen.main.screenshot().pngRepresentation,
                                        uniformTypeIdentifier: "public.png")
